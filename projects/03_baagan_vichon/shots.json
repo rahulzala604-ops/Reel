@@ -1,0 +1,22 @@
+{
+  "output": "final/Baagan_Vichon_reel.mp4",
+  "size": [1080, 1920],
+  "cues": "cues.txt",
+  "song": "audio/song_39s.m4a",
+  "caption_size": 22,
+  "shots": [
+    {"image": "images/01_rose_garden.png",        "duration": 3.0, "zoom": "in",  "zoom_amount": 1.12},
+    {"image": "images/02_rose_offer_v2.png",      "duration": 3.0, "zoom": "in",  "zoom_amount": 1.10, "pan": "up"},
+    {"image": "images/03_window_blush.png",       "duration": 2.0, "zoom": "in",  "zoom_amount": 1.15},
+    {"image": "images/04_bow.png",                "duration": 3.0, "zoom": "out", "zoom_amount": 1.15},
+    {"image": "images/05_rooftop_stars.png",      "duration": 3.0, "zoom": "in",  "zoom_amount": 1.12, "pan": "up"},
+    {"image": "images/06_street_lookback.png",    "duration": 3.0, "zoom": "in",  "zoom_amount": 1.15},
+    {"image": "images/07_book_peek.png",          "duration": 3.0, "zoom": "in",  "zoom_amount": 1.12, "pan": "right"},
+    {"image": "images/08_lamp_silhouette.png",    "duration": 3.0, "zoom": "out", "zoom_amount": 1.18},
+    {"image": "images/09_roses_heart_crop.png",   "duration": 4.0, "zoom": "in",  "zoom_amount": 1.15},
+    {"image": "images/10_jhumka_closeup_crop.png","duration": 2.0, "zoom": "in",  "zoom_amount": 1.10},
+    {"image": "images/11_petal_footprints.png",   "duration": 3.0, "zoom": "in",  "zoom_amount": 1.15, "pan": "up"},
+    {"image": "images/12_mustard_walk.png",       "duration": 3.0, "zoom": "in",  "zoom_amount": 1.12},
+    {"image": "images/13_moon_ending.png",        "duration": 4.5, "zoom": "out", "zoom_amount": 1.20}
+  ]
+}

@@ -13,7 +13,8 @@ shots.json layout (paths are relative to the shots.json folder):
   "output": "final/my_reel.mp4",
   "size": [1080, 1920],
   "cues": "cues.txt",                      # optional, ffmpeg-skill cue format
-  "music": "audio/music.mp3",              # optional
+  "music": "audio/music.mp3",              # optional, ducked under the voices
+  "song": "audio/song.m4a",                # optional, replaces all audio (music videos)
   "music_volume": -16,
   "caption_size": 22,
   "shots": [
@@ -98,6 +99,11 @@ def main():
             "--bold", "--size", spec.get("caption_size", 22), "--outline", 3, "--shadow", 1,
             "--animate", "pop", "--karaoke", "--max-lines", 2, "-o", captioned)
         current = captioned
+
+    if spec.get("song"):
+        sung = build / "song.mp4"
+        run("audio", current, "--replace", base / spec["song"], "-o", sung)
+        current = sung
 
     if spec.get("music"):
         mixed = build / "mixed.mp4"
