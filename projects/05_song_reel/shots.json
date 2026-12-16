@@ -1,0 +1,19 @@
+{
+  "output": "final/Guiding_Light_reel.mp4",
+  "size": [1080, 1920],
+  "cues": "cues.txt",
+  "song": "audio/song_40s.m4a",
+  "caption_size": 22,
+  "shots": [
+    {"image": "images/01_hand_invite.png",   "duration": 4.384, "zoom": "in",  "zoom_amount": 1.12},
+    {"image": "images/02_lantern.png",       "duration": 3.0,   "zoom": "in",  "zoom_amount": 1.15},
+    {"image": "images/03_twirl.png",         "duration": 4.5,   "zoom": "out", "zoom_amount": 1.15},
+    {"image": "images/04_daisy_kneel.png",   "duration": 4.413, "zoom": "in",  "zoom_amount": 1.12, "pan": "up"},
+    {"image": "images/05_laugh_closeup.png", "duration": 4.384, "zoom": "in",  "zoom_amount": 1.12},
+    {"image": "images/06_balcony_dance.png", "duration": 3.0,   "zoom": "in",  "zoom_amount": 1.15},
+    {"image": "images/07_rain_run.png",      "duration": 4.5,   "zoom": "out", "zoom_amount": 1.15},
+    {"image": "images/08_lake_bench.png",    "duration": 4.413, "zoom": "in",  "zoom_amount": 1.12, "pan": "right"},
+    {"image": "images/09_daisy_field.png",   "duration": 3.71,  "zoom": "in",  "zoom_amount": 1.15, "pan": "up"},
+    {"image": "images/10_hill_sunset.png",   "duration": 5.0,   "zoom": "out", "zoom_amount": 1.20}
+  ]
+}

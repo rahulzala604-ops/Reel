@@ -31,6 +31,13 @@ This writes `audio/song.m4a` (cut + fades), `beats.txt`, and for video input
 `song_frames/sheet_NN.png` + `song_frames/band_NN.png` (frames every 0.5 s
 with timecodes; `band_` shows the bottom strip large, where lyrics usually are).
 
+### Song shorter than the reel the user wants
+Loop it on beats instead of saying no. Find where the sound really ends (RMS per
+0.5 s) and the beat grid (`beats.txt`), then play phrase-long segments that start
+and end on beats, joined with 50 ms `acrossfade`, last segment ending on the
+song's own ending, plus a ~1.2 s fade-out. Shift the lyric cues per segment.
+Reference: `projects/05_song_reel/SCRIPT.md` (19.5 s clip -> 41.3 s reel).
+
 ## 2. Lyrics -> cues.txt
 
 In this order of preference:
@@ -90,6 +97,8 @@ python3 ../../tools/check_stills.py images
 ```
 Writes `NAME_crop.png` for stills with blank bands. Look at the crops: if a
 person is cut off, regenerate that one shot (one more ~315 credits) instead.
+A flat dark hill or sky at an edge can be flagged too: if the "band" is real
+picture, delete the crop and keep the original.
 Also look at a contact sheet of all stills for wrong faces, extra people, text.
 
 ## 6. Build
