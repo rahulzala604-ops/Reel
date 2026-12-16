@@ -1,0 +1,2 @@
+00:00:00.200 --> 00:00:04.500 Pehli line yahan | doosri line yahan
+00:00:05.000 --> 00:00:08.500 Agla caption

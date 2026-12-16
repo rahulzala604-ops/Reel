@@ -1,0 +1,12 @@
+# installed by setup.sh, not part of this repo
+openmontage
+# regenerable / large
+projects/*/build/
+projects/*/final/
+*.mp4
+*.mov
+# secrets
+.env
+.env.*
+.DS_Store
+__pycache__/

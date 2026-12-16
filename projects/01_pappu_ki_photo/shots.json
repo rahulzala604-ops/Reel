@@ -1,0 +1,20 @@
+{
+  "output": "final/Pappu_Ki_Photo_reel.mp4",
+  "size": [1080, 1920],
+  "cues": "cues.txt",
+  "music": "audio/music.mp3",
+  "music_volume": -16,
+  "caption_size": 22,
+  "shots": [
+    {"image": "images/01_studio.png",    "duration": 6.6, "voice": "audio/01_narr.mp3",       "zoom": "in",  "zoom_amount": 1.12, "crop": [846, 1504, 0, 300]},
+    {"image": "images/01_studio.png",    "duration": 3.8, "voice": "audio/02_kaka_smile.mp3", "zoom": "out", "zoom_amount": 1.2,  "crop": [846, 1504, 0, 300]},
+    {"image": "images/02_window.png",    "duration": 5.5, "voice": "audio/03_narr.mp3",       "zoom": "in",  "zoom_amount": 1.15},
+    {"image": "images/03_angry.png",     "duration": 4.0, "voice": "audio/04_narr.mp3",       "zoom": "in",  "zoom_amount": 1.25},
+    {"image": "images/04_burst.png",     "duration": 3.2, "voice": "audio/05_pappu.mp3",      "zoom": "out", "zoom_amount": 1.2},
+    {"image": "images/05_emperor.png",   "duration": 4.4, "voice": "audio/06_narr.mp3",       "zoom": "in",  "zoom_amount": 1.15, "pan": "up"},
+    {"image": "images/06_flash.png",     "duration": 2.2, "voice": "audio/07_kaka_hilna.mp3", "zoom": "in",  "zoom_amount": 1.1},
+    {"image": "images/07_billboard.png", "duration": 4.5, "voice": "audio/08_narr.mp3",       "zoom": "out", "zoom_amount": 1.2,  "pan": "up"},
+    {"image": "images/08_ending.png",    "duration": 3.0, "voice": "audio/09_rosy.mp3",       "zoom": "in",  "zoom_amount": 1.25, "pan": "right"},
+    {"image": "images/08_ending.png",    "duration": 3.5, "voice": "audio/10_kaka_star.mp3",  "zoom": "in",  "zoom_amount": 1.3,  "pan": "left"}
+  ]
+}

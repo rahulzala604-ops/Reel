@@ -1,0 +1,12 @@
+{
+  "output": "final/reel.mp4",
+  "size": [1080, 1920],
+  "cues": "cues.txt",
+  "music": "audio/music.mp3",
+  "music_volume": -16,
+  "caption_size": 22,
+  "shots": [
+    {"image": "images/01.png", "duration": 5.0, "voice": "audio/01.mp3", "zoom": "in",  "zoom_amount": 1.15},
+    {"image": "images/02.png", "duration": 4.0, "voice": "audio/02.mp3", "zoom": "out", "zoom_amount": 1.2, "pan": "up"}
+  ]
+}
