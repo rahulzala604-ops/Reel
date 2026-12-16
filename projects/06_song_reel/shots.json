@@ -1,0 +1,20 @@
+{
+  "output": "final/Dilruba_reel.mp4",
+  "size": [1080, 1920],
+  "cues": "cues.txt",
+  "song": "audio/song.m4a",
+  "caption_size": 22,
+  "shots": [
+    {"image": "images/01_street_wait.png", "duration": 4.667, "zoom": "in", "zoom_amount": 1.12, "pan": "right"},
+    {"image": "images/02_apsara.png", "duration": 4.087, "zoom": "in", "zoom_amount": 1.15, "pan": "up"},
+    {"image": "images/03_mesmerized.png", "duration": 4.087, "zoom": "in", "zoom_amount": 1.18},
+    {"image": "images/04_hair_toss.png", "duration": 3.065, "zoom": "out", "zoom_amount": 1.15},
+    {"image": "images/05_roobaroo.png", "duration": 3.576, "zoom": "in", "zoom_amount": 1.12},
+    {"image": "images/06_deewana.png", "duration": 4.597, "zoom": "out", "zoom_amount": 1.12},
+    {"image": "images/07_twirl.png", "duration": 4.598, "zoom": "in", "zoom_amount": 1.15},
+    {"image": "images/08_sync_step.png", "duration": 4.597, "zoom": "out", "zoom_amount": 1.12},
+    {"image": "images/09_gul_khile.png", "duration": 3.576, "zoom": "in", "zoom_amount": 1.15, "pan": "up"},
+    {"image": "images/10_gulzaar.png", "duration": 3.576, "zoom": "in", "zoom_amount": 1.12, "pan": "up"},
+    {"image": "images/11_finale.png", "duration": 6.241, "zoom": "out", "zoom_amount": 1.2}
+  ]
+}
