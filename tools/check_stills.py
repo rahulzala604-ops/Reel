@@ -35,13 +35,17 @@ def gray(path, w, h):
 
 
 def content_rows(img, min_band):
-    flat = img.std(axis=1) < 4.0          # a row with (almost) one colour
-    h = len(flat)
+    """First and last row of real picture. A blank band is a run of rows from an
+    edge that are each one colour AND the same colour as the edge row; a smooth
+    sky gradient changes colour row by row, so it is not cut."""
+    means = img.mean(axis=1)
+    flat = img.std(axis=1) < 4.0
+    h = len(means)
     top = 0
-    while top < h and flat[top]:
+    while top < h and flat[top] and abs(means[top] - means[0]) < 3.0:
         top += 1
     bot = h
-    while bot > top and flat[bot - 1]:
+    while bot > top and flat[bot - 1] and abs(means[bot - 1] - means[-1]) < 3.0:
         bot -= 1
     if top < min_band * h:
         top = 0

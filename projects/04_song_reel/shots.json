@@ -1,0 +1,18 @@
+{
+  "output": "final/Rishte_Naate_reel.mp4",
+  "size": [1080, 1920],
+  "cues": "cues.txt",
+  "song": "audio/song.m4a",
+  "caption_size": 22,
+  "shots": [
+    {"image": "images/01_dawn_walk.png",     "duration": 2.4,   "zoom": "in",  "zoom_amount": 1.10, "pan": "up"},
+    {"image": "images/02_hands.png",         "duration": 2.4,   "zoom": "in",  "zoom_amount": 1.15},
+    {"image": "images/03_crossroads.png",    "duration": 3.14,  "zoom": "in",  "zoom_amount": 1.12},
+    {"image": "images/04_walk_to_light.png", "duration": 2.96,  "zoom": "out", "zoom_amount": 1.15},
+    {"image": "images/05_lantern.png",       "duration": 2.58,  "zoom": "in",  "zoom_amount": 1.12, "pan": "up"},
+    {"image": "images/06_red_thread.png",    "duration": 2.57,  "zoom": "in",  "zoom_amount": 1.15},
+    {"image": "images/07_rain_run.png",      "duration": 2.35,  "zoom": "in",  "zoom_amount": 1.18},
+    {"image": "images/08_umbrella_hug.png",  "duration": 2.1,   "zoom": "out", "zoom_amount": 1.15},
+    {"image": "images/09_sunset_road.png",   "duration": 3.567, "zoom": "out", "zoom_amount": 1.20}
+  ]
+}
