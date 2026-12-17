@@ -1,0 +1,110 @@
+{
+  "output": "final/Dadi_Ki_Will_part2.mp4",
+  "size": [
+    1080,
+    1920
+  ],
+  "cues": "cues.txt",
+  "music": "audio/music.mp3",
+  "music_volume": -18,
+  "caption_size": 20,
+  "shots": [
+    {
+      "image": "images/p2_01_old_photo_tag.png",
+      "duration": 5.111,
+      "voice": "audio/01_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/p2_01_old_photo.png",
+      "duration": 4.954,
+      "voice": "audio/02_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.1,
+      "crop": [
+        608,
+        1080,
+        400,
+        400
+      ]
+    },
+    {
+      "image": "images/p2_02_oldage_home_tag.png",
+      "duration": 5.529,
+      "voice": "audio/03_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "../07_dadi_ki_will/images/02_sons_glare.png",
+      "duration": 3.589,
+      "voice": "audio/04_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.2
+    },
+    {
+      "image": "images/p2_03_raghav_finds.png",
+      "duration": 6.149,
+      "voice": "audio/05_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/p2_04_walk_home.png",
+      "duration": 3.981,
+      "voice": "audio/06_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/p2_09_letter.png",
+      "duration": 6.463,
+      "voice": "audio/07_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.06
+    },
+    {
+      "image": "images/p2_05_lawyer_laptop.png",
+      "duration": 6.463,
+      "voice": "audio/08_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/p2_06_sons_ashamed.png",
+      "duration": 6.306,
+      "voice": "audio/09_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.2
+    },
+    {
+      "image": "images/p2_07_raghav_decision.png",
+      "duration": 3.668,
+      "voice": "audio/10_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.2
+    },
+    {
+      "image": "images/p2_08_haveli_home_tag.png",
+      "duration": 6.776,
+      "voice": "audio/11_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "../07_dadi_ki_will/images/07_photo_garland.png",
+      "duration": 5.601,
+      "voice": "audio/12_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/p2_10_choice.png",
+      "duration": 6.354,
+      "voice": "audio/13_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.04
+    }
+  ]
+}

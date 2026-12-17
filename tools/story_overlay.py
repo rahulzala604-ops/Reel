@@ -4,7 +4,8 @@
   tag     a small time/place label ("8 SAAL PEHLE") in the upper-left safe area
   choice  the ending card: dimmed + blurred still, question pill, A/B option cards,
           optional footer ("COMMENT MEIN A YA B") and banner ("PART 2 MEIN")
-  phone   a chat screen over the blurred still: contact name, status, one message (or typing dots)
+  phone   a chat screen over the blurred still: contact name, status, one message (or typing dots);
+          --outgoing puts the message on the right in a green "sent" bubble with ticks
   letter  a handwritten letter: first line readable, the rest faded (stays a secret)
 
 Usage:
@@ -12,8 +13,9 @@ Usage:
   python3 tools/story_overlay.py choice IMAGE --question "TUM KYA KAROGE?" \
       --a "HAVELI RAKHO" --b "BETON KO LAUTAO" [--footer "..."] [--banner "PART 2 MEIN"] -o OUT.png
   python3 tools/story_overlay.py phone IMAGE --name Papa --status "last seen 3 saal pehle" \
-      [--clock "2:07 AM"] [--message "Beta, almari ke peeche wali deewar dekh."] -o OUT.png
-  python3 tools/story_overlay.py letter IMAGE "apne Chacha par kabhi bharosa mat karna." -o OUT.png
+      [--clock "2:07 AM"] [--message "Beta, almari ke peeche wali deewar dekh."] [--outgoing] -o OUT.png
+  python3 tools/story_overlay.py letter IMAGE "apne Chacha par kabhi bharosa mat karna." \
+      [--greeting "Beta,"] [--faded-lines 6] -o OUT.png
 
 Positions keep clear of the Reels UI (top 13%, bottom 22%, right 17%) and of the
 caption band (~60-75% height), and allow for a 1.15x Ken Burns zoom.
@@ -111,8 +113,8 @@ def backdrop(img, dim=140):
     return Image.alpha_composite(base, Image.new("RGBA", img.size, (6, 5, 16, dim)))
 
 
-def phone(img, name, status, clock, message=None):
-    """A chat screen: header with contact name + status, and one incoming bubble (or typing dots)."""
+def phone(img, name, status, clock, message=None, outgoing=False):
+    """A chat screen: header with contact name + status, and one bubble (incoming, or outgoing) or typing dots."""
     w, h = img.size
     base = backdrop(img, 120)
     d = ImageDraw.Draw(base, "RGBA")
@@ -141,11 +143,26 @@ def phone(img, name, status, clock, message=None):
         lh = int(w * 0.05)
         bw = max(d.textlength(l, font=fm) for l in lines) + int(w * 0.06)
         bh = lh * len(lines) + int(w * 0.075)
-        pill(d, (bx, by, bx + bw, by + bh), (38, 52, 60, 255), radius=int(w * 0.03))
+        fill = (38, 52, 60, 255)
+        if outgoing:
+            bx = screen[2] - int(w * 0.04) - bw
+            fill = (0, 92, 75, 255)
+        pill(d, (bx, by, bx + bw, by + bh), fill, radius=int(w * 0.03))
         for i, l in enumerate(lines):
             d.text((bx + int(w * 0.03), by + int(w * 0.022) + i * lh), l, font=fm, fill=(255, 255, 255, 255))
-        d.text((bx + bw - int(w * 0.13), by + bh - int(w * 0.04)), clock, font=font(FONT_B, int(w * 0.022)),
-               fill=(170, 180, 185, 255))
+        fc = font(FONT_B, int(w * 0.022))
+        tick_w = int(w * 0.04) if outgoing else 0
+        sw = d.textlength(clock, font=fc)
+        sx2 = bx + bw - sw - tick_w - int(w * 0.025)
+        sy2 = by + bh - int(w * 0.04)
+        d.text((sx2, sy2), clock, font=fc, fill=(170, 200, 195, 255) if outgoing else (170, 180, 185, 255))
+        if outgoing:  # blue double tick ("seen"), drawn as lines: the fonts have no check-mark glyph
+            u, lw = int(w * 0.011), max(2, w // 300)
+            ty = sy2 + int(w * 0.016)
+            for k in range(2):
+                x0 = sx2 + sw + int(w * 0.012) + k * int(w * 0.012)
+                d.line((x0, ty, x0 + u * 0.6, ty + u * 0.6, x0 + u * 1.6, ty - u * 0.7),
+                       fill=(83, 189, 235, 255), width=lw, joint="curve")
     else:
         pill(d, (bx, by, bx + int(w * 0.2), by + int(w * 0.09)), (38, 52, 60, 255), radius=int(w * 0.03))
         for i in range(3):
@@ -155,8 +172,8 @@ def phone(img, name, status, clock, message=None):
     return base.convert("RGB")
 
 
-def letter(img, first_line, rest_lines=6):
-    """A handwritten letter: the first line readable, the rest faded squiggles (kept secret)."""
+def letter(img, first_line, rest_lines=6, greeting="Beta,"):
+    """A handwritten letter: greeting, the first line readable, the rest faded squiggles (kept secret)."""
     w, h = img.size
     base = backdrop(img, 130)
     d = ImageDraw.Draw(base, "RGBA")
@@ -166,7 +183,7 @@ def letter(img, first_line, rest_lines=6):
     for y in range(top + int(w * 0.16), bot - int(w * 0.03), gap):
         d.line((left + int(w * 0.04), y, right - int(w * 0.04), y), fill=(190, 175, 150, 255), width=2)
     hand = font("/usr/share/fonts/truetype/noto/NotoSerif-BoldItalic.ttf", int(w * 0.045))
-    d.text((left + int(w * 0.05), top + int(w * 0.05)), "Beta,", font=hand, fill=(40, 40, 90, 255))
+    d.text((left + int(w * 0.05), top + int(w * 0.05)), greeting, font=hand, fill=(40, 40, 90, 255))
     lines = wrap(d, first_line, hand, right - left - int(w * 0.1))
     y = top + int(w * 0.16) - int(w * 0.055)
     for l in lines:
@@ -194,8 +211,10 @@ def main():
     p = sub.add_parser("phone")
     p.add_argument("image"); p.add_argument("--name", required=True); p.add_argument("--status", default="")
     p.add_argument("--clock", default="2:07 AM"); p.add_argument("--message"); p.add_argument("-o", required=True)
+    p.add_argument("--outgoing", action="store_true", help="message is sent by you: right side, green")
     l = sub.add_parser("letter")
     l.add_argument("image"); l.add_argument("first_line"); l.add_argument("-o", required=True)
+    l.add_argument("--greeting", default="Beta,"); l.add_argument("--faded-lines", type=int, default=6)
     c = sub.add_parser("choice")
     c.add_argument("image"); c.add_argument("--question", default="TUM KYA KAROGE?")
     c.add_argument("--a", required=True); c.add_argument("--b", required=True)
@@ -205,9 +224,9 @@ def main():
     if args.cmd == "tag":
         out = tag(img, args.text)
     elif args.cmd == "phone":
-        out = phone(img, args.name, args.status, args.clock, args.message)
+        out = phone(img, args.name, args.status, args.clock, args.message, args.outgoing)
     elif args.cmd == "letter":
-        out = letter(img, args.first_line)
+        out = letter(img, args.first_line, args.faded_lines, args.greeting)
     else:
         out = choice(img, args.question, args.a, args.b, args.footer, args.banner)
     out.save(args.o)

@@ -1,0 +1,110 @@
+{
+  "output": "final/Papa_Ka_Message_part2.mp4",
+  "size": [
+    1080,
+    1920
+  ],
+  "cues": "cues.txt",
+  "music": "audio/music.mp3",
+  "music_volume": -18,
+  "caption_size": 20,
+  "shots": [
+    {
+      "image": "images/p2_00_chacha_phone_tag.png",
+      "duration": 4.327,
+      "voice": "audio/01_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/p2_01_chacha_steals_phone_tag.png",
+      "duration": 4.719,
+      "voice": "audio/02_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/p2_03_papa_locket.png",
+      "duration": 6.731,
+      "voice": "audio/03_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/p2_08_letter1.png",
+      "duration": 5.757,
+      "voice": "audio/04_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.06
+    },
+    {
+      "image": "images/p2_02_papa_refuses_tag.png",
+      "duration": 6.776,
+      "voice": "audio/05_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/p2_04_struggle.png",
+      "duration": 2.936,
+      "voice": "audio/06_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.2
+    },
+    {
+      "image": "images/p2_05_mummy_records.png",
+      "duration": 3.903,
+      "voice": "audio/07_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/p2_05_mummy_records.png",
+      "duration": 6.306,
+      "voice": "audio/08_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.08,
+      "crop": [
+        608,
+        1080,
+        250,
+        200
+      ]
+    },
+    {
+      "image": "images/p2_06_chacha_caught.png",
+      "duration": 5.026,
+      "voice": "audio/09_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.2
+    },
+    {
+      "image": "images/p2_07_sunrise.png",
+      "duration": 4.138,
+      "voice": "audio/10_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/p2_09_letter2.png",
+      "duration": 4.869,
+      "voice": "audio/11_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.06
+    },
+    {
+      "image": "images/p2_12_phone_thankyou.png",
+      "duration": 4.869,
+      "voice": "audio/12_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.06
+    },
+    {
+      "image": "images/p2_10_choice.png",
+      "duration": 6.668,
+      "voice": "audio/13_narr.mp3",
+      "zoom": "in",
+      "zoom_amount": 1.04
+    }
+  ]
+}
