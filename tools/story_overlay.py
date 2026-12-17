@@ -4,11 +4,16 @@
   tag     a small time/place label ("8 SAAL PEHLE") in the upper-left safe area
   choice  the ending card: dimmed + blurred still, question pill, A/B option cards,
           optional footer ("COMMENT MEIN A YA B") and banner ("PART 2 MEIN")
+  phone   a chat screen over the blurred still: contact name, status, one message (or typing dots)
+  letter  a handwritten letter: first line readable, the rest faded (stays a secret)
 
 Usage:
   python3 tools/story_overlay.py tag IMAGE "8 SAAL PEHLE" -o OUT.png
   python3 tools/story_overlay.py choice IMAGE --question "TUM KYA KAROGE?" \
       --a "HAVELI RAKHO" --b "BETON KO LAUTAO" [--footer "..."] [--banner "PART 2 MEIN"] -o OUT.png
+  python3 tools/story_overlay.py phone IMAGE --name Papa --status "last seen 3 saal pehle" \
+      [--clock "2:07 AM"] [--message "Beta, almari ke peeche wali deewar dekh."] -o OUT.png
+  python3 tools/story_overlay.py letter IMAGE "apne Chacha par kabhi bharosa mat karna." -o OUT.png
 
 Positions keep clear of the Reels UI (top 13%, bottom 22%, right 17%) and of the
 caption band (~60-75% height), and allow for a 1.15x Ken Burns zoom.
@@ -88,18 +93,123 @@ def choice(img, question, a, b, footer=None, banner=None):
     return base.convert("RGB")
 
 
+def wrap(draw, text, fnt, width):
+    lines, cur = [], ""
+    for word in text.split():
+        test = (cur + " " + word).strip()
+        if draw.textlength(test, font=fnt) <= width or not cur:
+            cur = test
+        else:
+            lines.append(cur)
+            cur = word
+    return lines + ([cur] if cur else [])
+
+
+def backdrop(img, dim=140):
+    w = img.size[0]
+    base = img.filter(ImageFilter.GaussianBlur(w / 200)).convert("RGBA")
+    return Image.alpha_composite(base, Image.new("RGBA", img.size, (6, 5, 16, dim)))
+
+
+def phone(img, name, status, clock, message=None):
+    """A chat screen: header with contact name + status, and one incoming bubble (or typing dots)."""
+    w, h = img.size
+    base = backdrop(img, 120)
+    d = ImageDraw.Draw(base, "RGBA")
+    left, right, top, bot = int(w * 0.10), int(w * 0.78), int(h * 0.15), int(h * 0.57)
+    pill(d, (left, top, right, bot), (14, 14, 22, 255), outline=(70, 70, 90, 255), width=max(4, w // 140),
+         radius=int(w * 0.06))
+    sx, sy = left + int(w * 0.03), top + int(w * 0.03)
+    screen = (sx, sy, right - int(w * 0.03), bot - int(w * 0.03))
+    pill(d, screen, (11, 20, 26, 255), radius=int(w * 0.04))
+    fs = font(FONT_B, int(w * 0.026))
+    d.text((sx + int(w * 0.04), sy + int(w * 0.02)), clock, font=fs, fill=(220, 220, 220, 255))
+    hy = sy + int(w * 0.075)
+    d.rectangle((screen[0], hy, screen[2], hy + int(w * 0.13)), fill=(24, 36, 44, 255))
+    av = int(w * 0.09)
+    ax, ay = sx + int(w * 0.04), hy + (int(w * 0.13) - av) // 2
+    d.ellipse((ax, ay, ax + av, ay + av), fill=(120, 130, 150, 255))
+    centered_text(d, ax + av / 2, ay + av / 2, name[:1].upper(), font(FONT, int(w * 0.05)), (20, 20, 30, 255))
+    d.text((ax + av + int(w * 0.03), ay - int(w * 0.004)), name, font=font(FONT, int(w * 0.045)), fill=(255, 255, 255, 255))
+    d.text((ax + av + int(w * 0.03), ay + int(w * 0.052)), status, font=font(FONT_B, int(w * 0.027)), fill=(255, 120, 120, 255))
+    by = hy + int(w * 0.20)
+    bx = sx + int(w * 0.04)
+    if message:
+        fm = font(FONT_B, int(w * 0.038))
+        maxw = int((screen[2] - screen[0]) * 0.78)
+        lines = wrap(d, message, fm, maxw)
+        lh = int(w * 0.05)
+        bw = max(d.textlength(l, font=fm) for l in lines) + int(w * 0.06)
+        bh = lh * len(lines) + int(w * 0.075)
+        pill(d, (bx, by, bx + bw, by + bh), (38, 52, 60, 255), radius=int(w * 0.03))
+        for i, l in enumerate(lines):
+            d.text((bx + int(w * 0.03), by + int(w * 0.022) + i * lh), l, font=fm, fill=(255, 255, 255, 255))
+        d.text((bx + bw - int(w * 0.13), by + bh - int(w * 0.04)), clock, font=font(FONT_B, int(w * 0.022)),
+               fill=(170, 180, 185, 255))
+    else:
+        pill(d, (bx, by, bx + int(w * 0.2), by + int(w * 0.09)), (38, 52, 60, 255), radius=int(w * 0.03))
+        for i in range(3):
+            cx = bx + int(w * 0.05) + i * int(w * 0.05)
+            r = int(w * 0.012)
+            d.ellipse((cx - r, by + int(w * 0.045) - r, cx + r, by + int(w * 0.045) + r), fill=(200, 210, 215, 255))
+    return base.convert("RGB")
+
+
+def letter(img, first_line, rest_lines=6):
+    """A handwritten letter: the first line readable, the rest faded squiggles (kept secret)."""
+    w, h = img.size
+    base = backdrop(img, 130)
+    d = ImageDraw.Draw(base, "RGBA")
+    left, right, top, bot = int(w * 0.10), int(w * 0.80), int(h * 0.15), int(h * 0.56)
+    d.rounded_rectangle((left, top, right, bot), int(w * 0.01), fill=(243, 232, 205, 255))
+    gap = int(w * 0.06)
+    for y in range(top + int(w * 0.16), bot - int(w * 0.03), gap):
+        d.line((left + int(w * 0.04), y, right - int(w * 0.04), y), fill=(190, 175, 150, 255), width=2)
+    hand = font("/usr/share/fonts/truetype/noto/NotoSerif-BoldItalic.ttf", int(w * 0.045))
+    d.text((left + int(w * 0.05), top + int(w * 0.05)), "Beta,", font=hand, fill=(40, 40, 90, 255))
+    lines = wrap(d, first_line, hand, right - left - int(w * 0.1))
+    y = top + int(w * 0.16) - int(w * 0.055)
+    for l in lines:
+        d.text((left + int(w * 0.05), y), l, font=hand, fill=(150, 20, 30, 255))
+        y += gap
+    import random
+    rnd = random.Random(7)
+    for i in range(rest_lines):
+        yy = y + i * gap + int(w * 0.02)
+        if yy > bot - int(w * 0.04):
+            break
+        x = left + int(w * 0.05)
+        while x < right - int(w * 0.1):
+            seg = rnd.randint(int(w * 0.04), int(w * 0.12))
+            d.line((x, yy, x + seg, yy - rnd.randint(-4, 4)), fill=(60, 60, 110, 90), width=max(3, w // 200))
+            x += seg + int(w * 0.02)
+    return base.convert("RGB")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     t = sub.add_parser("tag")
     t.add_argument("image"); t.add_argument("text"); t.add_argument("-o", required=True)
+    p = sub.add_parser("phone")
+    p.add_argument("image"); p.add_argument("--name", required=True); p.add_argument("--status", default="")
+    p.add_argument("--clock", default="2:07 AM"); p.add_argument("--message"); p.add_argument("-o", required=True)
+    l = sub.add_parser("letter")
+    l.add_argument("image"); l.add_argument("first_line"); l.add_argument("-o", required=True)
     c = sub.add_parser("choice")
     c.add_argument("image"); c.add_argument("--question", default="TUM KYA KAROGE?")
     c.add_argument("--a", required=True); c.add_argument("--b", required=True)
     c.add_argument("--footer"); c.add_argument("--banner"); c.add_argument("-o", required=True)
     args = ap.parse_args()
     img = Image.open(args.image).convert("RGB")
-    out = tag(img, args.text) if args.cmd == "tag" else choice(img, args.question, args.a, args.b, args.footer, args.banner)
+    if args.cmd == "tag":
+        out = tag(img, args.text)
+    elif args.cmd == "phone":
+        out = phone(img, args.name, args.status, args.clock, args.message)
+    elif args.cmd == "letter":
+        out = letter(img, args.first_line)
+    else:
+        out = choice(img, args.question, args.a, args.b, args.footer, args.banner)
     out.save(args.o)
     print("wrote", args.o)
 

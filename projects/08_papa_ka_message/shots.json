@@ -1,0 +1,25 @@
+{
+  "output": "final/Papa_Ka_Message_part1.mp4",
+  "size": [1080, 1920],
+  "cues": "cues.txt",
+  "music": "audio/music.mp3",
+  "music_volume": -18,
+  "caption_size": 20,
+  "shots": [
+    {"image": "images/01_bedroom_phone_tag.png", "duration": 3.361, "voice": "audio/01_narr.mp3", "zoom": "in", "zoom_amount": 1.15},
+    {"image": "images/01b_phone_typing.png", "duration": 2.682, "voice": "audio/02_narr.mp3", "zoom": "in", "zoom_amount": 1.06},
+    {"image": "images/02_papa_photo.png", "duration": 3.57, "voice": "audio/03_narr.mp3", "zoom": "in", "zoom_amount": 1.15},
+    {"image": "images/01c_phone_msg.png", "duration": 4.817, "voice": "audio/04_narr.mp3", "zoom": "in", "zoom_amount": 1.06},
+    {"image": "images/03_arjun_shock.png", "duration": 5.209, "voice": "audio/05_narr.mp3", "zoom": "in", "zoom_amount": 1.2},
+    {"image": "images/04_mummy_sleeping.png", "duration": 6.724, "voice": "audio/06_narr.mp3", "zoom": "in", "zoom_amount": 1.12},
+    {"image": "images/05_almirah_safe.png", "duration": 4.895, "voice": "audio/07_narr.mp3", "zoom": "in", "zoom_amount": 1.12, "pan": "right"},
+    {"image": "images/06_locket_key.png", "duration": 5.0, "voice": "audio/08_narr.mp3", "zoom": "in", "zoom_amount": 1.15},
+    {"image": "images/07_safe_open.png", "duration": 5.94, "voice": "audio/09_narr.mp3", "zoom": "in", "zoom_amount": 1.15},
+    {"image": "images/08_doorway_shadow.png", "duration": 3.485, "voice": "audio/10_narr.mp3", "zoom": "in", "zoom_amount": 1.2},
+    {"image": "images/09_chacha_phone.png", "duration": 4.869, "voice": "audio/11_narr.mp3", "zoom": "in", "zoom_amount": 1.15},
+    {"image": "images/10_chacha_demand.png", "duration": 4.477, "voice": "audio/12_narr.mp3", "zoom": "in", "zoom_amount": 1.2},
+    {"image": "images/11_letter.png", "duration": 5.731, "voice": "audio/13_narr.mp3", "zoom": "in", "zoom_amount": 1.06},
+    {"image": "images/12_choice.png", "duration": 5.627, "voice": "audio/14_narr.mp3", "zoom": "in", "zoom_amount": 1.04},
+    {"image": "images/13_choice_part2.png", "duration": 7.051, "voice": "audio/15_narr.mp3", "zoom": "in", "zoom_amount": 1.04}
+  ]
+}
