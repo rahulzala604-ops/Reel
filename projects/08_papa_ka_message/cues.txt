@@ -1,39 +1,39 @@
-00:00:00.000 --> 00:00:01.398 Raat ke do baje,
-00:00:01.418 --> 00:00:03.141 tumhare phone par ek message aaya.
-00:00:03.361 --> 00:00:05.324 Bhejne wale ka naam tha...
-00:00:05.344 --> 00:00:05.823 Papa.
-00:00:06.043 --> 00:00:07.880 Lekin Papa ko guzre,
-00:00:07.900 --> 00:00:09.393 poore teen saal ho chuke the.
-00:00:09.613 --> 00:00:11.174 Message mein likha tha:
-00:00:11.194 --> 00:00:14.060 "Beta, almari ke peeche wali deewar dekh."
-00:00:14.430 --> 00:00:16.560 Tumhare haath kaanpne lage.
-00:00:16.580 --> 00:00:19.269 Papa ka purana phone toh Mummy ke paas rehta tha.
-00:00:19.639 --> 00:00:22.112 Tum chupke se Mummy ke kamre mein gaye.
-00:00:22.132 --> 00:00:23.734 Mummy so rahi thi.
-00:00:23.754 --> 00:00:25.296 Aur Papa wala phone...
-00:00:25.316 --> 00:00:25.993 gayab tha.
-00:00:26.363 --> 00:00:28.369 Phir tumne almari khiskayi.
-00:00:28.389 --> 00:00:30.888 Deewar mein ek purani tijori chhupi thi.
-00:00:31.258 --> 00:00:32.493 Uski chaabi?
-00:00:32.513 --> 00:00:33.601 Wahi locket,
-00:00:33.621 --> 00:00:35.888 jo Papa ne jaate waqt tumhe diya tha.
-00:00:36.258 --> 00:00:38.012 Andar paise nahi the.
-00:00:38.032 --> 00:00:39.303 Ek file thi,
-00:00:39.323 --> 00:00:40.889 zameen ke kaagaz.
-00:00:40.909 --> 00:00:41.828 Aur ek chitthi.
-00:00:42.198 --> 00:00:44.239 Tabhi peeche se awaaz aayi...
-00:00:44.259 --> 00:00:45.313 "Ise mat padhna."
-00:00:45.683 --> 00:00:47.963 Darwaze par Chacha khade the.
-00:00:47.983 --> 00:00:49.049 Haath mein...
-00:00:49.069 --> 00:00:50.182 Papa wala phone.
-00:00:50.552 --> 00:00:51.642 Chacha bole:
-00:00:51.662 --> 00:00:53.339 "Kaagaz mujhe de de beta,
-00:00:53.359 --> 00:00:54.659 warna sab doob jaayega."
-00:00:55.029 --> 00:00:57.079 Par chitthi ki pehli line thi:
-00:00:57.099 --> 00:01:00.390 "Beta, apne Chacha par kabhi bharosa mat karna."
-00:01:00.760 --> 00:01:02.338 Ab tum kya karoge?
-00:01:02.358 --> 00:01:04.129 Kaagaz Chacha ko doge?
-00:01:04.149 --> 00:01:06.017 Ya pehle poori chitthi padhoge?
-00:01:06.387 --> 00:01:08.283 Comment mein likho, A ya B.
-00:01:08.303 --> 00:01:10.766 Chacha ne woh message kyun bheja...
-00:01:10.786 --> 00:01:11.618 Part 2 mein.
+00:00:00.174 --> 00:00:01.844 Raat ke do baje,
+00:00:01.864 --> 00:00:04.029 tumhare phone par ek message aaya.
+00:00:04.506 --> 00:00:06.969 Bhejne wale ka naam tha...
+00:00:06.989 --> 00:00:07.782 Papa.
+00:00:08.169 --> 00:00:10.021 Lekin Papa ko guzre,
+00:00:10.041 --> 00:00:12.736 poore teen saal ho chuke the.
+00:00:12.956 --> 00:00:14.674 Message mein likha tha:
+00:00:14.694 --> 00:00:17.847 "Beta, almari ke peeche wali deewar dekh."
+00:00:18.217 --> 00:00:21.165 Tumhare haath kaanpne lage.
+00:00:21.185 --> 00:00:24.075 Papa ka purana phone toh Mummy ke paas rehta tha.
+00:00:24.445 --> 00:00:27.168 Tum chupke se Mummy ke kamre mein gaye.
+00:00:27.188 --> 00:00:28.708 Mummy so rahi thi.
+00:00:28.728 --> 00:00:30.153 Aur Papa wala phone...
+00:00:30.173 --> 00:00:31.112 gayab tha.
+00:00:31.482 --> 00:00:33.877 Phir tumne almari khiskayi.
+00:00:33.897 --> 00:00:36.373 Deewar mein ek purani tijori chhupi thi.
+00:00:36.743 --> 00:00:37.674 Uski chaabi?
+00:00:37.694 --> 00:00:38.624 Wahi locket,
+00:00:38.644 --> 00:00:41.556 jo Papa ne jaate waqt tumhe diya tha.
+00:00:42.168 --> 00:00:44.020 Andar paise nahi the.
+00:00:44.040 --> 00:00:45.089 Ek file thi,
+00:00:45.109 --> 00:00:46.604 zameen ke kaagaz.
+00:00:46.624 --> 00:00:47.940 Aur ek chitthi.
+00:00:48.524 --> 00:00:50.464 Tabhi peeche se awaaz aayi...
+00:00:50.484 --> 00:00:51.921 "Ise mat padhna."
+00:00:52.291 --> 00:00:54.484 Darwaze par Chacha khade the.
+00:00:54.504 --> 00:00:55.632 Haath mein...
+00:00:55.652 --> 00:00:56.947 Papa wala phone.
+00:00:57.317 --> 00:00:58.361 Chacha bole:
+00:00:58.381 --> 00:01:00.577 "Kaagaz mujhe de de beta,
+00:01:00.597 --> 00:01:02.704 warna sab doob jaayega."
+00:01:03.074 --> 00:01:05.596 Par chitthi ki pehli line thi:
+00:01:05.616 --> 00:01:09.663 "Beta, apne Chacha par kabhi bharosa mat karna."
+00:01:10.033 --> 00:01:11.552 Ab tum kya karoge?
+00:01:11.572 --> 00:01:13.027 Kaagaz Chacha ko doge?
+00:01:13.047 --> 00:01:14.767 Ya pehle poori chitthi padhoge?
+00:01:15.137 --> 00:01:17.404 Comment mein likho, A ya B.
+00:01:17.424 --> 00:01:20.370 Chacha ne woh message kyun bheja...
+00:01:20.390 --> 00:01:21.386 Part 2 mein.

@@ -3,8 +3,12 @@
 Same format as 07: second-person story, shock in the first 3 s, a secret that
 builds, an A/B choice and a Part 2 cliffhanger. Original story and characters.
 
-Voiceover: **Piper** (the offline TTS that OpenMontage uses), voice `hi_IN-pratham-medium`,
-made with `python3 tools/piper_voice.py projects/08_papa_ka_message/voice_lines.txt projects/08_papa_ka_message/audio`.
+Voiceover (final): ElevenLabs "Ayush M – Immersive, Dramatic Narrator" (RksrIE201pKUKd36QYDn),
+eleven_v4 with tags like [whispering], [menacing]; 15 lines = 543 credits. Reel is 83 s.
+Music extended to 84 s locally (0-51 s + 46-80 s, 1 s crossfade) -> audio/music_84s.mp3.
+
+First version voiceover: **Piper** (the offline TTS that OpenMontage uses), voice `hi_IN-pratham-medium`,
+kept in audio/piper/; made with `python3 tools/piper_voice.py projects/08_papa_ka_message/voice_lines.txt projects/08_papa_ka_message/audio`.
 Free, no ElevenLabs credits. (edge-tts from anything2explainer is blocked by this
 environment's network: speech.platform.bing.com.)
 Music: reused from 07 (audio/music.mp3), no new cost.
