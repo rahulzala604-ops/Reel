@@ -10,3 +10,5 @@ projects/*/final/
 .env.*
 .DS_Store
 __pycache__/
+# generated stills: never commit (public repo)
+rehab-site/img/

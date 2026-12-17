@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sports injury rehab guide</title>
+<meta name="claude:search" content="A bilingual English and Hindi website for sports injury rehabilitation: client assessment, rehab levels with progression gates, and phase-by-phase plans for ACL, MCL, PCL, meniscus, shoulder labrum (SLAP, Bankart), rotator cuff, ankle sprain and hamstring strain. An interactive 3D human model animates each rehab exercise, which you can rotate, slow down and replay. Illustrated with 3D-style images, with links to official clinical sources. Like a physiotherapy exercise library or rehab protocol handbook.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1222);--ink:light-dark(#0e1726,#e9eef8);--mute:light-dark(#4a5568,#a9b4c8);
+--soft:light-dark(#eef2fb,#111b31);--line:light-dark(#d9e0ee,#25324f);
+--blue:light-dark(#1d3fc4,#2547d0);--blue2:light-dark(#122a8a,#0f1d55);--onblue:#ffffff;
+--acc:#ff5a36;--accink:light-dark(#c2341a,#ff7a5c);--card:light-dark(#ffffff,#141f38);--warn:light-dark(#fff1ec,#2a1712)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Mukta,system-ui,sans-serif;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:24px;line-height:1.15}
+p{margin:0 0 .8em;max-width:70ch}
+a{color:var(--blue)}:root[data-theme=dark] a{color:#8fb0ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) a{color:#8fb0ff}}
+img{max-width:100%;display:block;height:auto;border-radius:14px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.soft{background:var(--soft)}
+[lang=hi]{font-family:Mukta,"Noto Sans Devanagari",sans-serif}
+.hi{color:var(--mute)}
+span.hi[lang=hi]{display:block;margin-top:2px}
+.ov-top span[lang=hi]{display:block}
+body[data-lang=en] [lang=hi]{display:none!important}
+body[data-lang=hi] [lang=en]:not(.keep){display:none!important}
+/* nav */
+nav.top{position:sticky;top:0;z-index:20;background:var(--blue2);color:#fff;display:flex;gap:12px;align-items:center;padding:8px max(5vw,16px);flex-wrap:wrap}
+nav.top .brand{font-family:"Barlow Semi Condensed",sans-serif;font-weight:700;font-size:20px;color:#fff;text-decoration:none;margin-right:auto}
+nav.top .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.top .links a{color:#dfe6ff;text-decoration:none;padding:8px 10px;border-radius:8px;white-space:nowrap;font-size:15px}
+nav.top .links a:hover{background:rgba(255,255,255,.12);color:#fff}
+.lang{display:flex;background:rgba(255,255,255,.12);border-radius:10px;padding:3px}
+.lang button{border:0;background:none;color:#fff;padding:6px 10px;border-radius:8px;font-size:14px;min-height:36px}
+.lang button[aria-pressed=true]{background:#fff;color:var(--blue2);font-weight:700}
+@media(max-width:760px){nav.top .links{order:3;width:100%}}
+/* hero studio */
+.hero{background:var(--blue);color:var(--onblue)}
+.hero .intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:22px}
+.hero .intro p{color:#e3e9ff;margin:0}
+.hero h1{color:#fff}
+.hero .sub{font-size:22px;color:#cdd8ff;margin:-.2em 0 .4em;font-weight:600}
+@media(max-width:820px){.hero .intro{grid-template-columns:1fr}}
+.studio{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;align-items:stretch}
+@media(max-width:900px){.studio{grid-template-columns:1fr}}
+.stage{position:relative;background:linear-gradient(#f3f6ff,#dfe6fb);border-radius:18px;overflow:hidden;min-height:560px;color:#0e1726}
+@media(max-width:900px){.stage{min-height:0;aspect-ratio:4/3}}
+:root[data-theme=dark] .stage{background:linear-gradient(#1a2647,#0d1530);color:#e9eef8}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .stage{background:linear-gradient(#1a2647,#0d1530);color:#e9eef8}}
+.stage canvas{width:100%!important;height:100%!important;display:block;touch-action:none}
+.stage .msg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;font-size:16px}
+.ov-top{position:absolute;left:14px;top:12px;right:14px;display:flex;justify-content:space-between;gap:10px;pointer-events:none}
+.ov-top b{font-family:"Barlow Semi Condensed",Mukta,sans-serif;font-size:24px;line-height:1.1;display:block}
+.ov-top .rep{background:var(--acc);color:#fff;border-radius:10px;padding:4px 10px;font-weight:700;white-space:nowrap;height:max-content}
+.cue{position:absolute;left:12px;right:12px;bottom:64px;background:rgba(14,23,38,.82);color:#fff;border-radius:12px;padding:8px 14px;font-size:17px;line-height:1.35;pointer-events:none}
+.cue span[lang=hi]{display:block;color:#ffd7cc;font-size:16px}
+.ctrls{position:absolute;left:12px;right:12px;bottom:10px;display:flex;gap:6px;flex-wrap:wrap}
+.ctrls button{min-height:44px;min-width:44px;border:0;border-radius:10px;background:#ffffff;color:#0e1726;padding:0 12px;font-size:15px;font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.ctrls button[aria-pressed=true]{background:#0e1726;color:#fff}
+.ctrls .play{background:var(--acc);color:#fff}
+.ctrls input[type=range]{flex:1 1 120px;accent-color:var(--acc);min-height:44px;margin:0 4px}
+.ctrls svg{width:18px;height:18px;vertical-align:-3px}
+.panel{background:var(--card);color:var(--ink);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px;max-height:100%}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.filters button{border:1px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:6px 12px;min-height:40px;font-size:15px}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.exlist{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:max-content;align-content:start;gap:6px;overflow:auto;max-height:330px;min-height:120px;flex:1 1 auto;padding-right:2px}
+.panel>*:not(.exlist){flex-shrink:0}
+@media(max-width:900px){.exlist{max-height:none}}
+.exlist button{text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:8px 10px;min-height:44px;line-height:1.2;font-size:15px}
+.exlist button small{display:block;color:var(--mute);font-size:13px}
+.exlist button[aria-current=true]{border-color:var(--acc);box-shadow:inset 0 0 0 2px var(--acc)}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0;font-size:15px}
+.info dt{color:var(--mute)}.info dd{margin:0}
+.info ul{margin:.4em 0 0;padding-left:1.1em;font-size:15px}
+.note{font-size:13px;color:var(--mute)}
+.hero .note{color:#cdd8ff;margin-top:10px}
+/* generic */
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}}
+figure{margin:0}figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;background:var(--soft)}
+td [lang=hi]{display:block}
+.flag td:first-child{border-left:4px solid var(--acc)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chip{border:0;background:var(--acc);color:#fff;border-radius:999px;padding:6px 12px 6px 10px;min-height:38px;font-size:14px;font-weight:600;display:inline-flex;gap:6px;align-items:center}
+.chip svg{width:14px;height:14px}
+.rule{border-top:4px solid var(--ink);padding-top:14px}
+.lead{font-size:19px}
+/* levels */
+.levels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:20px}
+.lv{padding:16px 14px;border-top:6px solid var(--blue);background:var(--card);position:relative}
+.lv:nth-child(5){border-top-color:var(--acc)}
+.lv .n{font-family:"Barlow Semi Condensed",sans-serif;font-size:54px;font-weight:700;line-height:1;color:var(--blue)}
+.lv:nth-child(5) .n{color:var(--accink)}
+.lv h3{font-size:21px;margin:.2em 0}
+.lv p{font-size:15px;margin:0 0 .5em}
+.lv .gate{font-size:14px;border-left:3px solid var(--acc);padding-left:8px;color:var(--mute)}
+.lv+.lv{border-left:1px solid var(--line)}
+@media(max-width:900px){.levels{grid-template-columns:1fr}.lv+.lv{border-left:0}}
+/* tabs */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0}
+.tabs button{border:2px solid var(--ink);background:none;color:var(--ink);border-radius:999px;padding:6px 16px;min-height:44px;font-weight:700;font-size:16px}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.phases{display:grid;gap:10px;margin-top:12px}
+.ph{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.ph .t b{font-family:"Barlow Semi Condensed",Mukta,sans-serif;font-size:20px;display:block;line-height:1.1}
+.ph .t .time{display:inline-block;margin-top:6px;background:var(--soft);border-radius:8px;padding:2px 8px;font-size:14px;font-weight:600}
+.ph .g{font-size:15px}
+.ph .gate{font-size:15px;border-left:3px solid var(--acc);padding-left:10px}
+.ph .gate b{color:var(--accink)}
+@media(max-width:820px){.ph{grid-template-columns:1fr}}
+.callout{background:var(--warn);border-radius:14px;padding:14px 16px;margin-top:14px;font-size:16px}
+.src{font-size:14px;color:var(--mute);margin-top:10px}
+.gtable{margin-top:10px}
+.big{font-family:"Barlow Semi Condensed",sans-serif;font-size:clamp(44px,6vw,72px);font-weight:700;line-height:1;color:var(--accink)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:18px 0}
+.stats div{border-top:4px solid var(--acc);padding-top:8px}
+.stats p{font-size:15px;margin:4px 0 0}
+@media(max-width:700px){.stats{grid-template-columns:1fr}}
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.cards3{grid-template-columns:1fr}}
+.cards3 article{background:var(--card);border-radius:16px;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column}
+.cards3 article img{border-radius:0;aspect-ratio:4/3;object-fit:cover}
+.cards3 article .in{padding:14px 16px}
+.srcs{columns:2 340px;column-gap:40px;font-size:15px}
+.srcs h3{font-size:19px;margin-top:1em;break-after:avoid}
+.srcs ul{margin:0;padding-left:1.1em}.srcs li{margin-bottom:4px;break-inside:avoid}
+footer{background:var(--blue2);color:#dfe6ff;font-size:15px}
+footer p{max-width:90ch}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+@media(max-width:600px){.stage{min-height:0;aspect-ratio:3/4}.cue{top:64px;bottom:auto;font-size:15px;padding:6px 10px}.cue span[lang=hi]{font-size:14px}.ctrls input[type=range]{order:9;flex-basis:100%;min-height:32px}}
+nav.top .links a{flex-shrink:0}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body data-lang="both">
+
+<nav class="top" aria-label="Sections">
+  <a class="brand" href="#studio">Rehab Guide · रिहैब गाइड</a>
+  <div class="links">
+    <a href="#studio">3D coach</a><a href="#assess">Assessment</a><a href="#levels">Levels</a><a href="#knee">Knee</a><a href="#shoulder">Shoulder</a><a href="#other">Ankle & hamstring</a><a href="#rts">Return to sport</a><a href="#sources">Sources</a>
+  </div>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-l="both" aria-pressed="true">EN + हिं</button>
+    <button type="button" data-l="en" aria-pressed="false">EN</button>
+    <button type="button" data-l="hi" aria-pressed="false">हिंदी</button>
+  </div>
+</nav>
+
+<header class="hero band" id="studio">
+  <div class="wrap">
+    <div class="intro">
+      <div>
+        <h1>Sports injury rehab guide</h1>
+        <p class="sub" lang="hi">स्पोर्ट्स इंजरी रिहैब गाइड</p>
+      </div>
+      <div>
+        <p lang="en">Pick an exercise and the 3D coach shows the exact movement. Drag to turn the model, slow it down, switch views. Every plan below links to official clinical sources.</p>
+        <p lang="hi">एक्सरसाइज़ चुनें, 3D कोच सही मूवमेंट करके दिखाएगा। मॉडल को घुमाएँ, धीमा करें, व्यू बदलें। नीचे हर प्लान आधिकारिक स्रोतों से जुड़ा है।</p>
+      </div>
+    </div>
+    <div class="studio">
+      <div class="stage" id="stage">
+        <div class="msg" id="msg">Loading 3D coach… / 3D कोच लोड हो रहा है…</div>
+        <div class="ov-top"><div><b id="exName">Straight-leg raise</b><span id="exHi" lang="hi"></span></div><span class="rep" id="rep">Rep 0</span></div>
+        <div class="cue" id="cue" aria-live="polite"><span lang="en" id="cueEn"></span><span lang="hi" id="cueHi"></span></div>
+        <div class="ctrls">
+          <button type="button" class="play" id="play" aria-label="Pause"><svg viewBox="0 0 24 24" id="playIcon"><path fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
+          <button type="button" id="spd" aria-label="Speed">1×</button>
+          <input type="range" id="scrub" min="0" max="100" value="0" aria-label="Move through the exercise / मूवमेंट आगे-पीछे करें">
+          <button type="button" data-v="side" aria-pressed="true">Side</button>
+          <button type="button" data-v="front" aria-pressed="false">Front</button>
+          <button type="button" data-v="angle" aria-pressed="false">3/4</button>
+        </div>
+      </div>
+      <aside class="panel" aria-label="Exercise library">
+        <div class="filters" id="filters">
+          <button type="button" data-r="all" aria-pressed="true">All</button>
+          <button type="button" data-r="knee" aria-pressed="false">Knee</button>
+          <button type="button" data-r="shoulder" aria-pressed="false">Shoulder</button>
+          <button type="button" data-r="ankle" aria-pressed="false">Ankle</button>
+          <button type="button" data-r="hamstring" aria-pressed="false">Hamstring</button>
+        </div>
+        <div class="exlist" id="exlist"></div>
+        <div class="info" id="info"></div>
+        <p class="note">Doses are typical starting examples, not a prescription. Follow the surgeon's limits. / डोज़ सिर्फ़ उदाहरण है; सर्जन के निर्देश पहले।</p>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="assess">
+  <div class="wrap">
+    <div class="grid2">
+      <div>
+        <h2>Client's first assessment</h2>
+        <p class="hi" lang="hi" style="font-size:22px;font-weight:600">क्लाइंट का पहला असेसमेंट</p>
+        <p class="lead" lang="en">Screen for red flags first. If any is present, stop and send the client to a doctor or emergency department the same day.</p>
+        <p class="lead" lang="hi">सबसे पहले रेड फ्लैग देखें। कोई भी हो तो रुकें और उसी दिन डॉक्टर या इमरजेंसी भेजें।</p>
+        <ol id="history"></ol>
+      </div>
+      <figure><img src="img/exam.webp" alt="3D-style illustration of a physiotherapist testing an athlete's knee on a treatment table" width="1200" height="896" loading="lazy"><figcaption>AI illustration (ElevenLabs). Special tests confirm a doctor's or physio's diagnosis; a trainer should not diagnose. / स्पेशल टेस्ट से डायग्नोसिस डॉक्टर या फ़िज़ियो करें।</figcaption></figure>
+    </div>
+
+    <h3 style="margin-top:28px">Red flags: refer immediately / रेड फ्लैग: तुरंत रेफ़र करें</h3>
+    <table class="stack flag"><thead><tr><th>English</th><th>हिंदी</th></tr></thead><tbody id="flags"></tbody></table>
+    <p class="src">From <a href="https://www.nhs.uk/symptoms/knee-pain/">NHS – Knee pain</a> and <a href="https://plr.cht.nhs.uk/download/1103/Knee%20ligament%20injuries%20A4">Calderdale & Huddersfield NHS – Knee ligament injuries</a>.</p>
+
+    <div class="grid2" style="margin-top:28px">
+      <div class="rule">
+        <h3>Does the client need an X-ray? / X-ray चाहिए?</h3>
+        <p><b>Ottawa knee rule</b> — X-ray if any one: <span lang="en">age 55+; tenderness only on the kneecap; tenderness at the fibula head; cannot bend the knee to 90°; cannot take 4 steps right after injury and when examined.</span> <span lang="hi">उम्र 55+; सिर्फ़ कटोरी पर दर्द; फिबुला हेड पर दर्द; घुटना 90° तक न मुड़े; 4 कदम न चल पाए।</span> <a href="https://www.aafp.org/pubs/afp/issues/1999/1201/p2599.html">AAFP</a></p>
+        <p><b>Ottawa ankle rule</b> — X-ray if <span lang="en">pain near the ankle bones plus tenderness at the back edge or tip of either malleolus (lower 6 cm), or at the navicular or base of the 5th metatarsal, or cannot take 4 steps.</span> <span lang="hi">टखने की हड्डी के पिछले किनारे या सिरे (नीचे के 6 cm), नेविक्युलर या 5वें मेटाटार्सल की जड़ पर दबाने से दर्द, या 4 कदम न चल पाए।</span> <a href="https://www.aafp.org/afp/2003/0815/p745a">AAFP</a> · <a href="https://www.cem.scot.nhs.uk/adult/ottawa.pdf">NHS Scotland</a></p>
+      </div>
+      <div class="rule">
+        <h3>Fresh injury: PEACE &amp; LOVE / नई चोट</h3>
+        <div class="scroll"><table class="gtable"><thead><tr><th>Letter</th><th>What to do / क्या करें</th></tr></thead><tbody id="peace"></tbody></table></div>
+        <p class="src"><a href="https://bjsm.bmj.com/content/54/2/72">Dubois & Esculier, BJSM 2020</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="levels">
+  <div class="wrap">
+    <h2>Five rehab levels, one rule: pass the gate</h2>
+    <p class="hi" lang="hi" style="font-size:22px;font-weight:600">पाँच रिहैब लेवल, एक नियम: गेट पास करें</p>
+    <p lang="en">Every injury on this site follows these levels. A client moves up only after meeting the gate's criteria, not because weeks have passed (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4482298/">MOON guideline</a>). More pain or swelling the next day means the load was too high: go back one level for a few days.</p>
+    <p lang="hi">इस साइट की हर चोट इन्हीं लेवल में चलती है। अगला लेवल शर्तें पूरी होने पर, सिर्फ़ हफ़्ते गिनकर नहीं। अगले दिन दर्द या सूजन बढ़े तो कुछ दिन एक लेवल पीछे जाएँ।</p>
+    <div class="levels" id="lvls"></div>
+  </div>
+</section>
+
+<section class="band" id="knee">
+  <div class="wrap">
+    <div class="grid2">
+      <div>
+        <h2>Knee: ACL, MCL, PCL, meniscus</h2>
+        <p class="hi" lang="hi" style="font-size:22px;font-weight:600">घुटना: ACL, MCL, PCL, मेनिस्कस</p>
+        <p lang="en">The ACL and PCL cross inside the knee and stop the shin sliding forward and backward. The MCL holds the inner side. The two menisci are cartilage cushions on top of the shin bone.</p>
+        <p lang="hi">ACL और PCL घुटने के अंदर क्रॉस होते हैं और पिंडली को आगे-पीछे खिसकने से रोकते हैं। MCL अंदर की तरफ़ सहारा देता है। दोनों मेनिस्कस शिन बोन के ऊपर कार्टिलेज के कुशन हैं।</p>
+      </div>
+      <figure><img src="img/knee.webp" alt="3D medical illustration of the knee joint showing the cruciate ligaments, the medial collateral ligament and the menisci" width="1200" height="896" loading="lazy"><figcaption>AI illustration (ElevenLabs), for orientation only.</figcaption></figure>
+    </div>
+    <div class="tabs" role="tablist" id="kneeTabs"></div>
+    <div id="kneePanels"></div>
+  </div>
+</section>
+
+<section class="band soft" id="shoulder">
+  <div class="wrap">
+    <div class="grid2">
+      <figure><img src="img/shoulder.webp" alt="3D medical illustration of the shoulder joint showing the labrum around the socket, the biceps tendon and the rotator cuff" width="1200" height="896" loading="lazy"><figcaption>AI illustration (ElevenLabs), for orientation only.</figcaption></figure>
+      <div>
+        <h2>Shoulder: labrum and rotator cuff</h2>
+        <p class="hi" lang="hi" style="font-size:22px;font-weight:600">कंधा: लैब्रम और रोटेटर कफ़</p>
+        <p lang="en">The labrum is the cartilage rim of the socket. A SLAP tear is at the top where the biceps attaches (common in throwers). A Bankart tear is at the front-bottom and usually follows a dislocation. Many SLAP tears get physiotherapy first (<a href="https://orthoinfo.aaos.org/en/diseases--conditions/slap-tears/">AAOS</a>). After surgery there is no single standard protocol, so the surgeon's limits come first.</p>
+        <p lang="hi">लैब्रम सॉकेट के किनारे की कार्टिलेज रिंग है। SLAP टियर ऊपर होता है जहाँ बाइसेप्स जुड़ता है। Bankart टियर आगे-नीचे होता है और अक्सर कंधा उतरने के बाद होता है। सर्जरी के बाद सर्जन के नियम सबसे पहले।</p>
+        <figure style="margin-top:14px"><img src="img/er.webp" alt="3D-style illustration of an athlete doing a shoulder external rotation exercise with a resistance band" width="1200" height="896" loading="lazy"><figcaption>Band external rotation, elbow tucked at the side. / बैंड एक्सटर्नल रोटेशन, कोहनी बगल में।</figcaption></figure>
+      </div>
+    </div>
+    <div class="tabs" role="tablist" id="shTabs"></div>
+    <div id="shPanels"></div>
+  </div>
+</section>
+
+<section class="band" id="other">
+  <div class="wrap">
+    <h2>Ankle sprain and hamstring strain</h2>
+    <p class="hi" lang="hi" style="font-size:22px;font-weight:600">एंकल स्प्रेन और हैमस्ट्रिंग स्ट्रेन</p>
+    <div class="tabs" role="tablist" id="otTabs"></div>
+    <div id="otPanels"></div>
+  </div>
+</section>
+
+<section class="band soft" id="rts">
+  <div class="wrap">
+    <div class="grid2">
+      <div>
+        <h2>Return to sport: test, don't guess</h2>
+        <p class="hi" lang="hi" style="font-size:22px;font-weight:600">खेल में वापसी: अंदाज़ा नहीं, टेस्ट</p>
+        <p lang="en">Compare the injured side with the healthy side. Limb symmetry index (LSI) = injured ÷ uninjured × 100.</p>
+        <p lang="hi">चोटिल साइड की तुलना स्वस्थ साइड से करें। LSI = चोटिल ÷ स्वस्थ × 100।</p>
+        <div class="stats">
+          <div><span class="big">9 mo</span><p>minimum before sport after ACL surgery / ACL सर्जरी के बाद कम से कम 9 महीने</p></div>
+          <div><span class="big">51%</span><p>less re-injury for each month of delay up to 9 months / 9 महीने तक हर महीने देरी पर 51% कम दोबारा चोट</p></div>
+          <div><span class="big">84%</span><p>less re-injury with quad and hop symmetry above 90% / 90% से ज़्यादा सिमेट्री पर 84% कम</p></div>
+        </div>
+        <p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/27162233/">Grindem et al., BJSM 2016 (Delaware-Oslo ACL cohort)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/27226389/">Ardern et al., 2016 Bern consensus</a></p>
+      </div>
+      <figure><img src="img/hop.webp" alt="3D-style illustration of an athlete landing a single-leg hop beside a measuring tape while a physiotherapist records it" width="1200" height="896" loading="lazy"><figcaption>Single-leg hop test. / सिंगल-लेग हॉप टेस्ट।</figcaption></figure>
+    </div>
+    <h3 style="margin-top:24px">Knee / घुटना</h3>
+    <table class="stack"><thead><tr><th>Test</th><th>Pass mark</th><th>Source</th></tr></thead><tbody id="rtsKnee"></tbody></table>
+    <h3 style="margin-top:24px">Shoulder / कंधा</h3>
+    <table class="stack"><thead><tr><th>Test</th><th>Pass mark</th><th>Source</th></tr></thead><tbody id="rtsSh"></tbody></table>
+  </div>
+</section>
+
+<section class="band" id="gallery">
+  <div class="wrap">
+    <h2>Stages in pictures</h2>
+    <p class="hi" lang="hi" style="font-size:22px;font-weight:600">तस्वीरों में रिहैब के चरण</p>
+    <div class="cards3" id="cards"></div>
+    <p class="note" style="margin-top:10px">Illustrations made with AI (ElevenLabs). For exact form, use the 3D coach. / सही फ़ॉर्म के लिए 3D कोच देखें।</p>
+  </div>
+</section>
+
+<section class="band soft" id="sources">
+  <div class="wrap">
+    <h2>Sources</h2>
+    <p class="hi" lang="hi" style="font-size:22px;font-weight:600">स्रोत</p>
+    <p lang="en">Facts were collected from these official pages by web search on 17 December 2026. Open a link to read the full protocol.</p>
+    <div class="srcs" id="srcs"></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <p><b>Medical note.</b> This site is for trainers, physiotherapists and coaches working under a doctor's or physiotherapist's plan. It does not replace a diagnosis. The operating surgeon's protocol always comes first. Emergency in India: 112.</p>
+    <p lang="hi"><b>मेडिकल नोट।</b> यह साइट डॉक्टर या फ़िज़ियो के प्लान के तहत काम करने वाले ट्रेनर, फ़िज़ियो और कोच के लिए है। यह डायग्नोसिस की जगह नहीं लेती। सर्जन का प्रोटोकॉल हमेशा पहले। भारत में इमरजेंसी: 112।</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const play='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>';
+const bi=(en,hi)=>`<span lang="en">${en}</span> <span lang="hi" class="hi">${hi}</span>`;
+
+/* ---------------- exercises ---------------- */
+const EX=[
+{id:'quadset',r:['knee'],en:'Quad set',hi:'क्वाड सेट',base:'supine',a:{kneeR:8},b:{kneeR:0,plantR:-12},T:1,H:2,anchor:'pelvis',focus:['thighR'],props:['mat'],dose:'10 × 5 s hold',doseHi:'10 बार × 5 सेकंड',muscle:'Quadriceps / क्वाड्रिसेप्स',cueA:['Relax the thigh','जाँघ ढीली छोड़ें'],cueB:['Press the back of the knee into the mat, tighten the thigh','घुटने का पिछला हिस्सा मैट पर दबाएँ, जाँघ टाइट करें'],tips:[['Kneecap should glide up when the thigh tightens','जाँघ टाइट करने पर कटोरी ऊपर खिसकनी चाहिए']]},
+{id:'slr',r:['knee'],en:'Straight-leg raise',hi:'स्ट्रेट लेग रेज़',base:'supine',a:{hipL:50,kneeL:100,flatL:1},b:{hipL:50,kneeL:100,flatL:1,hipR:40},T:1.4,H:1,anchor:'pelvis',focus:['thighR'],props:['mat'],dose:'3 × 10',doseHi:'3 × 10',muscle:'Quadriceps, hip flexors / क्वाड, हिप फ्लेक्सर',cueA:['Lower slowly with the knee still locked','घुटना सीधा रखकर धीरे नीचे'],cueB:['Tighten the thigh first, lift the straight leg to the other knee\'s height','पहले जाँघ टाइट करें, सीधा पैर दूसरे घुटने की ऊँचाई तक उठाएँ'],tips:[['No knee bend during the lift (no "lag")','उठाते समय घुटना न मुड़े (लैग नहीं)'],['Phase 1 gate: 20 raises with no lag (MOON)','फेज़ 1 गेट: 20 SLR बिना लैग']]},
+{id:'heelslide',r:['knee'],en:'Heel slide',hi:'हील स्लाइड',base:'supine',a:{hipR:8,kneeR:16},b:{hipR:52,kneeR:104},T:1.8,H:.8,anchor:'pelvis',focus:['thighR','shinR'],props:['mat'],dose:'2 × 15',doseHi:'2 × 15',muscle:'Knee bend range / घुटने का मोड़',cueA:['Slide the heel back out until the leg is straight','एड़ी वापस खिसकाकर पैर सीधा करें'],cueB:['Slide the heel toward the buttock, keep it on the mat','एड़ी मैट पर रखते हुए हिप की ओर खिसकाएँ'],tips:[['Stay within the surgeon\'s bend limit (e.g. under 90° after meniscus repair)','सर्जन की मोड़ सीमा में रहें (जैसे मेनिस्कस रिपेयर के बाद 90° से कम)']]},
+{id:'bridge',r:['knee','hamstring'],en:'Glute bridge',hi:'ग्लूट ब्रिज',base:'supine',a:{hipL:50,kneeL:100,hipR:50,kneeR:100,flatL:1,flatR:1},b:{rootX:-117,hipL:0,kneeL:95,hipR:0,kneeR:95,flatL:1,flatR:1},T:1.3,H:1.5,anchor:'ankR',focus:['pelvis','thighL','thighR'],props:['mat'],dose:'3 × 10, 2 s hold',doseHi:'3 × 10, 2 सेकंड होल्ड',muscle:'Glutes, hamstrings / ग्लूट्स, हैमस्ट्रिंग',cueA:['Lower the hips slowly','धीरे-धीरे हिप नीचे'],cueB:['Squeeze the buttocks, lift hips in line with shoulders and knees','हिप भींचें, कंधे-घुटने की सीध में उठाएँ'],tips:[['Do not arch the lower back','कमर को ज़्यादा न मोड़ें']]},
+{id:'minisquat',r:['knee'],en:'Mini squat',hi:'मिनी स्क्वाट',base:'stand',a:{abL:8,abR:8},b:{hipL:45,hipR:45,kneeL:62,kneeR:62,spine:18,shL:75,shR:75},T:1.3,H:.6,anchor:'ankR',focus:['thighL','thighR'],props:[],dose:'3 × 12',doseHi:'3 × 12',muscle:'Quadriceps, glutes / क्वाड, ग्लूट्स',cueA:['Stand back up, push through the whole foot','पूरे पंजे से धक्का देकर खड़े हों'],cueB:['Sit back to about 60° knee bend, knees over toes','पीछे बैठें, लगभग 60° तक, घुटने पंजों की सीध में'],tips:[['PCL: limited range (about 0–70°) early','PCL: शुरू में सीमित रेंज (लगभग 0–70°)'],['Knees must not fall inward','घुटने अंदर की ओर न गिरें']]},
+{id:'sls',r:['knee'],en:'Single-leg squat',hi:'सिंगल-लेग स्क्वाट',base:'stand',a:{hipL:30,kneeL:45,shL:30,shR:30},b:{hipR:52,kneeR:72,spine:24,hipL:50,kneeL:25,shL:80,shR:80},T:1.6,H:.4,anchor:'ankR',focus:['thighR'],props:[],dose:'3 × 8 each leg',doseHi:'3 × 8 हर पैर',muscle:'Quadriceps, glutes, control / क्वाड, ग्लूट्स, कंट्रोल',cueA:['Rise slowly, hips level','हिप बराबर रखते हुए धीरे उठें'],cueB:['Bend on one leg, knee in line with the 2nd toe','एक पैर पर मुड़ें, घुटना दूसरी उँगली की सीध में'],tips:[['A level 3 gate test: pain-free and controlled','लेवल 3 गेट: बिना दर्द और कंट्रोल में']]},
+{id:'balance',r:['knee','ankle'],en:'Single-leg balance',hi:'एक पैर पर बैलेंस',base:'stand',a:{hipL:62,kneeL:85,abL:22,abR:22},b:{hipL:66,kneeL:90,abL:34,abR:12,spine:3},T:1.6,H:.3,anchor:'ankR',focus:['shinR'],props:[],dose:'3 × 30 s',doseHi:'3 × 30 सेकंड',muscle:'Ankle and knee control / टखने और घुटने का कंट्रोल',cueA:['Stay tall, eyes forward','सीधे खड़े रहें, आगे देखें'],cueB:['Small corrections at the ankle, do not lock the knee','टखने से छोटे सुधार, घुटना लॉक न करें'],tips:[['Progress: eyes closed, then a wobble board','अगला: आँखें बंद, फिर वॉबल बोर्ड'],['Balance training most reduces repeat ankle sprains','बैलेंस ट्रेनिंग से दोबारा मोच का खतरा घटता है']]},
+{id:'calf',r:['ankle'],en:'Calf raise',hi:'काफ़ रेज़',base:'stand',a:{abL:8,abR:8},b:{plantL:32,plantR:32,abL:8,abR:8},T:1,H:.8,anchor:'ankR',focus:['shinL','shinR'],props:[],dose:'3 × 15',doseHi:'3 × 15',muscle:'Calf (gastrocnemius, soleus) / पिंडली',cueA:['Lower the heels slowly','एड़ियाँ धीरे नीचे'],cueB:['Rise high on the toes','पंजों पर ऊपर उठें'],tips:[['Progress to single-leg raises','फिर एक पैर पर करें']]},
+{id:'jog',r:['knee','hamstring'],en:'Running drill (high knees)',hi:'रनिंग ड्रिल (हाई नी)',base:'stand',a:{hipR:65,kneeR:95,hipL:-8,kneeL:20,shL:45,shR:-35,elL:85,elR:85},b:{hipL:65,kneeL:95,hipR:-8,kneeR:20,shR:45,shL:-35,elL:85,elR:85},T:.38,H:0,R:0,lift:.03,anchor:'pelvis',focus:['thighL','thighR'],props:[],dose:'3 × 20 s',doseHi:'3 × 20 सेकंड',muscle:'Running pattern / दौड़ने का पैटर्न',cueA:['Light, quick steps','हल्के, तेज़ कदम'],cueB:['Drive the knee up, opposite arm forward','घुटना ऊपर, उल्टा हाथ आगे'],tips:[['ACL: usually from about 12–16 weeks, once criteria are met','ACL: आमतौर पर 12–16 हफ़्ते के आसपास, शर्तें पूरी होने पर']]},
+{id:'hop',r:['knee','ankle'],en:'Single-leg hop',hi:'सिंगल-लेग हॉप',base:'stand',a:{hipR:38,kneeR:55,spine:22,hipL:45,kneeL:70,shR:-30,shL:-30},b:{hipR:0,kneeR:0,plantR:20,hipL:30,kneeL:60,shR:70,shL:70,lift:.2},T:.45,H:.05,R:.9,anchor:'ankR',focus:['thighR','shinR'],props:[],dose:'3 × 5 each leg',doseHi:'3 × 5 हर पैर',muscle:'Power, landing control / पावर, लैंडिंग',cueA:['Land softly, knee bends over the toes','नरम लैंडिंग, घुटना पंजों के ऊपर मुड़े'],cueB:['Explode up on one leg','एक पैर से ऊपर उछलें'],tips:[['Late stage only. Hop tests are part of return-to-sport testing','सिर्फ़ आखिरी स्टेज में। हॉप टेस्ट RTS का हिस्सा है']]},
+{id:'nordic',r:['hamstring'],en:'Nordic hamstring curl',hi:'नॉर्डिक हैमस्ट्रिंग कर्ल',base:'kneel',a:{kneeL:90,kneeR:90,plantL:90,plantR:90,shL:20,shR:20,elL:60,elR:60},b:{rootX:52,kneeL:38,kneeR:38,plantL:90,plantR:90,shL:95,shR:95,elL:30,elR:30},T:2.4,H:.2,R:.8,anchor:'kneeR',focus:['thighL','thighR'],props:['mat'],dose:'3 × 5',doseHi:'3 × 5',muscle:'Hamstrings (eccentric) / हैमस्ट्रिंग',cueA:['Push back up with the hands','हाथों से धक्का देकर वापस'],cueB:['Lower the body forward as slowly as possible, hips straight','हिप सीधा रखते हुए शरीर को जितना धीरे हो सके आगे गिराएँ'],tips:[['Partner holds the ankles','पार्टनर टखने पकड़े'],['Programs with this exercise cut hamstring injuries by up to 51%','इससे हैमस्ट्रिंग चोटें 51% तक कम']]},
+{id:'rdl',r:['hamstring'],en:'Romanian deadlift (hip hinge)',hi:'रोमानियन डेडलिफ़्ट (हिप हिंज)',base:'stand',a:{abL:6,abR:6},b:{rootX:68,hipL:80,hipR:80,kneeL:16,kneeR:16,shL:68,shR:68},T:1.8,H:.4,anchor:'ankR',focus:['thighL','thighR','pelvis'],props:[],dose:'3 × 10',doseHi:'3 × 10',muscle:'Hamstrings, glutes / हैमस्ट्रिंग, ग्लूट्स',cueA:['Drive the hips forward to stand','हिप आगे धकेलकर खड़े हों'],cueB:['Push the hips back, flat back, soft knees','हिप पीछे, कमर सीधी, घुटने हल्के मुड़े'],tips:[['PCL: isolated hamstring work usually waits until about week 12','PCL: अलग हैमस्ट्रिंग एक्सरसाइज़ आमतौर पर 12वें हफ़्ते के बाद']]},
+{id:'pendulum',r:['shoulder'],en:'Pendulum',hi:'पेंडुलम',base:'stand',a:{spine:62,hipL:6,hipR:6,kneeL:14,kneeR:14,shL:22,elL:8,shR:62},b:{spine:62,hipL:6,hipR:6,kneeL:14,kneeR:14,shL:22,elL:8,shR:62},circ:14,T:2,H:0,R:0,anchor:'ankR',focus:['uarmR'],props:['table'],dose:'2 × 30 s each way',doseHi:'2 × 30 सेकंड हर दिशा',muscle:'Gentle shoulder motion / हल्की मूवमेंट',cueA:['Relax the arm, let the body sway move it','हाथ ढीला, शरीर के हिलने से घूमे'],cueB:['Small circles, no muscle effort','छोटे गोले, मसल्स का ज़ोर नहीं'],tips:[['Early phase after labrum or cuff surgery if the surgeon allows','लैब्रम या कफ़ सर्जरी के बाद शुरुआत में, सर्जन की अनुमति से']]},
+{id:'flex',r:['shoulder'],en:'Arm raise (flexion)',hi:'हाथ ऊपर उठाना (फ्लेक्शन)',base:'stand',a:{abL:6,abR:6},b:{shL:150,shR:150,abL:4,abR:4},T:1.8,H:.5,anchor:'ankR',focus:['uarmL','uarmR'],props:[],dose:'2 × 10',doseHi:'2 × 10',muscle:'Shoulder range / कंधे की रेंज',cueA:['Lower slowly','धीरे नीचे'],cueB:['Raise the arms forward and up, no shrugging','हाथ आगे से ऊपर, कंधे न उचकाएँ'],tips:[['Stay inside the range the surgeon allows','सर्जन की अनुमति वाली रेंज में रहें']]},
+{id:'er',r:['shoulder'],en:'Band external rotation',hi:'बैंड एक्सटर्नल रोटेशन',base:'stand',a:{elR:90,erR:-15,abL:6},b:{elR:90,erR:45,abL:6},T:1.4,H:.5,anchor:'ankR',focus:['uarmR','farmR'],props:['bandER'],dose:'3 × 12',doseHi:'3 × 12',muscle:'Rotator cuff (infraspinatus, teres minor) / रोटेटर कफ़',cueA:['Return slowly','धीरे वापस'],cueB:['Elbow at the side, rotate the forearm outward','कोहनी बगल में, बाँह बाहर की ओर घुमाएँ'],tips:[['Bankart: no forced outward rotation in phase 1','Bankart: फेज़ 1 में बाहर ज़बरदस्ती नहीं घुमाना'],['Rolled towel under the arm helps','बगल में तौलिया रखें']]},
+{id:'row',r:['shoulder'],en:'Band row',hi:'बैंड रो',base:'stand',a:{shL:55,shR:55,abL:4,abR:4},b:{shL:-18,shR:-18,elL:95,elR:95,abL:8,abR:8},T:1.3,H:.5,anchor:'ankR',focus:['chest','uarmL','uarmR'],props:['bandRow'],dose:'3 × 12',doseHi:'3 × 12',muscle:'Shoulder-blade muscles / स्कैपुला मसल्स',cueA:['Let the arms forward slowly','हाथ धीरे आगे'],cueB:['Pull elbows back, squeeze shoulder blades','कोहनी पीछे, कंधे की हड्डियाँ पास लाएँ'],tips:[['Builds the base for overhead and throwing work','ओवरहेड और थ्रोइंग की नींव']]}
+];
+const exById=Object.fromEntries(EX.map(e=>[e.id,e]));
+
+/* ---------------- injuries ---------------- */
+const INJ={
+acl:{t:'ACL',sum:['ACL reconstruction rehab runs in 5 phases over at least 9 months; each phase ends only when its criteria are met.','ACL सर्जरी के बाद 5 फेज़, कम से कम 9 महीने; हर फेज़ शर्तें पूरी होने पर ही खत्म।'],
+ src:[['MOON guideline (Sports Health 2015)','https://pmc.ncbi.nlm.nih.gov/articles/PMC4482298/'],['MOON handout, Vanderbilt','https://www.vumc.org/sports-medicine/sites/vumc.org.sports-medicine/files/public_files/documents/MOON%20VSM%20ACL%20Guidelines.pdf'],['Mass General ACL protocol','https://www.massgeneral.org/assets/MGH/pdf/orthopaedics/sports-medicine/physical-therapy/rehabilitation-protocol-for-ACL.pdf'],['AAOS – ACL injuries','https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/']],
+ ph:[['1. Protection','सुरक्षा','0–2 weeks','Full knee extension, quad activation, control swelling, walk as tolerated (MOON allows immediate full weight-bearing)','घुटना पूरा सीधा, क्वाड एक्टिव, सूजन कंट्रोल, बैसाखी से चलना','20 straight-leg raises with no lag, extension lag ≤5°, flexion ~110°, normal walk without crutches','20 SLR बिना लैग, लैग ≤5°, ~110° मोड़, बिना बैसाखी चाल',['quadset','slr','heelslide']],
+ ['2. Early strength','शुरुआती ताकत','2–6 weeks','Full motion, closed-chain strength, balance, stationary bike','पूरी मूवमेंट, क्लोज़्ड-चेन एक्सरसाइज़, बैलेंस, साइकिल','Full motion, little or no swelling, good single-leg balance','पूरी मूवमेंट, सूजन नहीं, अच्छा बैलेंस',['minisquat','bridge','balance']],
+ ['3. Strength & control','ताकत और कंट्रोल','6–12 weeks','Open-chain quad work from about week 6 (MOON), progressive loading, single-leg work','6वें हफ़्ते से ओपन-चेन क्वाड, लोड बढ़ाना, सिंगल-लेग एक्सरसाइज़','No swelling after training, controlled single-leg squat','ट्रेनिंग के बाद सूजन नहीं, कंट्रोल में सिंगल-लेग स्क्वाट',['sls','rdl']],
+ ['4. Running & agility','दौड़ और फुर्ती','~3–6 months','Straight-line jogging (usually from 12–16 weeks), landing drills, agility','जॉगिंग (12–16 हफ़्ते से), लैंडिंग ड्रिल, एजिलिटी','Hop tests ≥75% of the other leg to enter phase 5','फेज़ 5 के लिए हॉप टेस्ट ≥75%',['jog','hop']],
+ ['5. Return to sport','खेल में वापसी','~6–9+ months','Cutting, pivoting, team training, injury-prevention program','कटिंग, पिवटिंग, टीम ट्रेनिंग, इंजरी-प्रिवेंशन','Pass return-to-sport tests; not before 9 months','RTS टेस्ट पास; 9 महीने से पहले नहीं',['hop']]],
+ note:['Hamstring grafts: avoid heavy hamstring loading early. If a meniscus was repaired too, the meniscus limits apply.','हैमस्ट्रिंग ग्राफ्ट: शुरू में भारी हैमस्ट्रिंग नहीं। मेनिस्कस रिपेयर भी हुआ हो तो उसके नियम भी लागू।']},
+mcl:{t:'MCL',sum:['Most MCL injuries heal without surgery, often with a hinged brace. Grade 1: 1–2 weeks; grade 2: 4–6 weeks; grade 3: about 2–4 months.','ज़्यादातर MCL चोटें बिना सर्जरी, अक्सर हिंज्ड ब्रेस के साथ ठीक होती हैं। ग्रेड 1: 1–2 हफ़्ते; ग्रेड 2: 4–6 हफ़्ते; ग्रेड 3: लगभग 2–4 महीने।'],
+ src:[['AAOS – Collateral ligament injuries','https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries'],['Ohio State Wexner – MCL tear','https://wexnermedical.osu.edu/orthopedics/knee/mcl-tear'],['HSS – MCL tear','https://www.hss.edu/health-library/conditions-and-treatments/list/mcl-tear-mcl-injury'],['JOSPT Knee Ligament Sprain CPG 2017','https://www.orthopt.org/uploads/content_files/files/Knee%20Ligament%20Sprain%20CPG%20-%202017.pdf']],
+ ph:[['1. Protect','सुरक्षा','0–2 weeks','Hinged brace if prescribed, walk as pain allows, quad sets, straight-leg raises. No sideways (valgus) stress','डॉक्टर कहे तो ब्रेस, दर्द के हिसाब से चलना, क्वाड सेट, SLR। अंदर की ओर दबाव नहीं','Walking without limp, minimal swelling, flexion 90°+','बिना लंगड़ाए चलना, सूजन कम, 90°+ मोड़',['quadset','slr','heelslide']],
+ ['2. Motion & strength','मूवमेंट और ताकत','2–6 weeks','Bike, mini squats, leg press, bridges, hip work, single-leg balance','साइकिल, मिनी स्क्वाट, लेग प्रेस, ब्रिज, बैलेंस','Full motion, no pain on stress test, controlled single-leg squat','पूरी मूवमेंट, स्ट्रेस टेस्ट पर दर्द नहीं',['minisquat','bridge','balance']],
+ ['3. Running & lateral agility','दौड़ और साइड मूवमेंट','after level 2','Jogging, then side-shuffles and cutting; hopping and landing','जॉगिंग, फिर साइड शफ़ल और कटिंग; हॉपिंग','No pain or swelling after agility work','एजिलिटी के बाद दर्द या सूजन नहीं',['jog','sls','hop']],
+ ['4. Return to sport','खेल में वापसी','grade dependent','Full practice, then matches; functional brace for contact sport if advised','पहले प्रैक्टिस, फिर मैच; सलाह हो तो ब्रेस','Return-to-sport tests passed','RTS टेस्ट पास',['hop']]],
+ note:['Brace is usually worn about 6 weeks for higher grades (HSS).','ऊँचे ग्रेड में ब्रेस आमतौर पर लगभग 6 हफ़्ते।']},
+pcl:{t:'PCL',sum:['Isolated grade 1–2 PCL tears usually heal without surgery. Key rule: stop the shin sagging backward while it heals.','सिर्फ़ PCL (ग्रेड 1–2) आमतौर पर बिना सर्जरी ठीक। मुख्य नियम: हीलिंग में पिंडली को पीछे लटकने न दें।'],
+ src:[['AAOS – PCL injuries','https://orthoinfo.aaos.org/en/diseases--conditions/posterior-cruciate-ligament-injuries'],['Sanford Health PCL non-operative','https://www.sanfordhealth.org/-/media/org/files/medical-professionals/resources-and-education/3-pcl-nonoperative-rehabilitation-guideline.pdf'],['University of Utah PCL non-operative','https://www.justinernatmd.med.utah.edu/pdf/pcl-nonoperative-pt-protocol.pdf'],['Wang et al. review','https://pmc.ncbi.nlm.nih.gov/articles/PMC5970122/']],
+ ph:[['1. Protect','सुरक्षा','0–6 weeks','Brace locked straight as prescribed, quad sets, straight-leg raises. No hamstring strengthening; support the back of the shin','ब्रेस सीधा लॉक, क्वाड सेट, SLR। हैमस्ट्रिंग स्ट्रेंथ नहीं; पिंडली के नीचे सपोर्ट','Good quad control, swelling settled','अच्छा क्वाड कंट्रोल, सूजन शांत',['quadset','slr']],
+ ['2. Motion & quad strength','मूवमेंट और क्वाड ताकत','6–12 weeks','Unlock brace gradually, leg press and mini squats in a limited range (about 0–70°), eccentric squats (JOSPT), no hyperextension','ब्रेस धीरे खोलें, सीमित रेंज (0–70°) में लेग प्रेस और मिनी स्क्वाट, एक्सेन्ट्रिक स्क्वाट','Full motion, strong quads','पूरी मूवमेंट, मज़बूत क्वाड',['minisquat','balance']],
+ ['3. Full strength & running','पूरी ताकत और दौड़','~3–4 months','Start isolated hamstring work now (most wait until about week 12), jogging, agility','अब हैमस्ट्रिंग एक्सरसाइज़ (12वें हफ़्ते के आसपास), जॉगिंग, एजिलिटी','No pain or giving way with running and landing','दौड़ और लैंडिंग में दर्द या अस्थिरता नहीं',['rdl','sls','jog']],
+ ['4. Return to sport','खेल में वापसी','after tests','Sport drills, then full practice','खेल ड्रिल, फिर पूरी प्रैक्टिस','Return-to-sport tests passed','RTS टेस्ट पास',['hop']]],
+ note:['After surgery, full recovery may take a year or more (Harvard Health).','सर्जरी के बाद पूरी रिकवरी में एक साल या ज़्यादा।']},
+men:{t:'Meniscus',sum:['Partial meniscectomy (torn piece removed): about 3–6 weeks. Meniscus repair (stitched): about 3–6 months, with limits on weight-bearing and deep bending.','पार्शियल मेनिस्कैक्टमी: लगभग 3–6 हफ़्ते। मेनिस्कस रिपेयर: लगभग 3–6 महीने, वज़न और गहरे मोड़ पर रोक के साथ।'],
+ src:[['AAOS – Meniscus repair','https://orthoinfo.aaos.org/en/treatment/meniscus-repair'],['Mass General Brigham meniscus repair','https://www.massgeneralbrigham.org/content/dam/unified-xwalk/pdf/patient-education/english/rehabilitation-protocol-for-meniscus-repair.pdf'],['HSS meniscus repair','https://www.hss.edu/files/HSSRehabilitationClinicalGuidelines-Knee-MeniscusRepair-Post-operative.pdf'],['JOSPT Meniscal & Cartilage CPG 2018','https://www.orthopt.org/uploads/content_files/files/Knee%20pain%20and%20mobility%20impairments%202018.pdf']],
+ ph:[['1. Protect','सुरक्षा','repair: ~0–4/6 weeks','Full extension, quad sets, SLR, heel slides within the allowed bend. Repair: brace locked straight for walking, often bend under 90°','पूरा सीधा, क्वाड सेट, SLR, अनुमति वाले मोड़ तक हील स्लाइड। रिपेयर: चलते समय ब्रेस लॉक, अक्सर 90° से कम','Swelling settled, straight-leg raise without lag','सूजन शांत, SLR बिना लैग',['quadset','slr','heelslide']],
+ ['2. Strength','ताकत','repair: ~6–12 weeks','Bike, mini squats and leg press within the allowed bend, bridges, balance. No twisting on a bent, loaded knee','अनुमति वाले मोड़ तक मिनी स्क्वाट, ब्रिज, बैलेंस। वज़न वाले मुड़े घुटने पर ट्विस्ट नहीं','Full motion, no swelling','पूरी मूवमेंट, सूजन नहीं',['minisquat','bridge','balance']],
+ ['3. Running & agility','दौड़ और फुर्ती','meniscectomy ~4–6 wk · repair ~3–4 mo','Jogging, then hopping, landing, change of direction. Deep loaded squats usually wait ~3–4 months after repair','जॉगिंग, फिर हॉपिंग, लैंडिंग। रिपेयर के बाद गहरे स्क्वाट ~3–4 महीने बाद','No pain, locking or swelling','दर्द, लॉकिंग या सूजन नहीं',['sls','jog']],
+ ['4. Return to sport','खेल में वापसी','3–6 weeks / 3–6 months','Sport drills, full training','खेल ड्रिल, पूरी ट्रेनिंग','Return-to-sport tests passed','RTS टेस्ट पास',['hop']]],
+ note:['New locking, catching or a jump in swelling after a repair: stop and contact the surgeon.','रिपेयर के बाद लॉकिंग, अटकना या अचानक सूजन: रुकें और सर्जन से संपर्क करें।']},
+slap:{t:'SLAP repair',sum:['No single standard SLAP protocol exists. Biceps resistance is held 6 weeks (HSS) to 10–12 weeks (UVA, Sanford). Non-overhead athletes return ~4–6 months; throwing from ~4–5 months.','SLAP का कोई एक तय प्रोटोकॉल नहीं। बाइसेप्स पर वज़न 6 से 10–12 हफ़्ते तक नहीं। वापसी ~4–6 महीने; थ्रोइंग ~4–5 महीने से।'],
+ src:[['Mass General SLAP type II','https://www.massgeneral.org/assets/MGH/pdf/orthopaedics/sports-medicine/physical-therapy/rehabilitation-protocol-for-SLAP-type-II.pdf'],['HSS SLAP type II','https://www.hss.edu/files/HSSRehabilitationClinicalGuidelines-Shoulder-SuperiorLabrumAnteriorToPosterior-SLAP-TypeIIRepair-Post-operative.pdf'],['CHOP SLAP II/IV','https://chop.edu/sites/default/files/orthopaedic-surgery-slap-II-IV-protocol.pdf'],['Review of 60 SLAP protocols','https://journals.ku.edu/kjm/article/download/15286/14211']],
+ ph:[['1. Protect','सुरक्षा','0–4/6 weeks','Sling as prescribed, gentle passive motion within limits, elbow/wrist/hand and shoulder-blade exercises, no lifting','स्लिंग, सीमा में हल्की पैसिव मूवमेंट, कोहनी-कलाई-स्कैपुला एक्सरसाइज़, उठाना नहीं','Surgeon clears active motion','सर्जन एक्टिव मूवमेंट की अनुमति दें',['pendulum']],
+ ['2. Motion','मूवमेंट','~6–10 weeks','Regain full range, light cuff and shoulder-blade work; no biceps resistance yet','पूरी रेंज, हल्का कफ़ और स्कैपुला; बाइसेप्स पर वज़न नहीं','Full, pain-free range','पूरी, बिना दर्द रेंज',['flex','er']],
+ ['3. Strength','ताकत','~10–16 weeks','Progressive strength, endurance, shoulder plyometrics','ताकत, स्टैमिना, प्लायोमेट्रिक्स','Strength near the other side, no pain','दूसरी तरफ़ जितनी ताकत, दर्द नहीं',['er','row']],
+ ['4. Return','वापसी','~4–6 months','Interval throwing program, then full sport; pitchers finish long toss first','इंटरवल थ्रोइंग, फिर पूरा खेल; पिचर पहले लॉन्ग-टॉस','ER:IR strength 66–76%, full sport range, pain-free (CHOP)','ER:IR 66–76%, पूरी रेंज, दर्द नहीं',[]]],
+ note:['A review of 60 protocols: 38% allowed throwing at 16 weeks; 33% return to sport at 24 weeks.','60 प्रोटोकॉल: 38% में 16 हफ़्ते पर थ्रोइंग, 33% में 24 हफ़्ते पर वापसी।']},
+bank:{t:'Bankart repair',sum:['After anterior stabilisation: sling about 3–6 weeks, limit outward rotation early, strength from about 6–8 weeks, contact training after about 3 months.','एंटीरियर स्टेबिलाइज़ेशन के बाद: 3–6 हफ़्ते स्लिंग, शुरू में बाहर घुमाना सीमित, 6–8 हफ़्ते से ताकत, ~3 महीने बाद कॉन्टैक्ट ट्रेनिंग।'],
+ src:[['Mass General Brigham anterior Bankart','https://www.massgeneralbrigham.org/content/dam/unified-xwalk/pdf/patient-education/english/rehabilitation-protocol-for-anterior-bankart.pdf'],['University of Alberta SURGE Bankart','https://ualberta.ca/en/rehabilitation/media-library/faculty-site/research/core/surge/1_surge-bankart-repair-guidelines.pdf'],['Sanford Health Bankart','https://sanfordhealth.org/-/media/org/files/medical-professionals/resources-and-education/bankart-repair.pdf'],['Return to play case series','https://pubmed.ncbi.nlm.nih.gov/34918564/']],
+ ph:[['1. Protect','सुरक्षा','0–6 weeks','Sling ~3–6 weeks (surgeon decides). Limit external rotation, which stretches the repair. Passive/assisted motion within limits','स्लिंग ~3–6 हफ़्ते। बाहर घुमाना सीमित, इससे रिपेयर खिंचता है। सीमा में पैसिव मूवमेंट','Surgeon clears active motion','सर्जन की अनुमति',['pendulum']],
+ ['2. Motion','मूवमेंट','~6–12 weeks','Restore full motion gradually; cuff and shoulder-blade strength from 6–8 weeks','धीरे-धीरे पूरी मूवमेंट; 6–8 हफ़्ते से कफ़ और स्कैपुला','Full motion, no apprehension','पूरी मूवमेंट, उतरने का डर नहीं',['flex','er','row']],
+ ['3. Strength','ताकत','~3–4 months','Heavier strength, overhead work, plyometrics, sport drills','भारी स्ट्रेंथ, ओवरहेड, प्लायोमेट्रिक्स, खेल ड्रिल','Strength and confidence near normal','ताकत और आत्मविश्वास सामान्य के पास',['row','er']],
+ ['4. Return','वापसी','contact ~3 mo · full ~6 mo','Contact training, then full competition','कॉन्टैक्ट ट्रेनिंग, फिर पूरा मुकाबला','No apprehension in the at-risk position','जोखिम वाली पोज़ीशन में डर नहीं',[]]],
+ note:['A new feeling of the shoulder slipping out: stop and refer.','कंधा फिर खिसकता लगे: रुकें और डॉक्टर के पास भेजें।']},
+rc:{t:'Rotator cuff',sum:['Non-surgical care helps about 80–85% of patients. After repair, most have functional motion and adequate strength by 4–6 months.','बिना सर्जरी इलाज से लगभग 80–85% को फ़ायदा। रिपेयर के बाद 4–6 महीने तक ज़्यादातर में काम लायक मूवमेंट और ताकत।'],
+ src:[['AAOS – Rotator cuff tears','https://orthoinfo.aaos.org/en/diseases--conditions/rotator-cuff-tears/'],['AAOS – Surgical options','https://orthoinfo.aaos.org/en/treatment/rotator-cuff-tears-surgical-treatment-options/']],
+ ph:[['1. Protect','सुरक्षा','surgeon sets','Sling, passive motion only as allowed, no lifting','स्लिंग, सिर्फ़ पैसिव मूवमेंट, उठाना नहीं','Surgeon clears active motion','सर्जन की अनुमति',['pendulum']],
+ ['2. Active motion','एक्टिव मूवमेंट','after protection','Active-assisted, then active range; shoulder-blade control','सहारे से, फिर खुद से मूवमेंट; स्कैपुला कंट्रोल','Full active range','पूरी एक्टिव रेंज',['flex']],
+ ['3. Strength','ताकत','~3–4 months','Bands, light weights, cuff and scapular endurance','बैंड, हल्के वज़न, कफ़ और स्कैपुला','Pain-free strength','बिना दर्द ताकत',['er','row']],
+ ['4. Function & sport','काम और खेल','~4–6 months','Overhead and sport-specific loading','ओवरहेड और खेल के हिसाब से लोड','Strength near the other side','दूसरी तरफ़ जितनी ताकत',[]]],
+ note:['The surgeon sets sling time and when therapy starts.','स्लिंग और थेरेपी कब शुरू, सर्जन तय करते हैं।']},
+ank:{t:'Ankle sprain',sum:['Severity depends on how many ligaments are hurt. Most sprains managed without surgery return to sport within about 6 weeks. Use the Ottawa ankle rule for X-ray.','गंभीरता इस पर निर्भर कि कितने लिगामेंट फटे। ज़्यादातर मोच में ~6 हफ़्ते में वापसी। X-ray के लिए ओटावा एंकल रूल।'],
+ src:[['AAOS – Sprained ankle','https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle'],['HSS – Ankle sprain','https://www.hss.edu/health-library/conditions-and-treatments/ankle-sprain-types-treatments']],
+ ph:[['1. Protect','सुरक्षा','days 0–3','PEACE, brace or tape, walk as pain allows','PEACE, ब्रेस या टेप, दर्द के हिसाब से चलना','Walking with little pain','थोड़े दर्द के साथ चलना',[]],
+ ['2. Motion & strength','मूवमेंट और ताकत','~1–3 weeks','Ankle circles, calf raises, band work in four directions','टखना घुमाना, काफ़ रेज़, चारों दिशा बैंड','Full motion, strong calf','पूरी मूवमेंट, मज़बूत पिंडली',['calf']],
+ ['3. Balance','बैलेंस','~2–4 weeks','Single-leg stance, eyes closed, wobble board','एक पैर पर, आँखें बंद, वॉबल बोर्ड','30 s steady on one leg, eyes closed','आँखें बंद 30 सेकंड स्थिर',['balance']],
+ ['4. Sport','खेल','~6 weeks','Hopping, cutting, sport drills; tape or brace for the first season if advised','हॉपिंग, कटिंग, खेल ड्रिल; सलाह हो तो पहले सीज़न टेप','Pain-free hopping and cutting','बिना दर्द हॉपिंग और कटिंग',['hop']]],
+ note:['Grade 1 stretched · grade 2 partial tear · grade 3 complete tear.','ग्रेड 1 खिंचाव · ग्रेड 2 आंशिक फटना · ग्रेड 3 पूरा फटना।']},
+ham:{t:'Hamstring strain',sum:['Mild strains heal in 10 days to 3 weeks; severe ones up to 6 months. Return only when pain-free and at full strength. A tendon torn off the bone may need surgery.','हल्का स्ट्रेन 10 दिन से 3 हफ़्ते; गंभीर 6 महीने तक। दर्द-रहित और पूरी ताकत पर ही वापसी।'],
+ src:[['AAOS – Hamstring injuries','https://orthoinfo.aaos.org/en/diseases--conditions/hamstring-muscle-injuries'],['AAOS – Muscle strains in the thigh','https://www.orthoinfo.org/diseases--conditions/muscle-strains-in-the-thigh'],['van Dyk et al., BJSM 2019 (Nordic)','https://bjsm.bmj.com/content/53/21/1362.info']],
+ ph:[['1. Protect','सुरक्षा','first days','PEACE, walking without limp, gentle isometrics','PEACE, बिना लंगड़ाए चलना, हल्के आइसोमेट्रिक','Normal walking, no pain at rest','सामान्य चाल, आराम में दर्द नहीं',[]],
+ ['2. Load','लोड','next 1–3 weeks','Bridges, hip hinges, light Romanian deadlift, easy jogging','ब्रिज, हिप हिंज, हल्का RDL, आसान जॉगिंग','Pain-free loading','बिना दर्द लोड',['bridge','rdl']],
+ ['3. Long length & speed','लंबी रेंज और स्पीड','grade dependent','Nordic curls, single-leg deadlift, sprint build-ups','नॉर्डिक कर्ल, सिंगल-लेग डेडलिफ़्ट, स्प्रिंट','Full strength, pain-free sprint','पूरी ताकत, बिना दर्द स्प्रिंट',['nordic','jog']],
+ ['4. Sport','खेल','up to 6 months (severe)','Full-speed sprinting, then team training; keep Nordics for prevention','पूरी स्पीड स्प्रिंट, फिर टीम ट्रेनिंग; नॉर्डिक जारी','Full strength and pain-free at top speed','पूरी ताकत, टॉप स्पीड पर दर्द नहीं',['nordic']]],
+ note:['Programs including the Nordic hamstring exercise cut hamstring injuries by up to 51%.','नॉर्डिक वाले प्रोग्राम से हैमस्ट्रिंग चोटें 51% तक कम।']}
+};
+
+/* ---------------- render content ---------------- */
+const chips=ids=>ids.length?`<div class="chips">${ids.map(i=>`<button type="button" class="chip" data-ex="${i}">${play}${esc(exById[i].en)}</button>`).join('')}</div>`:'';
+function tabset(tabsEl,panelsEl,keys){
+  tabsEl.innerHTML=keys.map((k,i)=>`<button type="button" role="tab" id="t-${k}" aria-controls="p-${k}" aria-selected="${i===0}">${esc(INJ[k].t)}</button>`).join('');
+  panelsEl.innerHTML=keys.map((k,i)=>{const d=INJ[k];return `<div role="tabpanel" id="p-${k}" aria-labelledby="t-${k}" ${i?'hidden':''}>
+  <p class="lead" lang="en">${esc(d.sum[0])}</p><p lang="hi">${esc(d.sum[1])}</p>
+  <div class="phases">${d.ph.map(p=>`<div class="ph"><div class="t"><b>${esc(p[0])}</b><span lang="hi" class="hi">${esc(p[1])}</span><br><span class="time">${esc(p[2])}</span></div>
+  <div class="g">${bi(esc(p[3]),esc(p[4]))}${chips(p[7])}</div><div class="gate"><b>Move on when / आगे कब:</b> ${bi(esc(p[5]),esc(p[6]))}</div></div>`).join('')}</div>
+  <div class="callout">${bi(esc(d.note[0]),esc(d.note[1]))}</div>
+  <p class="src">Sources: ${d.src.map(s=>`<a href="${esc(s[1])}">${esc(s[0])}</a>`).join(' · ')}</p></div>`}).join('');
+  tabsEl.addEventListener('click',e=>{const b=e.target.closest('[role=tab]');if(!b)return;tabsEl.querySelectorAll('[role=tab]').forEach(t=>{const on=t===b;t.setAttribute('aria-selected',on);document.getElementById(t.getAttribute('aria-controls')).hidden=!on})});
+  tabsEl.addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const t=[...tabsEl.querySelectorAll('[role=tab]')],i=t.indexOf(document.activeElement),n=t.at((i+(e.key==='ArrowRight'?1:-1))%t.length);n.focus();n.click()});
+}
+tabset($('#kneeTabs'),$('#kneePanels'),['acl','mcl','pcl','men']);
+tabset($('#shTabs'),$('#shPanels'),['slap','bank','rc']);
+tabset($('#otTabs'),$('#otPanels'),['ank','ham']);
+
+const HIST=[['<b>Mechanism</b> — non-contact pivot or landing + "pop" + fast swelling: ACL · blow to outside of knee: MCL · fall on bent knee or dashboard: PCL · twist on bent loaded knee, later locking: meniscus · dislocation or deep clicking overhead: labrum','<b>चोट कैसे लगी</b> — बिना टक्कर मुड़ना + "पॉप" + जल्दी सूजन: ACL · घुटने के बाहर धक्का: MCL · मुड़े घुटने पर गिरना: PCL · मुड़े घुटने पर ट्विस्ट, फिर लॉक: मेनिस्कस · कंधा उतरना या ओवरहेड में क्लिक: लैब्रम'],
+['<b>Time since injury or surgery</b> — sets the starting level','<b>चोट या सर्जरी को कितना समय</b> — इससे शुरुआती लेवल तय होता है'],
+['<b>Operation note</b> — graft, repair or removal, weight-bearing and motion limits, brace orders. Follow it over any generic plan','<b>ऑपरेशन नोट</b> — ग्राफ्ट, रिपेयर या हटाया, वज़न और मूवमेंट की सीमा, ब्रेस। सामान्य प्लान से ऊपर इसे मानें'],
+['<b>Pain 0–10</b> at rest and with activity; night pain','<b>दर्द 0–10</b> आराम और एक्टिविटी में; रात का दर्द'],
+['<b>Instability</b> — giving way, catching, locking, shoulder slipping','<b>अस्थिरता</b> — घुटना धोखा दे, अटके, लॉक हो, कंधा खिसके'],
+['<b>Health screen</b> — <a href="https://eparmedx.com/">PAR-Q+</a> before exercise; flags conditions that need medical clearance','<b>हेल्थ स्क्रीन</b> — एक्सरसाइज़ से पहले PAR-Q+; डॉक्टर की अनुमति वाली समस्याएँ पकड़ता है'],
+['<b>Baseline scores</b> — knee: KOOS or IKDC (later ACL-RSI); shoulder: QuickDASH or WOSI. Repeat every 4–6 weeks','<b>शुरुआती स्कोर</b> — घुटना: KOOS या IKDC; कंधा: QuickDASH या WOSI। हर 4–6 हफ़्ते दोहराएँ'],
+['<b>Goals</b> — sport, position, level, target date','<b>लक्ष्य</b> — खेल, पोज़ीशन, लेवल, वापसी की तारीख']];
+$('#history').innerHTML=HIST.map(h=>`<li><span lang="en">${h[0]}</span> <span lang="hi" class="hi" style="display:block">${h[1]}</span></li>`).join('');
+
+const FLAGS=[['Joint looks deformed or out of place, or a crack was heard','जोड़ टेढ़ा दिखे, जगह से हटा हो, या "कड़क" आवाज़ आई हो'],['Tingling, numbness or no feeling in the leg, foot, arm or hand','पैर, पंजे, हाथ में झनझनाहट या सुन्नपन'],['Cannot bear weight on the leg','पैर पर वज़न न डाल पाना'],['Knee locked: cannot fully straighten','घुटना लॉक: पूरा सीधा न हो'],['Large swelling straight after injury (within ~2 hours)','चोट के तुरंत बाद (~2 घंटे में) बहुत सूजन'],['Hot, red, swollen joint, fever or feeling unwell (possible infection)','जोड़ गरम, लाल, सूजा, बुखार (इन्फेक्शन हो सकता है)'],['Calf pain, swelling and warmth after surgery or a cast (possible DVT)','सर्जरी या प्लास्टर के बाद पिंडली में दर्द, सूजन, गर्मी (DVT)'],['Sudden severe pain not relieved by painkillers','अचानक तेज़ दर्द जो दवा से भी कम न हो']];
+$('#flags').innerHTML=FLAGS.map(f=>`<tr><td lang="en" class="keep">${esc(f[0])}</td><td lang="hi" class="keep">${esc(f[1])}</td></tr>`).join('');
+
+const PEACE=[['P','Protect: limit painful movement 1–3 days','1–3 दिन दर्द वाली मूवमेंट कम'],['E','Elevate above heart level','दिल से ऊपर रखें'],['A','Avoid anti-inflammatories and heavy icing early','शुरू में सूजन की दवा और ज़्यादा बर्फ़ से बचें'],['C','Compress with bandage or tape','पट्टी या टेप से दबाव'],['E','Educate: explain recovery, avoid needless passive care','रिकवरी समझाएँ'],['L','Load: return to activity as pain allows','दर्द के हिसाब से एक्टिविटी'],['O','Optimism: keep confidence up','हौसला बनाए रखें'],['V','Vascularisation: pain-free cardio','बिना दर्द कार्डियो'],['E','Exercise: restore motion, strength, balance','मूवमेंट, ताकत, बैलेंस']];
+$('#peace').innerHTML=PEACE.map(p=>`<tr><td><b>${p[0]}</b></td><td>${bi(esc(p[1]),esc(p[2]))}</td></tr>`).join('');
+
+const LV=[['Protect','सुरक्षा','Calm pain and swelling, protect the repair, switch the muscles on','दर्द-सूजन कम, रिपेयर बचाएँ, मसल्स एक्टिव','Little swelling, straight-leg raise without lag','सूजन कम, SLR बिना लैग'],['Motion & early strength','मूवमेंट और शुरुआती ताकत','Full range, normal walking, light closed-chain work, balance','पूरी मूवमेंट, सामान्य चाल, हल्की एक्सरसाइज़, बैलेंस','Full motion, no swelling after exercise','पूरी मूवमेंट, एक्सरसाइज़ के बाद सूजन नहीं'],['Strength & control','ताकत और कंट्रोल','Progressive loading, single-limb strength, hip, core, shoulder-blade control','लोड बढ़ाना, एक पैर/हाथ की ताकत, कोर','Pain-free, controlled single-leg squat','बिना दर्द, कंट्रोल वाला सिंगल-लेग स्क्वाट'],['Running, jumping, agility','दौड़, जंप, फुर्ती','Jogging, landing drills, change of direction; throwing program for shoulders','जॉगिंग, लैंडिंग, दिशा बदलना; कंधे के लिए थ्रोइंग','Return-to-sport tests passed (LSI ≥90%)','RTS टेस्ट पास (LSI ≥90%)'],['Return to sport','खेल में वापसी','Team training, then matches; keep an injury-prevention program','टीम ट्रेनिंग, फिर मैच; प्रिवेंशन जारी','Doctor\'s clearance','डॉक्टर की अनुमति']];
+$('#lvls').innerHTML=LV.map((l,i)=>`<div class="lv"><span class="n">${i+1}</span><h3>${esc(l[0])}<br><span lang="hi" class="hi">${esc(l[1])}</span></h3><p>${bi(esc(l[2]),esc(l[3]))}</p><div class="gate"><b>Gate:</b> ${bi(esc(l[4]),esc(l[5]))}</div></div>`).join('');
+
+const RK=[['Time since ACL surgery / ACL सर्जरी के बाद समय','At least 9 months / कम से कम 9 महीने','Grindem 2016','https://pubmed.ncbi.nlm.nih.gov/27162233/'],['Quadriceps strength / क्वाड की ताकत','LSI ≥ 90%','Ohio State ACL protocol','https://hrs.osu.edu/-/media/files/wexnermedical/patient-care/healthcare-services/sports-medicine/education/medical-professionals/knee-ankle-and-foot/acl_reconstruction.pdf'],['Hamstring strength / हैमस्ट्रिंग ताकत','LSI ≥ 90%','Ohio State ACL protocol','https://hrs.osu.edu/-/media/files/wexnermedical/patient-care/healthcare-services/sports-medicine/education/medical-professionals/knee-ankle-and-foot/acl_reconstruction.pdf'],['Hop tests: single, triple, crossover, 6 m timed / हॉप टेस्ट','LSI ≥ 90% (original MOON: ≥ 85%)','MOON guideline','https://pmc.ncbi.nlm.nih.gov/articles/PMC4482298/'],['Swelling and motion / सूजन और मूवमेंट','No effusion, full range / सूजन नहीं, पूरी रेंज','MOON handout','https://www.vumc.org/sports-medicine/sites/vumc.org.sports-medicine/files/public_files/documents/MOON%20VSM%20ACL%20Guidelines.pdf'],['Movement quality / मूवमेंट क्वालिटी','Controlled landing and cutting, knee not collapsing inward / घुटना अंदर न गिरे','Clinician judgement',''],['Confidence / आत्मविश्वास','ACL-RSI questionnaire; low score = work on fear / कम स्कोर = डर पर काम','Bern consensus','https://pubmed.ncbi.nlm.nih.gov/27226389/']];
+const RS=[['Pain / दर्द','Pain-free in sport movements / खेल में दर्द नहीं','CHOP SLAP protocol','https://chop.edu/sites/default/files/orthopaedic-surgery-slap-II-IV-protocol.pdf'],['Motion / मूवमेंट','Full active range for the sport / पूरी एक्टिव रेंज','CHOP SLAP protocol','https://chop.edu/sites/default/files/orthopaedic-surgery-slap-II-IV-protocol.pdf'],['Rotation strength ratio / रोटेशन अनुपात','External : internal 66–76%','CHOP SLAP protocol','https://chop.edu/sites/default/files/orthopaedic-surgery-slap-II-IV-protocol.pdf'],['Throwing / थ्रोइंग','Interval throwing program finished (pitchers: long toss first)','CHOP SLAP protocol','https://chop.edu/sites/default/files/orthopaedic-surgery-slap-II-IV-protocol.pdf'],['Stability / स्थिरता','No apprehension in the at-risk position (after Bankart) / डर नहीं','Clinician judgement','']];
+const rrow=r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${r[3]?`<a href="${esc(r[3])}">${esc(r[2])}</a>`:esc(r[2])}</td></tr>`;
+$('#rtsKnee').innerHTML=RK.map(rrow).join('');$('#rtsSh').innerHTML=RS.map(rrow).join('');
+
+const CARDS=[['hero','Level 2–3: step-ups with a physio','लेवल 2–3: फ़िज़ियो के साथ स्टेप-अप','minisquat','16:9'],['slr','Level 1: mat exercises with a brace','लेवल 1: ब्रेस के साथ मैट एक्सरसाइज़','slr'],['sls','Level 3: single-leg squat control','लेवल 3: सिंगल-लेग स्क्वाट कंट्रोल','sls'],['agility','Level 4: agility ladder','लेवल 4: एजिलिटी लैडर','jog'],['er','Shoulder: band external rotation','कंधा: बैंड एक्सटर्नल रोटेशन','er'],['hop','Level 5: hop testing','लेवल 5: हॉप टेस्टिंग','hop']];
+$('#cards').innerHTML=CARDS.map(c=>`<article><img src="img/${c[0]}.webp" alt="3D-style illustration: ${esc(c[1])}" loading="lazy" width="1200" height="896"><div class="in"><b>${esc(c[1])}</b><br><span lang="hi" class="hi">${esc(c[2])}</span>${chips([c[3]])}</div></article>`).join('');
+
+const SRC=[['Clinical guidelines & research',[['APTA/JOSPT Knee Ligament Sprain CPG 2017','https://www.orthopt.org/uploads/content_files/files/Knee%20Ligament%20Sprain%20CPG%20-%202017.pdf'],['APTA/JOSPT Meniscal & Cartilage CPG 2018','https://www.orthopt.org/uploads/content_files/files/Knee%20pain%20and%20mobility%20impairments%202018.pdf'],['MOON ACL rehab guidelines, Sports Health 2015','https://pmc.ncbi.nlm.nih.gov/articles/PMC4482298/'],['Grindem et al., BJSM 2016','https://pubmed.ncbi.nlm.nih.gov/27162233/'],['Ardern et al., Bern consensus 2016','https://pubmed.ncbi.nlm.nih.gov/27226389/'],['Dubois & Esculier, PEACE & LOVE, BJSM 2020','https://bjsm.bmj.com/content/54/2/72'],['van Dyk et al., Nordic hamstring, BJSM 2019','https://bjsm.bmj.com/content/53/21/1362.info'],['Wang et al., PCL review','https://pmc.ncbi.nlm.nih.gov/articles/PMC5970122/'],['Meniscal repair rehab review','https://pubmed.ncbi.nlm.nih.gov/29682310/'],['Arthroscopic stabilisation, return to play','https://pubmed.ncbi.nlm.nih.gov/34918564/'],['Review of 60 SLAP protocols','https://journals.ku.edu/kjm/article/download/15286/14211']]],
+['Patient information',[['AAOS – ACL injuries','https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/'],['AAOS – Collateral ligament injuries','https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries'],['AAOS – PCL injuries','https://orthoinfo.aaos.org/en/diseases--conditions/posterior-cruciate-ligament-injuries'],['AAOS – Meniscus tears','https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/'],['AAOS – SLAP tears','https://orthoinfo.aaos.org/en/diseases--conditions/slap-tears/'],['AAOS – Rotator cuff tears','https://orthoinfo.aaos.org/en/diseases--conditions/rotator-cuff-tears/'],['AAOS – Sprained ankle','https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle'],['AAOS – Hamstring injuries','https://orthoinfo.aaos.org/en/diseases--conditions/hamstring-muscle-injuries'],['NHS – Knee pain','https://www.nhs.uk/symptoms/knee-pain/'],['NHS – Meniscus tear','https://www.nhs.uk/conditions/meniscus-tear/'],['Harvard Health – PCL injuries','https://www.health.harvard.edu/a_to_z/posterior-cruciate-ligament-pcl-injuries-a-to-z']]],
+['Hospital protocols (PDF)',[['Mass General – ACL','https://www.massgeneral.org/assets/MGH/pdf/orthopaedics/sports-medicine/physical-therapy/rehabilitation-protocol-for-ACL.pdf'],['Mass General Brigham – Meniscus repair','https://www.massgeneralbrigham.org/content/dam/unified-xwalk/pdf/patient-education/english/rehabilitation-protocol-for-meniscus-repair.pdf'],['Mass General – SLAP type II','https://www.massgeneral.org/assets/MGH/pdf/orthopaedics/sports-medicine/physical-therapy/rehabilitation-protocol-for-SLAP-type-II.pdf'],['Mass General Brigham – Anterior Bankart','https://www.massgeneralbrigham.org/content/dam/unified-xwalk/pdf/patient-education/english/rehabilitation-protocol-for-anterior-bankart.pdf'],['HSS – Meniscus repair','https://www.hss.edu/files/HSSRehabilitationClinicalGuidelines-Knee-MeniscusRepair-Post-operative.pdf'],['HSS – SLAP type II','https://www.hss.edu/files/HSSRehabilitationClinicalGuidelines-Shoulder-SuperiorLabrumAnteriorToPosterior-SLAP-TypeIIRepair-Post-operative.pdf'],['Sanford – PCL non-operative','https://www.sanfordhealth.org/-/media/org/files/medical-professionals/resources-and-education/3-pcl-nonoperative-rehabilitation-guideline.pdf'],['Sanford – Bankart repair','https://sanfordhealth.org/-/media/org/files/medical-professionals/resources-and-education/bankart-repair.pdf'],['Ohio State – ACL reconstruction','https://hrs.osu.edu/-/media/files/wexnermedical/patient-care/healthcare-services/sports-medicine/education/medical-professionals/knee-ankle-and-foot/acl_reconstruction.pdf'],['CHOP – SLAP II/IV','https://chop.edu/sites/default/files/orthopaedic-surgery-slap-II-IV-protocol.pdf']]],
+['Screening & decision rules',[['PAR-Q+ / ePARmed-X+','https://eparmedx.com/'],['AAFP – Ottawa knee rules','https://www.aafp.org/pubs/afp/issues/1999/1201/p2599.html'],['AAFP – Ottawa ankle rules','https://www.aafp.org/afp/2003/0815/p745a'],['NHS Scotland – Ottawa ankle rules','https://www.cem.scot.nhs.uk/adult/ottawa.pdf']]]];
+$('#srcs').innerHTML=SRC.map(g=>`<h3>${esc(g[0])}</h3><ul>${g[1].map(s=>`<li><a href="${esc(s[1])}">${esc(s[0])}</a></li>`).join('')}</ul>`).join('');
+
+/* language */
+const setLang=l=>{document.body.dataset.lang=l;document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));try{localStorage.setItem('rehab-lang',l)}catch(e){}};
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+try{const s=localStorage.getItem('rehab-lang');if(s)setLang(s)}catch(e){}
+
+/* exercise list */
+let region='all',cur='slr';
+function drawList(){
+  $('#exlist').innerHTML=EX.filter(e=>region==='all'||e.r.includes(region)).map(e=>`<button type="button" data-ex="${e.id}" aria-current="${e.id===cur}">${esc(e.en)}<small lang="hi">${esc(e.hi)}</small></button>`).join('');
+}
+function drawInfo(e){
+  $('#info').innerHTML=`<dl><dt>Dose</dt><dd>${esc(e.dose)}${e.doseHi!==e.dose?` <span lang="hi" class="hi">${esc(e.doseHi)}</span>`:''}</dd><dt>Works</dt><dd>${esc(e.muscle)}</dd></dl><ul>${e.tips.map(t=>`<li>${bi(esc(t[0]),esc(t[1]))}</li>`).join('')}</ul>`;
+  $('#exName').textContent=e.en;$('#exHi').textContent=e.hi;
+}
+$('#filters').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;region=b.dataset.r;document.querySelectorAll('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawList()});
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-ex]');if(!b)return;select(b.dataset.ex);if(!b.closest('#exlist'))$('#studio').scrollIntoView({block:'start'})});
+drawList();drawInfo(exById[cur]);
+
+/* ---------------- 3D coach ---------------- */
+let api=null;
+function select(id){cur=id;drawList();drawInfo(exById[id]);api&&api.load(exById[id])}
+window.addEventListener('claude:export',e=>e.detail.setRows('#exlist',EX.map(x=>({Exercise:x.en,'हिंदी':x.hi,Region:x.r.join(', '),Dose:x.dose,Works:x.muscle,Cue:x.cueB[0]}))));
+
+if(!window.THREE){$('#msg').textContent='3D coach could not load. The written guide below still works. / 3D लोड नहीं हुआ; नीचे गाइड पढ़ें।'}
+else api=coach();
+
+function coach(){
+  const T=THREE,D=Math.PI/180,stage=$('#stage');
+  const ren=new T.WebGLRenderer({antialias:true,alpha:true});
+  ren.setPixelRatio(Math.min(devicePixelRatio,2));ren.shadowMap.enabled=true;ren.shadowMap.type=T.PCFSoftShadowMap;
+  stage.prepend(ren.domElement);$('#msg').remove();
+  const scene=new T.Scene();
+  const cam=new T.PerspectiveCamera(34,4/3,.05,50);
+  const ctl=new T.OrbitControls(cam,ren.domElement);ctl.enableDamping=true;ctl.minDistance=1.6;ctl.maxDistance=7;ctl.maxPolarAngle=Math.PI*.495;ctl.enablePan=false;
+  scene.add(new T.HemisphereLight(0xffffff,0x8090b0,.75));
+  const sun=new T.DirectionalLight(0xffffff,.9);sun.position.set(-2.5,4.5,3);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);
+  Object.assign(sun.shadow.camera,{left:-2.5,right:2.5,top:2.5,bottom:-2.5});sun.shadow.radius=4;scene.add(sun);
+  const floor=new T.Mesh(new T.CircleGeometry(3.2,64),new T.MeshStandardMaterial({color:0xc9d3ec,roughness:1}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
+  const M=c=>new T.MeshStandardMaterial({color:c,roughness:.55,metalness:.02});
+  const skin=0xb97a52,mats={skin:M(skin),shirt:M(0x1d3fc4),shorts:M(0x2a2f3b),shoe:M(0xf2f2f2),hair:M(0x18120e),dark:M(0x111111)};
+  const focusMat=new T.MeshStandardMaterial({color:0xff5a36,roughness:.5,emissive:0xff3a10,emissiveIntensity:.25});
+  const seg={};const add=(par,geo,mat,pos,name,rot)=>{const m=new T.Mesh(geo,mat);m.castShadow=true;m.receiveShadow=true;if(pos)m.position.set(...pos);if(rot)m.rotation.set(...rot);par.add(m);if(name){(seg[name]=seg[name]||[]).push(m);m.userData.base=mat}return m};
+  const cap=(r,l)=>new T.CapsuleGeometry(r,l,6,14),j=(par,x,y,z)=>{const o=new T.Object3D();o.position.set(x,y,z);par.add(o);return o};
+  const root=new T.Group();scene.add(root);
+  add(root,new T.SphereGeometry(.14,24,16),mats.shorts,[0,-.02,0],'pelvis').scale.set(1.22,.85,.9);
+  const spine=j(root,0,0,0);
+  add(spine,cap(.15,.26),mats.shirt,[0,.3,0],'chest').scale.set(1.18,1,.78);
+  add(spine,new T.CylinderGeometry(.045,.05,.08,12),mats.skin,[0,.6,0]);
+  const head=j(spine,0,.72,0);
+  add(head,new T.SphereGeometry(.105,24,18),mats.skin,[0,0,0]);
+  add(head,new T.SphereGeometry(.108,24,12,0,Math.PI*2,0,Math.PI*.5),mats.hair,[0,.015,-.008],null,[-.35,0,0]);
+  add(head,new T.SphereGeometry(.016,8,8),mats.dark,[.035,.015,.095]);add(head,new T.SphereGeometry(.016,8,8),mats.dark,[-.035,.015,.095]);
+  add(head,new T.SphereGeometry(.02,8,8),mats.skin,[0,-.012,.105]);
+  const J={};
+  for(const s of['L','R']){const sx=s==='L'?1:-1;
+    const sh=J['sh'+s]=j(spine,.2*sx,.45,0);sh.rotation.order='XZY';
+    add(sh,new T.SphereGeometry(.062,16,12),mats.shirt,[0,0,0],'uarm'+s);
+    add(sh,cap(.045,.2),mats.skin,[0,-.145,0],'uarm'+s);
+    add(sh,cap(.058,.05),mats.shirt,[0,-.06,0],'uarm'+s);
+    const el=J['el'+s]=j(sh,0,-.29,0);
+    add(el,cap(.038,.18),mats.skin,[0,-.13,0],'farm'+s);
+    const hand=J['hand'+s]=j(el,0,-.28,0);add(hand,new T.SphereGeometry(.045,12,10),mats.skin,[0,0,0]);
+    const hip=J['hip'+s]=j(root,.095*sx,-.06,0);
+    add(hip,cap(.068,.3),mats.skin,[0,-.215,0],'thigh'+s);
+    add(hip,cap(.078,.12),mats.shorts,[0,-.08,0],'thigh'+s);
+    const kn=J['knee'+s]=j(hip,0,-.43,0);
+    add(kn,cap(.05,.32),mats.skin,[0,-.21,0],'shin'+s);
+    const an=J['ank'+s]=j(kn,0,-.42,0);
+    add(an,cap(.048,.14),mats.shoe,[0,-.035,.055],null,[Math.PI/2,0,0]);
+    J['heel'+s]=j(an,0,-.083,-.035);J['toe'+s]=j(an,0,-.083,.15);J['shinM'+s]=j(kn,0,-.2,0);
+  }
+  J.pelvis=root;J.head=head;J.chestT=j(spine,0,.47,0);J.chestM=j(spine,0,.22,0);
+  const MK=[['head',.105],['chestT',.12],['chestM',.12],['pelvis',.12],['shL',.06],['shR',.06],['elL',.045],['elR',.045],['handL',.045],['handR',.045],['kneeL',.06],['kneeR',.06],['shinML',.05],['shinMR',.05],['heelL',0],['heelR',0],['toeL',0],['toeR',0]];
+  // props
+  const mat=add(scene,new T.BoxGeometry(.75,.02,1.95),new T.MeshStandardMaterial({color:0x2f6fd6,roughness:.9}));mat.castShadow=false;
+  const table=new T.Group();scene.add(table);
+  add(table,new T.BoxGeometry(.6,.05,.5),new T.MeshStandardMaterial({color:0xa9744c,roughness:.7}),[0,-.025,0]);
+  const leg=add(table,new T.BoxGeometry(.05,1,.05),new T.MeshStandardMaterial({color:0x6b4a32}),[0,-.5,0]);
+  const bandMat=new T.MeshStandardMaterial({color:0x1fb35a,roughness:.6});
+  const bands=[0,1].map(()=>{const m=new T.Mesh(new T.CylinderGeometry(.008,.008,1,8),bandMat);scene.add(m);return m});
+  const post=add(scene,new T.CylinderGeometry(.03,.03,1.6,12),new T.MeshStandardMaterial({color:0x8a94a8}));
+  const v=new T.Vector3(),up=new T.Vector3(0,1,0);
+  let ex=null,t0=0,reps=0,speed=1,playing=!matchMedia('(prefers-reduced-motion:reduce)').matches,last=performance.now(),tt=0,anchorT=null,bandA=[],view='side',lastCue='';
+  const keys=['rootX','spine','hipL','hipR','kneeL','kneeR','plantL','plantR','shL','shR','abL','abR','erL','erR','elL','elR','lift','flatL','flatR'];
+  const baseRoot={stand:0,supine:-90,kneel:0};
+  function pose(p){
+    const rx=(p.rootX??baseRoot[ex.base])*D;root.rotation.set(rx,0,0);
+    spine.rotation.x=(p.spine||0)*D;
+    for(const s of['L','R']){const sx=s==='L'?1:-1,h=(p['hip'+s]||0)*D,k=(p['knee'+s]||0)*D;
+      J['hip'+s].rotation.x=-h;J['knee'+s].rotation.x=k;
+      J['ank'+s].rotation.x=(ex.base==='stand'||p['flat'+s]>.5?-(rx-h+k):0)+(p['plant'+s]||0)*D;
+      const a=J['sh'+s];a.rotation.x=-(p['sh'+s]||0)*D;a.rotation.z=sx*(p['ab'+s]??6)*D;a.rotation.y=sx*(p['er'+s]||0)*D;
+      J['el'+s].rotation.x=-(p['el'+s]||0)*D;}
+    root.position.set(0,0,0);root.updateMatrixWorld(true);
+    let mn=1e9;for(const[n,r]of MK){J[n].getWorldPosition(v);mn=Math.min(mn,v.y-r)}
+    root.position.y=-mn+(p.lift||0);
+    root.updateMatrixWorld(true);
+    J[ex.anchor].getWorldPosition(v);
+    if(!anchorT)anchorT=v.clone();
+    root.position.x+=anchorT.x-v.x;root.position.z+=anchorT.z-v.z;root.updateMatrixWorld(true);
+  }
+  const lerp=(a,b,u)=>{const o={};for(const k of keys){const x=a[k],y=b[k];if(x===undefined&&y===undefined)continue;const d=k.startsWith('ab')?6:k==='rootX'?baseRoot[ex.base]:0;o[k]=(x??d)+((y??d)-(x??d))*u}return o};
+  const ease=u=>u<.5?2*u*u:1-((-2*u+2)**2)/2;
+  function frame(u){
+    let p=lerp(ex.a,ex.b,u);
+    if(ex.circ){const w=tt*Math.PI;p.shR=(p.shR||0)+ex.circ*Math.sin(w);p.abR=(p.abR??6)+ex.circ*Math.cos(w)*.8;p.spine+=1.5*Math.sin(w)}
+    pose(p);
+    if(bandA.length)bandA.forEach((b,i)=>{J[b.h].getWorldPosition(v);const m=bands.at(i),d=new T.Vector3().subVectors(b.p,v),L=d.length();m.position.copy(v).addScaledVector(d,.5);m.scale.set(1,L,1);m.quaternion.setFromUnitVectors(up,d.normalize())});
+  }
+  function setCue(c){const k=c[0];if(k===lastCue)return;lastCue=k;$('#cueEn').textContent=c[0];$('#cueHi').textContent=c[1]}
+  function load(e){
+    ex=e;anchorT=null;reps=0;tt=0;$('#rep').textContent='Rep 0';bandA=[];
+    for(const n in seg)seg[n].forEach(m=>m.material=m.userData.base);
+    e.focus.forEach(n=>(seg[n]||[]).forEach(m=>m.material=focusMat));
+    frame(0);
+    J.pelvis.getWorldPosition(v);
+    mat.visible=e.props.includes('mat');
+    if(mat.visible){const hz=e.base==='supine'?-.3:.1;mat.position.set(v.x,.01,v.z+hz)}
+    table.visible=e.props.includes('table');
+    if(table.visible){J.handL.getWorldPosition(v);table.position.set(v.x,v.y-.05,v.z);leg.scale.y=v.y-.05;leg.position.y=-(v.y-.05)/2}
+    bands.forEach(b=>b.visible=false);post.visible=false;
+    if(e.props.includes('bandER')){J.handR.getWorldPosition(v);bandA=[{h:'handR',p:new T.Vector3(v.x+.75,v.y,v.z+.25)}]}
+    if(e.props.includes('bandRow')){bandA=['L','R'].map(s=>{J['hand'+s].getWorldPosition(v);return{h:'hand'+s,p:new T.Vector3(v.x*.4,v.y,v.z+.9)}})}
+    bandA.forEach((b,i)=>{bands.at(i).visible=true});
+    if(bandA.length){post.visible=true;const p=bandA.at(0).p;post.position.set(e.props.includes('bandRow')?0:p.x,.8,p.z)}
+    setView(view,true);setCue(e.cueA);
+  }
+  function target(){const b=new T.Box3().setFromObject(root);const c=b.getCenter(new T.Vector3());return {c,s:b.getSize(new T.Vector3())}}
+  function setView(n,reset){view=n;document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===n));
+    const {c,s}=target(),r=Math.max(s.y,Math.max(s.x,s.z)/Math.min(1,cam.aspect*1.15))*1.6+1.6,ty=Math.max(c.y-s.y*.14,.25);
+    const dir=n==='front'?[.12,.32,1]:n==='angle'?[-.75,.42,.75]:[-1,.28,.12];
+    const d=new T.Vector3(...dir).normalize().multiplyScalar(r);ctl.target.set(c.x,ty,c.z);cam.position.set(c.x+d.x,ty+d.y,c.z+d.z);ctl.update()}
+  function size(){const w=stage.clientWidth,h=stage.clientHeight;ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+  const ro=new ResizeObserver(size);ro.observe(stage);size();
+  let visible=true;const io=new IntersectionObserver(es=>{visible=es[0].isIntersecting});io.observe(stage);
+  function loop(now){requestAnimationFrame(loop);const dt=Math.min(.05,(now-last)/1000);last=now;if(!ex||!visible)return;
+    if(playing){tt+=dt*speed}
+    const Tm=ex.T,H=ex.H,R=ex.R??.5,cyc=2*Tm+H+R,ph=tt%cyc,n=Math.floor(tt/cyc);
+    if(n!==reps){reps=n;$('#rep').textContent='Rep '+n}
+    let u;if(!playing){u=scrubU;setCue(u>.5?ex.cueB:ex.cueA)}else if(ph<Tm){u=ease(ph/Tm);setCue(ex.cueB)}else if(ph<Tm+H){u=1;setCue(ex.cueB)}else if(ph<2*Tm+H){u=1-ease((ph-Tm-H)/Tm);setCue(ex.cueA)}else{u=0;setCue(ex.cueA)}
+    if(playing&&!ex.circ)scrub.value=Math.round(u*100);frame(u);ctl.update();ren.render(scene,cam)}
+  requestAnimationFrame(loop);
+  const icon=()=>{$('#playIcon').innerHTML=playing?'<path fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/>':'<path fill="currentColor" d="M8 5v14l11-7z"/>';$('#play').setAttribute('aria-label',playing?'Pause':'Play')};
+  const scrub=$('#scrub');let scrubU=0;
+  $('#play').addEventListener('click',()=>{playing=!playing;scrubU=scrub.value/100;icon()});icon();
+  scrub.addEventListener('input',()=>{playing=false;icon();scrubU=scrub.value/100});
+  const sp=[.5,1,1.5];$('#spd').addEventListener('click',()=>{speed=sp.at((sp.indexOf(speed)+1)%3);$('#spd').textContent=speed+'×'});
+  document.querySelectorAll('[data-v]').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.v)));
+  load(exById[cur]);
+  return {load};
+}
+}
+</script>
+</body>
+</html>
