@@ -1,0 +1,26 @@
+{
+  "output": "final/Dadi_Ki_Will_part1.mp4",
+  "size": [1080, 1920],
+  "cues": "cues.txt",
+  "music": "audio/music.mp3",
+  "music_volume": -18,
+  "caption_size": 20,
+  "shots": [
+    {"image": "images/01_will_reading_tag.png", "duration": 4.356, "voice": "audio/01_narr.mp3", "zoom": "in", "zoom_amount": 1.15},
+    {"image": "images/01_will_reading.png", "duration": 4.199, "voice": "audio/02_narr.mp3", "zoom": "in", "zoom_amount": 1.08, "crop": [630, 1120, 440, 720]},
+    {"image": "images/02_sons_glare.png", "duration": 2.736, "voice": "audio/03_narr.mp3", "zoom": "in", "zoom_amount": 1.2},
+    {"image": "images/03_flashback_milk_tag.png", "duration": 4.271, "voice": "audio/04_narr.mp3", "zoom": "out", "zoom_amount": 1.12},
+    {"image": "images/04_dadi_alone.png", "duration": 5.551, "voice": "audio/05_narr.mp3", "zoom": "in", "zoom_amount": 1.12},
+    {"image": "images/05_chai_newspaper.png", "duration": 5.133, "voice": "audio/06_narr.mp3", "zoom": "in", "zoom_amount": 1.12, "pan": "right"},
+    {"image": "images/06_medicine_chart.png", "duration": 6.831, "voice": "audio/07_narr.mp3", "zoom": "in", "zoom_amount": 1.12, "pan": "up"},
+    {"image": "images/07_photo_garland_tag.png", "duration": 3.461, "voice": "audio/08_narr.mp3", "zoom": "in", "zoom_amount": 1.15},
+    {"image": "images/08_sons_arrive_tag.png", "duration": 4.166, "voice": "audio/09_narr.mp3", "zoom": "in", "zoom_amount": 1.15},
+    {"image": "images/09_eldest_point.png", "duration": 4.976, "voice": "audio/10_narr.mp3", "zoom": "in", "zoom_amount": 1.25},
+    {"image": "images/10_youngest_phone.png", "duration": 3.931, "voice": "audio/11_narr.mp3", "zoom": "in", "zoom_amount": 1.15},
+    {"image": "images/11_envelope.png", "duration": 6.491, "voice": "audio/12_narr.mp3", "zoom": "in", "zoom_amount": 1.2},
+    {"image": "images/12_letter_photo.png", "duration": 3.774, "voice": "audio/13_narr.mp3", "zoom": "in", "zoom_amount": 1.15},
+    {"image": "images/13_sons_shock.png", "duration": 4.427, "voice": "audio/14_narr.mp3", "zoom": "out", "zoom_amount": 1.2},
+    {"image": "images/14_choice.png", "duration": 4.898, "voice": "audio/15_narr.mp3", "zoom": "in", "zoom_amount": 1.04},
+    {"image": "images/15_choice_part2.png", "duration": 6.986, "voice": "audio/16_narr.mp3", "zoom": "in", "zoom_amount": 1.04}
+  ]
+}

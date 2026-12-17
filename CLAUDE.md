@@ -18,6 +18,7 @@ templates/               copy these to start a new reel
 tools/assemble_reel.py   stills + voices + captions + music/song -> Reels-ready mp4
 tools/song_prep.py       song or song reel -> audio/song.m4a, lyric frame sheets, beats
 tools/check_stills.py    finds blank bands in generated stills, writes *_crop.png
+tools/story_overlay.py   time tags + "Tum kya karoge? A/B" ending cards for story reels
 .claude/skills/song-reel the full song -> lyric reel workflow
 openmontage -> ../OpenMontage   (symlink; run `claude` inside it for OpenMontage work)
 setup.sh                 installs every skill + OpenMontage on a new computer
@@ -42,6 +43,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | Job | Use |
 |---|---|
 | Song / viral song reel -> lyric music video with the couple | **song-reel** (`.claude/skills/song-reel`, tools/song_prep.py, tools/check_stills.py) |
+| "Tum kya karoge?" second-person drama reel (hook, flashback, A/B choice, Part 2) | ElevenLabs stills + voice, tools/story_overlay.py, then tools/assemble_reel.py (see projects/07_dadi_ki_will) |
 | Stills + voice -> reel, cut/trim/captions/export | **ffmpeg-skill** (via tools/assemble_reel.py) |
 | User's own talking-head video -> edited reel | **ghost-editor** (Mac Apple-silicon only) |
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
@@ -69,3 +71,4 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | Old man | Sanjay - Mature Hindi Storyteller | PboFIQ6kckfADmG3UQYF |
 | Angry / jealous man | Devrath - Irritated & Annoyed Guy | m5FhT9sHR5LhnjO9zFtk |
 | Playful woman | Samayra - Flirty, Playful Radio Host | Ua4R1CJiAyEuel77KL9B |
+| Drama / suspense narrator | Ayush M - Immersive, Dramatic Narrator | RksrIE201pKUKd36QYDn |
