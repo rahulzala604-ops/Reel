@@ -10,3 +10,6 @@ projects/*/final/
 .env.*
 .DS_Store
 __pycache__/
+
+# generated photos for websites (public repo: keep out)
+websites/*/img/

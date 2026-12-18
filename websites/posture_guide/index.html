@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Posture check aur exercise guide</title>
+<meta name="claude:search" content="A step-by-step guide, written in Hinglish, to checking body posture at home with realistic photos: plumb line, wall test, forward bend, Thomas test, single-leg squat and foot arch. A checker turns what you notice into likely posture patterns, and each pattern gets a Level 1 to 6 exercise program with drawings, doses, video links, precautions and sources. Like a physiotherapy home exercise handout.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1a20);--ink:light-dark(#14232b,#e8f0f3);--mute:light-dark(#4d5f68,#a5b7bf);
+--sup:light-dark(#e4eff4,#152a33);--line:light-dark(#c9d9e0,#2a4450);--acc:light-dark(#d6402f,#ff7a68);
+--deep:light-dark(#12384a,#0a2630);--onDeep:#f2f7f9;--body:light-dark(#12384a,#cfe3ea);--body2:light-dark(#9bb6c2,#4f7381);--prop:light-dark(#b9a27a,#8c7a5a);--ok:light-dark(#1d6b4f,#6fd3a7)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,system-ui,sans-serif;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,5.4vw,54px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+h3{font-size:20px;font-weight:700;line-height:1.2}
+p{margin:0 0 .8em;max-width:70ch}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.sup{background:var(--sup)}
+.deep{background:var(--deep);color:var(--onDeep)}
+.deep a{color:var(--onDeep)}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);background:var(--deep);scrollbar-width:none}
+nav.scroll a{flex:none;color:var(--onDeep);text-decoration:none;padding:8px 14px;border-radius:99px;font-weight:600;font-size:15px}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:#ffffff22}
+@media(max-width:900px){nav.scroll{position:static}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero figure{margin:0;position:relative}
+.hero img{border-radius:6px;width:100%;aspect-ratio:1000/747;object-fit:cover}
+.lede{font-size:19px}
+.warn{border-left:4px solid var(--acc);padding:12px 16px;background:var(--sup);border-radius:0 6px 6px 0;max-width:70ch}
+.warn b{color:var(--acc)}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero figure{order:-1}}
+.flags{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px 28px;padding:0;margin:18px 0 0;list-style:none}
+.flags li{padding-left:18px;position:relative}
+.flags li::before{content:"";position:absolute;left:0;top:.6em;width:9px;height:9px;border-radius:50%;background:var(--acc)}
+.step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,44px);padding-block:30px;border-top:1px solid var(--line);align-items:start}
+.step:first-of-type{border-top:0}
+.step figure{margin:0}
+.step figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.step img{border-radius:6px;width:100%}
+.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#fff;font:800 17px Archivo,sans-serif;margin-right:8px;vertical-align:2px}
+.step ol,.step ul{padding-left:20px;margin:0 0 .8em}
+.step li{margin-bottom:4px}
+.read{background:var(--sup);padding:10px 14px;border-radius:6px;font-size:15px}
+.read b{color:var(--acc)}
+@media(max-width:760px){.step{grid-template-columns:minmax(0,1fr)}}
+.fig{width:100%;height:auto;display:block;background:var(--sup);border-radius:6px}
+.fig polyline,.fig path.t{fill:none;stroke:var(--body);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.fig .f{stroke:var(--body2)}
+.fig .hd{fill:var(--body)}
+.fig .pr{fill:var(--prop)}
+.fig .prs{stroke:var(--prop);stroke-width:3;fill:none}
+.fig .bd{stroke:var(--acc);stroke-width:2.5;fill:none}
+.fig .pl{stroke:var(--acc);stroke-width:1.5;stroke-dasharray:4 3}
+.fig .fl{stroke:var(--line);stroke-width:2}
+.fig text{font:600 8px Inter,sans-serif;fill:var(--acc)}
+.checker{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(18px,3vw,44px);align-items:start}
+@media(max-width:820px){.checker{grid-template-columns:minmax(0,1fr)}}
+fieldset{border:0;padding:0;margin:0 0 14px}
+legend{font-weight:700;font-family:Archivo,sans-serif;font-size:17px;margin-bottom:6px}
+label.ck{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border-radius:6px;cursor:pointer;min-height:44px}
+label.ck:hover{background:var(--sup)}
+label.ck input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--acc)}
+.res{position:sticky;top:76px;background:var(--deep);color:var(--onDeep);padding:20px;border-radius:8px}
+.res h3{color:var(--onDeep)}
+.rrow{margin:10px 0}
+.rbar{height:10px;background:#ffffff22;border-radius:5px;overflow:hidden;margin:4px 0}
+.rbar i{display:block;height:100%;background:var(--acc)}
+@media(max-width:820px){.res{position:static}}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:8px 16px;border-radius:99px;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px}
+.probs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.pc{border-top:4px solid var(--deep);padding-top:12px}
+.pc .fig{margin-bottom:10px}
+.pc dl{margin:0;font-size:15px}
+.pc dt{font-weight:700;margin-top:8px}
+.pc dd{margin:0}
+.pc .go{margin-top:12px}
+.lv{display:flex;gap:4px;margin:18px 0 10px;flex-wrap:wrap}
+.lv button{border-radius:6px;min-width:44px}
+.ladder{display:flex;align-items:flex-end;gap:4px;height:70px;margin:8px 0 18px}
+.ladder span{flex:1;background:var(--line);border-radius:3px 3px 0 0;position:relative}
+.ladder span.on{background:var(--acc)}
+.ladder span b{position:absolute;bottom:4px;left:0;right:0;text-align:center;font-size:13px;color:var(--ink)}
+.lvhead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;margin-bottom:18px}
+@media(max-width:760px){.lvhead{grid-template-columns:minmax(0,1fr)}}
+.exs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.ex{background:var(--bg);border-radius:8px;padding:14px;border:1px solid var(--line)}
+.ex .ph{border-radius:6px;width:100%;aspect-ratio:200/120;object-fit:cover}
+.ex h3{margin-top:12px}
+.dose{display:inline-block;background:var(--acc);color:#fff;font-weight:600;font-size:14px;padding:2px 10px;border-radius:4px;margin-bottom:8px}
+.ex ol{padding-left:20px;margin:0 0 8px;font-size:15px}
+.ex .dh{font-size:14.5px;background:var(--sup);padding:8px 10px;border-radius:6px;margin-bottom:10px}
+.ex .vid{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14.5px;font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 40px}
+.cols ul{padding-left:20px;margin:0}
+.cols li{margin-bottom:6px}
+.truth{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:760px){.truth{grid-template-columns:minmax(0,1fr)}}
+.src{columns:2 320px;column-gap:40px;padding-left:22px;font-size:14.5px}
+.src li{break-inside:avoid;margin-bottom:6px}
+.src a{overflow-wrap:anywhere}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Archivo,sans-serif}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+footer{font-size:14px}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<nav class="scroll" aria-label="Sections">
+<a href="#check">Posture check</a><a href="#checker">Checker</a><a href="#problems">Problems</a><a href="#program">Level 1–6 program</a><a href="#dhyan">Dhyan rakhein</a><a href="#sources">Sources</a>
+</nav>
+
+<header class="band">
+<div class="in hero">
+<div>
+<h1>Posture check karo, phir sahi exercise level se shuru karo</h1>
+<p class="lede">Ghar par 8 simple tests se body ki alignment dekho. Jo pattern mile, uske liye Level 1 (dard kam, awareness) se Level 6 (strong aur maintain) tak ka program follow karo.</p>
+<p class="warn"><b>Zaroori:</b> ye guide physiotherapist ki jagah nahi hai. Neeche wale red flags me se kuch bhi ho, ya dard 2 hafte me kam na ho, to pehle doctor ya physio ko dikhayein.</p>
+</div>
+<figure>
+<img src="img/t_plumb.jpg" alt="Side view of a man standing beside a red plumb line in a physiotherapy studio" width="1000" height="747">
+</figure>
+</div>
+</header>
+
+<section class="band deep" aria-labelledby="rf">
+<div class="in">
+<h2 id="rf">Red flags: exercise mat karo, pehle doctor</h2>
+<p>NHS aur physiotherapy services ke hisaab se ye signs ho to turant medical help lein (emergency me 112 / 108).</p>
+<ul class="flags">
+<li>Peshab ya potty par control na rahe, ya naya problem shuru ho</li>
+<li>Guptang ya jaangh ke andar ki taraf sunnpan (saddle numbness)</li>
+<li>Pair me kamzori jo tezi se badh rahi ho</li>
+<li>Girne, accident ya chot ke baad kamar/gardan dard</li>
+<li>Bukhar, bina wajah wazan kam hona, raat ko lagatar dard</li>
+<li>Gardan dard ke saath chakkar, haath me sunnpan ya bolne/nigalne me dikkat</li>
+<li>Cancer, osteoporosis ya steroid lene ki history ke saath naya dard</li>
+<li>Bachche me tedhi reedh (Adam's test positive): spine doctor se check</li>
+</ul>
+<p class="small" style="margin-top:14px">Sources: <a href="https://www.berkshirehealthcare.nhs.uk/advice/low-back-pain">Berkshire Healthcare NHS</a>, <a href="https://www.nhs.uk/conditions/back-pain/">NHS back pain</a>, <a href="https://www.nhsborders.scot.nhs.uk/patients-and-visitors/our-services/allied-health-professionals/physiotherapy/physiotherapy-msk-services/low-back-pain/">NHS Borders</a>.</p>
+</div>
+</section>
+
+<section class="band" id="check" aria-labelledby="ch">
+<div class="in">
+<h2 id="ch">Posture kaise check karein: step by step</h2>
+<p>Kisi dusre ki madad lo. Fitting kapde (ya shorts/vest), nange pair. Phone ko 2–3 meter door, hip ki height par, bilkul seedha rakho. Har view ki photo lo: side, front, back. Normal, relaxed khade raho, "seedha" banne ki koshish mat karo.</p>
+
+<div class="step">
+<figure><img src="img/t_plumb.jpg" alt="Side view posture photo with plumb line" loading="lazy"><figcaption>Side view: laal dhaaga (plumb line) takhne ki haddi ke thoda aage se seedha upar.</figcaption></figure>
+<div>
+<h3><span class="num">1</span>Side view: plumb line test</h3>
+<ol>
+<li>Chhat ya door frame se ek dhaaga aur chhota wazan (chaabi) latkao. Ya phone ki photo par seedhi line kheencho.</li>
+<li>Line ko takhne ki bahar wali haddi (lateral malleolus) se thoda aage rakho.</li>
+<li>Dekho line kahan se guzarti hai: kaan ka chhed, kandhe ka beech, hip joint (ya thoda peeche), ghutne ke thoda aage.</li>
+</ol>
+<p class="read"><b>Kya matlab:</b> kaan line se aage = forward head. Kandha aage = rounded shoulders. Pet aage aur kamar me zyada gaddha = anterior pelvic tilt. Hip line se aage aur upar ki body peeche = swayback. Ghutna line ke peeche = hyperextension.</p>
+<p class="small mute">Ye Kendall ka reference line hai (<a href="https://us.humankinetics.com/blogs/excerpt/examining-posture">Human Kinetics</a>, <a href="https://acsm.org/assessing-static-posture-2/">ACSM</a>). Ek 2024 review kehta hai ki ye "ideal" line har umar, gender ke liye proven nahi (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11492508">PMC</a>), isliye ise screening samjho, diagnosis nahi.</p>
+</div>
+</div>
+
+<div class="step">
+<figure><img src="img/t_wall.jpg" alt="Wall test with physiotherapist checking head position" loading="lazy"><figcaption>Wall test: edi, hips aur upper back deewar se lage; sir ka peechhla hissa deewar se kitna door hai?</figcaption></figure>
+<div>
+<h3><span class="num">2</span>Wall test (occiput-to-wall distance)</h3>
+<ol>
+<li>Deewar se peeth laga kar khade ho: edi, hips, kandhe ki haddi deewar se lage.</li>
+<li>Aankhen seedhi saamne, thodi upar ya neeche mat jhukao.</li>
+<li>Sir ke peechle hisse aur deewar ke beech ka gap scale se naapo.</li>
+</ol>
+<p class="read"><b>Kya matlab:</b> sir aaram se deewar ko chhoo jaye = theek. Gap jitna zyada, forward head utna zyada. Sir lagane ke liye thodi upar uthani pade = gardan ka upar wala hissa tight.</p>
+<p class="small mute"><a href="https://spine-health.com/conditions/neck-pain/how-measure-and-fix-forward-head-posture">Spine-health</a>, <a href="https://www.physio-pedia.com/Occiput_to_Wall_Distance_OWD">Physiopedia OWD</a>. Physio ise photo par craniovertebral angle se bhi naapte hain: kaan (tragus) se C7 tak ki line aur horizontal ka angle; ~50° se kam ko aksar forward head maana jata hai (<a href="https://spine-health.com/conditions/neck-pain/how-measure-and-fix-forward-head-posture">Spine-health</a>, <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11042887/">PMC</a>).</p>
+</div>
+</div>
+
+<div class="step">
+<figure><svg class="fig" viewBox="0 0 200 120" id="fig-front" role="img" aria-label="Front view figure with shoulder and hip level lines"></svg><figcaption>Front/back view: kandhe aur hip ki line barabar honi chahiye.</figcaption></figure>
+<div>
+<h3><span class="num">3</span>Front aur back view: symmetry</h3>
+<ol>
+<li>Front aur back se photo lo. Photo par kandhon ke upar aur hip ki haddi (pelvis ke dono kinare) par horizontal line kheencho.</li>
+<li>Dekho: ek kandha ya ek hip upar? Haath aur body ke beech ka gap dono taraf barabar?</li>
+<li>Ghutne andar ki taraf mudte hain (knock knees) ya bahar (bow legs)? Pair ke panje kitne bahar khule hain?</li>
+<li>Peeche se: edi andar ki taraf jhuki (flat feet ka sign)? Kandhe ki haddiyaan (scapula) ek jaisi?</li>
+</ol>
+<p class="read"><b>Kya matlab:</b> chhota farak (1 cm tak) aam hai. Saaf farak + Adam's test me ubhaar = scoliosis screening ke liye doctor. Ek pair chhota lage to physio se leg length check.</p>
+<p class="small mute"><a href="https://www.choa.org/-/media/Files/Childrens/medical-services/orthopedics/spine-and-scoliosis/five-steps-screening-volunteers.pdf">CHOA 5-step screening</a>, <a href="https://www.radford.edu/content/dam/departments/administrative/recreation/Fitness/Paperwork/11-PosturalAssessmentChecklist.pdf">Postural assessment checklist</a>.</p>
+</div>
+</div>
+
+<div class="step">
+<figure><img src="img/t_adams.jpg" alt="Adams forward bend test with examiner observing the back" loading="lazy"><figcaption>Adam's forward bend: aage jhuk kar peeth dono taraf barabar hai ya ek taraf pasliyaan ubhri hain?</figcaption></figure>
+<div>
+<h3><span class="num">4</span>Adam's forward bend test (scoliosis screening)</h3>
+<ol>
+<li>Pair saath, ghutne seedhe. Dono hatheliyan jod kar haath latkao.</li>
+<li>Thodi andar karke dheere-dheere aage roll karo jab tak peeth zameen ke parallel na ho jaye.</li>
+<li>Dekhne wala peeche (aur aage) se aankh peeth ki height par rakh kar dekhe: ek taraf pasliyaan ya kamar zyada ubhri?</li>
+<li>Agar person jaldi ya ek taraf jhuka, to dobara karwao.</li>
+</ol>
+<p class="read"><b>Kya matlab:</b> ek taraf ubhaar (rib hump) = test positive, doctor se X-ray/scoliometer. Ye test akela galat negative bhi de sakta hai, isliye physio scoliometer ke saath karte hain.</p>
+<p class="small mute"><a href="https://www.physio-pedia.com/Adam's_forward_bend_test">Physiopedia</a>, <a href="https://www.choa.org/-/media/Files/Childrens/medical-services/orthopedics/spine-and-scoliosis/five-steps-screening-volunteers.pdf">CHOA</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/9563110/">PubMed accuracy study</a>.</p>
+</div>
+</div>
+
+<div class="step">
+<figure><img src="img/t_thomas.jpg" alt="Thomas test on a treatment table" loading="lazy"><figcaption>Thomas test: ek ghutna chhaati se laga kar pakdo, dusra pair table ke kinare se latakne do.</figcaption>
+<svg class="fig" viewBox="0 0 200 120" id="fig-thomas" role="img" aria-label="Diagram of positive and negative Thomas test" style="margin-top:10px"></svg><figcaption>Diagram: halki line = normal (jaangh table par, ghutna ~90°). Gehri line = tight hip flexor (jaangh upar uth gayi).</figcaption></figure>
+<div>
+<h3><span class="num">5</span>Thomas test (tight hip flexors)</h3>
+<ol>
+<li>Mazboot table/bed ke kinare baitho, phir peeth ke bal let jao taki kulhe (hips) kinare par hon.</li>
+<li>Ek ghutna dono haathon se chhaati ki taraf kheencho, kamar table se chipki rahe.</li>
+<li>Dusra pair dheela latakne do. Dekhne wala side se dekhe.</li>
+</ol>
+<p class="read"><b>Kya matlab:</b> latakti jaangh table se upar uth jaye = iliopsoas tight. Ghutna 90° se kam mude ya pair bahar jaye = rectus femoris / TFL tight. Ye anterior pelvic tilt (lower crossed) ka hissa ho sakta hai.</p>
+<p class="small mute"><a href="https://physio-pedia.com/Lower_Crossed_Syndrome">Physiopedia: Lower Crossed Syndrome</a>, <a href="https://www.healthline.com/health/fitness-exercise/anterior-pelvic-tilt-exercises">Healthline</a>.</p>
+</div>
+</div>
+
+<div class="step">
+<figure><img src="img/t_sls.jpg" alt="Single-leg squat test seen from the front" loading="lazy"><figcaption>Single-leg squat: aadha baitho, ghutna dusri ungli ki seedh me rehna chahiye.</figcaption></figure>
+<div>
+<h3><span class="num">6</span>Single-leg squat (knee control)</h3>
+<ol>
+<li>Ek pair par khade ho, haath chhaati par cross. Phone saamne ghutne ki height par, video record.</li>
+<li>5 baar dheere aadha squat (lagbhag 45–60°) karo. Dono pair se karo.</li>
+<li>Video slow karke dekho: ghutna andar girta hai? Dusri taraf ka hip neeche girta hai? Body side me jhukti hai?</li>
+</ol>
+<p class="read"><b>Kya matlab:</b> ghutna andar = dynamic knee valgus. Hip girna = hip abductor (glute med) control kam. Dono pair me farak bhi note karo.</p>
+<p class="small mute"><a href="https://link.springer.com/article/10.1186/s12891-015-0563-9">BMC Musculoskeletal Disorders</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4424529">PMC</a>.</p>
+</div>
+</div>
+
+<div class="step">
+<figure><svg class="fig" viewBox="0 0 200 120" id="fig-foot" role="img" aria-label="Foot arch diagram comparing normal arch and flat arch"></svg><figcaption>Navicular drop: baithe aur khade hone par arch ki haddi (navicular) ki height ka farak.</figcaption></figure>
+<div>
+<h3><span class="num">7</span>Foot arch: navicular drop test</h3>
+<ol>
+<li>Kursi par baitho, pair zameen par halka rakho. Pair ke andar ki taraf ubhri haddi (navicular) dhoondo, pen se dot lagao.</li>
+<li>Ek card pair ke paas khada karo aur dot ki height card par mark karo.</li>
+<li>Ab dono pair par barabar wazan dekar khade ho. Dobara height mark karo. Dono mark ka farak (mm) = navicular drop.</li>
+</ol>
+<p class="read"><b>Kya matlab:</b> lagbhag 5–9 mm normal. 10 mm ya zyada = zyada pronation / flat foot ki tendency. Chhote pair me cut-off thoda kam hota hai. Ye test moderate reliable hai, 2–3 baar naap kar average lo.</p>
+<p class="small mute"><a href="https://physio-pedia.com/Navicular_Drop_Test">Physiopedia: Navicular Drop Test</a>.</p>
+</div>
+</div>
+
+<div class="step">
+<figure><svg class="fig" viewBox="0 0 200 120" id="fig-hab" role="img" aria-label="Seated desk posture figure"></svg><figcaption>Desk par: screen aankh ki seedh me, kamar ko support, pair zameen par.</figcaption></figure>
+<div>
+<h3><span class="num">8</span>Dard aur aadat ka note</h3>
+<ol>
+<li>Dard kahan hai (gardan, upper back, kamar, ghutna, pair), 0–10 me kitna, kab badhta/ghat-ta hai.</li>
+<li>Roz kitne ghante baithte ho, phone kitna, kaunsa kaam (lifting, driving, standing).</li>
+<li>Pehle ki chot, surgery, pregnancy, koi bimari.</li>
+</ol>
+<p class="read"><b>Kyun:</b> same posture do logon me alag dard deta hai. Program aur level dard aur aadat dekh kar chuno, sirf photo dekh kar nahi.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band sup" id="checker" aria-labelledby="ck">
+<div class="in">
+<h2 id="ck">Checker: jo dekha, tick karo</h2>
+<p>Upar ke tests me jo mila, use tick karo. Checker batayega kaunsa posture pattern sabse zyada match karta hai. Phir us pattern ka program kholo.</p>
+<div class="checker">
+<form id="ckform" onsubmit="return false">
+<fieldset><legend>Side view aur wall test</legend>
+<label class="ck"><input type="checkbox" id="c1" data-p="fhp"> Kaan plumb line se aage hai</label>
+<label class="ck"><input type="checkbox" id="c2" data-p="fhp,ucs"> Wall test me sir deewar tak nahi pahunchta</label>
+<label class="ck"><input type="checkbox" id="c3" data-p="ucs"> Kandhe aage gol, haath ki hatheli peeche dikhti hai</label>
+<label class="ck"><input type="checkbox" id="c4" data-p="ucs"> Upper back zyada gol (kubad jaisa)</label>
+<label class="ck"><input type="checkbox" id="c5" data-p="apt"> Kamar me zyada gaddha, pet aage, hips peeche</label>
+<label class="ck"><input type="checkbox" id="c6" data-p="flat"> Kamar bilkul seedhi/flat, hips andar dabe</label>
+<label class="ck"><input type="checkbox" id="c7" data-p="sway"> Hips plumb line se aage, upar ki body peeche jhuki</label>
+<label class="ck"><input type="checkbox" id="c8" data-p="sway,apt"> Ghutne peeche ki taraf lock (hyperextend)</label>
+</fieldset>
+<fieldset><legend>Front / back view aur Adam's test</legend>
+<label class="ck"><input type="checkbox" id="c9" data-p="scol"> Ek kandha ya ek hip saaf upar</label>
+<label class="ck"><input type="checkbox" id="c10" data-p="scol"> Adam's test me ek taraf pasliyaan ubhri</label>
+<label class="ck"><input type="checkbox" id="c11" data-p="valg"> Khade hone par ghutne andar ki taraf</label>
+</fieldset>
+<fieldset><legend>Hip, ghutna, pair</legend>
+<label class="ck"><input type="checkbox" id="c12" data-p="apt"> Thomas test me jaangh table se upar uthi</label>
+<label class="ck"><input type="checkbox" id="c13" data-p="valg"> Single-leg squat me ghutna andar girta hai</label>
+<label class="ck"><input type="checkbox" id="c14" data-p="valg,feet"> Single-leg squat me hip girta ya body jhukti hai</label>
+<label class="ck"><input type="checkbox" id="c15" data-p="feet"> Navicular drop 10 mm ya zyada / arch dikhta nahi</label>
+<label class="ck"><input type="checkbox" id="c16" data-p="feet,valg"> Peeche se edi andar jhuki dikhti hai</label>
+</fieldset>
+<fieldset><legend>Dard kahan</legend>
+<label class="ck"><input type="checkbox" id="c17" data-p="fhp,ucs"> Gardan, kandhe ya sir dard (screen ke baad zyada)</label>
+<label class="ck"><input type="checkbox" id="c18" data-p="apt,sway,flat"> Kamar dard lambe khade/baithe rehne par</label>
+<label class="ck"><input type="checkbox" id="c19" data-p="valg,feet"> Ghutne ke aage ya pair ke talve me dard</label>
+</fieldset>
+<button type="button" id="ckreset">Sab tick hatao</button>
+</form>
+<div class="res" aria-live="polite">
+<h3>Aapka result</h3>
+<div id="ckout"><p>Abhi kuch tick nahi kiya. Upar ke tests karke jo dikha use tick karo.</p></div>
+<p class="small" style="margin-top:12px;opacity:.85">Ye sirf pattern batata hai, diagnosis nahi. 2 se zyada pattern match ho to sabse upar wale se shuru karo, ya physio se priority puchho.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="problems" aria-labelledby="pr">
+<div class="in">
+<h2 id="pr">8 common posture problems</h2>
+<p>Har card me: kaisa dikhta hai, kaunsi muscles aksar tight aur kaunsi kamzor hoti hain (Janda ka model), aur kaunsa test. "Program kholo" dabao to us problem ka Level 1–6 program khulega.</p>
+<div class="probs" id="probs"></div>
+</div>
+</section>
+
+<section class="band sup" id="program" aria-labelledby="pg">
+<div class="in">
+<h2 id="pg">Level 1 se Level 6 tak exercise program</h2>
+<p>Pehle problem chuno, phir level. Har level ke exercises roz (Level 1–3) ya hafte me 3 din (Level 4–6) karo. Agle level par tabhi jao jab "Level pass kab" wali sab baatein poori hon.</p>
+<div class="btnrow" id="pbtns" role="group" aria-label="Problem"></div>
+<div class="lv" id="lbtns" role="group" aria-label="Level"></div>
+<div class="ladder" id="ladder" aria-hidden="true"></div>
+<div id="lvbody"></div>
+</div>
+</section>
+
+<section class="band" id="dhyan" aria-labelledby="dh">
+<div class="in">
+<h2 id="dh">Kya dhyan rakhna hai</h2>
+<div class="cols">
+<div><h3>Dard ka niyam</h3><ul>
+<li>Exercise ke dauraan dard 0–3/10 tak theek hai (halka khinchav, thakan).</li>
+<li>Dard 4/10 se upar, ya agli subah pehle se zyada = reps/range kam karo ya ek level neeche jao.</li>
+<li>Tez, chubhne wala, current jaisa dard, ya haath/pair me jhunjhunahat = turant ruko.</li>
+<li>Saans mat roko. Har rep me normal saans chalti rahe.</li>
+</ul></div>
+<div><h3>Form aur dose</h3><ul>
+<li>Pehle form, phir reps, phir wazan. Galat form ke 20 reps se sahi form ke 8 behtar.</li>
+<li>Stretch: 20–30 second hold, 2–3 baar. Jhatka mat do (ACSM: 10–30 s adults ke liye, 30–60 s badi umar ke liye).</li>
+<li>Strength: shuru me 1–2 set, 8–15 reps. Har hafte sirf ek cheez badhao: reps, set, ya resistance.</li>
+<li>Strength days ke beech 1 din aaram. Mobility roz kar sakte ho.</li>
+</ul></div>
+<div><h3>Roz ki aadat</h3><ul>
+<li>Har 30–45 minute par uth kar 1–2 minute chalo. "Perfect posture" se zyada zaroori hai position badalna.</li>
+<li>Screen aankh ki seedh me, phone ko neeche jhuk kar nahi, upar utha kar dekho.</li>
+<li>Bhaari cheez uthate waqt hips se jhuko (hinge), cheez body ke paas.</li>
+<li>Roz 20–30 minute walk. NHS walking, swimming, yoga, Pilates suggest karta hai.</li>
+</ul></div>
+<div><h3>Kis ko extra saavdhani</h3><ul>
+<li>Pregnancy: lete hue (peeth ke bal) exercise 20 hafte ke baad doctor se puchh kar.</li>
+<li>Osteoporosis: aage jhukne aur twist wale exercise (cat-camel ka rounding, sit-up) physio se puchh kar.</li>
+<li>High BP / heart: bhaari wazan me saans roke bina; doctor ki salah.</li>
+<li>Surgery ya fracture ke baad: surgeon/physio ka protocol pehle.</li>
+<li>Bachche aur teenager me scoliosis: sirf exercise nahi, spine specialist ki follow-up zaroori.</li>
+</ul></div>
+</div>
+<div class="truth" style="margin-top:34px">
+<div class="warn"><b>Sach baat:</b> research me "bura posture = dard" ka rishta kamzor hai. Bahut log bina dard ke forward head ya tilt ke saath jeete hain (<a href="https://www.physio-pedia.com/Upper-Crossed_Syndrome">Physiopedia</a>, <a href="https://www.southtees.nhs.uk/?p=20758">South Tees NHS</a>). Exercise isliye karo ki body strong, mobile aur tolerant bane, sirf photo "seedhi" dikhne ke liye nahi.</div>
+<div class="warn"><b>Kitna time:</b> exercise se 2–6 hafte me dard aur feel badalta hai. Kyphosis par structured exercise ke trials 3 mahine tak ke hain, aur young adults me better result dikha (<a href="https://pubmed.ncbi.nlm.nih.gov/34375856/">meta-analysis</a>). Flat feet ke short foot trials 4–8 hafte ke chhote studies hain (<a href="https://pubmed.ncbi.nlm.nih.gov/27942135/">PubMed</a>).</div>
+</div>
+</div>
+</section>
+
+<section class="band deep" id="sources" aria-labelledby="sr">
+<div class="in">
+<h2 id="sr">Sources</h2>
+<p>Ye guide in public sources se banayi gayi hai. Videos YouTube ke clinicians ke hain; dekhne se pehle channel check kar lein.</p>
+<ol class="src" id="srcs"></ol>
+</div>
+</section>
+
+<footer class="band">
+<div class="in mute">
+<p>Ye page education ke liye hai, medical advice nahi. Har body alag hai; physiotherapist personal assessment ke baad program badal sakta hai. Photos AI se bani demonstration images hain, asli patient nahi.</p>
+</div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const yt=q=>'https://www.youtube.com/results?search_query='+encodeURIComponent(q);
+
+/* ---------- stick figure renderer ---------- */
+const pts=a=>a.map(p=>p.join(',')).join(' ');
+const PL=(a,c)=>`<polyline points="${pts(a)}"${c?` class="${c}"`:''}/>`;
+function props(P){
+ let o='';
+ const pr=P.pr||{};
+ if(pr.floor!==false)o+=`<line x1="0" y1="110" x2="200" y2="110" class="fl"/>`;
+ if(pr.mat)o+=`<rect x="8" y="107" width="184" height="4" rx="2" class="pr" opacity=".6"/>`;
+ if(pr.wall!=null)o+=`<rect x="${pr.wall}" y="0" width="6" height="110" class="pr" opacity=".55"/>`;
+ if(pr.wallbg)o+=`<rect x="60" y="0" width="80" height="110" class="pr" opacity=".18"/>`;
+ if(pr.stool)o+=`<rect x="${pr.stool-14}" y="76" width="30" height="5" class="pr"/><rect x="${pr.stool-12}" y="81" width="4" height="29" class="pr"/><rect x="${pr.stool+10}" y="81" width="4" height="29" class="pr"/>`;
+ if(pr.chair)o+=`<rect x="${pr.chair-14}" y="76" width="30" height="5" class="pr"/><rect x="${pr.chair-14}" y="40" width="4" height="70" class="pr"/><rect x="${pr.chair+12}" y="81" width="4" height="29" class="pr"/>`;
+ if(pr.desk)o+=`<rect x="128" y="62" width="70" height="5" class="pr"/><rect x="190" y="67" width="4" height="43" class="pr"/><rect x="150" y="34" width="5" height="28" class="pr"/><rect x="146" y="22" width="4" height="22" class="pr" opacity=".8"/>`;
+ if(pr.table)o+=`<rect x="10" y="${pr.table}" width="120" height="6" class="pr"/><rect x="16" y="${pr.table+6}" width="4" height="${104-pr.table}" class="pr"/><rect x="120" y="${pr.table+6}" width="4" height="${104-pr.table}" class="pr"/>`;
+ if(pr.step)o+=`<rect x="${pr.step[0]}" y="${pr.step[1]}" width="${pr.step[2]}" height="${110-pr.step[1]}" class="pr" opacity=".8"/>`;
+ if(pr.roller)o+=`<circle cx="${pr.roller[0]}" cy="${pr.roller[1]}" r="6" class="pr"/>`;
+ if(pr.door!=null)o+=`<rect x="${pr.door}" y="0" width="5" height="110" class="pr" opacity=".7"/>`;
+ if(pr.plumb!=null)o+=`<line x1="${pr.plumb}" y1="2" x2="${pr.plumb}" y2="108" class="pl"/>`;
+ return o;
+}
+function fig(P){
+ let o=props(P);
+ const pr=P.pr||{};
+ if(P.front){
+  const ms=[(P.sL[0]+P.sR[0])/2,(P.sL[1]+P.sR[1])/2],mh=[(P.hL[0]+P.hR[0])/2,(P.hL[1]+P.hR[1])/2];
+  o+=PL([P.hL,...P.ll])+PL([P.hR,...P.lr])+PL([P.hL,P.hR]);
+  o+=P.c?`<path class="t" d="M${ms} Q${P.c} ${mh}"/>`:PL([ms,mh]);
+  o+=PL([P.sL,P.sR])+PL([P.sL,...P.al])+PL([P.sR,...P.ar])+PL([ms,P.h]);
+ }else{
+  if(P.al)o+=PL([P.n,...P.al],'f');
+  if(P.ll)o+=PL([P.p,...P.ll],'f');
+  o+=P.c?`<path class="t" d="M${P.n} Q${P.c} ${P.p}"/>`:PL([P.n,P.p]);
+  o+=PL([P.n,P.h]);
+  if(P.lr)o+=PL([P.p,...P.lr]);
+  if(P.ar)o+=PL([P.n,...P.ar]);
+  if(P.tilt)o+=`<line x1="${P.tilt[0][0]}" y1="${P.tilt[0][1]}" x2="${P.tilt[1][0]}" y2="${P.tilt[1][1]}" class="bd"/>`;
+ }
+ o+=`<circle cx="${P.h[0]}" cy="${P.h[1]}" r="7" class="hd"/>`;
+ if(pr.band)o+=`<polyline points="${pts(pr.band)}" class="bd"/>`;
+ if(pr.db)for(const d of pr.db)o+=`<rect x="${d[0]-6}" y="${d[1]-3}" width="12" height="6" rx="2" class="pr"/>`;
+ if(P.extra)o+=P.extra;
+ return o;
+}
+const svg=(P,label)=>`<svg class="fig" viewBox="0 0 200 120" role="img" aria-label="${esc(label)}">${fig(P)}</svg>`;
+
+/* standard pieces */
+const SUP={h:[28,99],n:[40,102],p:[76,103]};
+const KB={lr:[[98,84],[114,105],[122,106]]};
+const STAND={h:[100,18],n:[100,30],p:[100,62],ar:[[101,46],[103,62]],lr:[[101,86],[100,107],[109,108]]};
+
+/* ---------- exercises ---------- */
+const E={
+breath:{n:'Belly breathing (90-90)',d:'5 min, roz 2 baar',pose:{...SUP,ar:[[52,96],[64,94]],...KB,pr:{mat:1}},
+ s:['Peeth ke bal leto, ghutne mode, pair zameen par.','Ek haath pet par. Naak se 4 second saans, pet upar uthe, chhaati kam hile.','Munh se 6 second dheere saans chhodo, pasliyaan neeche jaati mehsoos karo.'],
+ w:'Kandhe aur gardan dheele. Chakkar aaye to ruko.',v:[['Video search',yt('diaphragmatic breathing physiotherapy 90 90')]]},
+chin_sit:{n:'Seated chin tuck',d:'10 reps × 5 s hold, 2 set',img:'img/e_chintuck.jpg',
+ s:['Kursi par seedha baitho, aankhen saamne.','Sir ko seedha peeche khiskao jaise double chin ban raha ho. Sir upar-neeche mat jhukao.','5 second roko, dheere wapas.'],
+ w:'Gardan ke peeche halka khinchav theek hai. Chakkar ya haath me jhunjhunahat ho to ruko.',v:[['Chin tuck demo',"https://www.youtube.com/watch?v=hCRpdwrK8zc"],['Isometric chin tuck (PT)',"https://www.youtube.com/watch?v=at8ZLTA9Ifc"]]},
+chin_lie:{n:'Lying chin tuck (deep neck flexor)',d:'L2: 10 × 10 s; L3+: head lift 2 cm, 5 × 10 s',pose:{h:[29,95],n:[40,101],p:[76,103],ar:[[56,104],[70,104]],...KB,pr:{mat:1}},
+ s:['Peeth ke bal leto, sir ke neeche patla towel.','Thodi ko halka gale ki taraf "haan" jaisa nod karo, sir mat uthao.','Level 3 ke baad: nod rakh ke sir 2 cm uthao, 10 second.'],
+ w:'Gardan ke aage ki badi muscle (SCM) tight ho rahi hai to effort kam karo.',v:[['Deep neck flexor progression',"https://www.youtube.com/watch?v=_sYr50nqyns"],['Supine chin tuck and lift',"https://www.youtube.com/watch?v=7OgvJ653oxE"]]},
+neck_iso:{n:'Neck isometrics',d:'Har direction 5 × 5 s',pose:{h:[98,30],n:[98,42],p:[96,76],ar:[[114,44],[108,28]],lr:[[122,77],[122,106],[130,107]],pr:{stool:96}},
+ s:['Seedha baitho. Hatheli maathe par rakho.','Sir se haath ko aage dhakelo, haath rokta rahe, sir hile nahi. 30–50% zor.','Fir sir ke peeche, aur dono side se karo.'],
+ w:'Zor dheere badhao, jhatke se nahi.',v:[['Video search',yt('cervical isometric exercises physiotherapy')]]},
+trap_stretch:{n:'Upper trapezius stretch',d:'Har side 3 × 30 s',pose:{front:1,h:[92,20],sL:[88,31],sR:[112,31],hL:[93,62],hR:[107,62],al:[[85,47],[84,62]],ar:[[116,18],[97,12]],ll:[[94,86],[93,107],[89,108]],lr:[[106,86],[107,107],[111,108]]},
+ s:['Seedha baitho, ek haath kursi ke neeche pakdo.','Dusre haath se sir ko dheere opposite kandhe ki taraf jhukao.','Gardan ki side me halka khinchav, 30 second.'],
+ w:'Kheencho mat, sirf haath ka wazan. Sunnpan aaye to ruko.',v:[['Video search',yt('upper trapezius stretch physiotherapist')]]},
+pec_door:{n:'Doorway chest stretch',d:'3 × 30 s',pose:{h:[110,20],n:[105,32],p:[100,63],ar:[[92,33],[92,17]],lr:[[118,84],[120,107],[128,108]],ll:[[96,86],[90,107],[98,108]],pr:{door:89}},
+ s:['Darwaze me khade ho, forearm frame par, kohni kandhe ki height par.','Ek pair aage rakho, chhaati dheere aage le jao.','Chhaati ke aage khinchav, 30 second.'],
+ w:'Kamar me gaddha mat banao (pet halka tight). Haath me jhunjhunahat ho to kohni thodi neeche.',v:[['Video search',yt('doorway pec stretch physical therapy')]]},
+scap_sq:{n:'Shoulder blade squeeze',d:'10–15 × 5 s',pose:{h:[98,30],n:[98,42],p:[96,76],ar:[[86,56],[100,60]],lr:[[122,77],[122,106],[130,107]],pr:{stool:96}},
+ s:['Seedha baitho, kandhe dheele.','Kandhe ki haddiyon ko peeche aur thoda neeche (back pocket ki taraf) kheencho.','5 second roko, dheere chhodo.'],
+ w:'Kandhe kaan ki taraf mat uthao, kamar arch mat karo.',v:[['Video search',yt('scapular retraction exercise physiotherapy')]]},
+wall_angel:{n:'Wall angel',d:'2 × 8–10 slow reps',pose:{front:1,h:[100,18],sL:[88,30],sR:[112,30],hL:[93,62],hR:[107,62],al:[[74,30],[74,12]],ar:[[126,30],[126,12]],ll:[[94,86],[93,107],[89,108]],lr:[[106,86],[107,107],[111,108]],pr:{wallbg:1}},
+ s:['Deewar se peeth, sir aur hips laga ke khade ho, pair 1 kadam aage.','Haath "goal post" shape me deewar par: kohni 90°.','Haath dheere upar slide karo, phir neeche. Kamar deewar se lagi rahe.'],
+ w:'Range utni hi jitni kamar arch kiye bina ho. Pehle din haath deewar se hat-te hain, normal hai.',v:[['DNA Physical Therapy',"https://www.youtube.com/watch?v=KNrydlUEFl4"],['InSync Physiotherapy',"https://www.youtube.com/watch?v=kcca7_JGsVk"]]},
+thor_roll:{n:'Foam roller thoracic extension',d:'5–8 reps, 3 positions',pose:{h:[33,93],n:[47,98],c:[62,96],p:[78,104],ar:[[38,82],[30,92]],...KB,pr:{mat:1,roller:[50,104]}},
+ s:['Roller ko upper back (kandhe ki haddi ke level) ke neeche rakho, hips zameen par.','Haath sir ke peeche, gardan support.','Upper back roller par dheere peeche jhukao, 2 second, wapas. Roller thoda upar-neeche shift karke repeat.'],
+ w:'Roller kamar (lower back) par nahi. Osteoporosis ho to ye exercise skip ya physio se.',v:[['Video search',yt('foam roller thoracic extension physiotherapy')]]},
+open_book:{n:'Side-lying open book',d:'Har side 8–10 reps',pose:{h:[30,98],n:[42,100],p:[78,101],ar:[[44,86],[34,76]],al:[[58,100],[72,100]],lr:[[96,90],[90,106],[98,107]],ll:[[98,96],[92,107]],pr:{mat:1}},
+ s:['Side par leto, ghutne 90° mode, dono haath aage jode.','Upar wala haath chhat ki taraf aur phir peeche khole, nazar haath ke saath.','Ghutne saath rahein. 2 second ruk ke wapas.'],
+ w:'Ghutne alag na hon. Kandhe me pinch ho to range kam.',v:[['Video search',yt('open book thoracic rotation exercise physiotherapy')]]},
+prone_y:{n:'Prone Y-T raise',d:'2 × 8–12, 2 s hold',pose:{h:[42,99],n:[54,103],p:[92,104],ar:[[36,98],[20,95]],lr:[[118,105],[144,106],[150,100]],pr:{mat:1}},
+ s:['Pet ke bal leto, maathe ke neeche towel.','Haath "Y" shape me upar, angootha chhat ki taraf.','Kandhe ki haddiyaan neeche-peeche karke haath 2–5 cm uthao. Fir "T" shape me same.'],
+ w:'Gardan lambi, sir mat uthao. Kandhe kaan ki taraf na jaayein.',v:[['Video search',yt('prone Y T W raise physiotherapy')]]},
+band_pull:{n:'Band pull-apart',d:'2–3 × 12–15',pose:{front:1,h:[100,18],sL:[88,30],sR:[112,30],hL:[93,62],hR:[107,62],al:[[72,31],[56,32]],ar:[[128,31],[144,32]],ll:[[94,86],[93,107],[89,108]],lr:[[106,86],[107,107],[111,108]],pr:{band:[[56,32],[144,32]]}},
+ s:['Halka band, haath kandhe ki height par seedhe aage.','Band ko side me kheench kar chhaati tak lao.','Haddiyaan squeeze, 1 second, dheere wapas.'],
+ w:'Pasliyaan aage mat nikalo, gardan aage mat le jao.',v:[['Video search',yt('band pull apart physical therapy posture')]]},
+band_row:{n:'Band row / face pull',d:'2–3 × 10–15',pose:{h:[100,18],n:[100,30],p:[99,62],ar:[[86,42],[100,40]],lr:[[103,86],[100,107],[109,108]],ll:[[96,86],[94,107],[103,108]],pr:{band:[[100,40],[170,40]],wall:172}},
+ s:['Band ko darwaze/khambe par chhaati ki height par baandho.','Seedhe khade ho, ghutne halke mode.','Kohni peeche kheencho, haddiyaan squeeze, 2 second, dheere wapas.'],
+ w:'Kandhe neeche, gardan lambi. Jhatka nahi.',v:[['Video search',yt('resistance band row face pull physiotherapy')]]},
+pushup_plus:{n:'Wall push-up plus',d:'2 × 10–12',pose:{h:[129,22],n:[123,33],p:[111,63],ar:[[134,42],[142,34]],lr:[[105,86],[100,107],[108,108]],pr:{wall:144}},
+ s:['Deewar se ek haath door, hatheliyan kandhe ki height par.','Body seedhi rakh kar chhaati deewar ki taraf, phir dhakelo.','Aakhir me haath aur dhakelo taki haddiyaan aage khulein ("plus").'],
+ w:'Kamar sag na ho. Strong ho to kitchen counter, phir zameen.',v:[['Video search',yt('wall push up plus serratus anterior physiotherapy')]]},
+farmer:{n:'Farmer carry',d:'3 × 20–30 m',pose:{...STAND,ar:[[101,46],[103,63]],pr:{db:[[103,66]]}},
+ s:['Dono haath me barabar wazan (bag, paani ki botal, dumbbell).','Seedhe khade ho, kandhe neeche, nazar saamne.','Dheere chalo, body jhukne mat do.'],
+ w:'Kamar dard ho to wazan kam. Scoliosis me ek haath (suitcase) carry physio se puchh kar.',v:[['Video search',yt('farmer carry form physiotherapist')]]},
+pelvic_tilt:{n:'Lying pelvic tilt',d:'10–15 × 3–5 s',pose:{...SUP,ar:[[56,104],[70,104]],...KB,pr:{mat:1}},
+ s:['Peeth ke bal, ghutne mode.','Pet halka tight karke kamar ko zameen ki taraf dabao (pelvis peeche tilt).','3–5 second, phir normal. Hips zameen se na uthein.'],
+ w:'Saans chalti rahe. Glutes ko zor se mat bheencho, sirf pet.',v:[['Video search',yt('supine posterior pelvic tilt exercise physiotherapy')]]},
+cat_camel:{n:'Cat-camel',d:'8–10 slow reps',pose:{h:[50,82],n:[60,72],c:[85,56],p:[110,72],ar:[[60,88],[60,106]],lr:[[110,106],[134,107],[140,107]],pr:{mat:1}},
+ s:['Haath kandhe ke neeche, ghutne hips ke neeche.','Saans chhodte hue peeth gol upar (camel), thodi andar.','Saans lete hue peeth dheere neeche aur sir saamne (cat). Dard-free range me.'],
+ w:'Dheere, smooth. Osteoporosis me rounding wala hissa skip.',v:[['Video search',yt('cat camel exercise McGill physiotherapy')]]},
+bridge:{n:'Glute bridge',d:'2–3 × 10–12, top par 2 s',pose:{h:[28,100],n:[40,103],p:[76,84],ar:[[54,104],[68,105]],lr:[[100,78],[106,106],[114,107]],pr:{mat:1}},
+ s:['Peeth ke bal, ghutne mode, pair hip-width.','Pet halka tight, edi se zameen dabao, hips uthao jab tak kandha-hip-ghutna ek line.','2 second roko, dheere neeche.'],
+ w:'Kamar arch nahi, hips se uthao. Hamstring cramp aaye to pair thoda paas.',v:[['Glute bridge + dead bug progressions',"https://www.youtube.com/watch?v=M6JFVDAjZuc"]]},
+dead_bug:{n:'Dead bug',d:'2 × 6–10 har side',pose:{h:[28,99],n:[40,102],p:[76,103],ar:[[44,86],[44,70]],al:[[28,104],[14,104]],lr:[[80,80],[100,80],[106,76]],ll:[[100,100],[124,98],[128,92]],pr:{mat:1}},
+ s:['Peeth ke bal, haath chhat ki taraf, ghutne 90° hawa me.','Kamar zameen se chipki rahe. Ek haath sir ke upar aur ulta pair aage seedha le jao.','Wapas, phir dusri side. Saans chhodte hue move.'],
+ w:'Kamar uthne lage to range chhoti. Shuru me sirf pair move karo.',v:[['Dead bug & bird dog',"https://www.youtube.com/watch?v=oV1_T-5ksj8"]]},
+bird_dog:{n:'Bird dog',d:'2 × 6–10 har side, 3–5 s hold',pose:{h:[48,70],n:[60,72],p:[110,72],ar:[[42,71],[26,70]],al:[[60,88],[60,106]],lr:[[110,106],[134,107],[140,107]],ll:[[134,71],[158,71],[163,66]],pr:{mat:1}},
+ s:['Haath kandhe ke neeche, ghutne hips ke neeche, peeth table jaisi.','Ek haath aage aur ulta pair peeche seedha, hips level.','3–5 second roko, wapas, dusri side.'],
+ w:'Kamar ghoome nahi (peeth par paani ka glass socho). Sir neeche, gardan seedhi.',v:[['Dead bug & bird dog',"https://www.youtube.com/watch?v=oV1_T-5ksj8"]]},
+hipflex:{n:'Half-kneeling hip flexor stretch',d:'Har side 3 × 30 s',pose:{h:[102,36],n:[101,48],p:[100,80],ar:[[110,66],[102,78]],lr:[[94,106],[70,107],[64,104]],ll:[[124,80],[126,106],[134,107]],pr:{mat:1}},
+ s:['Ek ghutna towel par, dusra pair aage, dono ghutne 90°.','Pehle pelvis andar tuck karo (posterior tilt), peeche wale pair ka glute squeeze.','Body seedhi rakh ke thoda aage shift, hip ke aage khinchav, 30 second.'],
+ w:'Kamar arch karke aage mat jao, tuck hi asli stretch hai.',v:[['Half kneeling with posterior tilt',"https://www.youtube.com/watch?v=KiTGo4L4Bgg"],['Zion Physical Therapy',"https://www.youtube.com/watch?v=KhfvsyeGCjo"]]},
+ham_stretch:{n:'Hamstring strap stretch',d:'Har pair 3 × 30 s',pose:{h:[28,99],n:[40,102],p:[76,103],ar:[[56,94],[68,84]],lr:[[90,80],[104,58],[110,56]],ll:[[100,104],[124,104],[128,98]],pr:{mat:1,band:[[68,84],[108,56]]}},
+ s:['Peeth ke bal, ek pair seedha zameen par.','Dusre pair ke panje par towel/strap, pair seedha upar uthao.','Jangh ke peeche khinchav par roko, 30 second.'],
+ w:'Ghutna halka mod sakte ho. Pair me jhunjhunahat = nerve, range kam.',v:[['Video search',yt('supine hamstring stretch strap physiotherapy')]]},
+sphinx:{n:'Sphinx / prone press-up',d:'5–10 × 5 s',pose:{h:[44,78],n:[56,90],c:[76,100],p:[96,104],ar:[[56,106],[40,106]],lr:[[122,105],[148,106],[154,100]],pr:{mat:1}},
+ s:['Pet ke bal leto.','Kohniyan kandhe ke neeche rakh ke upper body uthao, hips zameen par.','Kamar dheele, 5 second, neeche. Aaram ho to haath seedhe karke press-up.'],
+ w:'Pair me dard jaaye (badhe) to ruko. Kamar me centre me khinchav theek.',v:[['Video search',yt('sphinx prone press up McKenzie physiotherapy')]]},
+side_plank:{n:'Side plank (ghutne se)',d:'3–5 × 10–20 s har side',pose:{h:[46,66],n:[56,74],p:[90,90],ar:[[56,106],[40,106]],al:[[72,78],[88,86]],lr:[[112,106],[128,92]],pr:{mat:1}},
+ s:['Side par leto, kohni kandhe ke seedha neeche, ghutne peeche 90°.','Hips uthao taki sir-kandha-hip-ghutna ek line.','Hold, saans normal. Strong ho to pair seedhe (full side plank).'],
+ w:'Hips peeche ya neeche na girein. Kandhe me dard ho to hatheli wali position try karo.',v:[['Video search',yt('modified side plank from knees physiotherapy')]]},
+plank:{n:'Forearm plank',d:'3–5 × 15–30 s',pose:{h:[38,76],n:[50,82],p:[108,88],ar:[[50,106],[34,106]],lr:[[136,96],[160,104],[162,108]],pr:{mat:1}},
+ s:['Kohniyan kandhe ke neeche, ghutne zameen se uthao.','Sir se edi tak seedhi line, pet aur glutes halke tight.','Hold, saans normal. Shuru me ghutne zameen par rakh sakte ho.'],
+ w:'Kamar sag nahi, hips bahut upar nahi.',v:[['Video search',yt('forearm plank correct form physiotherapist')]]},
+hinge:{n:'Hip hinge / Romanian deadlift',d:'2–3 × 8–10',pose:{h:[121,32],n:[111,40],p:[88,62],ar:[[112,56],[113,71]],lr:[[104,86],[100,107],[109,108]],pr:{db:[[113,74]]}},
+ s:['Pair hip-width, ghutne halke mode. Pehle dande (stick) ko peeth par rakh ke practice.','Hips ko peeche dhakelo, peeth seedhi, wazan jaangh ke paas.','Jaangh ke peeche khinchav par ruko, glutes se khade ho.'],
+ w:'Kamar gol nahi. Shuru me bina wazan, phir halke dumbbell.',v:[['Video search',yt('hip hinge romanian deadlift form physiotherapy')]]},
+goblet:{n:'Goblet squat',d:'2–3 × 8–12',pose:{h:[108,40],n:[104,52],p:[88,82],ar:[[112,64],[115,56]],lr:[[116,88],[100,107],[109,108]],pr:{db:[[117,56]]}},
+ s:['Wazan chhaati ke paas, pair kandhe-width, panje thode bahar.','Hips peeche aur neeche, ghutne panjon ki seedh me.','Jitna aaram se jaa sako, phir edi se dhakel kar upar.'],
+ w:'Ghutne andar nahi girne chahiye. Edi zameen par.',v:[['Video search',yt('goblet squat form physical therapist')]]},
+split_squat:{n:'Split squat',d:'2–3 × 8–10 har pair',pose:{h:[100,36],n:[100,48],p:[100,80],ar:[[101,64],[102,78]],lr:[[124,84],[122,107],[130,108]],ll:[[90,104],[70,100],[66,108]],pr:{}},
+ s:['Ek pair aage, ek peeche, jaise lambi kadam.','Seedhe neeche jao, peeche wala ghutna zameen ke paas.','Aage wale pair ki edi se upar aao. Balance ke liye deewar pakad sakte ho.'],
+ w:'Aage wala ghutna andar na gire, upper body seedhi.',v:[['Video search',yt('split squat form physiotherapy')]]},
+clamshell:{n:'Clamshell (band)',d:'2–3 × 12–15 har side',pose:{h:[30,96],n:[42,100],p:[78,100],ar:[[34,106],[22,100]],lr:[[98,84],[82,103]],ll:[[100,104],[80,106]],pr:{mat:1,band:[[96,86],[98,103]]}},
+ s:['Side par leto, hips aur ghutne 45° mode, edi saath.','Edi chipki rakh ke upar wala ghutna kholo.','Pelvis peeche roll na ho. Dheere band karo.'],
+ w:'Hip ke aage nahi, hip ke side/peeche jalan mehsoos honi chahiye.',v:[['Video search',yt('clamshell exercise glute medius physiotherapy')]]},
+short_foot:{n:'Short foot (arch doming)',d:'10 × 5 s, roz',pose:null,
+ s:['Baith kar pair zameen par. Ungliyan lambi, dheeli.','Bina ungliyan mode, panje ki gaddi ko edi ki taraf kheencho, arch upar "dome".','5 second roko. Aasaan ho to khade ho kar, phir ek pair par.'],
+ w:'Ungliyan mudni nahi chahiye (wo dusri muscles hain). Cramp normal hai, aaram karo.',v:[['Short foot exercise',"https://www.youtube.com/watch?v=DoEIW4Y8MEo"],['Active arch',"https://www.youtube.com/watch?v=n01CTSYfowA"]]},
+calf_raise:{n:'Calf raise',d:'2–3 × 12–20',pose:{h:[100,12],n:[100,24],p:[100,56],ar:[[101,40],[103,56]],lr:[[101,80],[101,101],[110,108]],pr:{wall:140}},
+ s:['Deewar pakad ke khade ho.','Dono edi uthao, wazan bade angoothe aur dusri ungli par, arch upar.','Upar 1 second, dheere 3 second me neeche.'],
+ w:'Takhna bahar ki taraf roll na ho. Strong ho to ek pair par.',v:[['Video search',yt('calf raise arch control physiotherapy')]]},
+sl_balance:{n:'Single-leg balance',d:'3–5 × 20–30 s har pair',pose:{h:[100,18],n:[100,30],p:[100,62],ar:[[110,46],[102,60]],lr:[[101,86],[100,107],[109,108]],ll:[[118,72],[114,94],[122,96]],pr:{}},
+ s:['Ek pair par khade ho, paas me deewar/kursi.','Pair ka arch halka uthao (short foot), ghutna halka soft.','Hip level rakho. Aasaan ho to aankhen band ya takiye par.'],
+ w:'Girne ka dar ho to kone me khade ho kar karo.',v:[['Video search',yt('single leg balance progression physiotherapy')]]},
+step_down:{n:'Lateral step-down',d:'2–3 × 8–10 har pair',pose:{h:[104,12],n:[102,24],p:[98,56],ar:[[110,42],[102,54]],lr:[[114,74],[104,95],[112,96]],ll:[[110,80],[118,103],[126,104]],pr:{step:[80,96,40]}},
+ s:['Neeche step (10–15 cm) par ek pair.','Dusra pair side se dheere neeche le jao, edi zameen ko chhoo kar wapas.','Ghutna dusri ungli ki seedh me, hip level.'],
+ w:'Shisha saamne rakh ke karo. Ghutne ke aage dard 3/10 se zyada ho to step chhota.',v:[['Video search',yt('lateral step down knee valgus physiotherapy')]]},
+band_walk:{n:'Band side walk',d:'3 × 10 steps har side',pose:{front:1,h:[100,24],sL:[89,36],sR:[111,36],hL:[93,66],hR:[107,66],al:[[86,52],[94,64]],ar:[[114,52],[106,64]],ll:[[84,86],[80,107],[76,108]],lr:[[116,86],[120,107],[124,108]],pr:{band:[[86,88],[114,88]]}},
+ s:['Ghutnon ke upar mini band, halka squat.','Side me chhote kadam, band tight rahe.','Ghutne bahar, panje saamne.'],
+ w:'Body upar-neeche na uchhle, kamar seedhi.',v:[['Video search',yt('lateral band walk glute medius physiotherapy')]]},
+sl_rdl:{n:'Single-leg Romanian deadlift',d:'2–3 × 6–10 har pair',pose:{h:[136,48],n:[126,52],p:[96,62],ar:[[126,68],[126,84]],lr:[[102,86],[100,107],[109,108]],ll:[[74,66],[50,70],[46,76]],pr:{}},
+ s:['Ek pair par khade ho, ghutna halka soft.','Hips peeche, dusra pair peeche seedha uthta jaye, body ek line.','Hip level rakh ke wapas khade ho. Shuru me deewar pakdo.'],
+ w:'Pelvis khulne (ghoomne) mat do. Wazan sirf form pakki hone ke baad.',v:[['Video search',yt('single leg romanian deadlift form physiotherapy')]]}
+};
+
+/* custom foot pose */
+const footSVG=(flat,label)=>`<svg class="fig" viewBox="0 0 200 120" role="img" aria-label="${esc(label)}"><line x1="0" y1="100" x2="200" y2="100" class="fl"/><path d="M40 100 L40 30 L64 30 L66 ${flat?88:74} Q110 ${flat?96:66} 160 92 Q168 96 168 100 Z" class="pr" opacity=".75"/><circle cx="84" cy="${flat?92:76}" r="4" fill="var(--acc)"/><line x1="84" y1="${flat?92:76}" x2="84" y2="100" class="pl"/></svg>`;
+E.short_foot.html=footSVG(false,'Foot with lifted arch');
+
+/* ---------- problems ---------- */
+const P=[
+{id:'fhp',n:'Forward head posture',hn:'Gardan aage',pose:{...STAND,h:[112,20],n:[103,31],pr:{plumb:104}},
+ look:'Kaan kandhe ke aage, thodi aage nikli. Wall test me sir deewar tak nahi.',tight:'Suboccipitals (sir ke peeche), upper trapezius, levator scapulae, SCM',weak:'Deep neck flexors, lower/mid trapezius',
+ feel:'Gardan/kandhe ki akdan, sir dard (khaaskar screen ke baad).',test:'Step 1, 2',
+ src:[['Physiopedia: Forward Head Posture','https://www.physio-pedia.com/Forward_Head_Posture'],['BMC MSK 2024 review','https://link.springer.com/article/10.1186/s12891-024-07224-4']]},
+{id:'ucs',n:'Rounded shoulders / kyphosis',hn:'Kandhe aage, kubad',pose:{h:[113,22],n:[106,33],c:[92,46],p:[100,62],ar:[[106,48],[110,62]],lr:[[101,86],[100,107],[109,108]],pr:{plumb:104}},
+ look:'Kandhe aage gol, upper back zyada mudi, haath ki hatheli peeche dikhti hai.',tight:'Pectoralis major/minor, upper trapezius, lats',weak:'Mid/lower trapezius, rhomboids, serratus anterior, deep neck flexors',
+ feel:'Upper back me jalan/thakan, kandhe me pinch, saans chhoti.',test:'Step 1, 2, 3',
+ src:[['Physiopedia: Upper-Crossed Syndrome','https://www.physio-pedia.com/Upper-Crossed_Syndrome'],['NASM: UCS guide','https://www.nasm.org/resource-center/blog/recovery/correcting-upper-crossed-syndrome-a-trainers-assessment-to-program-guide'],['Physiopedia: Thoracic Hyperkyphosis','https://www.physio-pedia.com/Thoracic_Hyperkyphosis']]},
+{id:'apt',n:'Anterior pelvic tilt / lordosis',hn:'Kamar me zyada gaddha',pose:{h:[101,18],n:[101,30],c:[112,50],p:[95,63],ar:[[102,46],[104,62]],lr:[[102,86],[100,107],[109,108]],tilt:[[88,58],[108,68]],pr:{plumb:104}},
+ look:'Pet aage, hips peeche nikle, kamar ka curve zyada. Pelvis aage jhuka.',tight:'Hip flexors (iliopsoas, rectus femoris), lower back erectors',weak:'Pet ki muscles, glutes',
+ feel:'Kamar dard lambe khade rehne par, hip ke aage akdan.',test:'Step 1, 5',
+ src:[['Physiopedia: Lower Crossed Syndrome','https://physio-pedia.com/Lower_Crossed_Syndrome'],['NASM: LCS guide','https://www.nasm.org/resource-center/blog/recovery/lower-crossed-syndrome'],['Healthline: APT exercises','https://www.healthline.com/health/fitness-exercise/anterior-pelvic-tilt-exercises']]},
+{id:'flat',n:'Flat back',hn:'Kamar flat, hips andar',pose:{h:[106,19],n:[102,31],p:[100,63],ar:[[103,47],[105,63]],lr:[[104,86],[100,107],[109,108]],tilt:[[89,66],[109,58]],pr:{plumb:104}},
+ look:'Kamar ka natural curve kam, pelvis peeche tilt, sir thoda aage.',tight:'Hamstrings, pet ki muscles (aksar)',weak:'Back extensors, hip flexors (control)',
+ feel:'Lambe khade rehne me thakan, kamar akdi.',test:'Step 1',
+ src:[['ACE: common postural deviations','https://www.acefitness.org/fitness-certifications/ace-answers/exam-preparation-blog/2909/identifying-and-working-with-common-postural-deviations/'],['PubMed: sagittal misalignments','https://pubmed.ncbi.nlm.nih.gov/29516039/']]},
+{id:'sway',n:'Swayback',hn:'Hips aage, body peeche',pose:{h:[103,19],n:[95,31],c:[92,48],p:[109,63],ar:[[94,47],[96,63]],lr:[[100,86],[101,107],[110,108]],pr:{plumb:104}},
+ look:'Hips plumb line se aage, upper body peeche jhuki, ghutne peeche lock.',tight:'Hamstrings, upper abdominals',weak:'Hip flexors (iliopsoas), lower abs, glutes, external obliques',
+ feel:'Kamar me dard, ghutne ke peeche khinchav, khade rehne me "latakna".',test:'Step 1',
+ src:[['Physiopedia: Sway Back Posture','https://www.physio-pedia.com/Sway_Back_Posture'],['IDEA: swayback program','https://www.ideafit.com/designing-a-program-for-swayback-posture']]},
+{id:'scol',n:'Uneven shoulders/hips, scoliosis signs',hn:'Ek taraf jhukav',pose:{front:1,h:[96,18],sL:[87,32],sR:[113,28],hL:[92,61],hR:[108,63],c:[108,46],al:[[85,48],[84,64]],ar:[[115,44],[116,60]],ll:[[94,86],[93,107],[89,108]],lr:[[106,86],[107,107],[111,108]]},
+ look:'Ek kandha ya hip upar, Adam\'s test me ek taraf ubhaar.',tight:'Pattern curve ke hisaab se badalta hai',weak:'Pattern curve ke hisaab se badalta hai',
+ feel:'Aksar dard nahi. Peeth ki ek side thakan, kapde tedhe baithna.',test:'Step 3, 4',
+ src:[['Physiopedia: Adam\'s forward bend test','https://www.physio-pedia.com/Adam\'s_forward_bend_test'],['Johns Hopkins: Schroth method','https://www.hopkinsmedicine.org/health/conditions-and-diseases/schroth-method-for-scoliosis'],['PSSE review (7 schools)','https://pubmed.ncbi.nlm.nih.gov/27525315/']]},
+{id:'valg',n:'Knee valgus (ghutne andar)',hn:'Ghutne andar girte',pose:{front:1,h:[100,18],sL:[88,30],sR:[112,30],hL:[92,62],hR:[108,62],al:[[85,46],[84,62]],ar:[[115,46],[116,62]],ll:[[99,86],[88,107],[84,108]],lr:[[101,86],[112,107],[116,108]]},
+ look:'Squat/seedhi utarte waqt ghutna andar, hip girta hai.',tight:'Adductors, TFL, calf (kabhi)',weak:'Glute medius/maximus, hip external rotators, foot control',
+ feel:'Ghutne ke aage dard, seedhi/squat me dikkat.',test:'Step 3, 6',
+ src:[['BMC MSK: single leg squat','https://link.springer.com/article/10.1186/s12891-015-0563-9'],['PMC: hip strength & valgus','https://pmc.ncbi.nlm.nih.gov/articles/PMC4424529']]},
+{id:'feet',n:'Flat feet / overpronation',hn:'Arch girna',pose:null,
+ look:'Khade hone par arch zameen ke paas, edi andar jhuki, navicular drop 10 mm+.',tight:'Calf (gastrocnemius/soleus) aksar',weak:'Foot intrinsics, tibialis posterior, glute medius',
+ feel:'Talve, edi ya ghutne me dard; flexible flat foot aksar bina dard.',test:'Step 3, 7',
+ src:[['Physiopedia: Navicular Drop Test','https://physio-pedia.com/Navicular_Drop_Test'],['Short foot vs insoles trial','https://pubmed.ncbi.nlm.nih.gov/27942135/'],['Physiotutors: flatfoot program','https://www.physiotutors.com/research/exercise-program-to-correct-a-flatfoot']]}
+];
+const PN=Object.fromEntries(P.map(p=>[p.id,p]));
+
+/* ---------- levels ---------- */
+const L=[
+{t:'Dard kam aur body awareness',wk:'Hafta 1–2',fr:'Roz, 10 min',pass:['Exercise karte waqt dard 0–3/10','Sab exercises sahi form se kar paate ho','Raat ka dard ya subah ki akdan badh nahi rahi']},
+{t:'Muscles ko jagana (activation)',wk:'Hafta 2–4',fr:'Roz, 15 min',pass:['Har hold poora time (5–10 s) bina kaanpne','Din me 3–4 baar posture break ki aadat','Dard pehle se kam ya stable']},
+{t:'Mobility + basic strength',wk:'Hafta 4–6',fr:'Roz ya 5 din, 20 min',pass:['Stretch me range pehle se zyada (photo/test dobara karo)','Bridge/dead bug jaise exercise 2 × 12 aaram se','Dard 0–2/10']},
+{t:'Band aur bodyweight strength',wk:'Hafta 6–9',fr:'Hafte me 3 din, 25–30 min',pass:['Har exercise 3 × 12–15 sahi form se','Agle din dard ya bahut thakan nahi','Plank/side plank 30 s']},
+{t:'Khade hokar, functional, wazan ke saath',wk:'Hafta 9–12',fr:'Hafte me 3 din, 30–40 min',pass:['Wazan ke saath 3 × 10 bina form toote','Single-leg exercise me ghutna/hip control','Roz ke kaam (lifting, seedhi, lamba baithna) me dard nahi']},
+{t:'Maintenance aur performance',wk:'12+ hafte, hamesha',fr:'Hafte me 2–3 din gym/home + roz walk',pass:['Har 4–6 hafte me tests dobara karo','Ek naya sport/activity add karo','Dard wapas aaye to 1–2 level neeche se dubara']}
+];
+const PLAN={
+fhp:[['breath','chin_sit','trap_stretch'],['chin_lie','neck_iso','scap_sq'],['chin_lie','pec_door','wall_angel'],['prone_y','band_pull','pushup_plus'],['band_row','bird_dog','farmer'],['band_row','plank','farmer']],
+ucs:[['breath','scap_sq','open_book'],['pec_door','thor_roll','chin_sit'],['wall_angel','prone_y','chin_lie'],['band_pull','band_row','pushup_plus'],['farmer','plank','hinge'],['band_row','hinge','goblet']],
+apt:[['breath','pelvic_tilt','cat_camel'],['hipflex','bridge','pelvic_tilt'],['dead_bug','bird_dog','bridge'],['side_plank','plank','band_walk'],['hinge','goblet','split_squat'],['sl_rdl','split_squat','farmer']],
+flat:[['breath','cat_camel','sphinx'],['ham_stretch','sphinx','bird_dog'],['thor_roll','bird_dog','bridge'],['prone_y','plank','side_plank'],['hinge','goblet','farmer'],['hinge','split_squat','band_row']],
+sway:[['breath','pelvic_tilt','ham_stretch'],['hipflex','bridge','dead_bug'],['dead_bug','bird_dog','wall_angel'],['side_plank','plank','band_row'],['hinge','goblet','split_squat'],['sl_rdl','farmer','goblet']],
+scol:[['breath','cat_camel','sl_balance'],['bird_dog','pelvic_tilt','open_book'],['dead_bug','side_plank','wall_angel'],['plank','band_row','side_plank'],['farmer','split_squat','hinge'],['farmer','sl_rdl','goblet']],
+valg:[['clamshell','short_foot','sl_balance'],['bridge','clamshell','sl_balance'],['band_walk','bridge','calf_raise'],['step_down','goblet','side_plank'],['split_squat','step_down','sl_rdl'],['sl_rdl','split_squat','goblet']],
+feet:[['short_foot','sl_balance','clamshell'],['short_foot','calf_raise','clamshell'],['calf_raise','sl_balance','band_walk'],['step_down','calf_raise','band_walk'],['split_squat','step_down','sl_rdl'],['sl_rdl','calf_raise','split_squat']]
+};
+const NOTE={
+scol:'Agar Adam\'s test positive hai ya curve dikhta hai, to ye general program sirf support ke liye hai. Asli treatment scoliosis-specific exercise (jaise Schroth) trained physio se, curve ke hisaab se, aur bachchon me doctor ki follow-up ke saath.',
+feet:'Rigid flat foot (baithe hue bhi arch na bane) ya dard wala flat foot: podiatrist/physio se milo. Exercise haddi ka shape nahi badalti, muscles ka support badhati hai.',
+valg:'Ghutne me sujan, lock hona ya "give way" ho to pehle doctor. Jo log daudte/jump karte hain, Level 6 ke baad landing drills physio se seekhein.',
+fhp:'Screen setup aur har 30–45 minute ka break exercise jitna hi zaroori hai.',
+ucs:'Badi umar me (60+) structured exercise ka asar kam dikha hai; wahan balance aur strength par zyada focus.',
+apt:'Thoda anterior tilt normal hai. Dard nahi hai to sirf glute aur core strength par focus kaafi hai.',
+flat:'Flat back me lambe baithne ke baad kamar seedhi karna mushkil ho to sphinx din me 2–3 baar.',
+sway:'Khade hote waqt wazan dono pair par barabar, ghutne lock na karo, hips ko line ke upar rakho.'
+};
+
+/* ---------- render: step figures ---------- */
+$('fig-front').innerHTML=fig({front:1,h:[100,18],sL:[87,30],sR:[113,30],hL:[92,62],hR:[108,62],al:[[84,46],[83,62]],ar:[[116,46],[117,62]],ll:[[94,86],[93,107],[89,108]],lr:[[106,86],[107,107],[111,108]],extra:'<line x1="60" y1="30" x2="140" y2="30" class="pl"/><line x1="60" y1="62" x2="140" y2="62" class="pl"/><text x="142" y="32">kandhe</text><text x="142" y="64">hip</text>'});
+$('fig-thomas').innerHTML=fig({h:[26,64],n:[38,67],p:[78,68],ar:[[56,56],[76,48]],ll:[[96,48],[84,40]],lr:[[100,56],[106,80]],extra:'<polyline points="78,68 104,70 104,98" class="pl" style="fill:none;stroke-width:3"/><text x="108" y="90">normal</text><text x="110" y="56">tight</text>',pr:{table:72,floor:true}});
+$('fig-foot').innerHTML='<line x1="0" y1="100" x2="200" y2="100" class="fl"/><path d="M14 100 L14 40 L32 40 L34 74 Q60 66 92 92 Q96 96 96 100 Z" class="pr" opacity=".75"/><circle cx="46" cy="74" r="3.5" fill="var(--acc)"/><path d="M106 100 L106 40 L124 40 L126 88 Q152 92 184 94 Q188 97 188 100 Z" class="pr" opacity=".75"/><circle cx="138" cy="90" r="3.5" fill="var(--acc)"/><text x="30" y="30">normal arch</text><text x="118" y="30">flat / drop</text>';
+$('fig-hab').innerHTML=fig({h:[104,30],n:[100,42],p:[94,76],ar:[[112,58],[130,60]],lr:[[120,77],[120,106],[128,107]],pr:{chair:92,desk:1},extra:'<line x1="111" y1="30" x2="146" y2="30" class="pl"/>'});
+
+/* ---------- render: problems ---------- */
+const probFig=p=>p.pose?svg(p.pose,p.n+' figure'):footSVG(true,'Flat foot figure');
+$('probs').innerHTML=P.map(p=>`<article class="pc">${probFig(p)}<h3>${esc(p.n)}</h3><p class="mute small" style="margin:0">${esc(p.hn)}</p><dl><dt>Kaisa dikhta</dt><dd>${esc(p.look)}</dd><dt>Aksar tight</dt><dd>${esc(p.tight)}</dd><dt>Aksar kamzor</dt><dd>${esc(p.weak)}</dd><dt>Kya mehsoos hota</dt><dd>${esc(p.feel)}</dd><dt>Test</dt><dd>${esc(p.test)}</dd><dt>Source</dt><dd>${p.src.map(s=>`<a href="${esc(s[1])}">${esc(s[0])}</a>`).join(', ')}</dd></dl><button class="go" data-go="${p.id}">Program kholo</button></article>`).join('');
+
+/* ---------- program state ---------- */
+let st={p:'fhp',l:0};
+try{const s=JSON.parse(localStorage.getItem('posture-prog')||'null');if(s&&PN[s.p]&&s.l>=0&&s.l<6)st=s}catch(e){}
+const save=()=>{try{localStorage.setItem('posture-prog',JSON.stringify(st))}catch(e){}};
+$('pbtns').innerHTML=P.map(p=>`<button data-p="${p.id}">${esc(p.n)}</button>`).join('');
+$('lbtns').innerHTML=L.map((l,i)=>`<button data-l="${i}">Level ${i+1}</button>`).join('');
+$('ladder').innerHTML=L.map((l,i)=>`<span style="height:${30+i*14}%"><b>${i+1}</b></span>`).join('');
+const exCard=id=>{const e=E[id];const pic=e.img?`<img class="ph" src="${e.img}" alt="${esc(e.n)} demonstration photo" loading="lazy">`:(e.html||svg(e.pose,e.n+' position'));
+ return `<article class="ex">${pic}<h3>${esc(e.n)}</h3><span class="dose">${esc(e.d)}</span><ol>${e.s.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><div class="dh"><b>Dhyan:</b> ${esc(e.w)}</div><div class="vid">${e.v.map(v=>`<a href="${esc(v[1])}">▶ ${esc(v[0])}</a>`).join('')}</div></article>`};
+function draw(){
+ for(const b of $('pbtns').children)b.classList.toggle('on',b.dataset.p===st.p),b.setAttribute('aria-pressed',b.dataset.p===st.p);
+ for(const b of $('lbtns').children)b.classList.toggle('on',+b.dataset.l===st.l),b.setAttribute('aria-pressed',+b.dataset.l===st.l);
+ [...$('ladder').children].forEach((s,i)=>s.classList.toggle('on',i<=st.l));
+ const p=PN[st.p],l=L[st.l];
+ $('lvbody').innerHTML=`<div class="lvhead"><div><h3 style="font-size:26px">${esc(p.n)}: Level ${st.l+1}, ${esc(l.t)}</h3><p><b>${esc(l.wk)}</b> · ${esc(l.fr)}. Teeno exercise ek session me, jis order me diye hain.</p>${NOTE[p.id]?`<p class="warn">${esc(NOTE[p.id])}</p>`:''}</div><div class="read"><b>Level pass kab?</b><ul style="margin:6px 0 0;padding-left:20px">${l.pass.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div><div class="exs">${PLAN[p.id][st.l].map(exCard).join('')}</div>`;
+}
+document.addEventListener('click',ev=>{
+ const t=ev.target.closest('button');if(!t)return;
+ if(t.dataset.p&&t.parentElement.id==='pbtns'){st.p=t.dataset.p;save();draw()}
+ else if(t.dataset.l!=null&&t.parentElement.id==='lbtns'){st.l=+t.dataset.l;save();draw()}
+ else if(t.dataset.go){st.p=t.dataset.go;st.l=0;save();draw();$('program').scrollIntoView()}
+ else if(t.dataset.res){st.p=t.dataset.res;st.l=0;save();draw();$('program').scrollIntoView()}
+});
+draw();
+
+/* ---------- checker ---------- */
+const boxes=[...document.querySelectorAll('#ckform input[type=checkbox]')];
+function score(){
+ const sc={};boxes.forEach(b=>{if(b.checked)b.dataset.p.split(',').forEach(k=>sc[k]=(sc[k]||0)+1)});
+ const tot={};boxes.forEach(b=>b.dataset.p.split(',').forEach(k=>tot[k]=(tot[k]||0)+1));
+ const r=Object.keys(sc).map(k=>({k,v:sc[k],pc:Math.round(sc[k]/tot[k]*100)})).sort((a,b)=>b.pc-a.pc||b.v-a.v);
+ const red=$('c10').checked;
+ $('ckout').innerHTML=r.length?r.map((x,i)=>`<div class="rrow"><b>${esc(PN[x.k].n)}</b> · ${x.v} sign${x.v>1?'s':''}<div class="rbar"><i style="width:${x.pc}%"></i></div>${i<3?`<button data-res="${x.k}" style="margin-top:4px">Iska Level 1 kholo</button>`:''}</div>`).join('')+(red?'<p class="warn" style="color:var(--ink)"><b>Adam\'s test positive:</b> spine doctor se X-ray/scoliometer check zaroor karwayein.</p>':''):'<p>Abhi kuch tick nahi kiya. Upar ke tests karke jo dikha use tick karo.</p>';
+}
+boxes.forEach(b=>b.addEventListener('change',score));
+$('ckreset').addEventListener('click',()=>{boxes.forEach(b=>b.checked=false);score()});
+setTimeout(score,50);
+
+/* ---------- sources ---------- */
+const SRC=[
+['Physiopedia: Forward Head Posture','https://www.physio-pedia.com/Forward_Head_Posture'],
+['Physiopedia: Upper-Crossed Syndrome','https://www.physio-pedia.com/Upper-Crossed_Syndrome'],
+['Physiopedia: Lower Crossed Syndrome','https://physio-pedia.com/Lower_Crossed_Syndrome'],
+['Physiopedia: Occiput to Wall Distance','https://www.physio-pedia.com/Occiput_to_Wall_Distance_OWD'],
+['Physiopedia: Adam\'s forward bend test','https://www.physio-pedia.com/Adam\'s_forward_bend_test'],
+['Physiopedia: Navicular Drop Test','https://physio-pedia.com/Navicular_Drop_Test'],
+['Physiopedia: Sway Back Posture','https://www.physio-pedia.com/Sway_Back_Posture'],
+['Physiopedia: Thoracic Hyperkyphosis','https://www.physio-pedia.com/Thoracic_Hyperkyphosis'],
+['Spine-health: measure and fix forward head posture','https://spine-health.com/conditions/neck-pain/how-measure-and-fix-forward-head-posture'],
+['Craniovertebral angle standing vs sitting (PMC)','https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11042887/'],
+['Human Kinetics: Examining posture (plumb line)','https://us.humankinetics.com/blogs/excerpt/examining-posture'],
+['ACSM: Assessing static posture','https://acsm.org/assessing-static-posture-2/'],
+['Review questioning the "ideal posture" line (PMC, 2024)','https://pmc.ncbi.nlm.nih.gov/articles/PMC11492508'],
+['CHOA: Five-step scoliosis screening','https://www.choa.org/-/media/Files/Childrens/medical-services/orthopedics/spine-and-scoliosis/five-steps-screening-volunteers.pdf'],
+['Scoliometer and Adam\'s test accuracy (PubMed)','https://pubmed.ncbi.nlm.nih.gov/9563110/'],
+['NASM: Correcting upper crossed syndrome','https://www.nasm.org/resource-center/blog/recovery/correcting-upper-crossed-syndrome-a-trainers-assessment-to-program-guide'],
+['NASM: Lower crossed syndrome','https://www.nasm.org/resource-center/blog/recovery/lower-crossed-syndrome'],
+['BMC MSK 2024: exercise for forward head and rounded shoulders','https://link.springer.com/article/10.1186/s12891-024-07224-4'],
+['Exercise for thoracic hyperkyphosis: meta-analysis (PubMed)','https://pubmed.ncbi.nlm.nih.gov/34375856/'],
+['Scoliosis-specific exercise: seven schools (PubMed)','https://pubmed.ncbi.nlm.nih.gov/27525315/'],
+['Johns Hopkins: Schroth method','https://www.hopkinsmedicine.org/health/conditions-and-diseases/schroth-method-for-scoliosis'],
+['Short foot exercise vs insoles (PubMed)','https://pubmed.ncbi.nlm.nih.gov/27942135/'],
+['Physiotutors: exercise program for flatfoot','https://www.physiotutors.com/research/exercise-program-to-correct-a-flatfoot'],
+['Single-leg squat and knee valgus (BMC MSK)','https://link.springer.com/article/10.1186/s12891-015-0563-9'],
+['ACE: identifying common postural deviations','https://www.acefitness.org/fitness-certifications/ace-answers/exam-preparation-blog/2909/identifying-and-working-with-common-postural-deviations/'],
+['IDEA: designing a program for swayback','https://www.ideafit.com/designing-a-program-for-swayback-posture'],
+['Healthline: anterior pelvic tilt exercises','https://www.healthline.com/health/fitness-exercise/anterior-pelvic-tilt-exercises'],
+['ACSM position stand: progression in resistance training (PubMed)','https://pubmed.ncbi.nlm.nih.gov/19204579/'],
+['NHS: back pain','https://www.nhs.uk/conditions/back-pain/'],
+['NHS: top 10 back care tips','https://www.nhs.uk/live-well/exercise/top-10-back-care-tips/'],
+['Berkshire Healthcare NHS: low back pain red flags','https://www.berkshirehealthcare.nhs.uk/advice/low-back-pain'],
+['South Tees NHS: there is no single correct posture','https://www.southtees.nhs.uk/?p=20758']
+];
+$('srcs').innerHTML=SRC.map(s=>`<li><a href="${esc(s[1])}">${esc(s[0])}</a></li>`).join('');
+
+addEventListener('claude:export',e=>{const rows=[];for(const p of P)PLAN[p.id].forEach((lv,i)=>lv.forEach(id=>rows.push({Problem:p.n,Level:'Level '+(i+1),Exercise:E[id].n,Dose:E[id].d,Steps:E[id].s.join(' '),Dhyan:E[id].w,Videos:E[id].v.map(v=>v[1]).join(' ')})));e.detail.setRows('#lvbody',rows)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
