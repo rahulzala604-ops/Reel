@@ -10,3 +10,6 @@ projects/*/final/
 .env.*
 .DS_Store
 __pycache__/
+# generated stills, voices and music stay local (public repo, see CLAUDE.md)
+projects/*/images/
+projects/*/audio/
