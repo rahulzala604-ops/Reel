@@ -9,7 +9,9 @@ Zaroori: Git, Python 3.10+, Node.js 22.23.4+, FFmpeg, aur Claude Code (Pro ya us
 ```bash
 git clone <is repo ka link> reel
 cd reel
-bash setup.sh        # saari skills + OpenMontage install
+bash setup.sh        # saari skills + CPU tools + OpenMontage install
+bash setup.sh --desktop   # + DaVinci / Blender / OBS MCPs (apps pehle se installed hon)
+bash setup.sh --gpu       # + GPU models (ComfyUI, Wan 2.2, LivePortrait...) clone
 claude               # Claude Code kholo
 ```
 
@@ -50,3 +52,15 @@ Gaana, apni photos aur bani hui images GitHub pe mat daalo (repo public hai).
 | Anything2Explainer (sirf personal use) | https://github.com/Vincentwei1021/anything2explainer |
 | Claude Shorts | https://github.com/AgriciDaniel/claude-shorts |
 | OpenMontage | https://github.com/calesthio/OpenMontage |
+| HyperFrames (+ CLI, Registry, media-use, Slideshow, Figma, Remotion->HyperFrames) | https://github.com/heygen-com/hyperframes |
+| HyperFrames Community (vox-explainer, 3D captions, p5 paint...) | https://github.com/heygen-com/hyperframes-community-skills |
+| Remotion skills (best-practices, create, render, captions, maps, studio...) | https://github.com/remotion-dev/skills |
+| auto-editor (silence cut, effects, transitions, export) | https://github.com/WyattBlue/auto-editor |
+| FrameJam (Claude Code plugin) | https://github.com/moritzkremb/framejam |
+
+CLI tools (setup.sh): hyperframes, editly, MoviePy, PySceneDetect, yt-dlp, rembg,
+Whisper, WhisperX, Kokoro, Manim. MCPs: YouTube transcript (2), Nakkas.
+`--desktop`: DaVinci Resolve MCP, Blender MCP, OBS MCP + After Effects / Premiere /
+CapCut / TouchDesigner / Manim MCP clones in `~/reel-tools`.
+`--gpu`: ComfyUI, Comfy Pilot, Wan 2.2, FramePack, LivePortrait, LatentSync,
+Real-ESRGAN, RIFE, Fish Speech, CosyVoice, Bark, ACE-Step, whisper.cpp in `~/reel-tools`.

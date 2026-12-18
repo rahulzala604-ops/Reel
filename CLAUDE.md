@@ -50,6 +50,12 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
 | Topic -> narrated motion-graphics explainer | **anything2explainer** (personal use only) |
 | Script -> full produced video, charts, Piper offline voice | **OpenMontage** (`cd openmontage && claude`) |
+| HTML/CSS motion graphics, kinetic type, title cards, 450 ready blocks | **hyperframes** (+ hyperframes-cli, hyperframes-registry, media-use) |
+| React code video, animated captions, map routes | **remotion-best-practices** (routes to remotion-create/render/captions/maps) |
+| Silence cut, speed ramps, zoom, transitions on footage | **auto-editor** skills |
+| Vox-style explainer, 3D captions, painted/handwritten animation | vox-explainer, camera-3d-captions, p5-paint-animation |
+| Transcribe / word timings for captions | whisper / whisperx (CPU works, slow), auto-editor-transcribe |
+| Scene cuts in a reference video, background removal, download own video | scenedetect, rembg, yt-dlp |
 
 ## Rules
 

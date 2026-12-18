@@ -48,5 +48,77 @@ clone https://github.com/calesthio/OpenMontage.git "$OM"
 [ -e "$HERE/openmontage" ] || ln -s "$OM" "$HERE/openmontage"
 if [ ! -x "$OM/.venv/bin/python" ]; then (cd "$OM" && make setup); fi
 
+# ---------------------------------------------------------------------------
+# Video skill packs (skills.sh). Flags:
+#   bash setup.sh            skills + CPU tools (works on any computer)
+#   bash setup.sh --desktop  + MCPs for DaVinci / Blender / OBS (apps must be installed)
+#   bash setup.sh --gpu      + clones of the GPU video/voice/music models (NVIDIA GPU)
+# ---------------------------------------------------------------------------
+WANT_DESKTOP=0; WANT_GPU=0
+for a in "$@"; do
+  case "$a" in --desktop) WANT_DESKTOP=1 ;; --gpu) WANT_GPU=1 ;; --all) WANT_DESKTOP=1; WANT_GPU=1 ;; esac
+done
+TOOLS="$HOME/reel-tools"   # third-party repos that need their own setup
+mkdir -p "$TOOLS"
+skills_add() { npx -y skills add "$@" -g -a claude-code -y --copy >/dev/null && echo "  [ok]   $1" || echo "  [fail] $1"; }
+pip_add()    { python3 -m pip install -q -U "$@" && echo "  [ok]   $*" || { echo "  [fail] pip install $*"; return 1; }; }
+mcp_add()    { # name -- command...
+  if claude mcp get "$1" >/dev/null 2>&1; then echo "  [skip] MCP $1 already added"
+  else claude mcp add -s user "$@" >/dev/null && echo "  [ok]   MCP $1" || echo "  [fail] MCP $1"; fi
+}
+
+echo "==> HyperFrames + Remotion + auto-editor skills"
+# HyperFrames: hyperframes, hyperframes-cli, hyperframes-registry, media-use,
+# remotion-to-hyperframes, slideshow, figma, reverse-any-video, style-sampling
+skills_add heygen-com/hyperframes --skill '*'
+# Remotion: remotion-best-practices + create/render/captions/markup/maps/studio/...
+skills_add remotion-dev/skills --skill '*'
+skills_add WyattBlue/auto-editor --skill '*'
+# Community pack: vox-explainer, camera-3d-captions, p5-paint-animation, duo, ...
+skills_add heygen-com/hyperframes-community-skills --skill '*' --exclude x-posting-license
+
+echo "==> Command-line tools"
+npm i -g hyperframes >/dev/null 2>&1 && echo "  [ok]   hyperframes CLI" || echo "  [fail] npm i -g hyperframes"
+npm i -g editly >/dev/null 2>&1 && echo "  [ok]   editly" \
+  || echo "  [fail] editly (needs build tools: see https://github.com/mifi/editly#requirements)"
+pip_add moviepy "scenedetect[opencv]" yt-dlp "rembg[cpu,cli]" auto-editor || true
+pip_add openai-whisper whisperx kokoro kokoro-onnx soundfile || true   # pulls PyTorch (~2 GB)
+pip_add manim || echo "  [fail] manim needs cairo + pango: https://docs.manim.community/en/stable/installation.html"
+command -v claude >/dev/null && { claude plugin list 2>/dev/null | grep -q framejam \
+  || npx -y framejam install claude; }   # FrameJam plugin (video review inside Claude Code)
+
+echo "==> MCP servers (YouTube transcripts)"
+if command -v claude >/dev/null; then
+  mcp_add youtube-transcript -- npx -y @kimtaeyoon83/mcp-server-youtube-transcript
+  mcp_add youtube-transcript-timed -- uvx --from git+https://github.com/jkawamoto/mcp-youtube-transcript mcp-youtube-transcript
+  mcp_add nakkas -- npx -y nakkas
+fi
+
+if [ "$WANT_DESKTOP" = 1 ]; then
+  echo "==> Desktop-app MCPs (open the app before using them)"
+  npx -y davinci-resolve-mcp setup || echo "  [fail] DaVinci Resolve MCP (needs Resolve Studio)"
+  mcp_add blender -- uvx mcp-for-blender && uvx mcp-for-blender install-addon || true
+  mcp_add obs -- npx -y obs-mcp@latest   # OBS 31+, Tools > WebSocket Server Settings > enable
+  # These need manual steps from their README after cloning:
+  clone https://github.com/flamexnreal/davinci-resolve-ai-bridge-mcp "$TOOLS/davinci-resolve-ai-bridge-mcp"
+  clone https://github.com/Dakkshin/after-effects-mcp "$TOOLS/after-effects-mcp"
+  clone https://github.com/mikechambers/adb-mcp "$TOOLS/adb-mcp"
+  clone https://github.com/sun-guannan/VectCutAPI "$TOOLS/VectCutAPI"
+  clone https://github.com/abhiemj/manim-mcp-server "$TOOLS/manim-mcp-server"
+  clone https://github.com/Pantani/tdmcp "$TOOLS/tdmcp"
+  echo "         README steps for each: ls $TOOLS"
+fi
+
+if [ "$WANT_GPU" = 1 ]; then
+  echo "==> GPU models (cloned only; each has its own Python env - follow its README)"
+  for r in Comfy-Org/ComfyUI ConstantineB6/comfy-pilot Wan-Video/Wan2.2 lllyasviel/FramePack \
+           KlingAIResearch/LivePortrait bytedance/LatentSync xinntao/Real-ESRGAN hzwer/ECCV2022-RIFE \
+           fishaudio/fish-speech ACE-Music/ACE-Step suno-ai/bark ggml-org/whisper.cpp; do
+    clone "https://github.com/$r" "$TOOLS/$(basename "$r")"
+  done
+  [ -d "$TOOLS/CosyVoice" ] || git clone --depth 1 --recursive -q https://github.com/QwenAudio/CosyVoice "$TOOLS/CosyVoice"
+  echo "         pip extras when you need them: pip install TTS audiocraft comfy-cli"
+fi
+
 echo
 echo "Done. Restart Claude Code, then open this folder:  cd \"$HERE\" && claude"
