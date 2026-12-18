@@ -76,6 +76,11 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 hi_IN-pratham-medium (male) was the clearest in a whisper test; rohan (male) and priyamvada (female) also work.
 edge-tts (anything2explainer) is blocked by this environment's network.
 
+Kokoro (free, offline, Hindi): `~/.venvs/kokoro/bin/python`, `KPipeline(lang_code='h')`,
+voices `hf_alpha`, `hf_beta` (female), `hm_omega`, `hm_psi` (male); 24 kHz output.
+WhisperX for Hindi word timings: `whisperx a.wav --model small --language hi --compute_type int8 --device cpu`
+(set `PYANNOTE_METRICS_ENABLED=0`; needs NLTK `punkt_tab`).
+
 ## Proven voices (ElevenLabs, Hindi)
 
 | Role | Voice | voice_id |

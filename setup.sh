@@ -82,7 +82,14 @@ npm i -g hyperframes >/dev/null 2>&1 && echo "  [ok]   hyperframes CLI" || echo 
 npm i -g editly >/dev/null 2>&1 && echo "  [ok]   editly" \
   || echo "  [fail] editly (needs build tools: see https://github.com/mifi/editly#requirements)"
 pip_add moviepy "scenedetect[opencv]" yt-dlp "rembg[cpu,cli]" auto-editor || true
-pip_add openai-whisper whisperx kokoro kokoro-onnx soundfile || true   # pulls PyTorch (~2 GB)
+pip_add openai-whisper whisperx kokoro-onnx soundfile || true   # pulls PyTorch (~2 GB)
+python3 -c "import nltk; nltk.download('punkt_tab', quiet=True)" 2>/dev/null || true  # whisperx needs it
+# Kokoro needs Python <= 3.12 (spaCy deps), so it gets its own venv:
+#   ~/.venvs/kokoro/bin/python  ->  KPipeline(lang_code='h'), voice 'hf_alpha' / 'hm_omega' (Hindi)
+if [ ! -x "$HOME/.venvs/kokoro/bin/python" ] && command -v uv >/dev/null; then
+  uv venv -q -p 3.12 "$HOME/.venvs/kokoro" && VIRTUAL_ENV="$HOME/.venvs/kokoro" uv pip install -q kokoro soundfile \
+    && echo "  [ok]   kokoro (~/.venvs/kokoro)" || echo "  [fail] kokoro"
+fi
 pip_add manim || echo "  [fail] manim needs cairo + pango: https://docs.manim.community/en/stable/installation.html"
 command -v claude >/dev/null && { claude plugin list 2>/dev/null | grep -q framejam \
   || npx -y framejam install claude; }   # FrameJam plugin (video review inside Claude Code)
