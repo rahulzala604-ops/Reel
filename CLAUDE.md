@@ -62,7 +62,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 - Make original stories and characters. A reference video sets the style and
   mood only; never recreate someone else's characters, story or branding.
 - Credits cost real money. Approximate ElevenLabs costs: image ~315
-  (gemini-3.1-flash-image, 9:16) to ~1,890 (gemini-3-pro-image),
+  (gemini-3.1-flash-image, 9:16; ~630 with one reference image, ~839 with two) to ~1,890 (gemini-3-pro-image),
   voice line ~10-50, music ~330, video clip (Kling 3 Pro) ~5,260. Check
   `account_get_usage` and ask the user before any video generation or a
   batch over ~10,000 credits.
