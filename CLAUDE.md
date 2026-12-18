@@ -50,6 +50,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
 | Topic -> narrated motion-graphics explainer | **anything2explainer** (personal use only) |
 | Script -> full produced video, charts, Piper offline voice | **OpenMontage** (`cd openmontage && claude`) |
+| Workflow / story-flow / plan diagram | **excalidraw-diagram** (writes `.excalidraw` + PNG preview; open at excalidraw.com) |
 
 ## Rules
 

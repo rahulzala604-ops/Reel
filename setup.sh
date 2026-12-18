@@ -42,6 +42,19 @@ else
   echo "         run 'bash setup.sh' inside a claude-shorts clone for its Python deps"
 fi
 
+# 5. Excalidraw diagrams - workflow / flow-chart diagrams (.excalidraw + PNG preview)
+if [ ! -d "$SKILLS/excalidraw-diagram" ]; then
+  clone https://github.com/coleam00/excalidraw-diagram-skill.git "$SKILLS/excalidraw-diagram"
+  # the unpinned esm.sh build 404s on a dependency; 0.18.0 renders fine
+  sed -i.bak 's#@excalidraw/excalidraw?bundle#@excalidraw/excalidraw@0.18.0?bundle#' \
+    "$SKILLS/excalidraw-diagram/references/render_template.html" && rm -f "$SKILLS/excalidraw-diagram/references/render_template.html.bak"
+  if command -v uv >/dev/null; then
+    (cd "$SKILLS/excalidraw-diagram/references" && uv sync -q && uv run playwright install chromium) || true
+  else
+    echo "         for PNG previews: pip install playwright && python3 -m playwright install chromium"
+  fi
+else echo "  [skip] excalidraw-diagram already installed"; fi
+
 echo "==> OpenMontage"
 OM="$(dirname "$HERE")/OpenMontage"
 clone https://github.com/calesthio/OpenMontage.git "$OM"
