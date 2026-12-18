@@ -1,0 +1,99 @@
+{
+  "output": "final/Dard_Dev_vs_Desi_Heroes.mp4",
+  "size": [
+    1080,
+    1920
+  ],
+  "cues": "cues.txt",
+  "music": "audio/music.mp3",
+  "music_volume": -17,
+  "caption_size": 18,
+  "shots": [
+    {
+      "image": "images/01_meeting_panic_tag.png",
+      "duration": 5.986,
+      "voice": "build/voice_01.m4a",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/02_dard_dev_lands_tag.png",
+      "duration": 6.142,
+      "voice": "build/voice_02.m4a",
+      "zoom": "out",
+      "zoom_amount": 1.12
+    },
+    {
+      "image": "images/03_twisting_hills.png",
+      "duration": 3.504,
+      "voice": "build/voice_03.m4a",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/04_desk_pain.png",
+      "duration": 4.131,
+      "voice": "build/voice_04.m4a",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/05_maa_bag.png",
+      "duration": 3.896,
+      "voice": "build/voice_05.m4a",
+      "zoom": "in",
+      "zoom_amount": 1.15,
+      "pan": "down"
+    },
+    {
+      "image": "images/06_adrak_entry.png",
+      "duration": 3.661,
+      "voice": "build/voice_06.m4a",
+      "zoom": "out",
+      "zoom_amount": 1.12,
+      "pan": "up"
+    },
+    {
+      "image": "images/07_haldi_nani.png",
+      "duration": 5.254,
+      "voice": "build/voice_07.m4a",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/08_ajwain_attack.png",
+      "duration": 4.784,
+      "voice": "build/voice_08.m4a",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/09_dard_melts.png",
+      "duration": 4.549,
+      "voice": "build/voice_09.m4a",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/10_victory_lift.png",
+      "duration": 6.183,
+      "voice": "build/voice_10.m4a",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/11_presenting_tag.png",
+      "duration": 2.929,
+      "voice": "build/voice_11.m4a",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    },
+    {
+      "image": "images/12_chai_end.png",
+      "duration": 7.098,
+      "voice": "build/voice_12.m4a",
+      "zoom": "in",
+      "zoom_amount": 1.15
+    }
+  ]
+}
