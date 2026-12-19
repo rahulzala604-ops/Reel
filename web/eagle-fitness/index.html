@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eagle Fitness exercise library</title>
+<meta name="claude:search" content="An exercise library for personal trainers with a rotating 3D male and female body scanner whose muscles you click, floating level-coloured weight plates, and 190+ exercises in five levels for home, resistance band or gym. Each exercise card shows steps, the correct posture, common wrong postures and the injuries they cause, how to fix them, a Hinglish summary and links to official sources. A form clinic covers back, knee, shoulder, neck, elbow, hip, ankle and hamstring pain from bad form. Dark fitness-app look, similar to MuscleWiki. The form and recovery sections switch between English and Hindi, and each exercise links to a separate 3D posture guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,700&family=Barlow:wght@400;500;600&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: energetic, confident, a premium training app at night.
+   IDEA: a body scanner in a dark gym: the figure glows, and each muscle opens its training ladder.
+   PICTURE: front and back figures on a lit stage with a scan grid; the chosen muscle glows plate red.
+   COLOUR and TYPE: one dark palette in both themes, graphite ground, plate red glow, level plates green/yellow/blue/red/white. Barlow Condensed italic titles + Barlow.
+   LAYOUT: glass top bar; hero of stage left and live ladder panel right; workouts, level guide and add form below; drawer for each exercise. */
+:root{color-scheme:dark;--bg:#0b0c0f;--bg2:#121419;--card:#16181e;--card2:#1c1f26;--line:#262a33;--ink:#f2f3f5;--mut:#9aa1ad;--red:#ff3b4e;--red2:#ff7a45;--l1:#22c072;--l2:#ffc21a;--l3:#3b82ff;--l4:#ff3b4e;--l5:#e9ebef}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,Hind,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Hind,Barlow,sans-serif;font-weight:700;line-height:1.02;margin:0;letter-spacing:.2px}
+h1{font-size:clamp(36px,5.2vw,58px);font-style:italic;text-wrap:balance}h2{font-size:clamp(28px,3.2vw,38px);font-style:italic}h3{font-size:21px}
+.grad{background:linear-gradient(90deg,var(--red),var(--red2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.top{position:sticky;top:0;z-index:15;background:#0b0c0fcc;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:10px max(4vw,16px);display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.brand{display:flex;gap:10px;align-items:center;margin-inline-end:auto;font:700 22px "Barlow Condensed",sans-serif;font-style:italic}.brand small{font:500 14px Barlow,sans-serif;color:var(--mut);font-style:normal}
+.plates{display:flex;gap:3px}.plates i{width:6px;height:22px;border-radius:2px;display:block}
+.srch{position:relative;width:min(340px,100%)}.srch svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:var(--mut)}
+.srch input{padding-left:40px;min-height:42px;background:var(--card);border-radius:99px}
+.wrap{max-width:1280px;margin:auto;padding:0 max(4vw,16px)}
+.note{font-size:14px;color:var(--mut)}
+.banner{background:#2a2410;color:#ffe7a3;padding:10px 14px;border-radius:12px;font-size:14px;margin:16px 0 0}
+button,.btn{font:600 16px Barlow,sans-serif;min-height:44px;padding:8px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card2);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:transform .15s,background .15s,border-color .15s}
+button:hover,.btn:hover{border-color:#3a3f4a}
+.pri{background:linear-gradient(90deg,var(--red),var(--red2))!important;border:0!important;color:#fff!important;box-shadow:0 8px 24px #ff3b4e40}
+.sm{min-height:36px;padding:4px 12px;font-size:14px}
+:focus-visible{outline:3px solid var(--l3)!important;outline-offset:2px}
+input,select,textarea{font:16px Barlow,sans-serif;min-height:44px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);width:100%}
+label{display:block;font-size:14px;color:var(--mut);font-weight:500}label>input,label>select,label>textarea{margin-top:4px}
+/* hero */
+.hero{padding:34px 0 10px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}.stats span{padding:6px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:14px;color:var(--mut)}.stats b{color:var(--ink);font-size:16px;margin-inline-end:4px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:22px;align-items:start;margin-top:22px}
+.stage{position:sticky;top:76px;border-radius:24px;padding:18px;background:radial-gradient(60% 50% at 50% 42%,#ff3b4e26,transparent 70%),linear-gradient(180deg,#15171d,#0e0f13);border:1px solid var(--line);overflow:hidden}
+.stage::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:26px 26px;mask-image:radial-gradient(70% 60% at 50% 45%,#000,transparent);pointer-events:none}
+.stage>*{position:relative}
+.seg{display:inline-flex;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:4px;gap:2px}.seg button{border:0;border-radius:99px;min-height:36px;background:none;color:var(--mut);padding:4px 14px;font-size:14px}.seg button.on{background:var(--ink);color:#111}
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:6px}.figs figure{margin:0;text-align:center}.figs figcaption{font:600 13px Barlow;letter-spacing:1px;color:var(--mut)}
+.figs svg{width:100%;height:auto;max-height:64vh;filter:drop-shadow(0 20px 30px #0009)}
+svg .m{cursor:pointer;transition:fill .2s,filter .2s}svg .m>*{fill:url(#gm);stroke:#0b0c0f;stroke-width:1.3}svg .m:hover>*{fill:url(#gh)}svg .m.sel>*{fill:url(#gs)}svg .m.sel{filter:url(#glow)}
+svg .n{fill:url(#gb)}svg .ln{stroke:#272b33;stroke-linecap:round}svg .hair{fill:#3a3e47}svg .sh{fill:none;stroke:#ffffff10;stroke-width:1}
+svg.mini .m{cursor:default}svg.mini{width:100%;height:auto;display:block}
+.hl{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px;padding:10px 14px;border-radius:14px;background:#0b0c0fb3;border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.chips button{min-height:34px;padding:3px 12px;font-size:13px;border-radius:99px;background:#ffffff08}.chips button.on{background:var(--red);border-color:var(--red);color:#fff}
+/* panel */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px}
+.ph{display:flex;justify-content:space-between;gap:12px;align-items:flex-end;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:16px 0 4px;padding-bottom:2px}.tabs button{flex:none;border-radius:12px;background:var(--bg2);min-height:42px}.tabs button.on{background:var(--ink);color:#111;border-color:var(--ink)}.tabs button em{font-style:normal;font-size:13px;opacity:.7}
+.tabs svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+.track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative;margin:18px 0 8px}
+.track::before{content:"";position:absolute;left:10%;right:10%;top:22px;height:3px;background:linear-gradient(90deg,var(--l1),var(--l2),var(--l3),var(--l4),var(--l5));border-radius:3px;opacity:.5}
+.track button{all:unset;cursor:pointer;display:grid;justify-items:center;gap:4px;position:relative;text-align:center;min-height:44px}
+.track .pl{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 20px "Barlow Condensed";color:#111;box-shadow:inset 0 0 0 4px #00000030,0 0 0 4px var(--card);transition:transform .15s}
+.track button.on .pl{transform:scale(1.15);box-shadow:inset 0 0 0 4px #00000030,0 0 0 4px var(--card),0 0 0 6px currentColor}
+.track button.off{opacity:.35}.track small{font-size:12px;color:var(--mut);line-height:1.2}
+.lv{display:inline-grid;place-items:center;width:40px;height:40px;flex:none;border-radius:50%;color:#111;font:700 19px "Barlow Condensed",sans-serif;box-shadow:inset 0 0 0 4px #00000030}
+.list{display:grid;gap:10px;margin-top:14px}
+.ex{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 12px 12px 14px;border-radius:16px;border:1px solid var(--line);background:var(--bg2);cursor:pointer;text-align:start;color:var(--ink);font:inherit;width:100%}
+.ex:hover{transform:translateY(-2px);border-color:#ff3b4e80;box-shadow:0 10px 28px #0007}
+.ex b{display:block;font-size:17px;font-weight:600}.ex .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:3px}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;padding:2px 9px;border-radius:99px;background:#ffffff0d;color:var(--mut)}.tag svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2}.tag.vid{background:#ff3b4e22;color:#ff8a96}
+.addb{width:40px;height:40px;min-height:40px;padding:0;border-radius:50%;justify-content:center;font-size:22px;background:#ffffff0d}.addb.in{background:var(--l1);color:#06210f;border-color:var(--l1)}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.lvh{display:flex;align-items:center;gap:8px;margin:14px 0 0;font:600 13px Barlow;letter-spacing:1px;color:var(--mut)}
+/* sections */
+.sec{margin:64px 0 18px;display:flex;justify-content:space-between;align-items:end;gap:10px;flex-wrap:wrap}
+.wk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.wcard{border-radius:20px;padding:20px;border:1px solid var(--line);background:linear-gradient(160deg,var(--c,#ff3b4e)22,transparent 55%),var(--card);display:flex;flex-direction:column;gap:10px}
+.wcard ol{margin:0;padding-inline-start:20px;color:var(--mut);font-size:14px}
+.lvg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.lvc{border-radius:18px;padding:18px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c)}
+.lvc p{margin:.5em 0 0;font-size:14px;color:var(--mut)}.lvc b{color:var(--ink)}
+.form{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:12px}
+details.add{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 20px}details.add>summary{cursor:pointer;min-height:56px;display:flex;align-items:center;font:700 22px "Barlow Condensed";font-style:italic}
+footer{margin:60px 0 110px;color:var(--mut);font-size:14px;text-align:center}
+/* drawer */
+.ov{position:fixed;inset:0;background:#000a;z-index:20;opacity:0;pointer-events:none;transition:opacity .2s}.ov.show{opacity:1;pointer-events:auto}
+.dr{position:fixed;top:0;right:0;bottom:0;width:min(560px,100vw);background:var(--bg2);border-left:1px solid var(--line);z-index:21;transform:translateX(100%);transition:transform .28s cubic-bezier(.2,.8,.2,1);overflow-y:auto;overscroll-behavior:contain}.dr.show{transform:none}
+.dmedia{position:relative;min-height:260px;display:grid;place-items:center;background:radial-gradient(50% 60% at 50% 50%,#ff3b4e2e,transparent 70%),#0e0f13;border-bottom:1px solid var(--line)}
+.dmedia .figwrap{width:170px;padding:18px 0}
+.dmedia img,.dmedia video{width:100%;max-height:420px;object-fit:contain;background:#000;display:block}
+.dbody{padding:20px 22px 40px}
+.x{position:absolute;top:12px;right:12px;z-index:2;background:#0b0c0fcc;border-radius:99px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:16px 0}.tiles div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}.tiles b{display:block;font:700 22px "Barlow Condensed";white-space:nowrap}.tiles span{font-size:12px;color:var(--mut)}
+ol.steps{list-style:none;padding:0;margin:10px 0;counter-reset:s}ol.steps li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;margin:10px 0;align-items:start}ol.steps li::before{content:counter(s);width:28px;height:28px;border-radius:50%;background:#ffffff10;display:grid;place-items:center;font:700 15px "Barlow Condensed"}
+.cue{background:linear-gradient(90deg,#ff3b4e1f,transparent);border-left:3px solid var(--red);border-radius:10px;padding:10px 14px;margin:14px 0}
+.lad{display:grid;gap:6px;margin-top:10px}.lad button{justify-content:flex-start;background:var(--card);text-align:start}.lad button.cur{border-color:var(--red);background:#ff3b4e18}
+.tray{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:12;background:#16181ef0;backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:8px 8px 8px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 14px 40px #000a;max-width:calc(100vw - 24px)}.tray[hidden]{display:none}.tray span,.tray button{white-space:nowrap}
+.badge{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:99px;background:var(--red);color:#fff;font-size:13px;padding:0 6px}
+.toast{position:fixed;bottom:86px;left:50%;transform:translateX(-50%);background:var(--ink);color:#111;font-weight:600;padding:12px 18px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:30}.toast.show{opacity:1}
+.fg h3{margin-top:22px}.fg h4{margin:0}
+ul.ok,ul.fx{list-style:none;padding:0;margin:8px 0;display:grid;gap:6px}ul.ok li,ul.fx li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;align-items:start}
+ul.ok li::before{content:"✓";width:22px;height:22px;border-radius:50%;background:#22c07226;color:var(--l1);display:grid;place-items:center;font-weight:700;font-size:13px}
+ul.fx li::before{content:"→";width:22px;height:22px;border-radius:50%;background:#3b82ff26;color:#8fb4ff;display:grid;place-items:center;font-weight:700;font-size:13px}
+.bad{display:grid;gap:8px;margin:8px 0}.bad div{border:1px solid #ff3b4e40;background:#ff3b4e10;border-radius:12px;padding:8px 12px 8px 38px;position:relative}.bad div::before{content:"✕";position:absolute;left:10px;top:9px;width:20px;height:20px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:700}
+.bad b{display:block;font-weight:600}.bad span{font-size:14px;color:#ffb3bb}
+.hi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:14px 0}
+.hurt{border:1px solid #ffc21a55;background:#ffc21a12;border-radius:14px;padding:12px 14px;margin:14px 0}
+.srcs{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:14px;margin:12px 0 0}.srcs a{color:#ff8a96}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin-bottom:14px}.rules div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}.rules b{display:block;font:700 20px "Barlow Condensed",sans-serif}.rules span{font-size:14px;color:var(--mut)}
+.clin{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.cc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;scroll-margin-top:80px;transition:border-color .4s,box-shadow .4s}.cc h3{font-size:26px;font-style:italic}.cc h4{font:600 15px Barlow,sans-serif;margin:14px 0 0}
+.cc.flash{border-color:var(--red);box-shadow:0 0 0 3px #ff3b4e55}
+.red{margin-top:14px;border-radius:12px;padding:10px 14px;background:#ff3b4e14;border:1px solid #ff3b4e40;font-size:14px}.red b{color:#ff8a96}
+html{scroll-padding-top:80px}
+
+/* ---- 3D body scanner redesign ---- */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:10px 40px;align-items:end;padding:30px 0 6px}
+.hero h1{font-size:clamp(44px,6.4vw,92px);line-height:.88;letter-spacing:-.5px}
+.hero .lede{font-size:17px;max-width:52ch;margin:0;color:var(--mut)}
+.hero .row2{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:8px}
+.hero .stats{margin:0}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+.stage{container-type:inline-size;background:radial-gradient(55% 45% at 50% 55%,#ff3b4e1f,transparent 70%),linear-gradient(180deg,#14161b,#0b0c0f)}
+.s3{display:none;position:relative;height:clamp(440px,64vh,700px);margin:6px -18px 0;touch-action:pan-y}
+.stage.has3d .s3{display:block}.stage.has3d .figs{display:none}
+.s3 canvas{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:1;cursor:grab}
+.s3 canvas:active{cursor:grabbing}
+.bigword{position:absolute;z-index:0;left:0;right:0;top:4%;text-align:center;font:italic 700 min(calc(150cqw / var(--n,6)),230px)/.85 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:-.01em;color:#21252d;white-space:nowrap;pointer-events:none;user-select:none}
+.bigword.swap{animation:wipe3 .6s cubic-bezier(.2,.75,.2,1) both}
+@keyframes wipe3{from{clip-path:inset(0 100% 0 0);transform:translateX(-.06em)}to{clip-path:inset(0 0 0 0);transform:none}}
+.tip3{position:absolute;z-index:3;left:0;top:0;pointer-events:none;background:var(--ink);color:#111;font:600 14px Barlow,sans-serif;padding:5px 10px;border-radius:8px;white-space:nowrap}
+.tip3[hidden]{display:none}
+.s3 .turn{position:absolute;z-index:2;right:22px;bottom:14px;min-height:40px;border-radius:99px;background:#0b0c0fcc;font-size:14px}
+.s3 .hint{position:absolute;z-index:2;left:22px;bottom:22px;margin:0;font-size:13px;color:var(--mut)}
+.stage.has3d .rowhint{display:none}
+@media(max-width:900px){.s3{height:min(68svh,560px)}.stage .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.stage .chips button{flex:none}}
+@media(prefers-reduced-motion:reduce){.bigword.swap{animation:none}}
+/* level numbers as bumper plates */
+.lv,.track .pl{position:relative;isolation:isolate}
+.lv::before,.track .pl::before{content:"";position:absolute;inset:22%;border-radius:50%;border:2px solid #0000002e;z-index:-1}
+.lvc{display:grid;grid-template-rows:auto 1fr;gap:10px;border-top:0;padding-top:22px;position:relative;overflow:hidden}
+.lvc .disc{width:var(--d);height:var(--d);border-radius:50%;background:var(--c);display:grid;place-items:center;font:italic 700 calc(var(--d)*.42) "Barlow Condensed",sans-serif;color:#111;box-shadow:inset 0 0 0 calc(var(--d)*.06) #00000030,inset 0 0 0 calc(var(--d)*.3) #0000,0 14px 30px #0008;position:relative}
+.lvc .lvrow{display:flex;align-items:end;gap:14px;min-height:118px}
+.wcard{border-left:6px solid var(--c,#ff3b4e)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.stage{position:relative;top:0}.figs svg{max-height:46vh}}
+ .kgc{display:inline-flex;align-items:center;gap:8px;padding:4px 6px 4px 14px;border-radius:99px;background:linear-gradient(90deg,#ff3b4e26,#ff7a4510);border:1px solid #ff3b4e55;font-size:14px}.kgc input{width:76px;min-height:34px;padding:4px 8px;border-radius:99px;text-align:center}
+.fire{color:#ffb38a}.fire svg{stroke:#ff7a45}
+.tot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}.tot div{border-radius:14px;padding:12px;background:linear-gradient(160deg,#ff3b4e22,transparent),var(--card);border:1px solid var(--line)}.tot b{display:block;font:700 28px "Barlow Condensed";white-space:nowrap}.tot span{font-size:12px;color:var(--mut)}
+.calc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}.calc table{width:100%;border-collapse:collapse;font-size:14px}.calc td,.calc th{padding:7px 8px;border-bottom:1px solid var(--line);text-align:start}.calc th{color:var(--mut);font-weight:600;font-size:13px}.calc td.n{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:800px){.calc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tot b{font-size:22px}.panel{padding:16px}.track .pl{width:38px;height:38px;font-size:17px}.track::before{top:18px}.tiles b{font-size:18px}}
+.g3{display:inline-flex;align-items:center;min-height:40px;margin:10px 0 4px;padding:6px 14px;border-radius:99px;border:1px solid #ff3b4e80;background:#ff3b4e14;color:#ffb3bb;font-weight:600;font-size:14px;text-decoration:none}.g3:hover{background:#ff3b4e26}
+.gcard{margin:70px 0 0;padding:26px;border-radius:24px;border:1px solid #ff3b4e60;background:radial-gradient(80% 120% at 0% 0%,#ff3b4e26,transparent 60%),var(--card);display:flex;gap:16px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap}.gcard>div{flex:1 1 420px}.gcard p{margin:.5em 0 0;color:var(--mut);max-width:70ch}
+#lang{min-height:40px;padding:6px 14px;border-radius:99px;background:var(--card);border:1px solid #ff3b4e80;color:var(--ink);font:600 15px Hind,Barlow,sans-serif;cursor:pointer}
+.hg{color:var(--mut);text-decoration:none;font-weight:600;font-size:15px;padding:8px 10px;min-height:40px;display:inline-flex;align-items:center}.hg:hover{color:var(--ink)}
+html[lang=hi] h2,html[lang=hi] h3,html[lang=hi] h4{line-height:1.35;font-style:normal}
+footer a{display:inline-block;margin-top:8px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="plates"><i style="background:#ff3b4e"></i><i style="background:#3b82ff"></i><i style="background:#ffc21a"></i><i style="background:#22c072"></i></span>EAGLE FITNESS <small>Exercise library</small></div>
+  <a class="hg" href="https://claude.ai/artifact/4uaAcJUQA5DkdDxPfm2Ro8" target="_blank" rel="noopener">3D guide</a><button id="lang" type="button">हिंदी</button>
+  <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Search 190+ exercises" aria-label="Search exercises"></div>
+</header>
+<main class="wrap">
+  <div id="ban"></div>
+  <section class="hero">
+    <h1>Tap a muscle.<br>Climb the levels.</h1>
+    <div><p class="lede">From a first sit-to-stand to a pistol squat: every exercise your trainers need, at home, with a Theraband or in the gym. Each one shows the correct posture, the common mistakes and what they damage, and how to fix them.</p><p style="margin:12px 0 0"><a class="btn sm" href="#clinic">Hurt from bad form? Open the Form clinic</a></p></div>
+    <div class="row2"><div class="stats" id="stats"></div><label class="kgc">Calories shown for a client of <input id="kg" type="number" inputmode="decimal" min="25" max="250" value="70" aria-label="Client body weight in kg"> kg</label></div>
+  </section>
+  <div class="main">
+    <section class="stage" aria-label="Body map">
+      <div class="row" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><div class="seg" role="group" aria-label="Body"><button data-sex="m">Male</button><button data-sex="f">Female</button></div><span class="note rowhint">Front and back · tap to choose</span></div>
+      <div class="s3" id="s3"><div class="bigword" id="bigw" aria-hidden="true"></div><div class="tip3" id="tip3" hidden></div><p class="hint">Drag to turn · tap a muscle</p><button type="button" class="turn sm" id="turn3">Turn around</button></div>
+      <div class="figs" id="figs"></div>
+      <div class="hl" id="hl"></div>
+      <div class="chips" id="chips"></div>
+    </section>
+    <section class="panel" id="list" aria-live="polite"></section>
+  </div>
+  <div class="sec"><div><h2>Ready-made workouts</h2><p class="note" style="margin:.3em 0 0">One tap loads the whole workout into the sheet. Swap any exercise for an easier or harder one.</p></div></div>
+  <div class="wk" id="wk"></div>
+  <div class="sec"><div><h2>Pick the client's level</h2><p class="note" style="margin:.3em 0 0">Start one level below where reps are clean. Move up after hitting the top of the rep range on every set for two sessions in a row.</p></div></div>
+  <div class="lvg" id="lvg"></div>
+  <div class="sec" id="clinic"><div><h2 id="clinH">Form clinic: hurt from bad posture?</h2><p class="note" id="clinN" style="margin:.3em 0 0;max-width:70ch">Every exercise card now shows the correct posture, the common wrong posture and what it damages, and how to fix it. If a client already has pain from training with bad form, start here. Trainers coach; a doctor or physiotherapist diagnoses.</p></div></div>
+  <div class="rules" id="rules"><div><b>Pain is a warning sign</b><span>Muscle burn is fine. Sharp or joint pain during an exercise means stop and change it.</span></div><div><b>Warm up 5–10 min</b><span>Walking or cycling before strength work, as the AAOS programs do.</span></div><div><b>Form before load</b><span>Drop one level until every rep is clean, then climb again.</span></div><div><b>Breathe</b><span>Breathe out on the effort; never hold your breath on light work.</span></div><div><b>Emergency in India: 112</b><span>Chest pain, fainting, a fall with a deformed joint or loss of feeling.</span></div></div>
+  <div class="clin" id="clin"></div>
+  <div class="sec"><div><h2>How many calories?</h2><p class="note" style="margin:.3em 0 0">Every exercise, workout and sheet shows an estimate for the client's weight above.</p></div></div>
+  <div class="calc"><div><h3>How we work it out</h3><p style="margin:.5em 0">Calories = <b>MET × 3.5 × body weight (kg) ÷ 200 × minutes</b>. MET is how hard an activity is compared with sitting still, taken from the Compendium of Physical Activities. Minutes include the work and the rest between sets.</p>
+  <p class="note">These are estimates, usually within 20–30%. Fitness level, effort and rest time change the real number. A heart-rate watch gives a closer figure for each client. Add a 10-minute warm-up and cool-down (about MET 3.5) for the whole session.</p>
+  <p class="note">Source: <a href="https://pacompendium.com" target="_blank" rel="noopener" style="color:#ff8a96">Compendium of Physical Activities (pacompendium.com)</a></p></div>
+  <div><h3>MET values used</h3><table><thead><tr><th>Type</th><th class="n">Level 1</th><th class="n">2</th><th class="n">3</th><th class="n">4</th><th class="n">5</th></tr></thead><tbody id="mett"></tbody></table><p class="note">Big moves (squats, deadlifts, lunges, swings, carries, pull-ups, dips, burpees) get 20% more.</p></div></div>
+  <div class="sec"></div>
+  <details class="add" id="addc"><summary>+ Add your own exercise</summary>
+    <p class="note" style="margin-top:0">Saved for every trainer on the team. Add a photo or video from the exercise card after saving.</p>
+    <form class="form" id="addf" style="margin:10px 0 18px">
+      <label>Exercise name *<input name="name" required></label>
+      <label>Muscle<select name="m" id="addm"></select></label>
+      <label>Where<select name="env"><option value="home">Home, bodyweight</option><option value="band">Theraband / bands</option><option value="gym">Gym</option></select></label>
+      <label>Equipment<input name="eq" placeholder="e.g. Chair, Loop band, Cable"></label>
+      <label>Level<select name="lv"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+      <label>Sets × reps<input name="dose" placeholder="3 × 10–12"></label>
+      <label style="grid-column:1/-1">Steps (one per line)<textarea name="steps" rows="3"></textarea></label>
+      <label style="grid-column:1/-1">Coaching cue<input name="cue"></label>
+      <div><button class="pri">Save exercise</button></div>
+    </form>
+  </details>
+  <section class="gcard" id="guide"><div><h2 id="gT">Posture guide · 3D · English + हिंदी</h2><p id="gD">All 33 movement patterns as rotatable 3D models in the correct and wrong posture, why each mistake happens, the injury it causes, the drill that fixes it, and four-phase recovery plans. Every exercise in this library is in it.</p></div><a class="btn pri" id="gB" href="https://claude.ai/artifact/4uaAcJUQA5DkdDxPfm2Ro8" target="_blank" rel="noopener">Open the 3D posture guide →</a></section>
+  <footer><span id="fT">Eagle Fitness · Ahmedabad · Exercise library for our trainers</span><br><a href="https://claude.ai/artifact/4uaAcJUQA5DkdDxPfm2Ro8" target="_blank" rel="noopener">Posture guide (3D · English + हिंदी) →</a></footer>
+</main>
+<div class="ov" id="ov"></div>
+<aside class="dr" id="dr" role="dialog" aria-modal="true" aria-labelledby="dt"></aside>
+<div class="tray" id="tray" hidden></div>
+<div class="toast" id="toast" role="status"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2e37"/><stop offset="1" stop-color="#1a1d23"/></linearGradient>
+<linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a505c"/><stop offset="1" stop-color="#30343d"/></linearGradient>
+<linearGradient id="gh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a4a55"/><stop offset="1" stop-color="#5c2a31"/></linearGradient>
+<linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a45"/><stop offset="1" stop-color="#ff2a44"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feFlood flood-color="#ff3b4e" flood-opacity=".8"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs></svg>
+<script>
+{
+const MUS=[["chest","Chest","f"],["shoulders","Shoulders","fb"],["biceps","Biceps","f"],["triceps","Triceps","b"],["forearms","Forearms & grip","fb"],["abs","Abs","f"],["obliques","Obliques","f"],["traps","Upper back & traps","b"],["lats","Back (lats)","b"],["lowerback","Lower back","b"],["glutes","Glutes","b"],["abductors","Outer hip","b"],["adductors","Inner thigh","f"],["quads","Quads (front thigh)","f"],["hamstrings","Hamstrings","b"],["calves","Calves","b"]];
+const MN=Object.fromEntries(MUS.map(m=>[m[0],m[1]]));
+const ENV={home:"Home",band:"Theraband",gym:"Gym"},ENVL={home:"Home, bodyweight",band:"Theraband & bands",gym:"Gym"};
+const IC={home:'<svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>',band:'<svg viewBox="0 0 24 24"><path d="M4 12c0-4 3-7 8-7s8 3 8 7-3 7-8 7-8-3-8-7z"/><path d="M8 12c0-2 2-3 4-3s4 1 4 3-2 3-4 3-4-1-4-3z"/></svg>',gym:'<svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg>',all:'<svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>'};
+const LV=[["Beginner","New to exercise, older adults, returning after injury","Needs hands to stand up from a chair, or under 5 knee push-ups","2 × 10–12"],["Novice","Moves well but has little strength","15 box squats, 10 knee push-ups, 20 s plank","3 × 10–12"],["Intermediate","Trains regularly, good form on the basics","20 squats, 10 full push-ups, 45 s plank","3 × 8–12"],["Advanced","Strong and wants a challenge","10 split squats each leg, 20 push-ups, 60 s plank","4 × 6–10"],["Athlete","Very strong and skilled","Pull-ups, pistol to a box, 90 s plank","4 × 4–8"]];
+const RAW=[
+["Wall push-up","chest","home","Wall",1,"Hands on a wall at chest height, feet a step back; Bend elbows to bring chest to the wall; Push back to straight arms","Body stays in one straight line from head to heels"],
+["Incline push-up","chest","home","Table or kitchen counter",1,"Hands on a sturdy table edge, body straight; Lower chest to the edge; Press away","Lower the surface over weeks to make it harder"],
+["Knee push-up","chest","home","Mat",2,"Hands under shoulders, knees on the mat; Lower chest between hands; Press up","Keep hips in line with shoulders, don't pike"],
+["Push-up","chest","home","Floor",3,"Plank on hands and toes; Lower until chest is a fist from the floor; Press up","Elbows at about 45° from the body"],
+["Decline push-up","chest","home","Chair or step",4,"Feet on a chair, hands on the floor; Lower chest under control; Press up","Squeeze glutes so the back doesn't sag"],
+["Archer push-up","chest","home","Floor",5,"Hands very wide; Lower towards one hand while the other arm straightens; Alternate sides","Slow 3-second lowering"],
+["Band chest press","chest","band","Theraband, door anchor",2,"Anchor band behind at chest height; Step forward, hands at chest; Press forward to straight arms, return slowly","Stagger the stance for balance"],
+["Band chest fly","chest","band","Theraband, door anchor",3,"Anchor behind, arms open with soft elbows; Hug the arms together in front; Open slowly","Keep the elbow angle fixed"],
+["Banded push-up","chest","band","Theraband",4,"Band across the upper back, ends under the hands; Do a full push-up","Band adds most resistance at the top"],
+["Machine chest press","chest","gym","Chest press machine",1,"Seat so handles are at mid-chest; Press out; Return slowly","Shoulder blades stay back on the pad"],
+["Dumbbell bench press","chest","gym","Dumbbells, bench",2,"Lie on bench, dumbbells over chest; Lower to chest level; Press up","Feet flat, slight arch, wrists stacked"],
+["Incline dumbbell press","chest","gym","Dumbbells, incline bench",3,"Bench at 30°; Lower dumbbells to upper chest; Press up","Targets the upper chest"],
+["Barbell bench press","chest","gym","Barbell, bench, spotter",3,"Grip just wider than shoulders; Lower bar to lower chest; Press up and slightly back","Always use safety pins or a spotter"],
+["Cable fly","chest","gym","Cable machine",2,"Handles at shoulder height, step forward; Bring hands together in an arc; Return slowly","Think about hugging a big tree"],
+["Weighted dip","chest","gym","Dip bars, belt",5,"Lean forward slightly on the bars; Lower until shoulders are just below elbows; Press up","Stop if the front of the shoulder hurts"],
+["Wall slide","shoulders","home","Wall",1,"Back and arms against a wall in a goalpost shape; Slide arms up keeping contact; Slide down","Ribs down, don't arch the lower back"],
+["Plank shoulder tap","shoulders","home","Floor",2,"High plank, feet wide; Tap opposite shoulder; Alternate without rocking hips","Slow is harder and better"],
+["Pike push-up","shoulders","home","Floor",3,"Hips high in an upside-down V; Lower head towards the floor between hands; Press back","Head goes slightly forward of the hands"],
+["Elevated pike push-up","shoulders","home","Chair or step",4,"Feet on a chair, hips high; Lower head towards floor; Press up","Closer to vertical means more shoulder load"],
+["Wall handstand hold","shoulders","home","Wall",5,"Walk feet up the wall, hands a hand-length from it; Hold with arms locked","Only for clients with healthy shoulders and wrists","3 × 20–40 s"],
+["Band front raise","shoulders","band","Theraband",1,"Stand on band, hands at thighs; Raise straight arms to shoulder height; Lower slowly","No swinging"],
+["Band lateral raise","shoulders","band","Theraband",2,"Stand on band, hands at sides; Raise arms out to shoulder height; Lower slowly","Lead with the elbows, thumbs neutral"],
+["Band overhead press","shoulders","band","Theraband",2,"Stand on band, hands at shoulders; Press overhead; Lower to shoulders","Squeeze glutes so the back doesn't arch"],
+["Band face pull","shoulders","band","Theraband, door anchor",2,"Anchor at face height; Pull towards the eyes, elbows high and wide; Return slowly","Great for posture and rear shoulders"],
+["Seated dumbbell press","shoulders","gym","Dumbbells, bench",2,"Sit upright, dumbbells at shoulders; Press overhead; Lower to ear level","Don't let the lower back peel off the bench"],
+["Dumbbell lateral raise","shoulders","gym","Dumbbells",2,"Slight forward lean; Raise arms out to shoulder height; Lower in 3 seconds","Light weight, strict form"],
+["Arnold press","shoulders","gym","Dumbbells",3,"Start palms facing you at chin; Rotate palms out as you press up; Reverse on the way down","Smooth rotation, no jerking"],
+["Rear-delt fly","shoulders","gym","Dumbbells or pec-deck",2,"Hinge forward, arms hanging; Open arms out to the sides; Lower slowly","Squeeze between the shoulder blades"],
+["Barbell overhead press","shoulders","gym","Barbell",4,"Bar on front of shoulders; Press straight up, head through at the top; Lower to chin","Brace abs and glutes hard"],
+["Towel isometric curl","biceps","home","Towel",1,"Stand on a towel, hold both ends, elbows at 90°; Pull up hard against it","Breathe steadily, don't hold breath","3 × 20 s"],
+["Backpack curl","biceps","home","Backpack with books or water bottles",2,"Hold the backpack straps, palms up; Curl up; Lower in 3 seconds","Elbows stay pinned to the sides"],
+["Chin-up negative","biceps","home","Pull-up bar",4,"Jump or step to the top, chin over bar; Lower as slowly as possible","Aim for a 5-second lowering","3 × 3–5"],
+["Chin-up","biceps","home","Pull-up bar",5,"Palms facing you, hang straight; Pull chin over bar; Lower fully","Full hang at the bottom every rep"],
+["Band bicep curl","biceps","band","Theraband",1,"Stand on band, palms forward; Curl hands to shoulders; Lower slowly","Elbows still, no leaning back"],
+["Band hammer curl","biceps","band","Theraband",2,"Stand on band, palms facing each other; Curl up; Lower slowly","Works the forearm too"],
+["Dumbbell curl","biceps","gym","Dumbbells",1,"Palms forward, arms straight; Curl up; Lower slowly","Don't swing the body"],
+["Hammer curl","biceps","gym","Dumbbells",2,"Palms facing each other; Curl up; Lower slowly","Thumbs lead the movement"],
+["Cable curl","biceps","gym","Cable machine",2,"Low pulley, straight bar; Curl to chest; Lower slowly","Constant tension through the range"],
+["EZ-bar curl","biceps","gym","EZ bar",3,"Grip the angled part; Curl to chest; Lower slowly","Easier on the wrists than a straight bar"],
+["Incline dumbbell curl","biceps","gym","Dumbbells, incline bench",3,"Sit back on a 45° bench, arms hanging; Curl up; Lower fully","Long stretch at the bottom"],
+["Bench dip, bent knees","triceps","home","Chair or bench",2,"Hands on chair edge, knees bent at 90°; Lower until elbows reach 90°; Press up","Keep the back close to the chair"],
+["Close-grip knee push-up","triceps","home","Mat",2,"Knees down, hands under shoulders; Lower with elbows brushing ribs; Press up","Elbows point back, not out"],
+["Bench dip, straight legs","triceps","home","Chair or bench",3,"Legs straight, heels on floor; Lower to 90°; Press up","Stop if shoulders pinch"],
+["Diamond push-up","triceps","home","Floor",4,"Hands together under chest in a diamond; Lower chest to hands; Press up","Do it from knees first"],
+["Parallel bar dip","triceps","home","Dip bars or two sturdy chairs",5,"Support on straight arms, body upright; Lower to 90°; Press up","Stay upright to target triceps"],
+["Band triceps pushdown","triceps","band","Theraband, door anchor",1,"Anchor high; Elbows at sides, push hands down to thighs; Return slowly","Only the forearms move"],
+["Band overhead extension","triceps","band","Theraband",2,"Stand on band, hands behind head; Straighten arms overhead; Lower slowly","Elbows point forward"],
+["Band kickback","triceps","band","Theraband",2,"Hinge forward, elbow at side; Straighten arm back; Return","Hold the top for one second"],
+["Cable pushdown","triceps","gym","Cable machine, rope",1,"Elbows at sides; Push rope down and apart; Return to 90°","Lock the elbows in place"],
+["Dumbbell overhead extension","triceps","gym","Dumbbell",2,"Hold one dumbbell overhead with both hands; Lower behind head; Press up","Ribs down, elbows in"],
+["Skull crusher","triceps","gym","EZ bar, bench",3,"Lie on bench, bar over forehead; Lower towards forehead; Extend","Use a spotter or light weight"],
+["Close-grip bench press","triceps","gym","Barbell, bench",4,"Hands shoulder-width; Lower to lower chest with elbows tucked; Press","Not too narrow; protects the wrists"],
+["Water-bottle wrist curl","forearms","home","Water bottles",1,"Forearm on thigh, palm up; Curl wrist up; Lower slowly","Small range, slow tempo"],
+["Bucket farmer carry","forearms","home","Two filled buckets",2,"Hold a bucket in each hand; Walk tall for the set distance","Shoulders down and back","3 × 30 m"],
+["Dead hang","forearms","home","Pull-up bar",3,"Hang from a bar with straight arms","Builds grip and decompresses the spine","3 × 20–40 s"],
+["Band wrist extension","forearms","band","Theraband",1,"Stand on band, palm down, forearm on thigh; Lift back of the hand; Lower slowly","Helps tennis elbow rehab"],
+["Band wrist flexion","forearms","band","Theraband",1,"Palm up, forearm on thigh; Curl the wrist up; Lower slowly","Slow 3-second lowering"],
+["Dumbbell wrist curl","forearms","gym","Dumbbells",1,"Forearms on bench, palms up; Curl wrists; Lower","Let the dumbbell roll to fingertips for range"],
+["Reverse curl","forearms","gym","EZ bar or dumbbells",2,"Palms down; Curl up; Lower slowly","Works the top of the forearm"],
+["Farmer's walk","forearms","gym","Heavy dumbbells or kettlebells",3,"Pick up heavy weights; Walk tall for distance","Brace like a plank on legs","4 × 30 m"],
+["Plate pinch","forearms","gym","Two weight plates",4,"Pinch two plates together smooth side out; Hold","Fingers and thumb only","3 × 20–30 s"],
+["Dead bug","abs","home","Mat",1,"Lie on back, arms up, knees at 90°; Lower opposite arm and leg; Return and switch","Lower back stays pressed to the floor"],
+["Crunch","abs","home","Mat",1,"Knees bent, hands across chest; Curl shoulders off the floor; Lower slowly","Chin tucked, ribs to hips"],
+["Forearm plank","abs","home","Mat",2,"Elbows under shoulders, body straight; Hold","Squeeze glutes, push the floor away","3 × 20–45 s"],
+["Reverse crunch","abs","home","Mat",2,"Knees at 90° above hips; Curl hips off the floor; Lower slowly","Don't swing the legs"],
+["Hollow body hold","abs","home","Mat",3,"Lie on back, arms and legs extended a few cm off the floor; Hold","Bend the knees to make it easier","3 × 20–30 s"],
+["Hanging knee raise","abs","home","Pull-up bar",4,"Hang from bar; Raise knees to chest; Lower slowly","Curl the pelvis up, don't just lift legs"],
+["Towel rollout","abs","home","Towel on smooth floor",5,"Kneel with hands on a towel; Slide hands forward as far as you can control; Pull back","Keep the back flat, not sagging"],
+["Band dead bug","abs","band","Theraband anchored behind",2,"Dead bug holding a band anchored behind the head; Extend legs one at a time","Band forces the abs to work harder"],
+["Kneeling band crunch","abs","band","Theraband, door anchor",3,"Kneel facing an anchor set high, band at the head; Crunch down towards the knees; Return","Move from the abs, not the hips"],
+["Cable crunch","abs","gym","Cable machine, rope",2,"Kneel, rope beside the head; Crunch elbows to knees; Return","Round the spine, hips stay still"],
+["Decline sit-up","abs","gym","Decline bench",3,"Feet hooked on decline bench; Sit up; Lower slowly","Arms across the chest"],
+["Ab wheel rollout","abs","gym","Ab wheel",4,"Kneel holding the wheel; Roll out; Pull back with the abs","Go only as far as the back stays flat"],
+["Hanging leg raise","abs","gym","Pull-up bar",5,"Hang from bar; Raise straight legs to hip height or higher; Lower slowly","No swinging"],
+["Standing side crunch","obliques","home","None",1,"Hand behind head; Bring elbow and knee together at the side; Alternate","Good for older clients"],
+["Side plank on knees","obliques","home","Mat",1,"Elbow under shoulder, knees bent; Lift hips; Hold","Straight line from head to knees","2 × 15–30 s each"],
+["Bicycle crunch","obliques","home","Mat",2,"Lie on back; Bring elbow towards opposite knee while the other leg extends; Alternate","Slow and controlled"],
+["Side plank","obliques","home","Mat",2,"Elbow under shoulder, legs straight; Lift hips; Hold","Hips stacked, don't roll back","3 × 20–40 s each"],
+["Russian twist","obliques","home","Mat",3,"Sit leaning back, feet down; Rotate the torso side to side; Lift feet for more challenge","Move the ribs, not just the arms"],
+["Side plank hip dip","obliques","home","Mat",3,"Side plank; Lower hip a few cm; Lift back up","Control the dip"],
+["Windshield wiper","obliques","home","Mat or bar",5,"Lie on back, legs straight up; Lower legs to one side; Return and switch","Shoulders stay on the floor"],
+["Pallof press","obliques","band","Theraband, door anchor",2,"Stand side-on to the anchor, band at chest; Press hands straight out; Hold 2 s and return","Don't let the band twist you"],
+["Band woodchop","obliques","band","Theraband, door anchor",3,"Anchor high to one side; Pull diagonally down across the body; Return","Pivot the back foot"],
+["Dumbbell side bend","obliques","gym","Dumbbell",1,"Dumbbell in one hand; Bend sideways; Return upright","Stay in one plane, no leaning forward"],
+["Cable woodchop","obliques","gym","Cable machine",2,"Pulley high; Pull diagonally across the body; Return","Rotate through the upper back"],
+["Suitcase carry","obliques","gym","One dumbbell or kettlebell",3,"Heavy weight in one hand; Walk tall without leaning","Fight the lean","3 × 30 m each"],
+["Landmine rotation","obliques","gym","Barbell in landmine",4,"Hold the bar end with straight arms; Rotate side to side","Hips turn with the bar"],
+["Sit-to-stand","quads","home","Chair",1,"Sit at the chair edge, feet hip-width; Stand up without hands; Sit down slowly","Use hands on thighs if needed at first"],
+["Table squat (box squat)","quads","home","Chair or low table",1,"Stand in front of a chair; Sit back until you touch it; Stand up","Knees follow the toes"],
+["Wall sit","quads","home","Wall",2,"Back on wall, slide down to knees at 90°; Hold","Weight in the heels","3 × 20–45 s"],
+["Bodyweight squat","quads","home","None",2,"Feet shoulder-width; Sit down between the heels; Stand up","Chest up, heels down"],
+["Step-up","quads","home","Stair or sturdy step",2,"Foot fully on the step; Push through that foot to stand up; Lower slowly","Don't push off the back foot"],
+["Split squat","quads","home","None",3,"Long stance, back heel up; Lower back knee towards floor; Push up","Front knee over the middle of the foot"],
+["Bulgarian split squat","quads","home","Chair or sofa",4,"Back foot on a chair; Lower until front thigh is level; Push up","Torso slightly forward for more glutes"],
+["Pistol squat to box","quads","home","Chair or box",5,"Stand on one leg, other leg forward; Sit to the box on one leg; Stand up","Lower the box over time"],
+["Band leg extension","quads","band","Theraband, chair",1,"Sit, band around ankle anchored behind the chair leg; Straighten the knee; Lower slowly","Common knee-rehab exercise"],
+["Mini-band squat","quads","band","Loop band",2,"Loop band above the knees; Squat while pushing knees out","Stops knees caving in"],
+["Band squat","quads","band","Theraband",3,"Stand on band, ends at shoulders; Squat down and up","Resistance builds at the top"],
+["Leg press","quads","gym","Leg press machine",1,"Feet hip-width on platform; Lower until knees reach 90°; Press","Don't lock the knees out hard"],
+["Leg extension","quads","gym","Leg extension machine",1,"Pad on lower shins; Straighten knees; Lower slowly","Pause at the top"],
+["Goblet squat","quads","gym","Dumbbell or kettlebell",2,"Hold weight at chest; Squat between the heels; Stand","Elbows inside the knees at the bottom"],
+["Dumbbell walking lunge","quads","gym","Dumbbells",3,"Step forward and lower the back knee; Push up and step through","Tall torso"],
+["Barbell back squat","quads","gym","Barbell, rack",3,"Bar on upper back; Squat to parallel or below; Stand","Brace before every rep, use safety pins"],
+["Front squat","quads","gym","Barbell, rack",4,"Bar on front of shoulders, elbows high; Squat deep; Stand","Elbows up keeps the chest up"],
+["Pillow squeeze","adductors","home","Pillow or ball",1,"Lie on back, knees bent, pillow between knees; Squeeze; Hold 5 s and release","Good for groin and knee rehab","2 × 10 × 5 s"],
+["Sumo squat","adductors","home","None",2,"Wide stance, toes out; Squat down; Stand","Knees track over toes"],
+["Side-lying adductor raise","adductors","home","Mat",2,"Lie on side, top leg bent in front; Lift the bottom leg; Lower slowly","Small range is normal"],
+["Short Copenhagen plank","adductors","home","Bench or sofa",3,"Side plank with top knee on a bench; Lift hips; Hold","Short lever is easier","3 × 15–20 s each"],
+["Copenhagen plank","adductors","home","Bench or sofa",5,"Side plank with top ankle on a bench, bottom leg free; Lift hips; Hold","Excellent for footballers and runners","3 × 15–30 s each"],
+["Band adduction","adductors","band","Theraband, door anchor",2,"Band around ankle anchored to the side; Pull the leg across the body; Return slowly","Stand tall, hold a support"],
+["Adductor machine","adductors","gym","Hip adductor machine",1,"Legs open on the pads; Squeeze legs together; Return slowly","Control the opening"],
+["Dumbbell sumo squat","adductors","gym","Dumbbell",2,"Wide stance, hold dumbbell hanging; Squat; Stand","Sit straight down"],
+["Cable adduction","adductors","gym","Cable machine, ankle strap",2,"Strap on the inside ankle; Pull across the body; Return","Hold the frame for balance"],
+["Scapular push-up","traps","home","Floor or wall",1,"Plank with straight arms; Let shoulder blades come together; Push them apart","Arms stay straight the whole time"],
+["Prone Y-T-W raise","traps","home","Mat",1,"Lie face down; Lift arms in a Y, then T, then W shape; Hold each 2 s","Thumbs up, neck long"],
+["Doorframe row","traps","home","Doorframe",2,"Hold both sides of a doorframe, lean back; Pull chest to the frame; Lower","Walk feet closer for harder"],
+["Band pull-apart","traps","band","Theraband",1,"Hold band at shoulder height, arms straight; Pull apart to chest; Return","Squeeze shoulder blades together"],
+["Band shrug","traps","band","Theraband",1,"Stand on band; Shrug shoulders to ears; Lower slowly","No rolling the shoulders"],
+["Band row","traps","band","Theraband, door anchor",2,"Anchor at chest height; Pull elbows back past the ribs; Return","Chest tall, shoulders down"],
+["Dumbbell shrug","traps","gym","Dumbbells",1,"Dumbbells at sides; Shrug up; Hold 1 s; Lower","Straight up and down"],
+["Cable face pull","traps","gym","Cable machine, rope",2,"Rope at face height; Pull to the eyes, elbows high; Return","Rotate hands back at the end"],
+["Seated cable row","traps","gym","Cable row machine",2,"Sit tall; Pull handle to the stomach; Return with a stretch","Don't rock the torso"],
+["Barbell shrug","traps","gym","Barbell",3,"Hold bar at thighs; Shrug up; Lower","Use straps if grip fails"],
+["Towel lat pulldown","lats","home","Towel",1,"Hold a towel overhead, pulled tight; Pull elbows down to the ribs; Return","Keep pulling the towel apart"],
+["Table row, bent knees","lats","home","Sturdy table",2,"Lie under a table, hold the edge; Pull chest to the table; Lower","Only use a very sturdy table"],
+["Inverted row","lats","home","Table, bar or rings",3,"Body straight under a bar; Pull chest to the bar; Lower","Straight legs make it harder"],
+["Pull-up negative","lats","home","Pull-up bar",4,"Start at the top; Lower in 5 seconds to a hang","Build towards full pull-ups","3 × 3–5"],
+["Pull-up","lats","home","Pull-up bar",5,"Palms away, hang straight; Pull chin over the bar; Lower fully","No kipping"],
+["Seated band row","lats","band","Theraband",1,"Sit, legs straight, band around feet; Pull elbows back; Return","Sit tall"],
+["Band lat pulldown","lats","band","Theraband, door anchor",2,"Anchor high, kneel; Pull hands to upper chest; Return","Lead with the elbows"],
+["Band straight-arm pulldown","lats","band","Theraband, door anchor",2,"Anchor high; Arms straight, pull hands to thighs; Return","Feel it under the armpits"],
+["Band-assisted pull-up","lats","band","Thick loop band, bar",4,"Loop band over the bar, knee or foot in the band; Do pull-ups","Use a lighter band as they get stronger"],
+["Lat pulldown","lats","gym","Lat pulldown machine",1,"Grip just wider than shoulders; Pull bar to upper chest; Return","Lean back slightly, no swinging"],
+["One-arm dumbbell row","lats","gym","Dumbbell, bench",2,"Hand and knee on bench; Row dumbbell to the hip; Lower","Pull towards the back pocket"],
+["Barbell bent-over row","lats","gym","Barbell",3,"Hinge to 45°, flat back; Row bar to lower ribs; Lower","Brace the lower back"],
+["Weighted pull-up","lats","gym","Pull-up bar, belt",5,"Add weight with a belt or vest; Full pull-ups","Only after 10 clean bodyweight reps"],
+["Bird dog","lowerback","home","Mat",1,"On hands and knees; Reach opposite arm and leg out; Return and switch","Hips stay level, like balancing a cup on the back"],
+["Superman","lowerback","home","Mat",2,"Lie face down; Lift arms, chest and legs a little; Hold 2 s and lower","Small lift, long body"],
+["Bodyweight good morning","lowerback","home","None",2,"Hands behind head, soft knees; Hinge hips back with a flat back; Stand up","Push hips back like closing a car door"],
+["Single-leg Romanian deadlift","lowerback","home","None",3,"Stand on one leg; Hinge forward as the back leg lifts; Return","Hold a wall at first"],
+["Band deadlift","lowerback","band","Theraband",2,"Stand on band, hold ends; Hinge down with a flat back; Stand up","Squeeze glutes at the top"],
+["Band good morning","lowerback","band","Theraband",3,"Stand on band, loop it behind the neck; Hinge forward; Stand up","Neutral spine throughout"],
+["45° back extension","lowerback","gym","Back extension bench",2,"Hips on the pad; Lower the torso; Raise to a straight line","Don't over-arch at the top"],
+["Kettlebell swing","lowerback","gym","Kettlebell",3,"Hike the bell back between the legs; Snap hips forward to swing it to chest height; Repeat","Power from the hips, not the arms"],
+["Romanian deadlift","lowerback","gym","Barbell or dumbbells",3,"Soft knees; Slide weight down the thighs to mid-shin; Stand up","Flat back, hips go back"],
+["Deadlift","lowerback","gym","Barbell",4,"Bar over mid-foot; Grip, brace, push the floor away; Lower with control","Bar stays against the legs"],
+["Glute bridge","glutes","home","Mat",1,"Lie on back, knees bent; Push through heels to lift hips; Lower slowly","Squeeze glutes at the top for 2 s"],
+["Donkey kick","glutes","home","Mat",1,"On hands and knees; Push one foot up to the ceiling, knee bent; Lower","Don't arch the lower back"],
+["Sofa hip thrust","glutes","home","Sofa or bench",2,"Upper back on sofa edge, knees bent; Drive hips up; Lower","Chin tucked, ribs down"],
+["Reverse lunge","glutes","home","None",2,"Step back and lower the back knee; Push up through the front heel","Easier on the knees than forward lunges"],
+["Single-leg glute bridge","glutes","home","Mat",3,"One foot down, other leg up; Lift hips; Lower","Hips stay level"],
+["Single-leg hip thrust","glutes","home","Sofa or bench",4,"Shoulders on sofa, one foot down; Drive hips up; Lower","Pause 2 s at the top"],
+["Skater squat","glutes","home","Mat or cushion",5,"Stand on one leg; Lower the back knee to a cushion; Stand","Lean the chest forward"],
+["Mini-band glute bridge","glutes","band","Loop band",2,"Band above knees; Bridge up while pushing knees out","Knees stay wide all the way"],
+["Band glute kickback","glutes","band","Loop band or Theraband",2,"Band around ankles or under the hands; Kick one leg back; Return","No swinging"],
+["Banded hip thrust","glutes","band","Theraband",3,"Band across the hips, ends under the hands; Hip thrust from a sofa","Band is tightest at the top"],
+["Cable kickback","glutes","gym","Cable machine, ankle strap",2,"Strap on ankle, hinge slightly; Kick the leg back; Return","Squeeze at the end"],
+["Dumbbell step-up","glutes","gym","Dumbbells, box",3,"Hold dumbbells; Step up through the front foot; Lower slowly","Higher box means more glutes"],
+["Barbell hip thrust","glutes","gym","Barbell, bench, pad",3,"Upper back on bench, bar over hips with a pad; Drive hips up; Lower","Shins vertical at the top"],
+["Sumo deadlift","glutes","gym","Barbell",4,"Wide stance, hands inside knees; Push the floor apart and stand; Lower","Chest up, knees out"],
+["Clamshell","abductors","home","Mat",1,"Lie on side, knees bent; Open the top knee; Close slowly","Hips stacked, don't roll back"],
+["Side-lying leg raise","abductors","home","Mat",1,"Lie on side, legs straight; Lift top leg; Lower slowly","Toes point forward, not up"],
+["Fire hydrant","abductors","home","Mat",2,"On hands and knees; Lift one knee out to the side; Lower","Body stays square"],
+["Lateral lunge","abductors","home","None",3,"Big step to the side; Sit back into that hip; Push back to standing","Other leg straight"],
+["Side plank leg raise","abductors","home","Mat",4,"Side plank; Lift the top leg; Lower","Hard: build to it slowly"],
+["Banded clamshell","abductors","band","Loop band",2,"Band above knees; Clamshell","Slow lowering"],
+["Lateral band walk","abductors","band","Loop band",2,"Band above knees or ankles, half squat; Step sideways","Feet never touch","3 × 10 steps each way"],
+["Monster walk","abductors","band","Loop band",2,"Band at ankles, half squat; Walk forward diagonally","Stay low, toes forward","3 × 10 steps"],
+["Banded side-lying raise","abductors","band","Loop band",3,"Band at ankles; Side-lying leg raise","Control the lowering"],
+["Hip abductor machine","abductors","gym","Hip abductor machine",1,"Pads on outside of knees; Push legs out; Return slowly","Lean forward slightly for more glutes"],
+["Cable hip abduction","abductors","gym","Cable machine, ankle strap",2,"Strap on outside ankle; Lift leg out to the side; Return","Stand tall"],
+["Glute bridge hold, feet far","hamstrings","home","Mat",1,"Bridge with heels further from the hips; Hold","Feel the back of the thigh","3 × 20–30 s"],
+["Hamstring walkout","hamstrings","home","Mat",3,"Bridge up; Walk heels out in small steps; Walk back","Keep hips up"],
+["Towel leg curl","hamstrings","home","Towel on smooth floor",3,"Bridge with heels on a towel; Slide heels in and out","Hips stay high"],
+["Single-leg towel curl","hamstrings","home","Towel on smooth floor",4,"Same as towel leg curl on one leg","Slow out, faster in"],
+["Nordic curl negative","hamstrings","home","Partner or sofa to hold feet",5,"Kneel, feet held; Lower the body forward slowly; Catch with hands","Best exercise for hamstring injury prevention","3 × 3–5"],
+["Prone band leg curl","hamstrings","band","Theraband, anchor",1,"Lie face down, band around ankle anchored at feet; Curl heel to glute; Return","Hips stay down"],
+["Band Romanian deadlift","hamstrings","band","Theraband",2,"Stand on band; Hinge with soft knees; Stand","Slow on the way down"],
+["Lying leg curl","hamstrings","gym","Leg curl machine",1,"Pad above heels; Curl heels to glutes; Lower slowly","Hips pressed down"],
+["Seated leg curl","hamstrings","gym","Seated leg curl machine",1,"Pad on lower calves; Curl down; Return","Great stretch at the top"],
+["Dumbbell Romanian deadlift","hamstrings","gym","Dumbbells",2,"Hinge with dumbbells along the thighs; Stand","Feel the stretch, flat back"],
+["Barbell Romanian deadlift","hamstrings","gym","Barbell",3,"Soft knees; Hinge to mid-shin; Stand","Bar close to the legs"],
+["Nordic curl","hamstrings","gym","Nordic bench or partner",5,"Lower all the way and pull back up","Elite level"],
+["Seated calf raise","calves","home","Chair",1,"Sit, feet flat; Lift heels; Lower slowly","Weight on the knees makes it harder"],
+["Standing calf raise","calves","home","Wall for support",1,"Hold a wall; Rise onto the toes; Lower slowly","Pause at the top"],
+["Step-edge calf raise","calves","home","Stair",2,"Balls of the feet on a step; Lower heels below the step; Rise","Full stretch at the bottom"],
+["Single-leg calf raise","calves","home","Stair",3,"One foot on the step edge; Full raise; Lower","Aim for 20 clean reps"],
+["Pogo hops","calves","home","None",4,"Small quick hops on the balls of the feet","Stiff ankles, quiet landings","3 × 20–30"],
+["Band calf press","calves","band","Theraband",1,"Sit, band around the ball of the foot; Point the toes; Return slowly","Good for ankle rehab"],
+["Standing calf raise machine","calves","gym","Calf raise machine",2,"Shoulders under pads; Rise up; Lower deep","Slow 3-second lowering"],
+["Leg press calf press","calves","gym","Leg press machine",2,"Balls of feet on platform edge; Push with the toes; Return","Keep knees soft, not locked"],
+["Dumbbell single-leg calf raise","calves","gym","Dumbbell, step",3,"Dumbbell in one hand, stand on one leg on a step; Raise and lower","Hold a support with the other hand"]];
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const BASE=RAW.map(([name,m,env,eq,lv,steps,cue,dose])=>({id:slug(name)+"-"+env,name,m,env,eq,lv,steps:steps.split("; "),cue,dose:dose||LV[lv-1][3]}));
+const WK=[["Beginner full body at home","#22c072","Level 1–2 · no equipment","Sit-to-stand: easier version first, then Table squat",["table-squat-box-squat-home","wall-push-up-home","doorframe-row-home","glute-bridge-home","dead-bug-home","standing-calf-raise-home","side-plank-on-knees-home"]],
+["Theraband total body","#ffc21a","Level 2–3 · one band set + door anchor","",["band-squat-band","band-chest-press-band","band-row-band","band-overhead-press-band","lateral-band-walk-band","band-romanian-deadlift-band","pallof-press-band","band-bicep-curl-band","band-triceps-pushdown-band"]],
+["Gym: upper body","#3b82ff","Level 2–3 · machines and dumbbells","",["dumbbell-bench-press-gym","lat-pulldown-gym","seated-dumbbell-press-gym","one-arm-dumbbell-row-gym","cable-face-pull-gym","dumbbell-curl-gym","cable-pushdown-gym"]],
+["Gym: lower body","#ff3b4e","Level 2–4 · barbell, dumbbells, machines","",["goblet-squat-gym","romanian-deadlift-gym","barbell-hip-thrust-gym","leg-press-gym","lying-leg-curl-gym","standing-calf-raise-machine-gym","cable-woodchop-gym"]]];
+/* ---------- form guide: correct posture, mistakes, fixes, sources ---------- */
+const SRC={
+ace_push:["ACE · Push-up","https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/"],
+ace_pushart:["ACE · Perfecting the push-up for all levels","https://www.acefitness.org/resources/pros/expert-articles/7265/perfecting-the-push-up-for-all-levels/"],
+ace_chest:["ACE · Chest press","https://www.acefitness.org/resources/everyone/exercise-library/19/chest-press/"],
+ace_chestart:["ACE · Evidence-based chest training","https://www.acefitness.org/resources/pros/expert-articles/8972/be-a-chest-day-champion-an-evidence-based-approach-to-training-the-chest/"],
+ace_tri:["ACE · Study: best triceps exercises","https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/"],
+ace_ohp:["ACE · Seated overhead press","https://www.acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press/"],
+ace_shrug:["ACE · Shrug","https://www.acefitness.org/resources/everyone/exercise-library/72/shrug/"],
+ace_curl:["ACE · Biceps curl","https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/"],
+ace_pulldown:["ACE · Seated lat pulldown","https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/"],
+ace_row:["ACE · Bent-over row","https://www.acefitness.org/resources/everyone/exercise-library/12/bent-over-row/"],
+ace_crunch:["ACE · Crunch","https://www.acefitness.org/resources/everyone/exercise-library/52/crunch/"],
+ace_abs:["ACE · Evidence-based ab training","https://www.acefitness.org/resources/pros/expert-articles/8989/crunch-time-an-evidence-based-approach-to-training-the-abs/"],
+ace_plank:["ACE · Front plank","https://www.acefitness.org/resources/everyone/exercise-library/32/front-plank/"],
+ace_sideplank:["ACE · Side plank (modified)","https://www.acefitness.org/resources/everyone/exercise-library/99/side-plank-modified/"],
+ace_chop:["ACE · Standing wood chop","https://www.acefitness.org/resources/everyone/exercise-library/108/standing-wood-chop/"],
+ace_pallof:["ACE · Anti-rotation progression","https://www.acefitness.org/resources/pros/expert-articles/5625/7-exercises-to-create-an-anti-rotation-progression-sequence/"],
+ace_squat:["ACE · Bodyweight squat","https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/"],
+ace_revlunge:["ACE · Reverse lunge","https://www.acefitness.org/resources/everyone/exercise-library/319/reverse-lunge/"],
+ace_latlunge:["ACE · Lateral lunge","https://www.acefitness.org/resources/everyone/exercise-library/364/lateral-lunge/"],
+ace_rdl:["ACE · Technique series: Romanian deadlift","https://www.acefitness.org/continuing-education/prosource/january-2016/5767/ace-technique-series-romanian-deadlift/"],
+ace_slrdl:["ACE · Single-leg Romanian deadlift","https://www.acefitness.org/resources/everyone/exercise-library/329/single-leg-romanian-deadlift/"],
+ace_swing:["ACE · Kettlebell swing","https://www.acefitness.org/resources/everyone/exercise-library/391/swing/"],
+ace_bridge:["ACE · Glute bridge","https://www.acefitness.org/resources/everyone/exercise-library/66/glute-bridge/"],
+ace_birddog:["ACE · Bird dog","https://www.acefitness.org/resources/everyone/exercise-library/14/bird-dog/"],
+ace_hams:["ACE · Hamstrings blueprint","https://www.acefitness.org/resources/pros/expert-articles/9015/the-hamstrings-blueprint-evidence-based-exercises-for-better-function/"],
+ace_calf:["ACE · Calf raise","https://www.acefitness.org/resources/everyone/exercise-library/294/calf-raise/"],
+nasm_ohsa:["NASM · Overhead squat assessment","https://www.nasm.org/resource-center/blog/training/how-to-perform-an-overhead-squat-assessment-osa"],
+nasm_lcs:["NASM · Lower crossed syndrome","https://www.nasm.org/resource-center/blog/recovery/lower-crossed-syndrome"],
+mayo_squat:["Mayo Clinic · Squat video","https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/squat/vid-20084663"],
+mayo_lunge:["Mayo Clinic · Lunge video","https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/lunge/vid-20084662"],
+nhs_posture:["NHS · Common posture mistakes and fixes","https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/common-posture-mistakes-and-fixes/"],
+nhs_back:["NHS · Back pain","https://www.nhs.uk/conditions/back-pain/"],
+nhs_knee:["NHS · Knee pain","https://www.nhs.uk/symptoms/knee-pain/"],
+nhs_shoulder:["NHS · Shoulder pain","https://www.nhs.uk/symptoms/shoulder-pain/"],
+nhs_neck:["NHS · Neck pain","https://www.nhs.uk/symptoms/neck-pain-and-stiff-neck/"],
+nhs_elbow:["NHS · Elbow and arm pain","https://www.nhs.uk/symptoms/elbow-and-arm-pain/"],
+nhs_sprain:["NHS · Sprains and strains","https://www.nhs.uk/conditions/sprains-and-strains/"],
+nhs_sport:["NHS · Sports injuries: treatment","https://www.nhs.uk/conditions/sports-injuries/treatment/"],
+nhs_ham:["NHS · Hamstring injury","https://www.nhs.uk/conditions/hamstring-injury/"],
+aaos_knee:["AAOS OrthoInfo · Knee conditioning program","https://orthoinfo.aaos.org/en/recovery/knee-conditioning-program/"],
+aaos_shoulder:["AAOS OrthoInfo · Rotator cuff and shoulder program","https://orthoinfo.aaos.org/en/recovery/rotator-cuff-and-shoulder-conditioning-program/"],
+aaos_impinge:["AAOS OrthoInfo · Shoulder impingement","https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/"],
+aaos_spine:["AAOS OrthoInfo · Spine conditioning program","https://orthoinfo.aaos.org/en/recovery/spine-conditioning-program/"],
+aaos_hip:["AAOS OrthoInfo · Hip conditioning program","https://orthoinfo.aaos.org/en/recovery/hip-conditioning-program/"],
+aaos_foot:["AAOS OrthoInfo · Foot and ankle program","https://orthoinfo.aaos.org/en/recovery/foot-and-ankle-conditioning-program/"],
+aaos_elbow:["AAOS OrthoInfo · Exercise program for epicondylitis","https://orthoinfo.aaos.org/en/recovery/epicondylitis-therapeutic-exercise-program/"],
+fitindia:["Fit India · Fitness protocols (Govt. of India)","https://fitindia.gov.in/fitnessprotocols"]};
+/* r: correct posture · w: "mistake|what it hurts" · f: how to fix · a: clinic areas · s: sources · h: Hinglish */
+const FORM={
+pushup:{t:"Push-up pattern",r:["Hands under or just wider than the shoulders, fingers spread","One straight line from ears to heels (or knees): glutes and abs tight","Elbows about 45° from the body, an arrow shape, not a T","Shoulder blades set down, neck long, eyes on the floor just ahead","Lower until the chest is a fist from the floor, press to straight arms"],
+ w:["Hips sag, belly drops|Lower back over-arches: lower-back pain","Elbows flared out to 90° (T shape)|Pinches the front of the shoulder: impingement, rotator cuff irritation","Chin pokes down or forward|Neck strain","Wrists bent back with all weight on the heel of the palm|Wrist pain","Hips pike up|Chest does less work, and the habit carries into planks"],
+ f:["Drop one level (wall or incline) until every rep keeps the body line","Cue: squeeze glutes, ribs down, then lower","Cue: screw the hands into the floor and bring elbows back to 45°","Wrist pain: use push-up handles, dumbbells or fists on a mat to keep wrists straight","Film from the side once a week and check the line"],
+ a:["shoulder","back","elbow"],s:["ace_push","ace_pushart"],h:"Sir se edi tak ek seedhi line, kohni 45° pe; kamar neeche nahi girni chahiye."},
+hpress:{t:"Chest press pattern",r:["Feet flat, glutes and upper back on the bench, small natural arch","Shoulder blades squeezed back and down before the first rep","Wrists stacked over the elbows, weight over the mid-chest","Lower with control to the lower chest, elbows 45–70° from the body","Press up and slightly back; no bouncing"],
+ w:["Elbows flared 90°, bar comes down to the neck|Shoulder impingement, pec and shoulder strain","Bouncing the bar off the chest|Rib bruising; pec tear risk with heavy weight","Hips lift off the bench|Lower-back strain, unstable press","Wrists bent far back|Wrist pain, less control","No spotter or safety pins|Getting trapped under the bar"],
+ f:["Lighter weight with a 1-second pause on the chest","Cue: bend the bar, chest up to meet it","Painful shoulder: switch to the machine or neutral-grip dumbbells, shorter range","Always set safety pins or use a spotter on barbell work"],
+ a:["shoulder","elbow"],s:["ace_chest","ace_chestart"],h:"Kandhe peeche-neeche lock, kohni zyada bahar nahi, bar ko chhaati pe uchhalna nahi."},
+fly:{t:"Fly pattern",r:["Soft, fixed bend in the elbows, like hugging a big tree","Chest up, shoulder blades back","Hands travel in a wide arc and meet in front of the chest","Open only until a stretch is felt across the chest, not behind the body"],
+ w:["Arms open far behind the body|Over-stretches the front shoulder: shoulder and pec strain","Elbows bend and straighten each rep|Turns into a press; elbow strain","Heavy weight with a jerky return|Pec or biceps tendon strain"],
+ f:["Halve the weight and open in 3 seconds","Stop the hands in line with the body","Staggered stance for band and cable versions"],
+ a:["shoulder"],s:["ace_chestart","aaos_shoulder"],h:"Haath ped ko gale lagane jaisa arc banaye; peeche zyada nahi le jana."},
+dip:{t:"Dip pattern",r:["Shoulders pulled down away from the ears the whole set","Elbows point back, not out","Lower only until the upper arm is about level with the floor (elbows about 90°)","Bench dips: hips stay close to the bench","Press to straight arms without snapping the elbows"],
+ w:["Going too deep, shoulders roll forward|Front-of-shoulder pain, AC joint and pec strain","Shoulders shrugged up to the ears|Neck strain, shoulder impingement","Elbows flare out|Elbow and shoulder stress","Hips drift far from the bench|Shoulder forced into extension: front-shoulder pain"],
+ f:["Cut the depth to a pain-free 90°","Use the bent-knee version or a band for help","Cue: long neck, proud chest","Clients with past shoulder pain: swap to close-grip push-ups or pushdowns"],
+ a:["shoulder","elbow"],s:["ace_tri","aaos_shoulder"],h:"Kandhe kaan se door, kohni sirf 90° tak; zyada neeche jaoge to kandha dukhega."},
+ohp:{t:"Overhead press pattern",r:["Brace the abs and squeeze the glutes, ribs down","Wrists stacked over the elbows, forearms vertical","Press in a straight line; the head moves through at the top","Finish with biceps by the ears, no arch in the lower back","Seated: lower back stays on the pad"],
+ w:["Leaning back, lower back arches|Lower-back compression and pain","Pressing in front of the face with elbows flared|Shoulder impingement, rotator cuff irritation","Wrists bent back|Wrist pain","Pike push-up with the head dropping straight down|Neck strain, shoulder pinch","Handstand work without wall control|Falls, wrist and neck injury"],
+ f:["Go lighter, or press seated with back support","Test with a wall slide first: if the arms can't reach the wall without arching, don't press overhead yet","Kneeling or half-kneeling press stops the back from arching","Landmine or high-incline press for stiff shoulders"],
+ a:["shoulder","back"],s:["ace_ohp","nasm_ohsa","aaos_impinge"],h:"Kamar peeche mod ke press mat karo; pet tight, kalai kohni ke upar seedhi."},
+raise:{t:"Shoulder raise pattern",r:["Light weight, slight bend in the elbows","Raise only to shoulder height","Lead with the elbows; thumbs neutral or slightly up","Shoulders stay down, neck relaxed","Lower in 2–3 seconds"],
+ w:["Swinging the body to lift|Lower-back strain, little shoulder work","Shrugging the shoulders up|Neck and upper-trap pain, impingement","Arms above shoulder height with thumbs turned down|Rotator cuff impingement","Weight too heavy|Rotator cuff strain"],
+ f:["Halve the weight","Sit down or lean the back on a wall to stop swinging","Cue: push the hands out wide, not up","Stop at shoulder height every rep"],
+ a:["shoulder","neck"],s:["aaos_impinge","aaos_shoulder"],h:"Halka weight, sirf kandhe tak; kandhe kaan ki taraf nahi uthne chahiye."},
+scap:{t:"Shoulder-blade and posture pattern",r:["Neck long, chin slightly tucked","Shoulder blades move back and down, not up to the ears","Ribs down, no arch in the lower back","Slow, with a 1–2 second squeeze","Light resistance: these are posture muscles"],
+ w:["Arching the lower back to get the arms higher|Lower-back strain; the shoulder never learns the move","Shrugging up|Upper-trap and neck tension","Head pokes forward|Neck pain, the text-neck pattern","Band or weight too heavy|Becomes a jerk: rotator cuff strain"],
+ f:["Use a lighter band","Do it against a wall or lying face down for feedback","Cue: put the shoulder blades in your back pockets","These moves are also the fix for rounded shoulders and text neck"],
+ a:["shoulder","neck"],s:["nhs_posture","aaos_shoulder"],h:"Kandhe peeche aur neeche, gardan lambi; yeh posture sudharne wali exercise hai, halke band se karo."},
+shrug:{t:"Shrug pattern",r:["Stand tall, arms long","Lift the shoulders straight up towards the ears","Hold 1 second, lower slowly","Chin level, neck relaxed"],
+ w:["Rolling the shoulders in circles|Shoulder joint irritation, no extra benefit","Head pokes forward or chin drops|Neck strain","Jerking a heavy weight|Neck and trap strain"],
+ f:["Straight up and down only","Use straps instead of squeezing too hard","Lighter and slower"],
+ a:["neck"],s:["ace_shrug"],h:"Kandhe seedhe upar-neeche; gol ghumana nahi."},
+curl:{t:"Biceps curl pattern",r:["Stand tall, soft knees, abs tight","Elbows stay by the sides","Wrists straight, not curled back","Full range: arms straight at the bottom","Lower in 2–3 seconds"],
+ w:["Swinging the body, leaning back|Lower-back strain","Elbows drift forward|Shoulder takes over: front-shoulder irritation","Wrists bent back|Wrist and forearm pain, elbow tendon irritation","Dropping the weight fast|Biceps tendon strain"],
+ f:["Lighter weight","Back against a wall, or seated, to stop the swing","Cue: elbows glued to the ribs","Wrist or elbow pain: EZ bar or hammer grip"],
+ a:["elbow"],s:["ace_curl","aaos_elbow"],h:"Kohni pasliyon se chipki rahe, body jhulani nahi, dheere neeche lao."},
+triext:{t:"Triceps extension pattern",r:["Upper arm stays still; only the forearm moves","Elbows point forward (overhead) or stay at the sides (pushdown)","Wrists straight","Overhead versions: ribs down, no arch","Straighten fully without snapping the elbow"],
+ w:["Elbows flare out|Elbow joint stress, elbow pain","Overhead: lower back arches|Lower-back pain","Skull crusher dropped fast|Head injury, elbow tendon pain","Leaning over the pushdown and using body weight|Shoulders do the work; lower-back strain"],
+ f:["Lighter weight, slow lowering","Rope or dumbbells allow a natural wrist angle","Use a spotter or light weight for skull crushers","Elbow pain: rope pushdown with a shorter range"],
+ a:["elbow"],s:["ace_tri","aaos_elbow"],h:"Sirf forearm hile, kohni ek jagah; kohni bahar nahi failni chahiye."},
+wrist:{t:"Wrist and forearm pattern",r:["Forearm fully supported on the thigh or bench","Only the wrist moves","Small range, slow 3-second lowering","Light weight, higher reps"],
+ w:["Heavy weight, fast reps|Forearm tendon strain (tennis or golfer's elbow)","Forearm lifts off the support|Elbow takes the load","Pain on the bony point of the elbow|Sign of elbow tendon irritation"],
+ f:["Water bottle or light dumbbell","Slow, light lowering is a common part of elbow tendon rehab","Stop and see the Elbow & wrist clinic if pain is sharp"],
+ a:["elbow"],s:["aaos_elbow","nhs_elbow"],h:"Forearm tika ke, sirf kalai hile; halka weight, dheere."},
+carry:{t:"Carry and grip pattern",r:["Pick up and put down with a squat or hinge, flat back","Stand tall, shoulders down and back","Short, quick steps, abs braced","Suitcase carry: don't lean to either side"],
+ w:["Rounding the back to pick up or put down|Lower-back strain","Leaning to one side|Spine bends under load: lower-back pain","Shoulders shrugged and rounded|Neck and upper-back tension","Load too heavy, grip fails|Dropped weight: foot and toe injury"],
+ f:["Lighter load or shorter distance","Cue: walk like a proud soldier","Shoes on, clear path"],
+ a:["back","neck"],s:["aaos_spine","nhs_posture"],h:"Seedhe khade hoke chalo, ek taraf jhukna nahi; uthate-rakhte waqt kamar seedhi."},
+pullup:{t:"Hang and pull-up pattern",r:["Start from a full hang with the shoulders pulled slightly down (active hang)","Ribs down, legs together, no swinging","Pull the elbows down to the ribs until the chin clears the bar","Lower all the way under control","Grip about shoulder width"],
+ w:["Kipping or swinging|Shoulder and elbow strain","Half reps with shoulders up at the ears|Neck strain, shoulder impingement","Dropping from the top|Shock to elbows and shoulders, biceps tendon strain","Reaching the chin forward over the bar|Neck strain"],
+ f:["Use a band, or slow negatives","Build strength on the lat pulldown","Cue: shoulder blades into the back pockets","Shoulder pain in a dead hang: keep it active or skip it"],
+ a:["shoulder","elbow"],s:["ace_pulldown","aaos_shoulder"],h:"Jhool ke mat karo; poora latko, dheere neeche aao."},
+pulldown:{t:"Pulldown pattern",r:["Sit tall, thighs locked under the pad","Lean back only slightly, abs braced","Pull to the upper chest, driving the elbows down","Stop once the elbows start moving behind the body","Return slowly to straight arms"],
+ w:["Pulling behind the neck|Shoulder and neck strain","Big lean back and swing|Lower-back strain","Elbows pulled far behind the body|Front-of-shoulder stress","Shoulders shrug up|Neck and upper-trap tension"],
+ f:["Lighter weight with a 2-second squeeze","Always pull in front, to the upper chest","Cue: chest up to meet the bar"],
+ a:["shoulder","back"],s:["ace_pulldown"],h:"Bar gardan ke peeche kabhi nahi; chhaati ke upar tak kheecho."},
+row:{t:"Row pattern",r:["Flat back, neck in line with the spine","Set the shoulders down and back before you pull","Pull the elbows towards the hips","Squeeze the shoulder blades 1 second, lower slowly","Bent-over: hinge from the hips, soft knees, torso still"],
+ w:["Rounded lower back in bent-over or seated rows|Disc and lower-back injury","Jerking with body momentum|Lower-back strain","Shrugging up to the ears|Neck and trap tension","Head cranked up to the mirror|Neck strain","Wobbly table or doorframe at home|Falls"],
+ f:["Chest-supported or one-arm row with a hand on the bench","Lighter weight","Cue: proud chest","Check home anchors before every set"],
+ a:["back","shoulder"],s:["ace_row","nhs_posture"],h:"Kamar seedhi, kohni ko jeb ki taraf kheecho, jhatka nahi."},
+crunch:{t:"Crunch pattern",r:["Chin slightly tucked, a fist of space under it","Hands across the chest or lightly behind the head, no pulling","Curl the ribs towards the hips; small range is enough","Breathe out on the way up, lower slowly"],
+ w:["Pulling on the head|Neck strain","Fast reps using the hip flexors|Lower-back strain","Feet hooked, back arching in sit-ups|Lower-back stress","Holding the breath|Blood-pressure spike"],
+ f:["Hands across the chest","Slow 2-up, 2-down tempo","Clients with back pain: dead bug or plank instead"],
+ a:["back","neck"],s:["ace_crunch","ace_abs"],h:"Gardan haath se mat kheecho; pet se upar aao, dheere."},
+antiext:{t:"Plank and dead-bug pattern",r:["Dead bug and hollow: lower back gently pressed to the floor","Plank: straight line, ribs down, glutes squeezed","Elbows or hands under the shoulders, push the floor away","Breathe normally","End the set when the back starts to arch"],
+ w:["Lower back arches, hips sag|Lower-back pain","Hips pike up|Less core work","Rollout goes too far|Back over-arches: lower-back strain","Holding the breath|Blood-pressure spike, dizziness","Head drops|Neck strain"],
+ f:["Short, perfect holds (for example 5 × 10 s)","Easier lever: bend the knees, plank on knees, roll out less","Cue: zip up the jeans, ribs to hips"],
+ a:["back"],s:["ace_plank","ace_abs","aaos_spine"],h:"Kamar neeche nahi girni, hips upar nahi; form tute to set khatam."},
+hangcore:{t:"Hanging core pattern",r:["Active hang, shoulders pulled down","Curl the pelvis up: tailbone towards the belly button","Raise and lower slowly, no swing","Wipers: shoulders stay down; go only as far as you control"],
+ w:["Swinging|Shoulder and back strain","Only the hip flexors lift, back arches|Lower-back pain","Passive hang, shoulders up|Shoulder strain","Wipers too far or fast|Twisting strain in the lower back"],
+ f:["Master the lying reverse crunch first","Bent knees before straight legs","Smaller range"],
+ a:["back","shoulder"],s:["ace_abs","aaos_spine"],h:"Jhoolna nahi; pelvis ko upar curl karo, dheere."},
+sideplank:{t:"Side plank pattern",r:["Elbow directly under the shoulder","Head, hips and feet (or knees) in one straight line","Hips stacked, not rolling forward or back","Push the floor away; top shoulder away from the ear","Copenhagen: short lever (knee on the bench) first"],
+ w:["Hips sag|Lower-back and shoulder strain","Elbow not under the shoulder|Shoulder pain","Rolling forward|Less oblique work","Long-lever Copenhagen too early|Groin (adductor) and knee strain"],
+ f:["Knees-bent version","Shorter holds","Short Copenhagen before the long one"],
+ a:["back","shoulder","hip"],s:["ace_sideplank","aaos_spine"],h:"Kohni kandhe ke neeche, body ek seedhi line, hips neeche nahi."},
+rotation:{t:"Rotation and anti-rotation pattern",r:["Turn the upper back and hips together","Spine tall, not rounded","Pivot the back foot in chops","Pallof press: resist the band; don't let it turn you","Slow and controlled"],
+ w:["Rounded back in Russian twists|Disc stress in the lower back","Twisting only at the lower back, hips locked|Lower-back strain","Fast, jerky reps with a heavy load|Oblique and back strain","Only the arms move|Little core work"],
+ f:["Feet down in Russian twists","Lighter band or cable","Pallof press first, then chops","Pivot the feet"],
+ a:["back"],s:["ace_chop","ace_pallof"],h:"Ghumaav kamar se nahi, upar ki peeth aur hips se; jhatka nahi."},
+squat:{t:"Squat pattern",r:["Feet about shoulder width, toes slightly out","Knees track over the middle of the foot","Whole foot on the floor, heels down","Chest up, neutral spine; brace before every rep","Sit down between the heels to a depth you hold with a flat back"],
+ w:["Knees cave inward|Knee pain; stress on ligaments and the kneecap","Heels lift|Knee overload, loss of balance","Lower back rounds at the bottom under load|Lower-back strain","Too much forward lean|Lower-back strain","Locking the knees hard on the leg press|Knee joint injury"],
+ f:["Box squat to control depth","Mini-band above the knees, cue: knees out","Goblet squat helps keep the chest up","Heels lift: test with heels raised; if the knees track well, work ankle mobility","Knees still cave with heels raised: strengthen the outer hip (clamshell, band walk)"],
+ a:["knee","back"],s:["ace_squat","mayo_squat","nasm_ohsa"],h:"Ghutne andar nahi aane chahiye; edi zameen pe, chhaati upar, kamar seedhi."},
+lunge:{t:"Lunge and step-up pattern",r:["Front foot flat, weight through the mid-foot and heel","Front knee tracks over the middle of the foot","Torso tall (a slight lean is fine for more glutes)","Back knee lowers straight down","Step-up: whole foot on the step, push through the top leg"],
+ w:["Front knee caves inward|Knee pain, ligament stress","Front heel lifts|Kneecap overload","Feet on a tightrope (too narrow)|Balance loss, hip and knee twist","Back knee slams the floor|Knee bruise","Pushing off the back foot in step-ups|Less work, knee strain"],
+ f:["Hold a wall or support","Feet hip-width apart, like on train tracks","Reverse lunges are easier on the knees","Lower the step height"],
+ a:["knee","hip"],s:["mayo_lunge","ace_revlunge","ace_latlunge"],h:"Aage wala ghutna pair ki seedh me, edi zameen pe; pair railway track jaise alag."},
+kneeext:{t:"Leg extension pattern",r:["Knee joint lined up with the machine pivot","Pad on the lower shin, above the ankle","Straighten fully with a 1-second squeeze","Lower slowly; hips stay on the seat"],
+ w:["Kicking the weight up fast|Kneecap stress","Seat set wrong|Knee joint strain","Heavy load through knee pain|Kneecap pain gets worse"],
+ f:["Light load, slow tempo","Kneecap pain: use only the pain-free range","Band version for rehab"],
+ a:["knee"],s:["aaos_knee"],h:"Jhatka nahi, dheere seedha karo; ghutne me dard ho to range kam."},
+hinge:{t:"Hip hinge pattern",r:["Push the hips back, like closing a car door with your bum","Flat back from head to tailbone","Soft knees, shins near vertical","Weight slides close along the legs","Stand up by squeezing the glutes; don't lean back at the top","Brace: breathe into the belly before each rep"],
+ w:["Rounding the lower back|Disc injury and lower-back strain","Bar drifts away from the legs|Huge load on the lower back","Squatting instead of hinging|Back takes the load meant for glutes and hamstrings","Leaning back at the top|Lower-back compression","Jerking the bar off the floor|Back and biceps strain","Looking up at the mirror|Neck strain"],
+ f:["Learn the hinge with a stick on the back touching head, upper back and tailbone; ACE suggests 10–15 good hinges before adding load","Shorter range: to the knees or to blocks","Lighter load","Kettlebell deadlift as an easier step"],
+ a:["back","hamstring"],s:["ace_rdl","ace_slrdl","nhs_back"],h:"Kamar gol nahi honi chahiye; hips peeche, weight pairon se chipka rahe."},
+swing:{t:"Kettlebell swing pattern",r:["Hinge, don't squat","Hike the bell back high between the thighs","Snap the hips and squeeze the glutes; the bell floats to chest height","Arms are ropes; the shoulders don't lift","Straight plank body at the top"],
+ w:["Squatting or lifting with the arms|Shoulder strain","Rounded back at the bottom|Lower-back injury","Leaning back at the top|Lower-back compression","Bell swung overhead|Shoulder and back strain"],
+ f:["Master the hip hinge and deadlift first","Lighter bell","Kettlebell deadlift, then swing"],
+ a:["back"],s:["ace_swing","ace_rdl"],h:"Power hips se aaye, haath se mat uthao; kamar seedhi."},
+backext:{t:"Back extension pattern",r:["Move from the hips","Rise only to a straight line from head to heels","Neck in line, eyes down","Glutes squeezed","Slow up and down"],
+ w:["Arching past straight|Lower-back compression and pain","Jerking up fast|Back strain","Neck cranked up|Neck strain"],
+ f:["Stop at the straight line","Bird dog first","Hands by the sides for a shorter lever"],
+ a:["back","neck"],s:["nhs_posture","aaos_spine"],h:"Seedhi line tak hi upar aao, zyada peeche mat modo."},
+bridge:{t:"Bridge and hip thrust pattern",r:["Feet hip-width, shins vertical at the top","Ribs down, chin tucked","Push through the heels and squeeze the glutes","Rise to a straight line shoulders–hips–knees, no higher","Single-leg: hips stay level"],
+ w:["Lower back arches at the top|Lower-back pain instead of glute work","Feet too far or too close|Hamstring cramps or knee pain","Knees cave in|Knee stress","Hip thrust with no pad|Bruised hip bones","Hips drop or twist on one leg|Lower-back and pelvis strain"],
+ f:["Tuck the tail first, then lift","Mini-band above the knees","Shorter range","Always pad the barbell"],
+ a:["back","hamstring","knee"],s:["ace_bridge","nasm_lcs"],h:"Upar kamar mat modo; glutes daba ke ruko, ghutne bahar."},
+quad:{t:"Hands-and-knees pattern",r:["Hands under the shoulders, knees under the hips","Flat back: imagine a cup of water on it","Move the leg from the hip, not the back","Hips stay level and square","Slow, hold 2 seconds"],
+ w:["Lower back arches as the leg lifts|Lower-back strain","Hips twist or tilt|Less glute work, back strain","Head drops or cranes up|Neck strain","Swinging|Back strain"],
+ f:["Smaller range","Do it beside a mirror","A foam roller or stick on the back for feedback"],
+ a:["back"],s:["ace_birddog","aaos_spine"],h:"Peeth par paani ka glass rakha hai socho; gira nahi chahiye."},
+hipside:{t:"Hip side (in and out) pattern",r:["Side-lying: hips stacked, don't roll back","Toes point forward, not up","Move slowly; a small range is normal","Band walks: half squat, knees out, feet never touch","Machines: controlled both ways"],
+ w:["Rolling the pelvis back|Wrong muscles work: outer hip pain","Leg lifted too high|Lower back side-bends: back strain","Slamming the machine open or shut|Groin strain","Knees collapse in band walks|Knee stress"],
+ f:["Back against a wall for feedback","Lighter band","Small, controlled pulses"],
+ a:["hip","knee"],s:["aaos_hip","nasm_ohsa"],h:"Hips ek ke upar ek, peeche roll nahi, dheere."},
+legcurl:{t:"Leg curl pattern",r:["Knee lined up with the machine pivot","Hips pressed into the pad","Curl the heel to the glute smoothly","Lower in 3 seconds"],
+ w:["Hips lift off the pad|Lower-back arch and strain","Jerking the weight|Hamstring strain","Fast, heavy lowering|Hamstring strain"],
+ f:["Lighter weight, slow lowering","Band version first"],
+ a:["hamstring"],s:["aaos_knee","nhs_ham"],h:"Hips pad se chipke rahein, jhatka nahi."},
+nordic:{t:"Nordic curl pattern",r:["Knees on a pad, ankles held firmly","Straight line from knees to head, hips open","Lower as slowly as possible","Catch with the hands, push back up"],
+ w:["Bending at the hips|Hamstrings do less","Too many reps when new|Severe soreness, hamstring strain","Anchor slips|Falls onto the face"],
+ f:["Start with 2–3 sets of 3, once or twice a week","Band help from behind","Firm anchor or partner"],
+ a:["hamstring"],s:["nhs_ham","ace_hams"],h:"Body seedhi, dheere neeche; shuru me kam reps."},
+calf:{t:"Calf raise pattern",r:["Weight over the big-toe side; ankles don't roll out","Full range: heel down to a stretch, then high up","Pause at the top","Lower in 3 seconds"],
+ w:["Bouncing at the bottom|Achilles tendon strain","Ankles rolling outward|Ankle sprain risk","Fast, tiny reps|Little benefit"],
+ f:["Hold a wall","Slow lowering (a common part of Achilles rehab)","Both legs before one leg"],
+ a:["ankle"],s:["ace_calf","aaos_foot"],h:"Bounce nahi; poora upar-neeche dheere, edi bahar roll nahi."},
+pogo:{t:"Hop pattern",r:["Small, quick hops on the balls of the feet","Soft knees, stiff ankles","Land quietly","Hips stacked over ankles"],
+ w:["Landing on the heels|Shin and knee pain","Knees caving|Knee stress","Too many reps when new|Shin splints, Achilles pain"],
+ f:["Build calf raises first","Short sets","Soft surface"],
+ a:["ankle","knee"],s:["aaos_foot"],h:"Halki, chhoti jumps; awaaz kam honi chahiye."}};
+const FRULE=[[/nordic/i,"nordic"],[/pogo/i,"pogo"],[/calf/i,"calf"],[/side plank|copenhagen/i,"sideplank"],[/bird dog|donkey|fire hydrant/i,"quad"],[/kickback/i,"quad","glutes"],[/kickback/i,"triext"],[/clamshell|side-lying|band walk|monster|abduct|adduct|pillow/i,"hipside"],[/wrist/i,"wrist"],[/lying leg curl|seated leg curl|prone band leg curl/i,"legcurl"],[/isometric curl/i,"curl"],[/bridge|thrust|walkout|towel leg curl|towel curl/i,"bridge"],[/swing/i,"swing"],[/good morning|deadlift/i,"hinge"],[/back extension|superman/i,"backext"],[/leg extension/i,"kneeext"],[/split squat|lunge|step-up|skater/i,"lunge"],[/squat|sit-to-stand|wall sit|^leg press$/i,"squat"],[/hanging|windshield/i,"hangcore"],[/dead bug|hollow|plank|rollout/i,"antiext"],[/crunch|sit-up|side bend/i,"crunch"],[/twist|woodchop|landmine|pallof/i,"rotation"],[/carry|farmer|pinch/i,"carry"],[/dead hang|pull-up|chin-up/i,"pullup"],[/pulldown/i,"pulldown"],[/shrug/i,"shrug"],[/face pull|pull-apart|y-t-w|wall slide|scapular|rear-delt/i,"scap"],[/\brow\b/i,"row"],[/dip/i,"dip"],[/pike|handstand|overhead press|seated dumbbell press|arnold/i,"ohp"],[/raise/i,"raise"],[/push-up/i,"pushup"],[/fly/i,"fly"],[/press/i,"hpress"],[/pushdown|extension|skull/i,"triext"],[/curl/i,"curl"]];
+const FBACK={chest:"pushup",shoulders:"ohp",biceps:"curl",triceps:"triext",forearms:"wrist",abs:"antiext",obliques:"rotation",traps:"row",lats:"row",lowerback:"hinge",glutes:"bridge",abductors:"hipside",adductors:"hipside",quads:"squat",hamstrings:"legcurl",calves:"calf"};
+function formKey(e){for(const[re,k,m]of FRULE)if(re.test(e.name)&&(!m||m===e.m))return k;return FBACK[e.m]||"squat"}
+const formOf=e=>FORM[formKey(e)];
+/* ---------- form clinic: already hurt from bad form ---------- */
+const CLIN=[
+["back","Lower back","Rounded back in deadlifts, rows and twists; arching in planks, presses and bridges; jerking heavy weights.",
+ ["Stop the move that caused it and skip heavy lifting for a few days","Keep gently active: walking and normal daily jobs help more than bed rest","Heat or cold packs can ease pain; ask a doctor or pharmacist before taking painkillers","Most back pain gets better within a few weeks"],
+ ["bird-dog-home","dead-bug-home","glute-bridge-home","side-plank-on-knees-home","forearm-plank-home","bodyweight-good-morning-home"],
+ "Numbness around the genitals or bottom, trouble passing urine or stool, weakness or numbness in the legs, pain after a fall, fever, unexplained weight loss, pain worse at night or not easing after a few weeks.",["nhs_back","aaos_spine","nhs_posture"]],
+["knee","Knee","Knees caving in squats and lunges, heels lifting, kicking leg extensions, locking out on the leg press, landing on the heels.",
+ ["Cut depth and load; avoid deep squats, jumps and any painful range","Mild strain: protect, rest, ice 15–20 min every 2–3 hours (wrapped in a towel), compress and raise it for 2–3 days","Keep the knee moving gently in its pain-free range"],
+ ["band-leg-extension-band","glute-bridge-home","clamshell-home","lateral-band-walk-band","table-squat-box-squat-home","step-up-home","standing-calf-raise-home"],
+ "Can't put weight on it, badly swollen or misshapen, hot and red with a fever, the knee locks or gives way, or no better after a few weeks.",["nhs_knee","aaos_knee","nhs_sport"]],
+["shoulder","Shoulder","Flared elbows on push-ups and bench, deep dips, pulldowns behind the neck, pressing with an arched back, heavy raises above shoulder height, kipping.",
+ ["Stop overhead work and any painful pressing; keep moving in the pain-free range","Ice for 15–20 minutes can ease pain in the first days","Rebuild the shoulder blade muscles before going back to presses"],
+ ["wall-slide-home","band-pull-apart-band","band-face-pull-band","prone-y-t-w-raise-home","scapular-push-up-home","band-row-band"],
+ "Sudden or very severe pain, can't lift the arm, pain after a fall, the shoulder looks out of place, or pain getting worse or not better after 2 weeks. Chest pain spreading to the arm or jaw is an emergency: call 112.",["nhs_shoulder","aaos_shoulder","aaos_impinge"]],
+["neck","Neck","Pulling the head in crunches, poking the chin in push-ups and planks, shrugging in raises and pulldowns, looking up at the mirror, long phone use.",
+ ["Keep the neck moving gently; no jerky moves","Chin-tuck drill: lengthen the neck up, tuck the chin, shoulder blades down and back","Screen and phone at eye level"],
+ ["prone-y-t-w-raise-home","wall-slide-home","band-pull-apart-band","band-row-band"],
+ "Pins and needles, numbness or weakness in an arm, pain after an accident, fever with a stiff neck or headache, or no better after a few weeks.",["nhs_neck","nhs_posture","aaos_spine"]],
+["elbow","Elbow & wrist","Swinging curls with bent wrists, heavy wrist curls, skull crushers dropped fast, flared elbows on triceps work, wrists bent back in push-ups.",
+ ["Cut down the gripping and the painful move, but keep using the arm","Ice for 15–20 minutes; tennis elbow often settles within weeks once the cause is reduced","Switch to a neutral grip (hammer, rope) and push-up handles or fists"],
+ ["band-wrist-extension-band","band-wrist-flexion-band","water-bottle-wrist-curl-home","band-hammer-curl-band"],
+ "Swelling, numbness or tingling in the fingers, can't straighten the arm, pain after a fall, or no better after a few weeks.",["nhs_elbow","aaos_elbow"]],
+["hip","Hip & groin","Long-lever Copenhagen planks too early, slamming the adductor machine, wide squats with knees caving, rolling back in side-lying raises, arching in bridges and kickbacks.",
+ ["Stop loading or stretching the sore side; walking is fine if pain-free","Strain: protect, rest, ice, compress and raise for 2–3 days","Start again with gentle, pain-free squeezes"],
+ ["pillow-squeeze-home","side-lying-adductor-raise-home","clamshell-home","glute-bridge-home","short-copenhagen-plank-home"],
+ "Can't walk or bear weight, pain after a fall (especially older clients), a lump in the groin, pain at night or with fever, or no better after a few weeks.",["aaos_hip","nhs_sprain"]],
+["ankle","Ankle, calf & Achilles","Bouncing calf raises, ankles rolling out, too many hops too soon, landing on the heels.",
+ ["Sprain or strain: protect, rest, ice, compress and raise for 2–3 days","Gentle ankle circles once pain allows","No running or jumping until walking is pain-free; after a sprain avoid hard exercise for up to 8 weeks"],
+ ["seated-calf-raise-home","band-calf-press-band","standing-calf-raise-home","step-edge-calf-raise-home"],
+ "A pop or a feeling of being kicked in the back of the calf (possible Achilles tear), can't walk, the foot looks out of shape, numbness, or no better after a few weeks.",["nhs_sprain","aaos_foot"]],
+["hamstring","Hamstring","Rounded-back RDLs, jerky leg curls, too many Nordics too soon, skipping the warm-up, sprinting cold.",
+ ["Protect, rest, ice, compress and raise for the first few days","Gentle walking and stretching only once pain allows","Rebuild with holds first, then slow lengthening work"],
+ ["glute-bridge-hold-feet-far-home","glute-bridge-home","band-romanian-deadlift-band","prone-band-leg-curl-band","nordic-curl-negative-home"],
+ "Sudden sharp pain with a pop, a large bruise, can't walk, or pain right at the sitting bone: severe strains may need a specialist.",["nhs_ham","nhs_sport"]]];
+const srcL=ks=>ks.map(k=>SRC[k]?`<a href="${esc(SRC[k][1])}" target="_blank" rel="noopener">${esc(SRC[k][0])}</a>`:"").join("");
+function formHTML(e){const F=FFm(e);if(!F)return"";const u=LU[LG],CL=CLm();const ar=F.a.map(k=>CL.find(c=>c[0]===k)).filter(Boolean);
+ return`<div class="fg"><h3>${esc(u.cp)} <span class="note">· ${esc(F.t)}</span></h3><ul class="ok">${F.r.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+ <a class="g3" href="${GUIDE}#${esc(formKey(e))}" target="_blank" rel="noopener">${esc(u.g3)}</a>
+ <h3>${esc(u.wp)}</h3><div class="bad">${F.w.map(x=>{const[m,d]=x.split("|");return`<div><b>${esc(m)}</b><span>${esc(d)}</span></div>`}).join("")}</div>
+ <h3>${esc(u.fx)}</h3><ul class="fx">${F.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+ <p class="hi"><b>${esc(u.hg)}</b> ${esc(F.h)}</p>
+ <div class="hurt"><b>${esc(u.hurt)}</b><p class="note" style="margin:.2em 0 8px">${esc(u.hurtN)}</p><div class="chips" style="margin:0">${ar.map(c=>`<button data-clinic="${c[0]}">${esc(c[1])} ${esc(u.plan)}</button>`).join("")}</div></div>
+ <p class="srcs"><span class="note">${esc(u.src)}</span>${srcL(F.s)}</p></div>`}
+function drawClinic(){const u=LU[LG];$("#clin").innerHTML=CLm().map(([k,t,c,n,b,x,s])=>`<article class="cc" id="clinic-${k}"><h3>${esc(t)}</h3><p class="note" style="margin:.4em 0 0"><b style="color:var(--ink)">${esc(u.usu)}</b> ${esc(c)}</p>
+ <h4>${esc(u.first)}</h4><ul class="fx">${n.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>
+ <h4>${esc(u.reb)}</h4><div class="chips" style="margin:6px 0 0">${b.map(id=>{const e=byId(id);return e?`<button data-open="${esc(id)}">${esc(e.name)}</button>`:""}).join("")}</div>
+ <div class="red"><b>${esc(u.doc)}</b><br>${esc(x)}</div>
+ <a class="g3" href="${GUIDE}#clinic-${k}" target="_blank" rel="noopener">${LG==="hi"?"3D गाइड में पूरा 4-फेज़ रिकवरी प्लान →":"Full four-phase recovery plan in the 3D guide →"}</a>
+ <p class="srcs"><span class="note">${esc(u.src)}</span>${srcL(s)}</p></article>`).join("")}
+
+const HI_FORM={
+pushup:{t:"पुश-अप पैटर्न",r:["हाथ कंधों के नीचे या थोड़ा चौड़े, उंगलियाँ फैली हुई","कान से एड़ी (या घुटने) तक एक सीधी लाइन: ग्लूट्स और पेट टाइट","कोहनी शरीर से लगभग 45° पर, तीर जैसी शेप, T नहीं","कंधे की हड्डियाँ नीचे, गर्दन लंबी, नज़र हाथों से थोड़ा आगे ज़मीन पर","छाती ज़मीन से एक मुट्ठी ऊपर तक नीचे, फिर हाथ सीधे होने तक पुश"],
+ w:["कूल्हे नीचे लटकना, पेट गिरना|कमर ज़्यादा मुड़ती है: निचली कमर में दर्द","कोहनी 90° पर बाहर फैलाना (T शेप)|कंधे के आगे दबाव: इंपिंजमेंट, रोटेटर कफ में सूजन","ठुड्डी नीचे या आगे निकलना|गर्दन में खिंचाव","कलाई पीछे मुड़ी, सारा वज़न हथेली के निचले हिस्से पर|कलाई में दर्द","कूल्हे ऊपर उठाना|छाती कम काम करती है, यही आदत प्लैंक में भी आती है"],
+ f:["एक लेवल नीचे जाएँ (दीवार या टेबल) जब तक हर रेप में लाइन सीधी रहे","संकेत: ग्लूट्स दबाओ, पसलियाँ नीचे, फिर नीचे जाओ","संकेत: हाथों को ज़मीन में घुमाओ, कोहनी 45° पर वापस","कलाई दर्द: पुश-अप हैंडल, डम्बल या मैट पर मुट्ठी","हफ़्ते में एक बार साइड से वीडियो बनाकर लाइन जाँचें"]},
+hpress:{t:"चेस्ट प्रेस पैटर्न",r:["पैर ज़मीन पर, ग्लूट्स और ऊपरी पीठ बेंच पर, हल्का प्राकृतिक आर्च","पहले रेप से पहले कंधे की हड्डियाँ पीछे और नीचे दबाएँ","कलाई कोहनी के ठीक ऊपर, वज़न छाती के बीच के ऊपर","कंट्रोल से छाती के निचले हिस्से तक, कोहनी शरीर से 45–70°","ऊपर और थोड़ा पीछे प्रेस करें; उछालना नहीं"],
+ w:["कोहनी 90° फैली, बार गर्दन की तरफ़|कंधे में इंपिंजमेंट, छाती-कंधे में खिंचाव","बार को छाती से उछालना|पसलियों पर चोट; भारी वज़न में छाती की मांसपेशी फटने का खतरा","कूल्हे बेंच से उठना|कमर में खिंचाव, प्रेस अस्थिर","कलाई बहुत पीछे मुड़ी|कलाई दर्द, कंट्रोल कम","न स्पॉटर, न सेफ्टी पिन|बार के नीचे फँस जाना"],
+ f:["हल्का वज़न, छाती पर 1 सेकंड रुकें","संकेत: बार को मोड़ो, छाती बार से मिलने ऊपर","कंधे में दर्द: मशीन या न्यूट्रल ग्रिप डम्बल, छोटी रेंज","बारबेल पर हमेशा सेफ्टी पिन या स्पॉटर"]},
+fly:{t:"फ्लाई पैटर्न",r:["कोहनी में हल्का, स्थिर मोड़, जैसे बड़े पेड़ को गले लगाना","छाती ऊपर, कंधे की हड्डियाँ पीछे","हाथ चौड़े आर्क में चलकर छाती के ऊपर मिलें","सिर्फ़ उतना खोलें जितने में छाती में खिंचाव लगे, शरीर के पीछे नहीं"],
+ w:["हाथ शरीर के बहुत पीछे तक खोलना|कंधे का आगे का हिस्सा ज़्यादा खिंचता है: कंधे-छाती में खिंचाव","हर रेप में कोहनी मोड़ना-सीधा करना|प्रेस बन जाता है; कोहनी पर दबाव","भारी वज़न, झटके से वापसी|छाती या बाइसेप्स टेंडन में खिंचाव"],
+ f:["वज़न आधा, 3 सेकंड में खोलें","हाथ शरीर की लाइन पर रोकें","बैंड और केबल में एक पैर आगे रखकर खड़े हों"]},
+dip:{t:"डिप पैटर्न",r:["पूरे सेट में कंधे कानों से दूर नीचे","कोहनी पीछे की ओर, बाहर नहीं","ऊपरी बाजू ज़मीन के लगभग बराबर आने तक नीचे (कोहनी लगभग 90°)","बेंच डिप: कूल्हे बेंच के पास","कोहनी को झटके से लॉक किए बिना ऊपर"],
+ w:["बहुत गहरा जाना, कंधे आगे लुढ़कना|कंधे के आगे दर्द, AC जोड़ और छाती में खिंचाव","कंधे कानों तक उचकाना|गर्दन में खिंचाव, कंधे में इंपिंजमेंट","कोहनी बाहर फैलना|कोहनी और कंधे पर दबाव","कूल्हे बेंच से दूर जाना|कंधा ज़बरदस्ती पीछे खिंचता है: कंधे के आगे दर्द"],
+ f:["गहराई घटाकर बिना दर्द 90° तक","मुड़े घुटने वाला वर्ज़न या बैंड की मदद","संकेत: गर्दन लंबी, छाती गर्व से ऊपर","कंधे में पुराना दर्द: क्लोज़-ग्रिप पुश-अप या पुशडाउन करें"]},
+ohp:{t:"ओवरहेड प्रेस पैटर्न",r:["पेट टाइट, ग्लूट्स दबाएँ, पसलियाँ नीचे","कलाई कोहनी के ऊपर, फोरआर्म सीधे खड़े","सीधी लाइन में प्रेस; ऊपर पहुँचकर सिर थोड़ा आगे","अंत में बाइसेप्स कानों के पास, कमर में आर्च नहीं","बैठकर: कमर पैड से लगी रहे"],
+ w:["पीछे झुकना, कमर मुड़ना|निचली कमर दबती है, दर्द","चेहरे के आगे प्रेस, कोहनी फैली|कंधे में इंपिंजमेंट, रोटेटर कफ में सूजन","कलाई पीछे मुड़ी|कलाई में दर्द","पाइक पुश-अप में सिर सीधा नीचे गिरना|गर्दन में खिंचाव, कंधे में दबाव","बिना दीवार के कंट्रोल के हैंडस्टैंड|गिरना, कलाई और गर्दन की चोट"],
+ f:["हल्का करें, या पीठ टिकाकर बैठकर प्रेस","पहले वॉल स्लाइड टेस्ट: अगर कमर मोड़े बिना हाथ दीवार तक नहीं पहुँचते, अभी ओवरहेड प्रेस नहीं","घुटने के बल प्रेस से कमर का आर्च रुकता है","जकड़े कंधों के लिए लैंडमाइन या ऊँचा इनक्लाइन प्रेस"]},
+raise:{t:"शोल्डर रेज़ पैटर्न",r:["हल्का वज़न, कोहनी में हल्का मोड़","सिर्फ़ कंधे की ऊँचाई तक उठाएँ","कोहनी आगे से लीड करे; अंगूठे सीधे या थोड़े ऊपर","कंधे नीचे, गर्दन ढीली","2–3 सेकंड में नीचे"],
+ w:["शरीर झुलाकर उठाना|कमर में खिंचाव, कंधे पर कम काम","कंधे ऊपर उचकाना|गर्दन और ऊपरी ट्रैप्स में दर्द, इंपिंजमेंट","अंगूठे नीचे करके कंधे से ऊपर उठाना|रोटेटर कफ इंपिंजमेंट","बहुत भारी वज़न|रोटेटर कफ में खिंचाव"],
+ f:["वज़न आधा करें","बैठकर या दीवार से पीठ लगाकर, ताकि झूलना बंद हो","संकेत: हाथ ऊपर नहीं, बाहर चौड़े धकेलो","हर रेप कंधे की ऊँचाई पर रोकें"]},
+scap:{t:"कंधे की हड्डी और पोस्चर पैटर्न",r:["गर्दन लंबी, ठुड्डी थोड़ी अंदर","कंधे की हड्डियाँ पीछे और नीचे, कानों की तरफ़ नहीं","पसलियाँ नीचे, कमर में आर्च नहीं","धीरे, 1–2 सेकंड दबाकर रखें","हल्का रेज़िस्टेंस: ये पोस्चर की मांसपेशियाँ हैं"],
+ w:["हाथ ऊपर ले जाने के लिए कमर मोड़ना|कमर में खिंचाव; कंधा सही मूवमेंट नहीं सीखता","कंधे उचकाना|ऊपरी ट्रैप्स और गर्दन में तनाव","सिर आगे निकलना|गर्दन दर्द, 'टेक्स्ट नेक' पैटर्न","बैंड या वज़न बहुत भारी|झटका बनता है: रोटेटर कफ खिंचाव"],
+ f:["हल्का बैंड लें","दीवार से लगकर या उल्टा लेटकर करें","संकेत: कंधे की हड्डियाँ पीछे जेब में डालो","यही एक्सरसाइज़ झुके कंधे और टेक्स्ट नेक का इलाज भी हैं"]},
+shrug:{t:"श्रग पैटर्न",r:["सीधे खड़े, हाथ लंबे","कंधे सीधे कानों की ओर ऊपर","1 सेकंड रुकें, धीरे नीचे","ठुड्डी सीधी, गर्दन ढीली"],
+ w:["कंधों को गोल घुमाना|कंधे के जोड़ में घिसाव, कोई अतिरिक्त फ़ायदा नहीं","सिर आगे या ठुड्डी नीचे|गर्दन में खिंचाव","भारी वज़न झटके से|गर्दन और ट्रैप्स में खिंचाव"],
+ f:["सिर्फ़ सीधा ऊपर-नीचे","ज़्यादा ज़ोर से पकड़ने की जगह स्ट्रैप्स","हल्का और धीरे"]},
+curl:{t:"बाइसेप्स कर्ल पैटर्न",r:["सीधे खड़े, घुटने ढीले, पेट टाइट","कोहनी पसलियों के पास","कलाई सीधी, पीछे मुड़ी नहीं","पूरी रेंज: नीचे हाथ सीधा","2–3 सेकंड में नीचे"],
+ w:["शरीर झुलाना, पीछे झुकना|कमर में खिंचाव","कोहनी आगे खिसकना|कंधा काम ले लेता है: कंधे के आगे सूजन","कलाई पीछे मुड़ी|कलाई-फोरआर्म दर्द, कोहनी के टेंडन में सूजन","वज़न तेज़ी से गिराना|बाइसेप्स टेंडन में खिंचाव"],
+ f:["वज़न कम करें","झूलना रोकने के लिए दीवार से पीठ लगाएँ या बैठें","संकेत: कोहनी पसलियों से चिपकी","कलाई या कोहनी दर्द: EZ बार या हैमर ग्रिप"]},
+triext:{t:"ट्राइसेप्स एक्सटेंशन पैटर्न",r:["ऊपरी बाजू स्थिर; सिर्फ़ फोरआर्म हिले","कोहनी आगे (ओवरहेड) या साइड में (पुशडाउन)","कलाई सीधी","ओवरहेड में पसलियाँ नीचे, आर्च नहीं","कोहनी पूरी सीधी, झटके से लॉक नहीं"],
+ w:["कोहनी बाहर फैलना|कोहनी के जोड़ पर दबाव, दर्द","ओवरहेड में कमर मुड़ना|निचली कमर में दर्द","स्कल क्रशर तेज़ी से गिराना|सिर पर चोट, कोहनी टेंडन दर्द","पुशडाउन पर झुककर शरीर के वज़न से दबाना|कंधे काम करते हैं; कमर में खिंचाव"],
+ f:["हल्का वज़न, धीरे नीचे","रस्सी या डम्बल से कलाई का प्राकृतिक कोण","स्कल क्रशर में स्पॉटर या हल्का वज़न","कोहनी दर्द: रस्सी पुशडाउन, छोटी रेंज"]},
+wrist:{t:"कलाई और फोरआर्म पैटर्न",r:["फोरआर्म जांघ या बेंच पर पूरा टिका","सिर्फ़ कलाई हिले","छोटी रेंज, 3 सेकंड में धीरे नीचे","हल्का वज़न, ज़्यादा रेप"],
+ w:["भारी वज़न, तेज़ रेप|फोरआर्म टेंडन में खिंचाव (टेनिस या गोल्फ़र एल्बो)","फोरआर्म सपोर्ट से उठना|कोहनी पर भार","कोहनी की हड्डी वाले बिंदु पर दर्द|कोहनी के टेंडन में सूजन का संकेत"],
+ f:["पानी की बोतल या हल्का डम्बल","धीमा, हल्का नीचे लाना कोहनी के टेंडन रिहैब का आम हिस्सा है","तेज़ दर्द हो तो कोहनी और कलाई क्लिनिक देखें"]},
+carry:{t:"कैरी और ग्रिप पैटर्न",r:["उठाते-रखते समय स्क्वाट या हिंज, कमर सीधी","सीधे खड़े, कंधे पीछे और नीचे","छोटे, तेज़ कदम, पेट टाइट","सूटकेस कैरी: किसी तरफ़ झुकें नहीं"],
+ w:["उठाते या रखते समय कमर गोल|कमर में खिंचाव","एक तरफ़ झुकना|वज़न के साथ रीढ़ मुड़ती है: कमर दर्द","कंधे उचके और आगे झुके|गर्दन और ऊपरी पीठ में तनाव","बहुत भारी, पकड़ छूटना|वज़न गिरने से पैर-उंगली में चोट"],
+ f:["हल्का वज़न या कम दूरी","संकेत: गर्व से चलते सैनिक की तरह","जूते पहनें, रास्ता साफ़ रखें"]},
+pullup:{t:"हैंग और पुल-अप पैटर्न",r:["पूरे हैंग से शुरू, कंधे थोड़े नीचे खींचे (एक्टिव हैंग)","पसलियाँ नीचे, पैर साथ, झूलना नहीं","कोहनी पसलियों तक नीचे खींचें, ठुड्डी बार से ऊपर","पूरा नीचे कंट्रोल से","पकड़ लगभग कंधे जितनी चौड़ी"],
+ w:["किपिंग या झूलना|कंधे और कोहनी में खिंचाव","कंधे कानों तक उचकाकर आधे रेप|गर्दन खिंचाव, कंधे में इंपिंजमेंट","ऊपर से छोड़ देना|कोहनी-कंधे पर झटका, बाइसेप्स टेंडन खिंचाव","ठुड्डी आगे निकालकर बार पार करना|गर्दन में खिंचाव"],
+ f:["बैंड या धीमे नेगेटिव","लैट पुलडाउन से ताकत बनाएँ","संकेत: कंधे की हड्डियाँ पीछे जेब में","डेड हैंग में कंधा दर्द: एक्टिव हैंग रखें या छोड़ें"]},
+pulldown:{t:"पुलडाउन पैटर्न",r:["सीधे बैठें, जांघें पैड के नीचे फँसी","सिर्फ़ थोड़ा पीछे झुकें, पेट टाइट","बार ऊपरी छाती तक, कोहनी नीचे धकेलें","कोहनी शरीर के पीछे जाने लगे तो रुकें","धीरे हाथ सीधे होने तक वापस"],
+ w:["गर्दन के पीछे खींचना|कंधे और गर्दन में खिंचाव","बहुत पीछे झुककर झूलना|कमर में खिंचाव","कोहनी शरीर के बहुत पीछे|कंधे के आगे दबाव","कंधे उचकाना|गर्दन और ऊपरी ट्रैप्स में तनाव"],
+ f:["हल्का वज़न, 2 सेकंड दबाकर रखें","हमेशा आगे, ऊपरी छाती तक","संकेत: छाती बार से मिलने ऊपर"]},
+row:{t:"रो पैटर्न",r:["कमर सीधी, गर्दन रीढ़ की लाइन में","खींचने से पहले कंधे नीचे और पीछे","कोहनी कूल्हों की तरफ़ खींचें","1 सेकंड कंधे की हड्डियाँ दबाएँ, धीरे वापस","बेंट-ओवर: कूल्हों से झुकें, घुटने ढीले, धड़ स्थिर"],
+ w:["बेंट-ओवर या सीटेड रो में कमर गोल|डिस्क और कमर की चोट","शरीर के झटके से खींचना|कमर में खिंचाव","कंधे कानों तक उचकाना|गर्दन और ट्रैप्स में तनाव","आईने में देखने के लिए सिर ऊपर|गर्दन में खिंचाव","घर पर हिलती टेबल या दरवाज़ा|गिरना"],
+ f:["चेस्ट-सपोर्टेड या बेंच पर हाथ रखकर वन-आर्म रो","हल्का वज़न","संकेत: छाती गर्व से ऊपर","हर सेट से पहले घर का एंकर जाँचें"]},
+crunch:{t:"क्रंच पैटर्न",r:["ठुड्डी थोड़ी अंदर, नीचे एक मुट्ठी जगह","हाथ छाती पर या हल्के कान के पीछे, खींचना नहीं","पसलियाँ कूल्हों की तरफ़ मोड़ें; छोटी रेंज काफ़ी है","ऊपर जाते समय साँस छोड़ें, धीरे नीचे"],
+ w:["सिर को हाथ से खींचना|गर्दन में खिंचाव","हिप फ्लेक्सर से तेज़ रेप|कमर में खिंचाव","पैर फँसाकर सिट-अप में कमर मुड़ना|कमर पर दबाव","साँस रोकना|ब्लड प्रेशर अचानक बढ़ना"],
+ f:["हाथ छाती पर","धीमी गति: 2 ऊपर, 2 नीचे","कमर दर्द वाले क्लाइंट: डेड बग या प्लैंक"]},
+antiext:{t:"प्लैंक और डेड-बग पैटर्न",r:["डेड बग और हॉलो: निचली कमर हल्के से ज़मीन पर दबी","प्लैंक: सीधी लाइन, पसलियाँ नीचे, ग्लूट्स टाइट","कोहनी या हाथ कंधों के नीचे, ज़मीन को दूर धकेलें","सामान्य साँस","कमर मुड़ने लगे तो सेट ख़त्म"],
+ w:["कमर मुड़ना, कूल्हे लटकना|निचली कमर में दर्द","कूल्हे ऊपर उठना|कोर पर कम काम","रोलआउट बहुत आगे|कमर ज़्यादा मुड़ती है: खिंचाव","साँस रोकना|BP बढ़ना, चक्कर","सिर नीचे गिरना|गर्दन में खिंचाव"],
+ f:["छोटे पर परफ़ेक्ट होल्ड (जैसे 5 × 10 सेकंड)","आसान लीवर: घुटने मोड़ें, घुटनों पर प्लैंक, कम रोल","संकेत: जींस की ज़िप बंद करो, पसलियाँ कूल्हों की ओर"]},
+hangcore:{t:"हैंगिंग कोर पैटर्न",r:["एक्टिव हैंग, कंधे नीचे खींचे","पेल्विस ऊपर मोड़ें: पूँछ की हड्डी नाभि की ओर","धीरे उठाएँ-उतारें, झूलना नहीं","वाइपर: कंधे नीचे; उतना ही जितना कंट्रोल हो"],
+ w:["झूलना|कंधे और कमर में खिंचाव","सिर्फ़ हिप फ्लेक्सर उठाएँ, कमर मुड़े|कमर दर्द","ढीला हैंग, कंधे ऊपर|कंधे में खिंचाव","वाइपर बहुत दूर या तेज़|कमर में मरोड़ का खिंचाव"],
+ f:["पहले लेटकर रिवर्स क्रंच","सीधे पैर से पहले मुड़े घुटने","छोटी रेंज"]},
+sideplank:{t:"साइड प्लैंक पैटर्न",r:["कोहनी ठीक कंधे के नीचे","सिर, कूल्हे और पैर (या घुटने) एक सीधी लाइन में","कूल्हे एक के ऊपर एक, आगे-पीछे नहीं लुढ़कें","ज़मीन दूर धकेलें; ऊपर वाला कंधा कान से दूर","कोपेनहेगन: पहले छोटा लीवर (घुटना बेंच पर)"],
+ w:["कूल्हे लटकना|कमर और कंधे में खिंचाव","कोहनी कंधे के नीचे नहीं|कंधे में दर्द","आगे लुढ़कना|ऑब्लीक्स पर कम काम","जल्दी लंबा कोपेनहेगन|जांघ के अंदर (ग्रोइन) और घुटने में खिंचाव"],
+ f:["मुड़े घुटने वाला साइड प्लैंक","छोटे होल्ड","लंबे से पहले छोटा कोपेनहेगन"]},
+rotation:{t:"रोटेशन और एंटी-रोटेशन पैटर्न",r:["ऊपरी पीठ और कूल्हे साथ घुमाएँ","रीढ़ सीधी, गोल नहीं","वुडचॉप में पीछे वाला पैर घुमाएँ","पैलॉफ़ प्रेस: बैंड का विरोध करें; खुद को घूमने न दें","धीमा और कंट्रोल"],
+ w:["रशियन ट्विस्ट में कमर गोल|निचली कमर की डिस्क पर दबाव","सिर्फ़ कमर से घूमना, कूल्हे जाम|कमर में खिंचाव","भारी वज़न, तेज़ झटकेदार रेप|ऑब्लीक्स और कमर में खिंचाव","सिर्फ़ हाथ हिलना|कोर पर कम काम"],
+ f:["रशियन ट्विस्ट में पैर ज़मीन पर","हल्का बैंड या केबल","पहले पैलॉफ़ प्रेस, फिर चॉप","पैर घुमाएँ"]},
+squat:{t:"स्क्वाट पैटर्न",r:["पैर लगभग कंधे जितने चौड़े, पंजे थोड़े बाहर","घुटने पैर के बीच की सीध में","पूरा पैर ज़मीन पर, एड़ी नीचे","छाती ऊपर, कमर सीधी; हर रेप से पहले पेट टाइट","एड़ियों के बीच उतना नीचे बैठें जितने में कमर सीधी रहे"],
+ w:["घुटने अंदर आना|घुटने में दर्द; लिगामेंट और कटोरी पर दबाव","एड़ी उठना|घुटने पर ज़्यादा भार, संतुलन बिगड़ना","नीचे कमर गोल होना (वज़न के साथ)|कमर में खिंचाव","बहुत आगे झुकना|कमर में खिंचाव","लेग प्रेस में घुटने ज़ोर से लॉक करना|घुटने के जोड़ में चोट"],
+ f:["गहराई कंट्रोल करने के लिए बॉक्स स्क्वाट","घुटनों के ऊपर मिनी-बैंड, संकेत: घुटने बाहर","गॉब्लेट स्क्वाट से छाती ऊपर रहती है","एड़ी उठे: एड़ी के नीचे प्लेट रखकर टेस्ट; घुटने सही चलें तो एंकल मोबिलिटी पर काम","एड़ी उठाकर भी घुटने अंदर आएँ: कूल्हे का बाहरी हिस्सा मज़बूत करें (क्लैमशेल, बैंड वॉक)"]},
+lunge:{t:"लंज और स्टेप-अप पैटर्न",r:["आगे का पैर ज़मीन पर, वज़न बीच के पैर और एड़ी पर","आगे का घुटना पैर के बीच की सीध में","धड़ सीधा (ग्लूट्स के लिए थोड़ा झुकाव ठीक)","पीछे का घुटना सीधा नीचे","स्टेप-अप: पूरा पैर स्टेप पर, ऊपर वाले पैर से धकेलें"],
+ w:["आगे का घुटना अंदर आना|घुटने में दर्द, लिगामेंट पर दबाव","आगे की एड़ी उठना|घुटने की कटोरी पर ज़्यादा भार","पैर एक लाइन में (बहुत संकरे)|संतुलन बिगड़ना, कूल्हे-घुटने में मरोड़","पीछे का घुटना ज़मीन से टकराना|घुटने पर चोट","स्टेप-अप में पीछे के पैर से धकेलना|कम काम, घुटने में खिंचाव"],
+ f:["दीवार या सहारा पकड़ें","पैर कूल्हे जितने अलग, रेल की पटरी की तरह","रिवर्स लंज घुटनों के लिए आसान है","स्टेप की ऊँचाई कम करें"]},
+kneeext:{t:"लेग एक्सटेंशन पैटर्न",r:["घुटने का जोड़ मशीन के पिवट की सीध में","पैड पिंडली के निचले हिस्से पर, टखने से ऊपर","घुटना पूरा सीधा, 1 सेकंड दबाएँ","धीरे नीचे; कूल्हे सीट पर"],
+ w:["तेज़ झटके से वज़न उठाना|घुटने की कटोरी पर दबाव","सीट गलत सेट|घुटने के जोड़ में खिंचाव","घुटने के दर्द में भारी वज़न|कटोरी का दर्द बढ़ना"],
+ f:["हल्का वज़न, धीमी गति","कटोरी में दर्द: सिर्फ़ बिना-दर्द वाली रेंज","रिहैब के लिए बैंड वर्ज़न"]},
+hinge:{t:"हिप हिंज पैटर्न",r:["कूल्हे पीछे धकेलें, जैसे पीछे से कार का दरवाज़ा बंद कर रहे हों","सिर से पूँछ की हड्डी तक कमर सीधी","घुटने ढीले, पिंडली लगभग सीधी","वज़न टांगों से सटा हुआ फिसले","ग्लूट्स दबाकर खड़े हों; ऊपर पीछे न झुकें","हर रेप से पहले पेट में गहरी साँस लेकर टाइट"],
+ w:["निचली कमर गोल होना|डिस्क की चोट और कमर में खिंचाव","बार टांगों से दूर जाना|कमर पर बहुत ज़्यादा भार","हिंज की जगह स्क्वाट करना|ग्लूट्स-हैमस्ट्रिंग का भार कमर पर","ऊपर पीछे झुकना|निचली कमर दबती है","बार को ज़मीन से झटके से उठाना|कमर और बाइसेप्स में खिंचाव","आईने की तरफ़ ऊपर देखना|गर्दन में खिंचाव"],
+ f:["पीठ पर डंडा (सिर, ऊपरी पीठ, पूँछ की हड्डी छूते हुए) से हिंज सीखें; ACE: वज़न से पहले 10–15 साफ़ हिंज","छोटी रेंज: घुटनों तक या ब्लॉक तक","हल्का वज़न","आसान कदम के रूप में केटलबेल डेडलिफ्ट"]},
+swing:{t:"केटलबेल स्विंग पैटर्न",r:["हिंज करें, स्क्वाट नहीं","बेल को जांघों के बीच ऊँचा पीछे ले जाएँ","कूल्हे झटके से आगे, ग्लूट्स दबाएँ; बेल छाती तक तैरे","हाथ रस्सी की तरह; कंधे नहीं उठाते","ऊपर शरीर सीधे प्लैंक जैसा"],
+ w:["स्क्वाट करना या हाथों से उठाना|कंधे में खिंचाव","नीचे कमर गोल|कमर की चोट","ऊपर पीछे झुकना|कमर दबती है","बेल सिर के ऊपर तक|कंधे और कमर में खिंचाव"],
+ f:["पहले हिप हिंज और डेडलिफ्ट सीखें","हल्की बेल","केटलबेल डेडलिफ्ट, फिर स्विंग"]},
+backext:{t:"बैक एक्सटेंशन पैटर्न",r:["कूल्हों से मूव करें","सिर से एड़ी तक सिर्फ़ सीधी लाइन तक उठें","गर्दन लाइन में, नज़र नीचे","ग्लूट्स टाइट","धीरे ऊपर-नीचे"],
+ w:["सीधी लाइन से ज़्यादा पीछे मोड़ना|निचली कमर दबती है, दर्द","झटके से ऊपर|कमर में खिंचाव","गर्दन ऊपर खींचना|गर्दन में खिंचाव"],
+ f:["सीधी लाइन पर रुकें","पहले बर्ड डॉग","छोटे लीवर के लिए हाथ साइड में"]},
+bridge:{t:"ब्रिज और हिप थ्रस्ट पैटर्न",r:["पैर कूल्हे जितने चौड़े, ऊपर पिंडली सीधी खड़ी","पसलियाँ नीचे, ठुड्डी अंदर","एड़ियों से धकेलें, ग्लूट्स दबाएँ","कंधे–कूल्हे–घुटने की सीधी लाइन तक, इससे ऊपर नहीं","एक पैर पर: कूल्हे बराबर"],
+ w:["ऊपर कमर मोड़ना|ग्लूट्स की जगह कमर में दर्द","पैर बहुत दूर या पास|हैमस्ट्रिंग में ऐंठन या घुटने में दर्द","घुटने अंदर आना|घुटने पर दबाव","हिप थ्रस्ट में पैड नहीं|कूल्हे की हड्डी पर चोट","एक पैर पर कूल्हे गिरना या मुड़ना|कमर और पेल्विस में खिंचाव"],
+ f:["पहले पूँछ अंदर, फिर उठाएँ","घुटनों के ऊपर मिनी-बैंड","छोटी रेंज","बारबेल पर हमेशा पैड"]},
+quad:{t:"हाथ-घुटनों के बल पैटर्न",r:["हाथ कंधों के नीचे, घुटने कूल्हों के नीचे","कमर सीधी: सोचें उस पर चाय का कप रखा है","पैर कूल्हे से हिलाएँ, कमर से नहीं","कूल्हे बराबर और सीधे","धीरे, 2 सेकंड रुकें"],
+ w:["पैर उठाते समय कमर मुड़ना|कमर में खिंचाव","कूल्हे मुड़ना या झुकना|ग्लूट्स पर कम काम, कमर पर दबाव","सिर नीचे या ऊपर|गर्दन में खिंचाव","झूलना|कमर में खिंचाव"],
+ f:["छोटी रेंज","आईने के साथ करें","फ़ीडबैक के लिए पीठ पर फोम रोलर या डंडा"]},
+hipside:{t:"कूल्हे के साइड (अंदर-बाहर) पैटर्न",r:["साइड लेटकर: कूल्हे एक के ऊपर एक, पीछे न लुढ़कें","पंजे आगे की ओर, ऊपर नहीं","धीरे; छोटी रेंज सामान्य है","बैंड वॉक: आधा स्क्वाट, घुटने बाहर, पैर कभी न छुएँ","मशीन: दोनों तरफ़ कंट्रोल"],
+ w:["पेल्विस पीछे लुढ़कना|गलत मांसपेशी काम करती है: कूल्हे के बाहर दर्द","पैर बहुत ऊँचा उठाना|कमर साइड में मुड़ती है: खिंचाव","मशीन झटके से खोलना-बंद करना|ग्रोइन में खिंचाव","बैंड वॉक में घुटने अंदर|घुटने पर दबाव"],
+ f:["फ़ीडबैक के लिए पीठ दीवार से","हल्का बैंड","छोटे, कंट्रोल वाले पल्स"]},
+legcurl:{t:"लेग कर्ल पैटर्न",r:["घुटना मशीन के पिवट की सीध में","कूल्हे पैड में दबे","एड़ी ग्लूट्स की ओर आराम से मोड़ें","3 सेकंड में नीचे"],
+ w:["कूल्हे पैड से उठना|कमर मुड़ना और खिंचाव","झटके से वज़न|हैमस्ट्रिंग में खिंचाव","तेज़, भारी नीचे लाना|हैमस्ट्रिंग में खिंचाव"],
+ f:["हल्का वज़न, धीरे नीचे","पहले बैंड वर्ज़न"]},
+nordic:{t:"नॉर्डिक कर्ल पैटर्न",r:["घुटने पैड पर, टखने मज़बूती से पकड़े","घुटनों से सिर तक सीधी लाइन, कूल्हे खुले","जितना हो सके धीरे नीचे","हाथों से संभलें, वापस धकेलें"],
+ w:["कूल्हों से मुड़ना|हैमस्ट्रिंग कम काम करती है","शुरू में बहुत ज़्यादा रेप|बहुत दर्द, हैमस्ट्रिंग खिंचाव","एंकर फिसलना|मुँह के बल गिरना"],
+ f:["हफ़्ते में 1–2 बार, 3 रेप के 2–3 सेट से शुरू","पीछे से बैंड की मदद","मज़बूत एंकर या पार्टनर"]},
+calf:{t:"काफ रेज़ पैटर्न",r:["वज़न अंगूठे की तरफ़; टखने बाहर न लुढ़कें","पूरी रेंज: एड़ी नीचे खिंचाव तक, फिर ऊँचा ऊपर","ऊपर रुकें","3 सेकंड में नीचे"],
+ w:["नीचे उछालना|एकिलीज़ टेंडन में खिंचाव","टखने बाहर लुढ़कना|मोच का खतरा","तेज़, छोटे रेप|कम फ़ायदा"],
+ f:["दीवार पकड़ें","धीरे नीचे (एकिलीज़ रिहैब का आम हिस्सा)","एक पैर से पहले दोनों पैर"]},
+pogo:{t:"हॉप पैटर्न",r:["पंजों पर छोटी, तेज़ छलांग","घुटने ढीले, टखने सख़्त","धीरे से उतरें","कूल्हे टखनों के ऊपर"],
+ w:["एड़ी पर उतरना|पिंडली और घुटने में दर्द","घुटने अंदर आना|घुटने पर दबाव","शुरू में बहुत ज़्यादा रेप|शिन स्प्लिंट, एकिलीज़ दर्द"],
+ f:["पहले काफ रेज़ से ताकत","छोटे सेट","नरम सतह"]}};
+
+const HI_CLIN={
+back:{t:"कमर (लोअर बैक)",c:"डेडलिफ्ट, रो और ट्विस्ट में गोल कमर; प्लैंक, प्रेस और ब्रिज में कमर का ज़्यादा मुड़ना; भारी वज़न झटके से उठाना।",
+ n:["जिस एक्सरसाइज़ से दर्द हुआ उसे रोकें और कुछ दिन भारी वज़न न उठाएँ","हल्के एक्टिव रहें: बिस्तर पर आराम से ज़्यादा फ़ायदा चलने और रोज़ के काम से होता है","गर्म या ठंडी सिकाई दर्द कम कर सकती है; दर्द की दवा से पहले डॉक्टर या फ़ार्मासिस्ट से पूछें","ज़्यादातर कमर दर्द कुछ हफ़्तों में ठीक हो जाता है"],
+ x:"गुप्तांग या कूल्हों के आसपास सुन्नपन, पेशाब या शौच में दिक्कत, पैरों में कमज़ोरी या सुन्नपन, गिरने के बाद दर्द, बुखार, बिना वजह वज़न घटना, रात में बढ़ता दर्द या कुछ हफ़्तों में आराम न होना।"},
+knee:{t:"घुटना",c:"स्क्वाट और लंज में घुटने अंदर आना, एड़ी उठना, लेग एक्सटेंशन में झटका, लेग प्रेस में घुटना पूरा लॉक करना, एड़ी पर उतरना।",
+ n:["गहराई और वज़न कम करें; गहरे स्क्वाट, जम्प और दर्द वाली रेंज से बचें","हल्का खिंचाव: बचाव, आराम, तौलिये में लपेटकर बर्फ़ 15–20 मिनट हर 2–3 घंटे, पट्टी और पैर ऊँचा 2–3 दिन","घुटने को बिना-दर्द रेंज में धीरे चलाते रहें"],
+ x:"पैर पर वज़न न डाल पाना, बहुत सूजन या आकार बिगड़ना, गर्म-लाल और बुखार, घुटना अटकना या अचानक मुड़ जाना, या कुछ हफ़्तों में आराम न होना।"},
+shoulder:{t:"कंधा",c:"पुश-अप और बेंच में कोहनी बाहर फैलाना, गहरे डिप्स, गर्दन के पीछे पुलडाउन, कमर मोड़कर प्रेस, कंधे से ऊपर भारी रेज़, किपिंग।",
+ n:["ओवरहेड काम और दर्द वाले प्रेस रोकें; बिना-दर्द रेंज में हिलाते रहें","पहले दिनों में 15–20 मिनट बर्फ़ से दर्द कम हो सकता है","प्रेस पर लौटने से पहले कंधे की हड्डी (ब्लेड) की मांसपेशियाँ मज़बूत करें"],
+ x:"अचानक या बहुत तेज़ दर्द, हाथ न उठा पाना, गिरने के बाद दर्द, कंधा अपनी जगह से हटा दिखे, या 2 हफ़्तों में दर्द बढ़े या कम न हो। छाती का दर्द जो हाथ या जबड़े तक जाए वह इमरजेंसी है: 112 पर कॉल करें।"},
+neck:{t:"गर्दन",c:"क्रंच में सिर खींचना, पुश-अप और प्लैंक में ठुड्डी आगे निकालना, रेज़ और पुलडाउन में कंधे उचकाना, आईने की ओर ऊपर देखना, देर तक फ़ोन देखना।",
+ n:["गर्दन को धीरे-धीरे हिलाते रहें; झटके वाली हरकत नहीं","चिन-टक ड्रिल: गर्दन ऊपर लंबी, ठुड्डी अंदर, कंधे की हड्डियाँ नीचे-पीछे","स्क्रीन और फ़ोन आँखों की ऊँचाई पर"],
+ x:"हाथ में झुनझुनी, सुन्नपन या कमज़ोरी, दुर्घटना के बाद दर्द, अकड़ी गर्दन या सिरदर्द के साथ बुखार, या कुछ हफ़्तों में आराम न होना।"},
+elbow:{t:"कोहनी और कलाई",c:"मुड़ी कलाई के साथ झूलते कर्ल, भारी रिस्ट कर्ल, स्कल क्रशर तेज़ी से गिराना, ट्राइसेप्स में कोहनी फैलाना, पुश-अप में कलाई पीछे मुड़ी।",
+ n:["पकड़ और दर्द वाली एक्सरसाइज़ कम करें, लेकिन हाथ का इस्तेमाल करते रहें","15–20 मिनट बर्फ़; कारण कम होने पर टेनिस एल्बो अक्सर कुछ हफ़्तों में ठीक होता है","न्यूट्रल पकड़ (हैमर, रस्सी) और पुश-अप हैंडल या मुट्ठी पर जाएँ"],
+ x:"सूजन, उंगलियों में सुन्नपन या झुनझुनी, हाथ सीधा न होना, गिरने के बाद दर्द, या कुछ हफ़्तों में आराम न होना।"},
+hip:{t:"कूल्हा और जांघ का जोड़ (ग्रोइन)",c:"बहुत जल्दी लंबा कोपेनहेगन प्लैंक, एडक्टर मशीन पटकना, चौड़े स्क्वाट में घुटने अंदर, साइड लेटकर रेज़ में पीछे लुढ़कना, ब्रिज और किकबैक में कमर मोड़ना।",
+ n:["दर्द वाली तरफ़ वज़न डालना या खींचना रोकें; दर्द न हो तो चलना ठीक है","खिंचाव: बचाव, आराम, बर्फ़, पट्टी और ऊँचा 2–3 दिन","हल्के, बिना-दर्द दबाव (स्क्वीज़) से दोबारा शुरू करें"],
+ x:"चल न पाना या वज़न न डाल पाना, गिरने के बाद दर्द (ख़ासकर बड़ी उम्र के क्लाइंट), ग्रोइन में गाँठ, रात में या बुखार के साथ दर्द, या कुछ हफ़्तों में आराम न होना।"},
+ankle:{t:"टखना, पिंडली और एकिलीज़",c:"काफ रेज़ में उछलना, टखने बाहर लुढ़कना, बहुत जल्दी बहुत ज़्यादा हॉप, एड़ी पर उतरना।",
+ n:["मोच या खिंचाव: बचाव, आराम, बर्फ़, पट्टी और ऊँचा 2–3 दिन","दर्द कम हो तो टखने को धीरे गोल घुमाएँ","चलना बिना दर्द होने तक दौड़ना या कूदना नहीं; मोच के बाद 8 हफ़्ते तक भारी एक्सरसाइज़ से बचें"],
+ x:"पिंडली के पीछे 'पॉप' या लात लगने जैसा एहसास (एकिलीज़ फटने की संभावना), चल न पाना, पैर का आकार बिगड़ा दिखे, सुन्नपन, या कुछ हफ़्तों में आराम न होना।"},
+hamstring:{t:"हैमस्ट्रिंग (जांघ का पिछला हिस्सा)",c:"गोल कमर से RDL, झटकेदार लेग कर्ल, बहुत जल्दी बहुत ज़्यादा नॉर्डिक, वार्म-अप छोड़ना, ठंडे शरीर से दौड़ना।",
+ n:["पहले कुछ दिन बचाव, आराम, बर्फ़, पट्टी और ऊँचा","दर्द कम हो तभी हल्का चलना और स्ट्रेचिंग","पहले होल्ड से, फिर धीमी लंबाई वाली (एक्सेंट्रिक) एक्सरसाइज़ से दोबारा बनाएँ"],
+ x:"'पॉप' के साथ अचानक तेज़ दर्द, बड़ा नील, चल न पाना, या बैठने वाली हड्डी पर ही दर्द: गंभीर खिंचाव में स्पेशलिस्ट की ज़रूरत हो सकती है।"}};
+
+
+const GUIDE="https://claude.ai/artifact/4uaAcJUQA5DkdDxPfm2Ro8";
+const LU={en:{cp:"Correct posture",wp:"Wrong posture → what it damages",fx:"How to fix it",hg:"Hinglish:",hurt:"Already hurting from bad form?",hurtN:"Stop the move. Sharp or joint pain is a warning sign, not a training goal.",plan:"fix plan →",src:"Sources",g3:"See it on the 3D model, with every mistake explained (English + हिंदी) →",
+ usu:"Usually from:",first:"First steps",reb:"Rebuild with these (start at the lowest level, pain-free)",doc:"See a doctor or physiotherapist if",lang:"हिंदी",
+ ch:"Form clinic: hurt from bad posture?",cn:"Every exercise card now shows the correct posture, the common wrong posture and what it damages, and how to fix it. If a client already has pain from training with bad form, start here. Trainers coach; a doctor or physiotherapist diagnoses.",
+ rules:[["Pain is a warning sign","Muscle burn is fine. Sharp or joint pain during an exercise means stop and change it."],["Warm up 5–10 min","Walking or cycling before strength work, as the AAOS programs do."],["Form before load","Drop one level until every rep is clean, then climb again."],["Breathe","Breathe out on the effort; never hold your breath on light work."],["Emergency in India: 112","Chest pain, fainting, a fall with a deformed joint or loss of feeling."]],
+ gt:"Posture guide · 3D · English + हिंदी",gd:"All 33 movement patterns as rotatable 3D models in the correct and wrong posture, why each mistake happens, the injury it causes, the drill that fixes it, and four-phase recovery plans. Every exercise in this library is in it.",gb:"Open the 3D posture guide →",foot:"Eagle Fitness · Ahmedabad · Exercise library for our trainers"},
+hi:{cp:"सही पोस्चर",wp:"गलत पोस्चर → क्या नुकसान करता है",fx:"कैसे ठीक करें",hg:"क्लाइंट को ऐसे समझाओ (Hinglish):",hurt:"गलत फॉर्म से पहले से दर्द है?",hurtN:"मूव रोकें। तेज़ या जोड़ का दर्द चेतावनी है, ट्रेनिंग का लक्ष्य नहीं।",plan:"ठीक करने का प्लान →",src:"स्रोत",g3:"3D मॉडल पर देखें, हर गलती की पूरी जानकारी के साथ (हिंदी + English) →",
+ usu:"आमतौर पर इससे:",first:"पहले कदम",reb:"इनसे दोबारा मज़बूती बनाएँ (सबसे नीचे के लेवल से, बिना दर्द)",doc:"डॉक्टर या फिज़ियोथेरेपिस्ट को दिखाएँ अगर",lang:"English",
+ ch:"फॉर्म क्लिनिक: गलत पोस्चर से दर्द?",cn:"हर एक्सरसाइज़ कार्ड में अब सही पोस्चर, आम गलत पोस्चर और उसका नुकसान, और उसे ठीक करने का तरीका है। अगर गलत फॉर्म से क्लाइंट को पहले से दर्द है, तो यहाँ से शुरू करें। ट्रेनर कोचिंग करते हैं; डायग्नोसिस डॉक्टर या फिज़ियोथेरेपिस्ट करते हैं।",
+ rules:[["दर्द एक चेतावनी है","मांसपेशी में जलन ठीक है। एक्सरसाइज़ के दौरान तेज़ या जोड़ में दर्द हो तो रुकें और बदलें।"],["5–10 मिनट वॉर्म-अप","स्ट्रेंथ से पहले चलना या साइकिल, जैसा AAOS प्रोग्राम में है।"],["वज़न से पहले फॉर्म","एक लेवल नीचे जाएँ जब तक हर रेप साफ़ न हो, फिर ऊपर चढ़ें।"],["साँस लें","ज़ोर लगाते समय साँस छोड़ें; हल्के काम में साँस कभी न रोकें।"],["भारत में इमरजेंसी: 112","सीने में दर्द, बेहोशी, गिरने से जोड़ का टेढ़ा होना या सुन्नपन।"]],
+ gt:"पोस्चर गाइड · 3D · हिंदी + English",gd:"सभी 33 मूवमेंट पैटर्न घुमाने वाले 3D मॉडल में, सही और गलत पोस्चर साथ-साथ; हर गलती क्यों होती है, कौन-सी चोट लगती है, कौन-सी ड्रिल ठीक करती है, और चार फेज़ के रिकवरी प्लान। इस लाइब्रेरी की हर एक्सरसाइज़ इसमें है।",gb:"3D पोस्चर गाइड खोलें →",foot:"Eagle Fitness · अहमदाबाद · हमारे ट्रेनर्स के लिए एक्सरसाइज़ लाइब्रेरी"}};
+let LG="en";try{LG=localStorage.getItem("ef-lang")==="hi"?"hi":"en"}catch(e){}
+const FFm=e=>{const F=formOf(e);if(!F||LG!=="hi")return F;return{...F,...HI_FORM[formKey(e)]}};
+const CLm=()=>LG!=="hi"?CLIN:CLIN.map(c=>{const h=HI_CLIN[c[0]];return[c[0],h.t,h.c,h.n,c[4],h.x,c[6]]});
+function applyLang(){const u=LU[LG];document.documentElement.lang=LG;$("#lang").textContent=u.lang;$("#lang").setAttribute("aria-label",LG==="hi"?"Switch to English":"हिंदी में देखें");
+ $("#clinH").textContent=u.ch;$("#clinN").textContent=u.cn;$("#rules").innerHTML=u.rules.map(([b,t])=>`<div><b>${esc(b)}</b><span>${esc(t)}</span></div>`).join("");
+ $("#gT").textContent=u.gt;$("#gD").textContent=u.gd;$("#gB").textContent=u.gb;$("#fT").textContent=u.foot}
+let kg=70;try{kg=+localStorage.getItem("ef-kg")||70}catch(e){}
+let custom={},media={},db=null,assets=null,sex="m",sel="quads",envF="all",lvF=0,q="",open=null,sheet=[];
+try{sex=localStorage.getItem("ef-sex")||"m";sheet=JSON.parse(localStorage.getItem("ef-sheet")||"[]")}catch(e){}
+const all=()=>[...BASE,...Object.values(custom)];const byId=id=>all().find(e=>e.id===id);
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("show"),2000)}
+const lvb=l=>`<span class="lv" style="background:var(--l${l})" title="Level ${l}">${l}</span>`;
+/* ---------- calories ---------- */
+const METS={home:[2.8,3.8,5,6,8],band:[2.8,3.5,3.5,5,5],gym:[3.5,3.5,5,6,6]},REST=[60,60,75,105,105];
+const BIG=/squat|deadlift|lunge|step-up|swing|carry|walk|hops|thrust|burpee|pull-up|chin-up|dip/i;
+function met(e){const b=(METS[e.env]||METS.home)[e.lv-1];return BIG.test(e.name)?b*1.2:b}
+function parseDose(d){const m=String(d).match(/(\d+)\s*×\s*(\d+)(?:\s*[–-]\s*(\d+))?\s*(s\b|m\b|steps)?/);if(!m)return{sets:3,work:30};const sets=+m[1],a=+m[2],b=+(m[3]||m[2]),avg=(a+b)/2,u=m[4];
+  let work=u==="s"||u==="m"?avg:u==="steps"?avg*4:avg*3;if(/each/.test(d))work*=2;return{sets,work}}
+function burn(e){const{sets,work}=parseDose(e.dose);const min=(sets*work+Math.max(0,sets-1)*REST[e.lv-1])/60+0.5;return{min,kcal:met(e)*3.5*kg/200*min}}
+function burnAll(l){return l.reduce((a,e)=>{const b=burn(e);return{min:a.min+b.min,kcal:a.kcal+b.kcal}},{min:0,kcal:0})}
+const kc=n=>Math.round(n),mins=n=>Math.round(n);
+const fireIc='<svg viewBox="0 0 24 24"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/></svg>';
+/* ---------- body figure ---------- */
+function figure(side,hi,mini){const f=sex==="f";const M=(m,shape)=>`<g class="m${m===hi?" sel":""}" data-m="${m}" ${mini?"":`tabindex="0" role="button" aria-label="${MN[m]}"`}><title>${MN[m]}</title>${shape}</g>`;
+  const up=f?'transform="translate(100 0) scale(.9 1) translate(-100 0)"':"",lo=f?'transform="translate(100 0) scale(1.08 1) translate(-100 0)"':"";
+  const torso=f?"M74 68 Q100 62 126 68 L134 80 Q128 112 121 140 Q118 160 130 184 Q100 194 70 184 Q82 160 79 140 Q72 112 66 80 Z":"M70 68 Q100 60 130 68 L140 80 Q134 120 126 150 L128 180 Q100 188 72 180 L74 150 Q66 120 60 80 Z";
+  const limbs=`<g ${up}><line class="ln" x1="62" y1="84" x2="55" y2="138" stroke-width="18"/><line class="ln" x1="55" y1="138" x2="48" y2="186" stroke-width="14"/><circle class="n" cx="47" cy="194" r="7"/></g><g ${lo}><line class="ln" x1="86" y1="186" x2="83" y2="292" stroke-width="30"/><line class="ln" x1="83" y1="292" x2="82" y2="394" stroke-width="20"/><ellipse class="n" cx="80" cy="404" rx="12" ry="6"/></g>`;
+  const mir=s=>`${s}<g transform="matrix(-1 0 0 1 200 0)">${s}</g>`;
+  let L,C;
+  if(side==="front"){L=`<g ${up}>${M("shoulders",'<ellipse cx="63" cy="82" rx="13" ry="12"/>')}${M("chest",f?'<path d="M99 80 Q86 76 76 84 Q72 98 82 106 Q94 110 99 104 Z"/>':'<path d="M99 74 Q84 70 72 78 Q68 92 76 102 Q90 108 99 102 Z"/>')}${M("biceps",'<ellipse cx="57" cy="112" rx="8" ry="18" transform="rotate(8 57 112)"/>')}${M("forearms",'<ellipse cx="50" cy="160" rx="7" ry="20" transform="rotate(8 50 160)"/>')}</g>${M("obliques",'<path d="M78 110 Q75 140 80 168 L88 168 L88 112 Z"/>')}<g ${lo}>${M("quads",'<ellipse cx="82" cy="242" rx="13" ry="40" transform="rotate(3 82 242)"/><path class="sh" d="M80 214 Q78 240 84 270"/>')}${M("adductors",'<ellipse cx="94" cy="212" rx="5.5" ry="22"/>')}</g>`;
+    C=M("abs",'<rect x="89" y="108" width="22" height="64" rx="6"/><path d="M89 129H111M89 150H111M100 108V172" stroke="#0b0c0f" stroke-width="1.3" fill="none"/>')}
+  else{L=`<g ${up}>${M("shoulders",'<ellipse cx="63" cy="82" rx="13" ry="12"/>')}${M("triceps",'<ellipse cx="57" cy="112" rx="8" ry="18" transform="rotate(8 57 112)"/>')}${M("forearms",'<ellipse cx="50" cy="160" rx="7" ry="20" transform="rotate(8 50 160)"/>')}</g>${M("lats",'<path d="M76 88 Q70 120 86 150 L97 140 Q92 112 96 94 Q86 90 76 88Z"/>')}<g ${lo}>${M("abductors",'<ellipse cx="74" cy="186" rx="7" ry="11"/>')}${M("glutes",'<ellipse cx="87" cy="197" rx="14" ry="15"/>')}${M("hamstrings",'<ellipse cx="84" cy="252" rx="12" ry="36" transform="rotate(3 84 252)"/>')}${M("calves",'<ellipse cx="82" cy="324" rx="10" ry="26"/>')}</g>`;
+    C=M("traps",'<path d="M100 56 L78 72 Q92 96 100 126 Q108 96 122 72 Z"/>')+M("lowerback",'<rect x="89" y="142" width="22" height="30" rx="6"/>')}
+  const hair=f?(side==="front"?'<path class="hair" d="M81 34 Q80 10 100 9 Q120 10 119 34 Q120 50 124 60 L113 52 Q112 22 100 21 Q88 22 87 52 L76 60 Q80 50 81 34Z"/>':'<path class="hair" d="M81 34 Q80 10 100 9 Q120 10 119 34 Q121 52 116 62 Q100 68 84 62 Q79 52 81 34Z"/>'):(side==="back"?'<path class="hair" d="M83 30 Q84 12 100 12 Q116 12 117 30 Q110 22 100 22 Q90 22 83 30Z"/>':"");
+  return`<svg viewBox="0 0 200 420" class="${mini?"mini":""}" role="${mini?"img":"group"}" aria-label="${side} of ${f?"female":"male"} body"><ellipse cx="100" cy="410" rx="60" ry="8" fill="#000" opacity=".5"/>${mir(limbs)}<path class="n" d="${torso}"/><ellipse class="n" cx="100" cy="34" rx="17" ry="21"/>${hair}<rect class="n" x="92" y="52" width="16" height="16"/>${mir(L)}${C}</svg>`}
+function drawMap(){$("#figs").innerHTML=`<figure>${figure("front",sel)}<figcaption>FRONT</figcaption></figure><figure>${figure("back",sel)}<figcaption>BACK</figcaption></figure>`;
+  document.querySelectorAll("[data-sex]").forEach(b=>b.classList.toggle("on",b.dataset.sex===sex));
+  const n=all().filter(e=>e.m===sel).length;$("#hl").innerHTML=`<span><span class="note">Selected</span><br><b style="font:700 22px 'Barlow Condensed';font-style:italic">${esc(MN[sel])}</b></span><span class="badge" style="height:28px;padding:0 12px">${n} exercises</span>`;
+  $("#chips").innerHTML=MUS.map(([k,n])=>`<button class="${k===sel?"on":""}" data-pick="${k}" aria-pressed="${k===sel}">${n}</button>`).join("");
+  const bw=$("#bigw"),word=BIGW[sel]||MN[sel].replace(/\s*\(.*\)/,"");if(bw&&bw.textContent!==word){bw.textContent=word;bw.style.setProperty("--n",Math.max(5,word.length));bw.classList.remove("swap");void bw.offsetWidth;bw.classList.add("swap")}
+  window.EF3D&&window.EF3D.set(sel,sex,MUS.find(m=>m[0]===sel)[2])}
+const BIGW={lats:"Lats",traps:"Traps",lowerback:"Lower back",abductors:"Outer hip",adductors:"Inner thigh",forearms:"Forearms",quads:"Quads",shoulders:"Shoulders"};
+/* ---------- panel ---------- */
+function drawList(){const L=$("#list");let base=q?all().filter(e=>(e.name+" "+e.eq+" "+MN[e.m]).toLowerCase().includes(q.toLowerCase())):all().filter(e=>e.m===sel);
+  const byEnv=k=>k==="all"?base:base.filter(e=>e.env===k);const ex0=byEnv(envF),ex=(lvF?ex0.filter(e=>e.lv===lvF):ex0).sort((a,b)=>a.lv-b.lv||a.env.localeCompare(b.env)||a.name.localeCompare(b.name));
+  const head=q?`<div class="ph"><div><span class="note">Search</span><h2>“${esc(q)}”</h2></div><button class="sm" data-clearq>Clear search</button></div>`:`<div class="ph"><div><span class="note">${esc(MUS.find(m=>m[0]===sel)[2]==="b"?"Back of body":"Front of body")}</span><h2>${esc(MN[sel])}</h2></div><span class="note">${base.length} exercises · 5 levels</span></div>`;
+  const tabs=`<div class="tabs" role="group" aria-label="Where">${["all","home","band","gym"].map(k=>`<button class="${envF===k?"on":""}" data-env="${k}">${IC[k]}${k==="all"?"All":ENV[k]} <em>${byEnv(k).length}</em></button>`).join("")}</div>`;
+  const track=`<div class="track" role="group" aria-label="Level">${[1,2,3,4,5].map(l=>{const c=ex0.filter(e=>e.lv===l).length;return`<button data-lvf="${l}" class="${lvF===l?"on":lvF?"off":""}" style="color:var(--l${l})" aria-pressed="${lvF===l}"><span class="pl" style="background:var(--l${l})">${l}</span><small>${LV[l-1][0]}<br>${c} ex</small></button>`}).join("")}</div>`;
+  let lastLv=0;const items=ex.map((e,i)=>{const h=e.lv!==lastLv?`<div class="lvh">${lvb(e.lv).replace('class="lv"','class="lv" style="width:22px;height:22px;font-size:13px;background:var(--l'+e.lv+')"')} LEVEL ${e.lv} · ${LV[e.lv-1][0].toUpperCase()}</div>`:"";lastLv=e.lv;const inS=sheet.includes(e.id);
+    return h+`<div class="ex" data-open="${esc(e.id)}" role="button" tabindex="0" style="animation-delay:${Math.min(i,12)*30}ms">${lvb(e.lv)}<span><b>${esc(e.name)}</b><span class="meta"><span class="tag">${IC[e.env]}${ENV[e.env]}</span><span class="tag">${esc(e.eq)}</span><span class="tag">${esc(e.dose)}</span><span class="tag fire">${fireIc}≈ ${kc(burn(e).kcal)} kcal</span>${q?`<span class="tag">${esc(MN[e.m])}</span>`:""}${(media[e.id]||[]).length?'<span class="tag vid">▶ Demo</span>':""}</span></span><button class="addb ${inS?"in":""}" data-sheet="${esc(e.id)}" aria-label="${inS?"Remove from":"Add to"} workout sheet">${inS?"✓":"+"}</button></div>`}).join("");
+  L.innerHTML=head+tabs+(q?"":track)+`<div class="list">${items||'<p class="note">No exercises here. Try another level or place, or add your own below.</p>'}</div>`}
+/* ---------- drawer ---------- */
+function drawDr(){const e=byId(open);if(!e){closeDr();return}const side=MUS.find(m=>m[0]===e.m)[2].startsWith("f")?"front":"back";
+  const lad=all().filter(x=>x.m===e.m&&x.env===e.env).sort((a,b)=>a.lv-b.lv);const med=media[e.id]||[];const inS=sheet.includes(e.id);
+  const yt="https://www.youtube.com/results?search_query="+encodeURIComponent(e.name+" exercise how to");
+  $("#dr").innerHTML=`<button class="x sm" data-close aria-label="Close">✕ Close</button>
+  <div class="dmedia">${med.length?`<div style="width:100%">${med.map(x=>x.kind==="video"?`<video controls playsinline preload="metadata" src="/_blob/${esc(x.id)}"></video>`:`<img alt="${esc(e.name)} demo" src="/_blob/${esc(x.id)}">`).join("")}</div>`:`<div class="figwrap">${figure(side,e.m,true)}</div>`}</div>
+  <div class="dbody"><div style="display:flex;gap:12px;align-items:center">${lvb(e.lv)}<div><h2 id="dt">${esc(e.name)}</h2><div class="note">${esc(MN[e.m])} · ${esc(ENVL[e.env])}</div></div></div>
+  <div class="tiles"><div><b>${esc(e.dose.split("·")[0])}</b><span>Sets × reps</span></div><div><b>${e.lv<=2?"60 s":e.lv<=3?"60–90 s":"90–120 s"}</b><span>Rest</span></div><div><b class="fire">≈ ${kc(burn(e).kcal)} kcal</b><span>${mins(burn(e).min)} min · for ${kg} kg</span></div><div><b>${esc(LV[e.lv-1][0])}</b><span>Level ${e.lv}</span></div></div>
+  <p class="note" style="margin:0">Equipment: <b style="color:var(--ink)">${esc(e.eq)}</b></p>
+  <h3 style="margin-top:18px">How to do it</h3><ol class="steps">${e.steps.map(s=>`<li><span>${esc(s)}</span></li>`).join("")}</ol>
+  ${e.cue?`<div class="cue"><b>Coach's cue</b><br>${esc(e.cue)}</div>`:""}
+  ${formHTML(e)}
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><button class="${inS?"":"pri"}" data-sheet="${esc(e.id)}">${inS?"✓ In workout sheet":"+ Add to workout sheet"}</button><a class="btn" href="${esc(yt)}" target="_blank" rel="noopener">▶ Watch on YouTube</a></div>
+  ${assets?`<div style="margin-top:12px"><label class="btn" style="width:100%;justify-content:center">⬆ Upload our trainer's photo or video<input type="file" accept="image/*,video/*" data-up="${esc(e.id)}" hidden></label>${med.length?`<details style="margin-top:8px"><summary class="note">Manage uploads</summary>${med.map((x,i)=>`<div style="display:flex;justify-content:space-between;gap:8px;margin-top:6px"><span class="note">${esc(x.name||x.kind)}</span><button class="sm" data-rmmed="${i}">Remove</button></div>`).join("")}</details>`:""}</div>`:""}
+  <h3 style="margin-top:26px">The ${esc(MN[e.m].toLowerCase())} ladder · ${esc(ENV[e.env])}</h3><p class="note" style="margin:.2em 0 0">Tap to switch to an easier or harder version.</p>
+  <div class="lad">${lad.map(x=>`<button class="${x.id===e.id?"cur":""}" data-open="${esc(x.id)}">${lvb(x.lv)} ${esc(x.name)}${x.id===e.id?' <span class="note">· now</span>':""}</button>`).join("")}</div>
+  ${e.custom?`<p><button class="sm" data-delc="${esc(e.id)}">Delete this exercise</button></p>`:""}</div>`;
+  $("#dr").classList.add("show");$("#ov").classList.add("show");document.body.style.overflow="hidden"}
+function closeDr(){open=null;$("#dr").classList.remove("show");$("#ov").classList.remove("show");document.body.style.overflow=""}
+/* ---------- sheet ---------- */
+function saveSheet(){try{localStorage.setItem("ef-sheet",JSON.stringify(sheet))}catch(e){}}
+function drawTray(){const t=$("#tray");sheet=sheet.filter(byId);t.hidden=!sheet.length;if(!sheet.length)return;t.innerHTML=`<span><b>Workout sheet</b> <span class="badge">${sheet.length}</span></span><button class="sm pri" data-act="viewsheet">View &amp; copy</button>`}
+function sheetDr(){open="__sheet";$("#dr").innerHTML=`<button class="x sm" data-close>✕ Close</button><div class="dbody" style="padding-top:26px"><h2 id="dt">Workout sheet</h2><p class="note">Copy and paste into WhatsApp for the client, or into the client log.</p>${(()=>{const t=burnAll(sheet.map(byId));return`<div class="tot"><div><b>${sheet.length}</b><span>exercises</span></div><div><b>${mins(t.min)} min</b><span>training time</span></div><div><b class="fire">≈ ${kc(t.kcal)}</b><span>kcal for ${kg} kg</span></div></div><p class="note" style="margin-top:0">With a 10-minute warm-up and cool-down: about ${mins(t.min+10)} min and ${kc(t.kcal+3.5*3.5*kg/200*10)} kcal.</p>`})()}
+  <div class="lad">${sheet.map((id,i)=>{const e=byId(id);return`<div style="display:flex;gap:10px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--card)"><span class="note" style="width:18px">${i+1}</span>${lvb(e.lv)}<span style="flex:1"><b>${esc(e.name)}</b><br><span class="note">${esc(e.dose+" · "+e.eq)} · ≈ ${kc(burn(e).kcal)} kcal</span></span><button class="sm" data-unsheet="${esc(id)}" aria-label="Remove">✕</button></div>`}).join("")}</div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><button class="pri" data-act="copysheet">Copy workout</button><button data-act="clearsheet">Clear sheet</button></div></div>`;$("#dr").classList.add("show");$("#ov").classList.add("show");document.body.style.overflow="hidden"}
+/* ---------- static sections ---------- */
+function drawStatic(){const A=all();$("#stats").innerHTML=`<span><b>${A.length}</b>exercises</span><span><b>16</b>muscle groups</span><span><b>5</b>levels</span><span><b>${A.filter(e=>e.env==="home").length}</b>at home</span><span><b>${A.filter(e=>e.env==="band").length}</b>with Theraband</span><span><b>${A.filter(e=>e.env==="gym").length}</b>in the gym</span>`;
+  $("#wk").innerHTML=WK.map(([t,c,s,,ids],i)=>{const l=ids.map(byId).filter(Boolean);return`<div class="wcard" style="--c:${c}"><span class="note">${esc(s)}</span><h3 style="font-size:26px;font-style:italic">${esc(t)}</h3>${(()=>{const b=burnAll(l);return`<div class="fire" style="font:700 22px 'Barlow Condensed'">≈ ${kc(b.kcal+3.5*3.5*kg/200*10)} kcal <span class="note" style="font:500 14px Barlow">· ${mins(b.min+10)} min with warm-up · ${kg} kg</span></div>`})()}<ol>${l.map(e=>`<li>${esc(e.name)} <span style="opacity:.7">· ${esc(e.dose)}</span></li>`).join("")}</ol><button class="sm" data-wk="${i}" style="margin-top:auto">Load into workout sheet</button></div>`}).join("");
+  $("#lvg").innerHTML=LV.map((l,i)=>`<div class="lvc" style="--c:var(--l${i+1})"><div class="lvrow"><span class="disc" style="--d:${56+i*14}px">${i+1}</span><h3>${l[0]}</h3></div><div><p>${l[1]}</p><p><b>Entry check:</b> ${l[2]}</p><p><b>Sets × reps:</b> ${l[3]}</p></div></div>`).join("");drawClinic()}
+/* ---------- events ---------- */
+function rerender(){drawMap();drawList();drawTray();drawStatic();if(open==="__sheet")sheetDr();else if(open)drawDr()}
+document.addEventListener("click",async ev=>{const b=ev.target.closest("[data-sex],[data-pick],[data-m],[data-env],[data-lvf],[data-open],[data-sheet],[data-close],[data-act],[data-unsheet],[data-clearq],[data-rmmed],[data-delc],[data-wk],[data-clinic]");
+  if(ev.target.id==="ov"){closeDr();return}if(!b)return;const d=b.dataset;
+  if(d.sheet){ev.stopPropagation();const i=sheet.indexOf(d.sheet);i<0?sheet.push(d.sheet):sheet.splice(i,1);saveSheet();toast(i<0?"Added to workout sheet":"Removed from sheet");drawList();drawTray();if(open&&open!=="__sheet")drawDr();return}
+  if(d.sex){sex=d.sex;try{localStorage.setItem("ef-sex",sex)}catch(e){}drawMap();return}
+  if(d.pick||(d.m&&!b.closest(".mini"))){sel=d.pick||d.m;q="";$("#q").value="";lvF=0;drawMap();drawList();if(innerWidth<900)$("#list").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});return}
+  if(d.env){envF=d.env;drawList();return}if(d.lvf!=null){lvF=lvF===+d.lvf?0:+d.lvf;drawList();return}
+  if(d.clearq!=null){q="";$("#q").value="";drawList();return}
+  if(d.wk!=null){for(const id of WK[+d.wk][4])if(byId(id)&&!sheet.includes(id))sheet.push(id);saveSheet();drawTray();drawList();sheetDr();return}
+  if(d.clinic){closeDr();const c=document.getElementById("clinic-"+d.clinic);if(c){c.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});c.classList.remove("flash");void c.offsetWidth;c.classList.add("flash")}return}
+  if(d.open){open=d.open;drawDr();$("#dr").scrollTop=0;return}if(d.close!=null){closeDr();return}
+  if(d.unsheet){sheet=sheet.filter(x=>x!==d.unsheet);saveSheet();drawTray();drawList();sheet.length?sheetDr():closeDr();return}
+  if(d.act==="viewsheet"){sheetDr();return}if(d.act==="clearsheet"){sheet=[];saveSheet();closeDr();drawTray();drawList();return}
+  if(d.act==="copysheet"){const t=burnAll(sheet.map(byId));const txt="*Eagle Fitness · Workout*\n"+sheet.map((id,i)=>{const e=byId(id);return`${i+1}. ${e.name} – ${e.dose} (${e.eq})${e.cue?"\n   "+e.cue:""}\n   Form: ${formOf(e).h}`}).join("\n")+`\n\nAbout ${mins(t.min+10)} min with warm-up · ≈ ${kc(t.kcal+3.5*3.5*kg/200*10)} kcal (estimate for ${kg} kg)`;try{await navigator.clipboard.writeText(txt);toast("Workout copied")}catch(_){toast("Copy was blocked by the browser")}return}
+  if(d.rmmed!=null){const l=[...(media[open]||[])];const[x]=l.splice(+d.rmmed,1);await saveMedia(open,l);if(assets&&x)try{await assets.delete(x.id)}catch(e){}return}
+  if(d.delc){if(!b.dataset.sure){b.dataset.sure=1;b.textContent="Tap again to delete";return}try{await db.doc("custom/"+d.delc).delete()}catch(e){toast("Could not delete")}closeDr();return}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&open)closeDr();if((e.key==="Enter"||e.key===" ")&&e.target.matches("[data-m],.ex")){e.preventDefault();e.target.click()}});
+$("#q").addEventListener("input",e=>{q=e.target.value.trim();drawList()});
+document.addEventListener("change",async e=>{const t=e.target;if(!t.dataset.up||!t.files[0])return;const file=t.files[0],id=t.dataset.up;
+  if(!assets||!db){toast("Uploads need the shared version");return}toast("Uploading…");
+  try{const r=await assets.upload(file);const kind=(r.contentType||file.type).startsWith("video")?"video":"image";await saveMedia(id,[...(media[id]||[]),{id:r.id,kind,name:file.name}]);toast("Uploaded")}catch(err){toast((err&&err.message)||"Upload failed")}});
+async function saveMedia(id,l){media[id]=l;try{await db.doc("media/"+id).set({ex:id,items:l})}catch(e){toast("Could not save")}rerender()}
+$("#addf").addEventListener("submit",async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));if(!db){toast("Saving your own exercises needs the shared version");return}
+  const ex={id:"c-"+uid(),name:f.name.trim(),m:f.m,env:f.env,eq:f.eq.trim()||"–",lv:+f.lv,steps:f.steps.split("\n").map(s=>s.trim()).filter(Boolean),cue:f.cue.trim(),dose:f.dose.trim()||LV[+f.lv-1][3],custom:true};
+  try{await db.doc("custom/"+ex.id).set(ex);custom[ex.id]=ex;e.target.reset();sel=ex.m;envF="all";lvF=0;rerender();toast("Exercise saved");scrollTo(0,0)}catch(err){toast("Could not save")}});
+$("#mett").innerHTML=[["home","Home, bodyweight"],["band","Theraband"],["gym","Gym weights"]].map(([k,n])=>`<tr><td>${n}</td>${METS[k].map(v=>`<td class="n">${v}</td>`).join("")}</tr>`).join("");
+$("#lang").addEventListener("click",()=>{LG=LG==="hi"?"en":"hi";try{localStorage.setItem("ef-lang",LG)}catch(_){}applyLang();drawClinic();if(open&&open!=="__sheet")drawDr()});applyLang();
+$("#kg").value=kg;$("#kg").addEventListener("input",e=>{const v=+e.target.value;if(v>=25&&v<=250){kg=v;try{localStorage.setItem("ef-kg",String(kg))}catch(_){}drawList();drawStatic();if(open==="__sheet")sheetDr();else if(open)drawDr()}});
+$("#addm").innerHTML=MUS.map(([k,n])=>`<option value="${k}">${n}</option>`).join("");
+rerender();
+window.EFget=()=>({sel,sex,side:MUS.find(m=>m[0]===sel)[2]});
+window.EFpick=m=>{if(!MN[m])return;sel=m;q="";$("#q").value="";lvF=0;drawMap();drawList();if(innerWidth<900)$("#list").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};
+/* ---------- shared data ---------- */
+(async()=>{try{db=window.claude?await window.claude.use("db"):null}catch(e){db=null}
+  if(!db){$("#ban").innerHTML='<p class="banner">Showing the built-in library. Open this page on claude.ai while signed in to see the team\'s videos, photos and own exercises.</p>';return}
+  const clean=v=>{if(!v||typeof v!=="object"||!v.id||!v.name)return null;return{id:String(v.id),name:String(v.name),m:MN[v.m]?v.m:"abs",env:ENV[v.env]?v.env:"home",eq:String(v.eq||"–"),lv:Math.min(5,Math.max(1,+v.lv||1)),steps:Array.isArray(v.steps)?v.steps.map(String):[],cue:String(v.cue||""),dose:String(v.dose||""),custom:true}};
+  db.collection("custom").onSnapshot(s=>{const m={};s.docs.forEach(d=>{const v=clean(d.data());if(v)m[v.id]=v});custom=m;rerender()},()=>{});
+  db.collection("media").onSnapshot(s=>{const m={};s.docs.forEach(d=>{const v=d.data();if(v&&v.ex&&Array.isArray(v.items))m[String(v.ex)]=v.items.filter(x=>x&&typeof x.id==="string"&&/^[\w-]+$/.test(x.id)).map(x=>({id:x.id,kind:x.kind==="video"?"video":"image",name:String(x.name||"")}))});media=m;rerender()},()=>{});
+  try{assets=window.claude?await window.claude.use("assets"):null}catch(e){assets=null}if(assets)rerender()})();
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script>
+{
+/* 3D body scanner: a mannequin with 16 clickable muscle groups, drag to turn,
+   level-colour bumper plates floating around it, a red scan ring. Falls back to the SVG map. */
+const stage=document.querySelector(".stage"),box=document.getElementById("s3"),tip=document.getElementById("tip3");
+try{
+ if(!window.THREE||!box)throw new Error("no 3d");
+ const T=THREE,still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const cv=document.createElement("canvas");cv.setAttribute("aria-hidden","true");box.appendChild(cv);
+ const R=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true,powerPreference:"high-performance"});
+ if(!R.getContext())throw new Error("no gl");
+ R.setPixelRatio(Math.min(devicePixelRatio||1,2));R.outputEncoding=T.sRGBEncoding;R.toneMapping=T.NoToneMapping;
+ const S=new T.Scene(),C=new T.PerspectiveCamera(30,1,.1,60);
+
+ /* reflections: a dark gym with two soft windows and a red exit-sign glow */
+ const env=new T.Scene();env.add(new T.Mesh(new T.SphereGeometry(20,24,12),new T.MeshBasicMaterial({color:0x111318,side:T.BackSide})));
+ const panel=(c,w,h,p)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:c,side:T.DoubleSide}));m.position.set(...p);m.lookAt(0,1.5,0);env.add(m)};
+ panel(0xe8ecf4,8,5,[-7,8,7]);panel(0xff3b4e,10,4,[8,2,-8]);panel(0x8fb4ff,6,8,[-9,3,-6]);
+ const pm=new T.PMREMGenerator(R);S.environment=pm.fromScene(env,.05).texture;
+ const key=new T.DirectionalLight(0xffffff,1.05);key.position.set(-3,6,5);S.add(key);
+ const rim=new T.DirectionalLight(0xff3b4e,2.2);rim.position.set(3,3,-5);S.add(rim);
+ const rim2=new T.DirectionalLight(0x3b82ff,1.1);rim2.position.set(-4,2,-4);S.add(rim2);
+ S.add(new T.HemisphereLight(0x9aa1ad,0x0b0c0f,.3));
+
+ const V=(x,y,z)=>new T.Vector3(x,y,z),UP=V(0,1,0),SPH=new T.SphereGeometry(1,40,24);
+ const skin=new T.MeshStandardMaterial({color:0x23262d,roughness:.58,metalness:.2,envMapIntensity:.3});
+ const hairM=new T.MeshStandardMaterial({color:0x15171c,roughness:.8});
+ const base={color:0x4c5361,roughness:.38,metalness:.15,emissive:0x000000,envMapIntensity:.3};
+ const HOVER=new T.Color(0xa0404c),SELC=new T.Color(0xd8172c),IDLE=new T.Color(base.color);
+ const root=new T.Group();S.add(root);
+ let body=null,muscles=[],mats={};
+
+ function limb(a,b,r,mat,g){const d=b.clone().sub(a),m=new T.Mesh(new T.CapsuleGeometry(r,Math.max(.001,d.length()),8,18),mat);
+  m.position.copy(a).add(b).multiplyScalar(.5);m.quaternion.setFromUnitVectors(UP,d.normalize());g.add(m);return m}
+ function ell(p,s,mat,g,q){const m=new T.Mesh(SPH,mat);m.position.copy(p);m.scale.set(...s);if(q)m.quaternion.copy(q);g.add(m);return m}
+ function build(sex){
+  if(body){root.remove(body);body.traverse(o=>{if(o.geometry&&o.geometry!==SPH)o.geometry.dispose()})}
+  body=new T.Group();root.add(body);muscles=[];
+  for(const k in mats)mats[k].dispose();mats={};
+  const f=sex==="f";
+  const mat=m=>mats[m]||(mats[m]=new T.MeshStandardMaterial({...base}));
+  const mus=(m,o)=>{o.material=mat(m);o.userData.m=m;muscles.push(o);return o};
+  const prof=f?[[0,1.66],[.34,1.7],[.36,1.8],[.27,2.02],[.27,2.18],[.32,2.4],[.35,2.58],[.32,2.7],[.15,2.78],[.065,2.82],[0,2.83]]
+              :[[0,1.68],[.3,1.72],[.33,1.84],[.3,2.02],[.31,2.2],[.37,2.42],[.41,2.6],[.37,2.72],[.18,2.8],[.07,2.84],[0,2.85]];
+  const torso=new T.Mesh(new T.LatheGeometry(prof.map(([r,y])=>new T.Vector2(r,y)),48),skin);torso.scale.z=.62;body.add(torso);
+  ell(V(0,1.75,0),[f?.36:.32,.2,.2],skin,body);
+  limb(V(0,2.78,0),V(0,2.98,.01),.065,skin,body);
+  ell(V(0,3.13,.01),[.155,.19,.17],skin,body);
+  if(f){ell(V(0,3.17,-.025),[.17,.2,.18],hairM,body);ell(V(0,3.22,-.2),[.08,.08,.08],hairM,body)}
+  const sw=f?.37:.43,ua=f?.058:.068,fa=f?.048:.056,th=f?.108:.105,sh=f?.062:.07;
+  for(const s of[-1,1]){
+   const shp=V(s*sw,2.63,0),elb=V(s*(sw+.12),2.07,-.02),wr=V(s*(sw+.19),1.55,.03);
+   const hip=V(s*(f?.17:.16),1.72,0),kn=V(s*(f?.13:.15),1.0,.01),an=V(s*(f?.12:.15),.13,-.01);
+   limb(shp,elb,ua,skin,body);limb(elb,wr,fa,skin,body);ell(V(s*(sw+.21),1.43,.04),[.05,.08,.035],skin,body);
+   limb(hip,kn,th,skin,body);limb(kn,an,sh,skin,body);ell(V(an.x,.05,.06),[.065,.05,.15],skin,body);
+   const along=(a,b,t,off,sc,m)=>{const d=b.clone().sub(a),p=a.clone().addScaledVector(d,t).add(off);mus(m,ell(p,sc,null,body,new T.Quaternion().setFromUnitVectors(UP,d.normalize())))};
+   mus("shoulders",ell(V(s*(sw+.02),2.65,0),f?[.1,.11,.11]:[.12,.125,.125],null,body));
+   mus("chest",ell(f?V(s*.14,2.44,.15):V(s*.16,2.5,.165),f?[.13,.11,.1]:[.16,.12,.085],null,body,new T.Quaternion().setFromAxisAngle(V(0,0,1),s*-.18)));
+   along(shp,elb,.52,V(0,0,.035),[ua*.92,.17,ua*.82],"biceps");
+   along(shp,elb,.5,V(0,0,-.035),[ua*.95,.18,ua*.82],"triceps");
+   along(elb,wr,.36,V(0,0,0),[fa*1.2,.17,fa*1.2],"forearms");
+   for(const y of[2.26,2.13,2.0])mus("abs",ell(V(s*.055,f?y-.03:y,f?.14:.158),[.05,.055,.045],null,body));
+   mus("obliques",ell(V(s*(f?.2:.225),2.1,.085),[.06,.16,.09],null,body,new T.Quaternion().setFromAxisAngle(V(0,0,1),s*.12)));
+   mus("lats",ell(V(s*(f?.18:.2),2.3,-.15),[f?.11:.13,.24,.08],null,body,new T.Quaternion().setFromAxisAngle(V(0,0,1),s*.25)));
+   mus("lowerback",ell(V(s*.065,1.98,-.16),[.055,.13,.05],null,body));
+   mus("glutes",ell(V(s*(f?.13:.12),1.72,-.13),f?[.155,.16,.12]:[.14,.15,.11],null,body));
+   mus("abductors",ell(V(s*(f?.34:.3),1.77,0),[.06,.1,.1],null,body));
+   along(hip,kn,.32,V(-s*.07,0,.03),[.045,.17,.06],"adductors");
+   along(hip,kn,.5,V(0,0,.045),[th*.9,.3,.075],"quads");
+   along(hip,kn,.5,V(0,0,-.045),[th*.86,.3,.07],"hamstrings");
+   along(kn,an,.3,V(0,0,-.035),[sh*.98,.2,.06],"calves");
+  }
+  mus("traps",ell(V(0,2.68,-.18),[.24,.12,.07],null,body));
+  mus("traps",ell(V(0,2.47,-.19),[.09,.17,.05],null,body));
+  paint();
+ }
+
+ /* stage: floor disc, scan ring, bumper plates in the five level colours */
+ const fc=document.createElement("canvas");fc.width=fc.height=256;{const g=fc.getContext("2d"),gr=g.createRadialGradient(128,128,10,128,128,128);
+  gr.addColorStop(0,"rgba(255,59,78,.28)");gr.addColorStop(.55,"rgba(255,59,78,.08)");gr.addColorStop(.8,"rgba(255,59,78,.22)");gr.addColorStop(.83,"rgba(255,59,78,0)");g.fillStyle=gr;g.fillRect(0,0,256,256)}
+ const floor=new T.Mesh(new T.PlaneGeometry(2.6,2.6),new T.MeshBasicMaterial({map:new T.CanvasTexture(fc),transparent:true,depthWrite:false}));floor.rotation.x=-Math.PI/2;S.add(floor);
+ const ring=new T.Mesh(new T.TorusGeometry(.6,.006,8,120),new T.MeshBasicMaterial({color:0xff3b4e,transparent:true,opacity:.8,blending:T.AdditiveBlending,depthWrite:false}));ring.rotation.x=Math.PI/2;ring.scale.z=.55;S.add(ring);
+ const plates=[];
+ [["#22c072",[-1.3,2.75,-.9]],["#ffc21a",[1.35,3.05,-1.4]],["#3b82ff",[1.25,.8,.3]],["#ff3b4e",[-1.4,.75,.1]],["#e9ebef",[1.75,1.95,-2.6]]].forEach(([c,p],i)=>{
+  const g=new T.Group(),rub=new T.MeshStandardMaterial({color:c,roughness:.6,metalness:0,envMapIntensity:.25}),steel=new T.MeshStandardMaterial({color:0xd8dbe0,metalness:1,roughness:.25});
+  g.add(new T.Mesh(new T.CylinderGeometry(.34,.34,.08,56),rub));
+  const lip=new T.Mesh(new T.TorusGeometry(.33,.018,10,56),rub);lip.rotation.x=Math.PI/2;g.add(lip);
+  g.add(new T.Mesh(new T.CylinderGeometry(.1,.1,.095,32),steel));
+  g.add(new T.Mesh(new T.CylinderGeometry(.04,.04,.1,20),new T.MeshStandardMaterial({color:0x08090b})));
+  g.position.set(...p);g.scale.setScalar(.85);g.rotation.set(Math.PI/2+.3*(i%2?1:-1),i*.7,.2*i);g.userData={p,ph:i*1.4,d:(p[2]+2.2)/3};S.add(g);plates.push(g)});
+
+ let W=1,H=1;
+ function size(){const r=box.getBoundingClientRect();W=Math.max(1,r.width);H=Math.max(1,r.height);R.setSize(W,H,false);C.aspect=W/H;
+  const dist=W/H<.75?7.2:6.1;C.position.set(0,1.85,dist);C.lookAt(0,1.62,0);C.updateProjectionMatrix()}
+ const ro=new ResizeObserver(size);ro.observe(box);size();
+
+ let sel=null,hov=null,yaw=0,target=0,drag=null,px=0,tx=0,vis=true,t0=performance.now(),sex=null;
+ function paint(){for(const k in mats){const m=mats[k];m.color.copy(k===sel?SELC:k===hov?HOVER:IDLE);m.emissive.set(k===sel?0xff2a44:0x000000);m.emissiveIntensity=k===sel?.6:0}}
+ const ray=new T.Raycaster(),nd=new T.Vector2();
+ function hit(e){const r=cv.getBoundingClientRect();nd.set((e.clientX-r.left)/r.width*2-1,-((e.clientY-r.top)/r.height)*2+1);ray.setFromCamera(nd,C);const h=body?ray.intersectObjects(body.children,false)[0]:null;return h&&h.object.userData.m||null}
+ const nameOf=m=>{const b=document.querySelector(`[data-pick="${m}"]`);return b?b.textContent:m};
+ cv.addEventListener("pointerdown",e=>{drag={x:e.clientX,y:e.clientY,t:target,moved:false};cv.setPointerCapture(e.pointerId)});
+ cv.addEventListener("pointermove",e=>{
+  tx=(e.clientX/innerWidth-.5);
+  if(drag){const dx=e.clientX-drag.x;if(Math.abs(dx)>4)drag.moved=true;if(drag.moved){target=drag.t+dx*.012;tip.hidden=true}return}
+  if(e.pointerType!=="mouse")return;
+  const m=hit(e);if(m!==hov){hov=m;paint()}cv.style.cursor=m?"pointer":"grab";
+  if(m){const r=box.getBoundingClientRect();tip.textContent=nameOf(m);tip.style.transform=`translate(${e.clientX-r.left+14}px,${e.clientY-r.top-10}px)`;tip.hidden=false}else tip.hidden=true});
+ cv.addEventListener("pointerup",e=>{const d=drag;drag=null;if(d&&!d.moved){const m=hit(e);if(m&&window.EFpick)window.EFpick(m)}});
+ cv.addEventListener("pointerleave",()=>{tip.hidden=true;if(hov){hov=null;paint()}});
+ cv.addEventListener("pointercancel",()=>{drag=null});
+
+ function face(side){const two=Math.PI*2,want=side==="b"?Math.PI:0;let k=Math.round((target-want)/two);target=want+k*two}
+ window.EF3D={set(m,sx,side){if(sx!==sex){sex=sx;build(sx)}if(m!==sel){sel=m;paint();if(side==="b"||side==="f")face(side)}},
+  turn(){target+=Math.PI}};
+ const vio=new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis)requestAnimationFrame(frame)});vio.observe(box);
+ function frame(now){
+  if(!vis)return;const t=(now-t0)/1000;
+  px+=(tx-px)*.05;
+  const sway=still||drag?0:Math.sin(t*.45)*.12;
+  yaw+=(target+sway-yaw)*(still?1:.07);root.rotation.y=yaw;
+  if(sel&&mats[sel]&&!still)mats[sel].emissiveIntensity=.45+.25*Math.sin(t*3.2);
+  const k=still?.55:(Math.sin(t*.7)*.5+.5);ring.position.y=.12+k*3.05;ring.material.opacity=.25+.55*Math.sin(Math.PI*k);
+  ring.scale.x=ring.scale.y=.85+.25*Math.sin(Math.PI*k);
+  for(const g of plates){const u=g.userData;g.position.x=u.p[0]-px*u.d*.6;g.position.y=u.p[1]+(still?0:Math.sin(t*.6+u.ph)*.07);if(!still){g.rotation.z+=.0025+u.d*.002}}
+  R.render(S,C);if(!still||drag)requestAnimationFrame(frame);else setTimeout(()=>requestAnimationFrame(frame),120);
+ }
+ const s0=window.EFget?window.EFget():{sel:"quads",sex:"m",side:"f"};
+ window.EF3D.set(s0.sel,s0.sex,s0.side);yaw=target;
+ stage.classList.add("has3d");requestAnimationFrame(frame);
+ document.getElementById("turn3").addEventListener("click",()=>window.EF3D.turn());
+}catch(err){stage&&stage.classList.remove("has3d")}
+}
+</script>
+</body>
+</html>
