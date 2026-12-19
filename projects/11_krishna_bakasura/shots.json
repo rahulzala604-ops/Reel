@@ -1,0 +1,20 @@
+{
+  "output": "final/Krishna_aur_Bakasura_reel.mp4",
+  "size": [1080, 1920],
+  "cues": "cues.txt",
+  "song": "audio/mix.m4a",
+  "caption_size": 21,
+  "shots": [
+    {"image": "images/01_storm.png",    "duration": 4.0, "zoom": "in",  "zoom_amount": 1.15},
+    {"image": "images/02_flute.png",    "duration": 4.0, "zoom": "in",  "zoom_amount": 1.08, "pan": "up"},
+    {"image": "images/03_shadow.png",   "duration": 3.0, "zoom": "in",  "zoom_amount": 1.12},
+    {"video": "clips/04_dive.mp4",      "duration": 5.0},
+    {"image": "images/05_beak.png",     "duration": 3.0, "zoom": "in",  "zoom_amount": 1.2},
+    {"image": "images/06_throat.png",   "duration": 4.0, "zoom": "out", "zoom_amount": 1.15},
+    {"video": "clips/07_spit.mp4",      "duration": 5.0},
+    {"image": "images/08_face.png",     "duration": 3.0, "zoom": "in",  "zoom_amount": 1.12},
+    {"video": "clips/09_split.mp4",     "duration": 5.0},
+    {"image": "images/10_feathers.png", "duration": 4.0, "zoom": "out", "zoom_amount": 1.12},
+    {"image": "images/11_sunrise.png",  "duration": 5.0, "zoom": "in",  "zoom_amount": 1.1}
+  ]
+}

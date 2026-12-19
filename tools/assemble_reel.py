@@ -20,7 +20,8 @@ shots.json layout (paths are relative to the shots.json folder):
   "shots": [
     {"image": "images/01.png", "duration": 6.6, "voice": "audio/01.mp3",
      "zoom": "in", "zoom_amount": 1.12, "pan": null,
-     "crop": [846, 1504, 0, 300]}           # optional W,H,X,Y on the 1080x1920 frame
+     "crop": [846, 1504, 0, 300]},          # optional W,H,X,Y on the 1080x1920 frame
+    {"video": "clips/02.mp4", "duration": 5.0}   # an AI video clip instead of a still
   ]
 }
 """
@@ -65,15 +66,21 @@ def main():
     clips = []
 
     for i, shot in enumerate(spec["shots"], 1):
-        print(f"shot {i}: {shot['image']}")
+        print(f"shot {i}: {shot.get('video') or shot['image']}")
         silent = build / f"s{i:02d}_v.mp4"
-        args = [base / shot["image"], "--duration", shot["duration"],
-                "--width", w, "--height", h, "--fps", 30, "-o", silent]
-        if shot.get("zoom"):
-            args += ["--zoom", shot["zoom"], "--zoom-amount", shot.get("zoom_amount", 1.15)]
-            if shot.get("pan"):
-                args += ["--pan", shot["pan"]]
-        run("insert", *args)
+        if shot.get("video"):
+            # an AI video clip: crop-fill to the frame, keep the first `duration` s
+            run("fit", base / shot["video"], "--duration", shot["duration"],
+                "--method", "trim", "--fit", "crop", "--width", w, "--height", h,
+                "--fps", 30, "-o", silent)
+        else:
+            args = [base / shot["image"], "--duration", shot["duration"],
+                    "--width", w, "--height", h, "--fps", 30, "-o", silent]
+            if shot.get("zoom"):
+                args += ["--zoom", shot["zoom"], "--zoom-amount", shot.get("zoom_amount", 1.15)]
+                if shot.get("pan"):
+                    args += ["--pan", shot["pan"]]
+            run("insert", *args)
 
         if shot.get("crop"):
             cw, ch, cx, cy = shot["crop"]
