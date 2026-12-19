@@ -10,3 +10,6 @@ projects/*/final/
 .env.*
 .DS_Store
 __pycache__/
+
+# taste skill scratch output (style.mjs)
+.taste-skill/
