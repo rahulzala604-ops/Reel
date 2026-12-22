@@ -1,0 +1,17 @@
+# id|speaker|start gap (s)|Devanagari text for Piper|Roman caption
+01|gappu|0.5|आज से चाय बंद! अब सिर्फ़ ऑरेंज जूस। फुल हेल्थ!|Aaj se chai band! Ab sirf orange juice. Full health!
+02|kaalu|0.35|हेल्थ? ये तुझे किसने बताया?|Health? Ye tujhe kisne bataya?
+03|gappu|0.3|सब जानते हैं भाई! फल ही तो है।|Sab jaante hain bhai! Phal hi to hai.
+04|kaalu|0.35|सब जानते नहीं। सबको बताया गया है। सुन।|Sab jaante nahi. Sabko bataya gaya hai. Sun.
+05|narr|0.7|अमेरिका, उन्नीस सौ का दशक। संतरे इतने उगे, कि ख़रीदने वाले कम पड़ गए।|America, 1900s. Santare itne uge, ki khareedne wale kam pad gaye.
+06|narr|0.25|परेशान किसान, अपने ही पेड़ काटने लगे।|Pareshaan kisaan, apne hi ped kaatne lage.
+07|narr|0.3|तब आया एक ऐड मैन, अल्बर्ट लास्कर।|Tab aaya ek ad-man, Albert Lasker.
+08|narr|0.25|उन्नीस सौ सोलह का नारा था, संतरा खाओ मत, पियो!|1916 ka naara tha, santara khao mat, piyo!
+09|narr|0.25|खाने में एक संतरा। गिलास में, दो से तीन।|Khaane mein ek santara. Glass mein, do se teen.
+10|narr|0.4|फिर आया विश्व युद्ध। फ़ौज को चाहिए था विटामिन सी।|Phir aaya World War. Fauj ko chahiye tha Vitamin C.
+11|narr|0.25|जूस को गाढ़ा करने की तकनीक बनी। पर माल पहुँचने से पहले ही, जंग ख़त्म।|Juice ko gaadha karne ki technique bani. Par maal pahunchne se pehle hi, jung khatam.
+12|narr|0.3|अब ये जूस कौन पिएगा? आप!|Ab ye juice kaun piyega? Aap!
+13|narr|0.25|रेडियो पर बड़े सितारे बोले, और जूस हर नाश्ते में पहुँच गया।|Radio par bade sitaare bole, aur juice har naashte mein pahunch gaya.
+14|narr|0.35|पर गिलास में फ़ाइबर, लगभग ग़ायब। और चीनी? कोला के आसपास।|Par glass mein fibre, lagbhag gayab. Aur cheeni? Cola ke aas-paas.
+15|gappu|0.7|तो अब मैं क्या करूँ?|To ab main kya karoon?
+16|kaalu|0.3|संतरा खा। और अगली बार कोई हेल्दी बोले, तो पूछ, बेच कौन रहा है?|Santara kha. Aur agli baar koi healthy bole, to pooch, bech kaun raha hai?
