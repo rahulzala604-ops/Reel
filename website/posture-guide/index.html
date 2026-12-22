@@ -125,7 +125,7 @@ footer a{display:inline-block;margin-top:8px}
 <body>
 <header class="top">
   <a class="brand" href="#"><span class="plates"><i style="background:#ff3b4e"></i><i style="background:#3b82ff"></i><i style="background:#ffc21a"></i><i style="background:#22c072"></i></span>EAGLE FITNESS <small id="sub">Posture guide</small></a>
-  <nav class="nav"><a href="#patterns">Patterns</a><a href="#clinic">Form clinic</a><a href="#sources">Sources</a><a href="https://claude.ai/artifact/66eDYCj3PvEnp1pNFt797v" target="_blank" rel="noopener">Exercise library</a></nav>
+  <nav class="nav"><a href="#patterns">Patterns</a><a href="#clinic">Form clinic</a><a href="#sources">Sources</a><a href="https://claude.ai/artifact/BZYzAVWZyntyaredWrL4MS" target="_blank" rel="noopener">Exercise library</a></nav>
   <button id="lang" type="button">हिंदी</button>
   <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Search an exercise, e.g. squat" aria-label="Search exercises"></div>
 </header>
@@ -1518,7 +1518,7 @@ const ENV_EN={home:"Home",band:"Band",gym:"Gym"};
 const EX=RAW.map(([name,m,env,eq,lv])=>({name,m,env,eq,lv}));EX.forEach(e=>e.k=formKey(e));
 const KEYS=Object.keys(FORM);
 const LVC=["#22c072","#ffc21a","#3b82ff","#ff3b4e","#e9ebef"];
-const LIB="https://claude.ai/artifact/66eDYCj3PvEnp1pNFt797v";
+const LIB="https://claude.ai/artifact/BZYzAVWZyntyaredWrL4MS";
 /* ---------- language ---------- */
 let L="en";try{L=localStorage.getItem("ef-lang")==="hi"?"hi":"en"}catch(e){}
 const T=()=>UI[L];

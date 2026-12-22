@@ -134,7 +134,7 @@ html{scroll-padding-top:80px}
 @media(max-width:800px){.calc{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tot b{font-size:22px}.panel{padding:16px}.track .pl{width:38px;height:38px;font-size:17px}.track::before{top:18px}.tiles b{font-size:18px}}
 .g3{display:inline-flex;align-items:center;min-height:40px;margin:10px 0 4px;padding:6px 14px;border-radius:99px;border:1px solid #ff3b4e80;background:#ff3b4e14;color:#ffb3bb;font-weight:600;font-size:14px;text-decoration:none}.g3:hover{background:#ff3b4e26}
-.gcard{margin:70px 0 0;padding:26px;border-radius:24px;border:1px solid #ff3b4e60;background:radial-gradient(80% 120% at 0% 0%,#ff3b4e26,transparent 60%),var(--card);display:flex;gap:16px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap}.gcard>div{flex:1 1 420px}.gcard p{margin:.5em 0 0;color:var(--mut);max-width:70ch}
+.gcard{margin:70px 0 0;padding:26px;border-radius:24px;border:1px solid #ff3b4e60;background:radial-gradient(80% 120% at 0% 0%,#ff3b4e26,transparent 60%),var(--card);display:flex;gap:16px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap}.gcard>div{flex:1 1 420px}.gcard{overflow:hidden}.gpic{flex:1 1 380px;margin:-26px 0 -26px -26px;align-self:stretch;min-height:260px;position:relative}.gpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}@media(max-width:900px){.gpic{flex-basis:100%;margin:-26px -26px 0;min-height:0;aspect-ratio:1.77}}.gcard p{margin:.5em 0 0;color:var(--mut);max-width:70ch}
 #lang{min-height:40px;padding:6px 14px;border-radius:99px;background:var(--card);border:1px solid #ff3b4e80;color:var(--ink);font:600 15px Hind,Barlow,sans-serif;cursor:pointer}
 .hg{color:var(--mut);text-decoration:none;font-weight:600;font-size:15px;padding:8px 10px;min-height:40px;display:inline-flex;align-items:center}.hg:hover{color:var(--ink)}
 html[lang=hi] h2,html[lang=hi] h3,html[lang=hi] h4{line-height:1.35;font-style:normal}
@@ -147,7 +147,7 @@ footer a{display:inline-block;margin-top:8px}
 <body>
 <header class="top">
   <div class="brand"><span class="plates"><i style="background:#ff3b4e"></i><i style="background:#3b82ff"></i><i style="background:#ffc21a"></i><i style="background:#22c072"></i></span>EAGLE FITNESS <small>Exercise library</small></div>
-  <a class="hg" href="https://claude.ai/artifact/4uaAcJUQA5DkdDxPfm2Ro8" target="_blank" rel="noopener">3D guide</a><button id="lang" type="button">हिंदी</button>
+  <a class="hg" href="https://claude.ai/artifact/37RG7AHeKfVcJZZLZNGVNU" target="_blank" rel="noopener">3D guide</a><button id="lang" type="button">हिंदी</button>
   <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Search 190+ exercises" aria-label="Search exercises"></div>
 </header>
 <section class="film" id="film"><div class="hold" id="hold">
@@ -198,8 +198,8 @@ footer a{display:inline-block;margin-top:8px}
       <div><button class="pri">Save exercise</button></div>
     </form>
   </details>
-  <section class="gcard" id="guide"><div><h2 id="gT">Posture guide · 3D · English + हिंदी</h2><p id="gD">All 33 movement patterns as rotatable 3D models in the correct and wrong posture, why each mistake happens, the injury it causes, the drill that fixes it, and four-phase recovery plans. Every exercise in this library is in it.</p></div><a class="btn pri" id="gB" href="https://claude.ai/artifact/4uaAcJUQA5DkdDxPfm2Ro8" target="_blank" rel="noopener">Open the 3D posture guide →</a></section>
-  <footer><span id="fT">Eagle Fitness · Ahmedabad · Exercise library for our trainers</span><br><a href="https://claude.ai/artifact/4uaAcJUQA5DkdDxPfm2Ro8" target="_blank" rel="noopener">Posture guide (3D · English + हिंदी) →</a><br>The film, body and workout photos are AI-made illustrations, not posture demonstrations.</footer>
+  <section class="gcard" id="guide"><a class="gpic" href="https://claude.ai/artifact/37RG7AHeKfVcJZZLZNGVNU" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/guide.webp" width="1204" height="680" alt="" loading="lazy"></a><div><h2 id="gT">Posture guide · 3D · English + हिंदी</h2><p id="gD">All 33 movement patterns on a realistic 3D man you can turn, in the correct and wrong posture. Red marks the area that gets hurt. With why each mistake happens, the drill that fixes it, and four-phase recovery plans. Every exercise in this library is in it.</p></div><a class="btn pri" id="gB" href="https://claude.ai/artifact/37RG7AHeKfVcJZZLZNGVNU" target="_blank" rel="noopener">Open the 3D posture guide →</a></section>
+  <footer><span id="fT">Eagle Fitness · Ahmedabad · Exercise library for our trainers</span><br><a href="https://claude.ai/artifact/37RG7AHeKfVcJZZLZNGVNU" target="_blank" rel="noopener">Posture guide (3D · English + हिंदी) →</a><br>The film, body and workout photos are AI-made illustrations, not posture demonstrations.</footer>
 </main>
 <div class="ov" id="ov"></div>
 <aside class="dr" id="dr" role="dialog" aria-modal="true" aria-labelledby="dt"></aside>
@@ -780,17 +780,17 @@ hamstring:{t:"हैमस्ट्रिंग (जांघ का पिछ�
  x:"'पॉप' के साथ अचानक तेज़ दर्द, बड़ा नील, चल न पाना, या बैठने वाली हड्डी पर ही दर्द: गंभीर खिंचाव में स्पेशलिस्ट की ज़रूरत हो सकती है।"}};
 
 
-const GUIDE="https://claude.ai/artifact/4uaAcJUQA5DkdDxPfm2Ro8";
+const GUIDE="https://claude.ai/artifact/37RG7AHeKfVcJZZLZNGVNU";
 const LU={en:{cp:"Correct posture",wp:"Wrong posture → what it damages",fx:"How to fix it",hg:"Hinglish:",hurt:"Already hurting from bad form?",hurtN:"Stop the move. Sharp or joint pain is a warning sign, not a training goal.",plan:"fix plan →",src:"Sources",g3:"See it on the 3D model, with every mistake explained (English + हिंदी) →",
  usu:"Usually from:",first:"First steps",reb:"Rebuild with these (start at the lowest level, pain-free)",doc:"See a doctor or physiotherapist if",lang:"हिंदी",
  ch:"Form clinic: hurt from bad posture?",cn:"Every exercise card now shows the correct posture, the common wrong posture and what it damages, and how to fix it. If a client already has pain from training with bad form, start here. Trainers coach; a doctor or physiotherapist diagnoses.",
  rules:[["Pain is a warning sign","Muscle burn is fine. Sharp or joint pain during an exercise means stop and change it."],["Warm up 5–10 min","Walking or cycling before strength work, as the AAOS programs do."],["Form before load","Drop one level until every rep is clean, then climb again."],["Breathe","Breathe out on the effort; never hold your breath on light work."],["Emergency in India: 112","Chest pain, fainting, a fall with a deformed joint or loss of feeling."]],
- gt:"Posture guide · 3D · English + हिंदी",gd:"All 33 movement patterns as rotatable 3D models in the correct and wrong posture, why each mistake happens, the injury it causes, the drill that fixes it, and four-phase recovery plans. Every exercise in this library is in it.",gb:"Open the 3D posture guide →",foot:"Eagle Fitness · Ahmedabad · Exercise library for our trainers"},
+ gt:"Posture guide · 3D · English + हिंदी",gd:"All 33 movement patterns on a realistic 3D man you can turn, in the correct and wrong posture. Red marks the area that gets hurt. With why each mistake happens, the drill that fixes it, and four-phase recovery plans. Every exercise in this library is in it.",gb:"Open the 3D posture guide →",foot:"Eagle Fitness · Ahmedabad · Exercise library for our trainers"},
 hi:{cp:"सही पोस्चर",wp:"गलत पोस्चर → क्या नुकसान करता है",fx:"कैसे ठीक करें",hg:"क्लाइंट को ऐसे समझाओ (Hinglish):",hurt:"गलत फॉर्म से पहले से दर्द है?",hurtN:"मूव रोकें। तेज़ या जोड़ का दर्द चेतावनी है, ट्रेनिंग का लक्ष्य नहीं।",plan:"ठीक करने का प्लान →",src:"स्रोत",g3:"3D मॉडल पर देखें, हर गलती की पूरी जानकारी के साथ (हिंदी + English) →",
  usu:"आमतौर पर इससे:",first:"पहले कदम",reb:"इनसे दोबारा मज़बूती बनाएँ (सबसे नीचे के लेवल से, बिना दर्द)",doc:"डॉक्टर या फिज़ियोथेरेपिस्ट को दिखाएँ अगर",lang:"English",
  ch:"फॉर्म क्लिनिक: गलत पोस्चर से दर्द?",cn:"हर एक्सरसाइज़ कार्ड में अब सही पोस्चर, आम गलत पोस्चर और उसका नुकसान, और उसे ठीक करने का तरीका है। अगर गलत फॉर्म से क्लाइंट को पहले से दर्द है, तो यहाँ से शुरू करें। ट्रेनर कोचिंग करते हैं; डायग्नोसिस डॉक्टर या फिज़ियोथेरेपिस्ट करते हैं।",
  rules:[["दर्द एक चेतावनी है","मांसपेशी में जलन ठीक है। एक्सरसाइज़ के दौरान तेज़ या जोड़ में दर्द हो तो रुकें और बदलें।"],["5–10 मिनट वॉर्म-अप","स्ट्रेंथ से पहले चलना या साइकिल, जैसा AAOS प्रोग्राम में है।"],["वज़न से पहले फॉर्म","एक लेवल नीचे जाएँ जब तक हर रेप साफ़ न हो, फिर ऊपर चढ़ें।"],["साँस लें","ज़ोर लगाते समय साँस छोड़ें; हल्के काम में साँस कभी न रोकें।"],["भारत में इमरजेंसी: 112","सीने में दर्द, बेहोशी, गिरने से जोड़ का टेढ़ा होना या सुन्नपन।"]],
- gt:"पोस्चर गाइड · 3D · हिंदी + English",gd:"सभी 33 मूवमेंट पैटर्न घुमाने वाले 3D मॉडल में, सही और गलत पोस्चर साथ-साथ; हर गलती क्यों होती है, कौन-सी चोट लगती है, कौन-सी ड्रिल ठीक करती है, और चार फेज़ के रिकवरी प्लान। इस लाइब्रेरी की हर एक्सरसाइज़ इसमें है।",gb:"3D पोस्चर गाइड खोलें →",foot:"Eagle Fitness · अहमदाबाद · हमारे ट्रेनर्स के लिए एक्सरसाइज़ लाइब्रेरी"}};
+ gt:"पोस्चर गाइड · 3D · हिंदी + English",gd:"सभी 33 मूवमेंट पैटर्न असली जैसे 3D शरीर पर, जिसे आप घुमा सकते हैं। चोट वाली जगह लाल दिखती है। सही और गलत पोस्चर साथ-साथ; हर गलती क्यों होती है, कौन-सी चोट लगती है, कौन-सी ड्रिल ठीक करती है, और चार फेज़ के रिकवरी प्लान। इस लाइब्रेरी की हर एक्सरसाइज़ इसमें है।",gb:"3D पोस्चर गाइड खोलें →",foot:"Eagle Fitness · अहमदाबाद · हमारे ट्रेनर्स के लिए एक्सरसाइज़ लाइब्रेरी"}};
 let LG="en";try{LG=localStorage.getItem("ef-lang")==="hi"?"hi":"en"}catch(e){}
 const FFm=e=>{const F=formOf(e);if(!F||LG!=="hi")return F;return{...F,...HI_FORM[formKey(e)]}};
 const CLm=()=>LG!=="hi"?CLIN:CLIN.map(c=>{const h=HI_CLIN[c[0]];return[c[0],h.t,h.c,h.n,c[4],h.x,c[6]]});
