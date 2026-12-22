@@ -3,6 +3,7 @@ openmontage
 # regenerable / large
 projects/*/build/
 projects/*/final/
+projects/11_juice_ka_jhol/audio/
 *.mp4
 *.mov
 # secrets
