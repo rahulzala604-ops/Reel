@@ -131,7 +131,7 @@ class App{
 }
 
 /* phone: one full-screen app. big screen: client phone and admin phone side by side, sharing one store */
-const wide=matchMedia("(min-width:1000px)"),$=i=>document.getElementById(i);let apps=[];
+const wide=matchMedia("(min-width:1080px)"),$=i=>document.getElementById(i);let apps=[];
 const mount=()=>{apps.forEach(a=>a.stop());document.body.classList.toggle("stage",wide.matches);apps=wide.matches?[new App($("p1"),"client"),new App($("p2"),"admin")]:[new App($("p1"),"client",true)]};
 wide.addEventListener("change",mount);mount();
 addEventListener("claude:export",e=>e.detail.setRows?.("#p2",Store.leads().map(l=>({Ref:l.id,Name:l.name,Area:l.area,Goal:l.goals.join(", "),Training:l.type,Time:l.time,Status:STATUS[l.status][0]}))));

@@ -122,7 +122,7 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;ba
 .intro h2{font-size:clamp(34px,3.5vw,52px);font-weight:800;font-stretch:86%;line-height:1;margin:34px 0 16px;text-wrap:balance}.intro p{color:#cfdcd6;max-width:38ch}
 .intro ol{counter-reset:n;margin:22px 0}.intro li{counter-increment:n;position:relative;padding:0 0 14px 42px}.intro li::before{content:counter(n);position:absolute;left:0;top:-3px;width:29px;height:29px;border-radius:50%;background:var(--gold);color:#1d1503;font-weight:800;display:grid;place-items:center}
 .intro .tiny{font-size:14px;color:#a9bdb4}
-.stage .hero h1{font-size:44px}.stage .hero{min-height:330px}
+.stage .hero h1{font-size:clamp(36px,3vw,44px)}.stage .hero{min-height:330px}
 @media(max-width:360px){.three .btn .i{display:none}.days span{font-size:13px}.bar .brand .eagle{width:36px}}
 @media(max-height:760px){.hero{min-height:330px}.mk .eagle{width:66px}.tiles button{min-height:86px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
