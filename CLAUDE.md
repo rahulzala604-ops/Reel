@@ -73,8 +73,9 @@ edge-tts (anything2explainer) is blocked by this environment's network.
 
 ## cinematic-film (https://github.com/Moh4696/cinematic-skill, MIT)
 
-- Before the first photo download in a new session, apply our fix, or Wikimedia answers 429:
-  `patch -N -p1 -d ~/.claude/skills/cinematic-film < tools/cinematic-film-wikimedia.patch`
+- In a new session apply our fixes first (Wikimedia 429 errors, and word timing for Devanagari text):
+  `patch -N -p1 -d ~/.claude/skills/cinematic-film < tools/cinematic-film-fixes.patch`
+- Free Hindi voice: `tts_say.py --cmd "python3 piper_take.py {txt} {out}"` (script in `projects/14_kushti_history`).
 - Run `prep_assets.py` before `render.py`, even with no photos. Without it the render hangs silently.
 - `make_map.py` sources: cdn.jsdelivr.net is blocked here. `npm pack us-atlas@3 world-atlas@2`,
   unpack them, and put the local JSON path in `map.json`.

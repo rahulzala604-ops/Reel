@@ -1,0 +1,48 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Zbyszko c. 1913",
+   "kind": "photo",
+   "commons": "File:Stanislaus Zbyszko 2969681420 7648a49ef5 o.jpg"
+  },
+  {
+   "id": "P02",
+   "what": "Gama, 1910",
+   "kind": "photo",
+   "commons": "File:The Indian Wrestler Gama.jpg"
+  },
+  {
+   "id": "P03",
+   "what": "Beni Hasan tomb 15 wrestlers",
+   "kind": "photo",
+   "commons": "File:Egypt, Group of wrestlers from tomb 15 at Beni Hasan. Wellcome M0006217.jpg"
+  },
+  {
+   "id": "P04",
+   "what": "Greek amphora, wrestling",
+   "kind": "photo",
+   "commons": "File:Attic Red-figure Ceramic Amphora Wrestling in the Palaestra, by the Andokides painter, c. 530-525 BC, found in Vulci, Etruria (28661460941).jpg"
+  },
+  {
+   "id": "P05",
+   "what": "Milo of Croton print",
+   "kind": "photo",
+   "commons": "File:Milo of Croton MET DP808932.jpg"
+  },
+  {
+   "id": "P06",
+   "what": "Kushti at Bharatpur, 2013",
+   "kind": "photo",
+   "commons": "File:Kushti (in Bharatpur March 2013).jpg"
+  },
+  {
+   "id": "P07",
+   "what": "1896 Olympic wrestling final",
+   "kind": "photo",
+   "commons": "File:Schuhmann lotta atene 1896.jpg"
+  }
+ ],
+ "recreations": []
+}

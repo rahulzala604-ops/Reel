@@ -1,3 +1,38 @@
+diff --git a/scripts/captions.py b/scripts/captions.py
+index be7cdc7..5a74a89 100644
+--- a/scripts/captions.py
++++ b/scripts/captions.py
+@@ -24,7 +24,7 @@ def words_with_times(seg):
+     disp = seg["caption"].replace('"', "").split()
+     lens = []
+     for w in disp:
+-        letters = len(re.sub(r"[^A-Za-z]", "", w))
++        letters = len(re.sub(r"[^A-Za-z\u0900-\u0963]", "", w))
+         if re.search(r"\d", w):                      # 1929 is long when spoken ("nineteen twenty-nine")
+             letters = max(letters, 6 * len(re.sub(r"[^0-9]", "", w)) // 2 + 4)
+         lens.append(max(1, letters))
+diff --git a/scripts/engine.py b/scripts/engine.py
+index a8ac47e..fa82675 100644
+--- a/scripts/engine.py
++++ b/scripts/engine.py
+@@ -156,7 +156,7 @@ class Doc:
+         """When `word` is spoken in line i, by its letter share of the line (pauses spread evenly).
+         Search the SPOKEN text: "1929" is spoken "nineteen twenty-nine", so ask for "nineteen"."""
+         vo = self.seg[i]["vo"]
+-        letters = re.sub(r"[^a-z]", "", vo.lower())
++        letters = re.sub(r"[^a-z\u0900-\u0963]", "", vo.lower())
+         idx, start = -1, 0
+         for _ in range(nth + 1):
+             idx = vo.lower().find(word.lower(), start); start = idx + 1
+@@ -164,7 +164,7 @@ class Doc:
+                 break
+         if idx < 0:
+             raise ValueError(f"{word!r} (occurrence {nth}) is not in the spoken text of line {i}: {vo!r}")
+-        before = len(re.sub(r"[^a-z]", "", vo[:idx].lower()))
++        before = len(re.sub(r"[^a-z\u0900-\u0963]", "", vo[:idx].lower()))
+         return self.L(i) + (self.E(i) - self.L(i)) * before / max(1, len(letters)) + 0.04
+ 
+     def on(self, pr, fx, fy):
 diff --git a/scripts/fetch_commons.py b/scripts/fetch_commons.py
 index 8082cc6..f7b9b28 100644
 --- a/scripts/fetch_commons.py
@@ -80,3 +115,38 @@ index 8082cc6..f7b9b28 100644
          elif p.get("url"):
              ext = pathlib.Path(urllib.parse.urlparse(p["url"]).path).suffix.lower() or ".jpg"
              fname = f"{p['id']}{ext}"
+diff --git a/scripts/make_beats.py b/scripts/make_beats.py
+index 04533b6..f6523e4 100644
+--- a/scripts/make_beats.py
++++ b/scripts/make_beats.py
+@@ -43,7 +43,7 @@ def main():
+         if i in timing:
+             start, dur = timing[i]["start"], timing[i]["duration"]
+         else:
+-            dur = len(re.sub(r"[^A-Za-z]", "", l["spoken"])) / LPS
++            dur = len(re.sub(r"[^A-Za-z\u0900-\u0963]", "", l["spoken"])) / LPS
+             start = cursor
+             cursor += dur + l.get("gap_after", 0.45)
+         typed = l.get("typed", "") or "--"
+diff --git a/scripts/split_takes.py b/scripts/split_takes.py
+index 5524b83..5fb7937 100644
+--- a/scripts/split_takes.py
++++ b/scripts/split_takes.py
+@@ -54,7 +54,7 @@ def silences(path):
+ 
+ def weight(text):
+     """Rough speaking-time weight: letters, plus allowances for commas and sentence breaks inside the line."""
+-    return len(re.sub(r"[^A-Za-z]", "", text)) + 6 * text.count(",") + 14 * len(re.findall(r"[.!?](?=\s+\S)", text.strip()))
++    return len(re.sub(r"[^A-Za-z\u0900-\u0963]", "", text)) + 6 * text.count(",") + 14 * len(re.findall(r"[.!?।](?=\s+\S)", text.strip()))
+ 
+ 
+ def choose_cuts(cands, w, start, end, p0=0.55):
+@@ -144,7 +144,7 @@ def main():
+                  "-ar", "48000", "-ac", "1", str(odir / f"seg{line['id']:02d}.wav")])
+             pause = sum(min(e, t1) - max(s, t0) for s, e in sil if e > t0 and s < t1)
+             speech = max(0.01, (t1 - t0) - pause)
+-            letters = len(re.sub(r"[^A-Za-z]", "", line["spoken"]))
++            letters = len(re.sub(r"[^A-Za-z\u0900-\u0963]", "", line["spoken"]))
+             report.append({"id": line["id"], "take": take["take"], "start": round(t0, 3), "end": round(t1, 3),
+                            "speech_s": round(speech, 2), "letters": letters, "lps": round(letters / speech, 2), "text": line["text"]})
+             last = i == len(lines) - 1

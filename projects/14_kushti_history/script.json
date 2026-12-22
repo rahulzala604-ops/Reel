@@ -1,0 +1,178 @@
+{
+ "title": "Kushti: 4,000 Saal",
+ "takes": [
+  {
+   "take": "T01_patiala",
+   "lines": [
+    {
+     "id": 1,
+     "text": "January 1928, Patiala. Hazaaron log ek akhade ko gher kar baithe hain.",
+     "spoken": "जनवरी उन्नीस सौ अट्ठाईस, पटियाला। हज़ारों लोग एक अखाड़े को घेर कर बैठे हैं।",
+     "hero": "date bada, phir Patiala ka pin",
+     "typed": "JANUARY 1928 · PATIALA"
+    },
+    {
+     "id": 2,
+     "text": "Ek taraf Zbyszko, America mein world champion reh chuka pehlwan.",
+     "spoken": "एक तरफ़ ज़्बिश्को, अमेरिका में वर्ल्ड चैंपियन रह चुका पहलवान।",
+     "hero": "Zbyszko ki photo (c. 1913)",
+     "typed": "ZBYSZKO"
+    },
+    {
+     "id": 3,
+     "text": "Doosri taraf, Gama Pehlwan.",
+     "spoken": "दूसरी तरफ़, गामा पहलवान।",
+     "hero": "Gama ki photo (1910)",
+     "typed": "GAMA"
+    },
+    {
+     "id": 4,
+     "text": "Aur khel khatam, kareeb bayaalis second mein.",
+     "spoken": "और खेल ख़त्म, क़रीब बयालीस सेकंड में।",
+     "hero": "counter 42 tak; phir title",
+     "typed": "42 SEC · title KUSHTI",
+     "gap_after": 1.2
+    }
+   ]
+  },
+  {
+   "take": "T02_prachin",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Par yeh kahani isse kareeb chaar hazaar saal purani hai.",
+     "spoken": "पर ये कहानी इससे क़रीब चार हज़ार साल पुरानी है।",
+     "hero": "camera board par peeche bhaagta hai, counter 4000",
+     "typed": "4,000 SAAL"
+    },
+    {
+     "id": 6,
+     "text": "Misr ka ek maqbara. Deewar par pehlwanon ke do sau bees jode.",
+     "spoken": "मिस्र का एक मक़बरा। दीवार पर पहलवानों के दो सौ बीस जोड़े।",
+     "hero": "Beni Hasan ki asli deewar painting",
+     "typed": "BENI HASAN, EGYPT · 220"
+    },
+    {
+     "id": 7,
+     "text": "Phir Greece. Kushti Olympic khel bani, Isa se saat sau aath saal pehle.",
+     "spoken": "फिर ग्रीस। कुश्ती ओलंपिक खेल बनी, ईसा से सात सौ आठ साल पहले।",
+     "hero": "Greek ghada, do pehlwan",
+     "typed": "708 BC"
+    },
+    {
+     "id": 8,
+     "text": "Wahan Milo naam ka pehlwan chhe baar champion bana.",
+     "spoken": "वहाँ माइलो नाम का पहलवान छह बार चैंपियन बना।",
+     "hero": "Milo ki purani tasveer; 6 nishaan",
+     "typed": "MILO · 6x"
+    }
+   ]
+  },
+  {
+   "take": "T03_gama",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Hindustan mein malla-yuddha tha. Mughal daur mein Irani kushti se mila, aur pehlwani bani.",
+     "spoken": "हिंदुस्तान में मल्ल युद्ध था। मुग़ल दौर में ईरानी कुश्ती से मिला, और पहलवानी बनी।",
+     "hero": "akhade ki photo, mitti",
+     "typed": "PEHLWANI"
+    },
+    {
+     "id": 10,
+     "text": "1896 mein naye Olympics shuru hue. Kushti mein sirf paanch pehlwan utre.",
+     "spoken": "अठारह सौ छियानवे में नए ओलंपिक शुरू हुए। कुश्ती में सिर्फ़ पाँच पहलवान उतरे।",
+     "hero": "1896 final ki asli photo",
+     "typed": "ATHENS 1896"
+    },
+    {
+     "id": 11,
+     "text": "1910 mein Gama London pahuncha, aur Zbyszko se bhida.",
+     "spoken": "उन्नीस सौ दस में गामा लंदन पहुँचा, और ज़्बिश्को से भिड़ा।",
+     "hero": "Gama aur Zbyszko aamne-saamne, laal dhaaga",
+     "typed": "LONDON 1910"
+    },
+    {
+     "id": 12,
+     "text": "Kareeb teen ghante. Koi nahi jeeta.",
+     "spoken": "क़रीब तीन घंटे। कोई नहीं जीता।",
+     "hero": "stamp",
+     "typed": "DRAW"
+    },
+    {
+     "id": 13,
+     "text": "Dobara takkar ke din Zbyszko aaya hi nahi. Belt Gama ko mili.",
+     "spoken": "दोबारा टक्कर के दिन ज़्बिश्को आया ही नहीं। बेल्ट गामा को मिली।",
+     "hero": "Zbyszko ki photo dim; Gama par gol ghera",
+     "typed": "JOHN BULL BELT"
+    },
+    {
+     "id": 14,
+     "text": "Hisaab satrah saal baad, Patiala mein barabar hua.",
+     "spoken": "हिसाब सत्रह साल बाद, पटियाला में बराबर हुआ।",
+     "hero": "dhaaga wapas 42 second tak",
+     "typed": "",
+     "gap_after": 0.9
+    }
+   ]
+  },
+  {
+   "take": "T04_aaj",
+   "lines": [
+    {
+     "id": 15,
+     "text": "1952. K D Jadhav ne azaad Bharat ka pehla vyaktigat Olympic medal jeeta. Kushti mein.",
+     "spoken": "उन्नीस सौ बावन। के डी जाधव ने आज़ाद भारत का पहला व्यक्तिगत ओलंपिक मेडल जीता। कुश्ती में।",
+     "hero": "bada type card (photo free nahi mili)",
+     "typed": "HELSINKI 1952 · BRONZE"
+    },
+    {
+     "id": 16,
+     "text": "1989. America mein WWF ne khud maana, unki wrestling muqabla nahi, manoranjan hai.",
+     "spoken": "उन्नीस सौ नवासी। अमेरिका में डब्ल्यू डब्ल्यू एफ़ ने ख़ुद माना, उनकी रेसलिंग मुक़ाबला नहीं, मनोरंजन है।",
+     "hero": "card par stamp",
+     "typed": "1989 · SHOW"
+    },
+    {
+     "id": 17,
+     "text": "2016. Sakshi Malik, Olympic medal jeetne wali pehli Bharatiya mahila pehlwan.",
+     "spoken": "दो हज़ार सोलह। साक्षी मलिक, ओलंपिक मेडल जीतने वाली पहली भारतीय महिला पहलवान।",
+     "hero": "bada type card",
+     "typed": "RIO 2016 · BRONZE",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T05_ant",
+   "lines": [
+    {
+     "id": 18,
+     "text": "Maqbare ki deewar se Olympic ke mat tak, kareeb chaar hazaar saal.",
+     "spoken": "मक़बरे की दीवार से ओलंपिक के मैट तक, क़रीब चार हज़ार साल।",
+     "hero": "camera deewar se chal kar poore board par",
+     "typed": ""
+    },
+    {
+     "id": 19,
+     "text": "Aur sawaal aaj bhi wahi. Pehle kiski peeth zameen ko lagegi?",
+     "spoken": "और सवाल आज भी वही। पहले किसकी पीठ ज़मीन को लगेगी?",
+     "hero": "poora board ek saath",
+     "typed": ""
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "1928 rematch: Patiala, Jan 28 or 29, 1928 (sources differ, so only the month is said); 40-42 seconds, 42 most cited. Crowd figures run 40,000-60,000, so 'thousands'. J. Alter, 'Gama the Great'; https://en.wikipedia.org/wiki/The_Great_Gama",
+  "Zbyszko held the world heavyweight title in the US in 1921-22 and 1925. https://en.wikipedia.org/wiki/Stanislaus_Zbyszko",
+  "Beni Hasan tomb 15 (Baqet III), c. 2055-1956 BC, 220 pairs of wrestlers: Egyptian Ministry of Tourism and Antiquities, https://egymonuments.gov.eg/monuments/the-tomb-of-baqet-iii/",
+  "708 BC is the traditional date for wrestling at Olympia. Milo of Croton, six Olympic titles (one boys', five men's): https://olympics.com/ioc/ancient-olympic-games/all-time-greats",
+  "Pehlwani: Mughal-era blend of malla-yuddha and Persian koshti: https://en.wikipedia.org/wiki/Pehlwani",
+  "1896 Athens: one Greco-Roman event, five wrestlers, won by Carl Schuhmann: https://en.wikipedia.org/wiki/Wrestling_at_the_1896_Summer_Olympics",
+  "London 1910: Sept 10, nearly three hours, no result; Zbyszko absent Sept 17; Gama got the John Bull belt. Sept 1910 to Jan 1928 is 17 years 4 months.",
+  "K. D. Jadhav, bronze, Helsinki 1952; Sakshi Malik, bronze, Rio 2016: https://olympics.com/en/news/india-wrestling-olympic-games-medals-kd-jadhav-sushil-kumar",
+  "Feb 1989: WWF told the New Jersey State Senate its wrestling was entertainment, not competition: https://deadspin.com/thirty-years-ago-wwe-admitted-it-wasnt-a-sport-to-try-1832640826",
+  "Checked through search summaries, the pages themselves are blocked by this environment's network."
+ ]
+}
