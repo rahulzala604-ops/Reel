@@ -43,12 +43,7 @@ else
 fi
 
 echo "==> Website skills"
-# The other website skills are already in .claude/skills. Taste is ~122 MB, so it is fetched here.
-if [ -d "$HERE/.claude/skills/design-taste-frontend" ]; then echo "  [skip] taste already installed"
-else
-  (cd "$HERE" && npx -y skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend -a claude-code -p --copy -y --no-lockfile </dev/null >/dev/null) \
-    && echo "  [ok]   taste" || echo "  [warn] taste failed - see https://github.com/Leonxlnx/taste-skill"
-fi
+# The website skills are already in .claude/skills; only the npm package needs installing.
 # ThreeUI (React 3D components)
 (cd "$HERE/website" && npm ci --no-audit --no-fund --silent) && echo "  [ok]   threeui" || echo "  [warn] threeui failed - run 'npm install' in website/"
 
