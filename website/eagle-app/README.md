@@ -2,15 +2,13 @@
 
 Plain HTML, CSS and JavaScript. No build step: open `index.html` through any web server.
 
-- `store.js`: services, areas, goals, times, budgets, statuses, company number, and where data is kept
+- `config.js`: empty = demo mode; with a Supabase URL and publishable key = the real app
+- `live.js`, `server/schema.sql`: the real store and its database with the access rules
+- `store.js`: services, areas, goals, times, budgets, statuses, company number, and the demo data
 - `app.js`: every screen of the client and admin app
 - `app.css`, `icons.js`, `hero.webp`, `icons/`: the look
 - `manifest.webmanifest`, `sw.js`: let a phone install it once it is on your own https website
 
-Demo login: `admin` / `eagle123`. It is only for the demo: it sits in the page's code, so it protects nothing.
+Demo login: `admin` / `eagle123`. It works only in demo mode and protects nothing.
 
-## Before real clients use it
-
-1. Data now stays in one browser. Replace the functions inside `Store` with calls to a server and database.
-2. Replace the demo login with real accounts checked on that server.
-3. Add a privacy policy, since names, mobile numbers and addresses are collected.
+To run it for real clients, follow `server/SETUP.md`.

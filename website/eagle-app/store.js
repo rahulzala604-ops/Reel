@@ -18,9 +18,13 @@ const STATUS={
  lost:["Not Interested","Not interested / closed","Request band kar di gayi","#9c1c1c","#ffd6d3"]};
 const FLOW=Object.keys(STATUS);
 
-/* ---------- Where the data lives. Today: this browser only. ----------
-   For the real app, keep these function names and make each one call your server. */
-const Store=(()=>{
+/* small things kept on this phone: the draft, the login, my own requests */
+const Local={
+ get(k,d){try{return JSON.parse(localStorage.getItem("eagle-"+k))??d}catch(e){return d}},
+ put(k,v){try{v==null?localStorage.removeItem("eagle-"+k):localStorage.setItem("eagle-"+k,JSON.stringify(v))}catch(e){}}};
+
+/* ---------- Demo store: sample data in this browser. The real one is live.js, with the same functions. ---------- */
+const DemoStore=()=>{
  const KEY="eagle-app-1",subs=new Set();let mem=null;
  const read=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}};
  const H=36e5,sample=()=>{const now=Date.now(),
@@ -50,12 +54,14 @@ const Store=(()=>{
  return{
   on(f){subs.add(f);return()=>subs.delete(f)},
   leads:()=>state().leads,lead:id=>state().leads.find(l=>l.id===id),trainers:()=>state().trainers,trainer:id=>state().trainers.find(t=>t.id===id),
-  add(d){const s=state(),l={...d,id:"EF"+s.next++,at:Date.now(),status:"new",trainer:"",trial:null,mine:true,log:[{at:Date.now(),s:"new"}]};s.leads.unshift(l);save({added:l});return l},
-  update(id,p,note){const l=this.lead(id);if(!l)return;if(p.status&&p.status!==l.status)l.log.push({at:Date.now(),s:p.status});if(note)l.log.push({at:Date.now(),t:note});Object.assign(l,p);save({changed:l})},
-  remove(id){const s=state();s.leads=s.leads.filter(l=>l.id!==id);save()},
-  addTrainer(t){state().trainers.push({...t,id:"t"+Date.now()});save()},
-  removeTrainer(id){const s=state();s.trainers=s.trainers.filter(t=>t.id!==id);s.leads.forEach(l=>{if(l.trainer===id)l.trainer=""});save()},
-  reset(){mem=sample();save({reset:true})},
-  get(k,d){try{return JSON.parse(localStorage.getItem("eagle-"+k))??d}catch(e){return d}},
-  put(k,v){try{v==null?localStorage.removeItem("eagle-"+k):localStorage.setItem("eagle-"+k,JSON.stringify(v))}catch(e){}}
- }})();
+  live:false,ready:true,mine:()=>state().leads.filter(l=>l.mine),req(id){return this.lead(id)},trName(l){return this.trainer(l.trainer)?.name},
+  isIn:()=>Local.get("in",false),isOwner:()=>true,
+  async login(u,p){if(u.toLowerCase()!=="admin"||p!=="eagle123")throw Error("Username ya password galat hai");Local.put("in",true)},
+  async logout(){Local.put("in",null)},
+  async add(d){const s=state(),l={...d,id:"EF"+s.next++,at:Date.now(),status:"new",trainer:"",trial:null,mine:true,log:[{at:Date.now(),s:"new"}]};s.leads.unshift(l);save({added:l});return l},
+  async update(id,p,note){const l=this.lead(id);if(!l)return;if(p.status&&p.status!==l.status)l.log.push({at:Date.now(),s:p.status});if(note)l.log.push({at:Date.now(),t:note});Object.assign(l,p);save({changed:l})},
+  async remove(id){const s=state();s.leads=s.leads.filter(l=>l.id!==id);save()},
+  async addTrainer(t){state().trainers.push({...t,id:"t"+Date.now()});save()},
+  async removeTrainer(id){const s=state();s.trainers=s.trainers.filter(t=>t.id!==id);s.leads.forEach(l=>{if(l.trainer===id)l.trainer=""});save()},
+  async reset(){mem=sample();save({reset:true})}
+ }};
