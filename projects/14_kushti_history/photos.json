@@ -5,7 +5,20 @@
    "id": "P01",
    "what": "Zbyszko c. 1913",
    "kind": "photo",
-   "commons": "File:Stanislaus Zbyszko 2969681420 7648a49ef5 o.jpg"
+   "commons": "File:Stanislaus Zbyszko 2969681420 7648a49ef5 o.jpg",
+   "file": "P01_500.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Stanislaus_Zbyszko_2969681420_7648a49ef5_o.jpg",
+   "credit": "The original uploader was Richard Arthur Norton (1958- ) at English Wikipedia.",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "circa 1913date QS:P,+1913-00-00T00:00:00Z/9,P1480,Q5727902",
+   "license_ok": true,
+   "crop": [
+    0,
+    0.02,
+    0.955,
+    1
+   ]
   },
   {
    "id": "P02",
@@ -17,31 +30,84 @@
    "id": "P03",
    "what": "Beni Hasan tomb 15 wrestlers",
    "kind": "photo",
-   "commons": "File:Egypt, Group of wrestlers from tomb 15 at Beni Hasan. Wellcome M0006217.jpg"
+   "commons": "File:Egypt, Group of wrestlers from tomb 15 at Beni Hasan. Wellcome M0006217.jpg",
+   "file": "P03_1920.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Egypt,_Group_of_wrestlers_from_tomb_15_at_Beni_Hasan._Wellcome_M0006217.jpg",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/cb/0a/bc03c7dac8e79b15394fde7c57e0.jpg\n\nGallery: https://wellcomeimages.org/indexplus/image/M0006217.html\nWellcome Collection gallery (2018-03-29): https://wellcomecollection.org/works/vks3wt77 CC-BY-4.0",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2014-10-23 03:07:41",
+   "license_ok": true
   },
   {
    "id": "P04",
    "what": "Greek amphora, wrestling",
    "kind": "photo",
-   "commons": "File:Attic Red-figure Ceramic Amphora Wrestling in the Palaestra, by the Andokides painter, c. 530-525 BC, found in Vulci, Etruria (28661460941).jpg"
+   "commons": "File:Attic Red-figure Ceramic Amphora Wrestling in the Palaestra, by the Andokides painter, c. 530-525 BC, found in Vulci, Etruria (28661460941).jpg",
+   "file": "P04_1920.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Attic_Red-figure_Ceramic_Amphora_Wrestling_in_the_Palaestra,_by_the_Andokides_painter,_c._530-525_BC,_found_in_Vulci,_Etruria_(28661460941).jpg",
+   "credit": "Gary Todd from Xinzheng, China",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2016-08-02 18:30",
+   "license_ok": true,
+   "crop": [
+    0.1,
+    0.35,
+    0.88,
+    0.72
+   ]
   },
   {
    "id": "P05",
    "what": "Milo of Croton print",
    "kind": "photo",
-   "commons": "File:Milo of Croton MET DP808932.jpg"
+   "commons": "File:Milo of Croton MET DP808932.jpg",
+   "file": "P05_1920.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Milo_of_Croton_MET_DP808932.jpg",
+   "credit": "Philippe-Auguste Hennequin",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "Unknown date",
+   "license_ok": true,
+   "crop": [
+    0.255,
+    0.225,
+    0.815,
+    0.715
+   ]
   },
   {
    "id": "P06",
    "what": "Kushti at Bharatpur, 2013",
    "kind": "photo",
-   "commons": "File:Kushti (in Bharatpur March 2013).jpg"
+   "commons": "File:Kushti (in Bharatpur March 2013).jpg",
+   "file": "P06_1920.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Kushti_(in_Bharatpur_March_2013).jpg",
+   "credit": "Lebd",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-03-21",
+   "license_ok": true,
+   "crop": [
+    0.04,
+    0.06,
+    0.96,
+    0.86
+   ]
   },
   {
    "id": "P07",
    "what": "1896 Olympic wrestling final",
    "kind": "photo",
-   "commons": "File:Schuhmann lotta atene 1896.jpg"
+   "commons": "File:Schuhmann lotta atene 1896.jpg",
+   "file": "P07_500.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Schuhmann_lotta_atene_1896.jpg",
+   "credit": "Albert Meyer",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1896",
+   "license_ok": true
   }
  ],
  "recreations": []
