@@ -24,7 +24,14 @@
    "id": "P02",
    "what": "Gama, 1910",
    "kind": "photo",
-   "commons": "File:The Indian Wrestler Gama.jpg"
+   "commons": "File:The Indian Wrestler Gama.jpg",
+   "file": "P02_330.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Indian_Wrestler_Gama.jpg",
+   "credit": "Unknown photographer",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1910",
+   "license_ok": true
   },
   {
    "id": "P03",

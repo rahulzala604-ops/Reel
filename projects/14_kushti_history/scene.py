@@ -65,7 +65,7 @@ def build_film(doc):
         film.add(StringLine(a, b, t_in=t, dur=0.9, sag=0.03, width=46, persist=True))
 
     # ------------------------------------------------ COLD OPEN: Patiala, 1928 (1-4)
-    film.add(BigText("JANUARY 1928", 0, 30600, 1050, L(1) - 0.1, type_on=0.7, bar=HILITE, bar_h=0.92, rgb=(30, 26, 22), shadow=False))
+    film.add(BigText("JANUARY 1928", 0, 30600, 1050, 0.15, type_on=0.7, bar=HILITE, bar_h=0.92, rgb=(30, 26, 22), shadow=False))
     film.add(BigText("PATIALA", 0, 32150, 1250, W(1, "पटियाला") - 0.05, rgb=CREAM, hit=0.4))
     film.add(Print("P01", -2500, 25300, 3700, rot=-1.6, t_in=W(2, "ज़्बिश्को") - 0.15, label="ZBYSZKO", label_t=W(2, "ज़्बिश्को") + 0.25))
     film.add(Print("P02", 2500, 25300, 3700, rot=1.5, t_in=W(3, "गामा") - 0.2, label="GAMA", label_t=W(3, "गामा") + 0.15))
@@ -75,10 +75,10 @@ def build_film(doc):
     shot(0.0, 0, 30600, 0.53, -1.0)
     shot(W(1, "पटियाला"), 0, 31000, 0.5, -0.4)
     shot(E(1) - 0.2, 0, 31200, 0.48, 0.0)
-    shot(W(2, "ज़्बिश्को") + 0.3, -2500, 24900, 0.86, -0.8)
-    shot(E(2), -2450, 24600, 0.96, -0.5)
+    shot(W(2, "ज़्बिश्को") + 0.3, -2500, 24900, 0.8, -0.8)
+    shot(E(2), -2450, 24750, 0.86, -0.4)
     shot(W(3, "गामा") + 0.35, 2500, 25000, 0.86, 0.6)
-    shot(E(3) + 0.15, 2450, 24700, 0.95, 0.4)
+    shot(E(3) + 0.15, 2450, 24750, 0.88, 0.4)
     shot(W(4, "क़रीब") + 0.4, 0, 34000, 0.62, 0.0)
     shot(E(4) + 0.5, 0, 34200, 0.7, -0.3)
 
@@ -141,7 +141,7 @@ def build_film(doc):
     shot(E(12) + 0.1, 0, 25000, 0.53, 0.5, 0.4)
 
     film.add(PenMark("strike", -2500, 25200, 4200, 1300, t_in=W(13, "आया") - 0.05, dur=0.35, width=110, seed=5, t_out=L(14) + 0.4))
-    film.add(Ring( 2500, 25250, 4700, 7300, t_in=W(13, "बेल्ट") - 0.05, dur=0.8, width=80, seed=8, rgb=HILITE, rot=2))
+    film.add(Ring( 2500, 25350, 5000, 8000, t_in=W(13, "बेल्ट") - 0.05, dur=0.8, width=80, seed=8, rgb=HILITE, rot=2))
     shot(W(13, "ज़्बिश्को") + 0.2, -2500, 25000, 0.74, -0.7)
     shot(W(13, "नहीं"), -2450, 25000, 0.78, -0.5)
     shot(W(13, "बेल्ट") + 0.45, 2500, 25000, 0.66, 0.4)
