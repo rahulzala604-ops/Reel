@@ -10,3 +10,7 @@ projects/*/final/
 .env.*
 .DS_Store
 __pycache__/
+node_modules/
+# website skill: 122 MB, installed by setup.sh instead of committed
+.claude/skills/design-taste-frontend/
+.taste-skill/

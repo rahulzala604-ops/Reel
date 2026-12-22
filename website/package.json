@@ -1,0 +1,12 @@
+{
+  "name": "website",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Workspace for websites built with the design skills in ../.claude/skills",
+  "dependencies": {
+    "@designcodeio/threeui": "^1.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  }
+}
