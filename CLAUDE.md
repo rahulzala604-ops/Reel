@@ -20,6 +20,8 @@ tools/song_prep.py       song or song reel -> audio/song.m4a, lyric frame sheets
 tools/check_stills.py    finds blank bands in generated stills, writes *_crop.png
 tools/story_overlay.py   time tags, phone chat screens, letters, "Tum kya karoge? A/B" cards
 tools/piper_voice.py     free offline Hindi voiceover with Piper (no ElevenLabs credits)
+tools/install_claude_repos.sh  design/research/scraping skills + REA + Scrapling
+tools/onyx.sh            Onyx Lite in Docker (up/down/status/logs), optional
 .claude/skills/song-reel the full song -> lyric reel workflow
 openmontage -> ../OpenMontage   (symlink; run `claude` inside it for OpenMontage work)
 setup.sh                 installs every skill + OpenMontage on a new computer
@@ -50,6 +52,14 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
 | Topic -> narrated motion-graphics explainer | **anything2explainer** (personal use only) |
 | Script -> full produced video, charts, Piper offline voice | **OpenMontage** (`cd openmontage && claude`) |
+| Trending topics from the last 30 days | **last30days** (needs reddit.com, hn.algolia.com allowed in the network) |
+| Read / scrape a website | **scrapling-official** (`~/.venvs/scrapling/bin/python`) |
+| Web page / UI design and polish | **hallmark** (new page), **impeccable** (polish, audit), **ui-ux-pro-max** (styles, palettes) |
+| Diagram | **diagram-design** |
+| English text that sounds like AI | **humanizer** (English only, not for Hinglish scripts) |
+| Small, simple code / code review | **ponytail**, **ponytail-review** |
+| How does an app work inside | **reverse-engineer-anything** (`rea` CLI; only apps the user may analyse) |
+| Chat over own documents | Onyx: `tools/onyx.sh up` -> localhost:3000, needs an LLM API key |
 
 ## Rules
 

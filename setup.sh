@@ -42,6 +42,9 @@ else
   echo "         run 'bash setup.sh' inside a claude-shorts clone for its Python deps"
 fi
 
+echo "==> 10 Claude repos (design, research, scraping, reverse engineering)"
+bash "$HERE/tools/install_claude_repos.sh"
+
 echo "==> OpenMontage"
 OM="$(dirname "$HERE")/OpenMontage"
 clone https://github.com/calesthio/OpenMontage.git "$OM"
