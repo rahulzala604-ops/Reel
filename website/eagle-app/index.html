@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<title>Eagle Fitness booking app</title>
+<meta name="claude:search" content="A working demo of a home fitness-training booking app for a company in Ahmedabad. Clients pick home, family, society or online training, fill a three-step requirement form, send it on WhatsApp and track its status. The admin side has a login, dashboard, searchable enquiry list, client details, trainer assignment and status updates. On a computer both phones sit side by side and update together. Deep green and gold with an eagle logo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#04211a">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..110,400..800&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<section class="intro">
+ <div class="ib0" id="mark"></div>
+ <h2>Client bheje, team turant dekhe.</h2>
+ <p>Yeh Eagle Fitness app ka chalta hua demo hai. Dono phone asli app ki tarah kaam karte hain.</p>
+ <ol>
+  <li><b>Client phone</b> par requirement bhejiye.</li>
+  <li><b>Admin phone</b> par login kijiye. Wahi enquiry sabse upar milegi.</li>
+  <li>Status badaliye. Client ke phone par bhi turant badal jayega.</li>
+ </ol>
+ <p class="tiny">Demo ka data sirf isi browser mein rehta hai. Clients ke naam sample hain.</p>
+</section>
+<section class="ph"><h2>Client app</h2><div class="phone" id="p1"></div></section>
+<section class="ph two2"><h2>Admin app</h2><div class="phone" id="p2"></div></section>
+<script src="icons.js"></script>
+<script src="store.js"></script>
+<script>document.getElementById("mark").innerHTML=EAGLE+"<b>EAGLE FITNESS</b><span>AHMEDABAD</span>"</script>
+<script src="app.js"></script>
+</body>
+</html>

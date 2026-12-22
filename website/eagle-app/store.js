@@ -1,0 +1,61 @@
+/* ---------- What the app offers. Change these lists to change the app. ---------- */
+const COMPANY={name:"Eagle Fitness",city:"Ahmedabad",tag:"Your fitness. Our commitment.",phone:"8849088797",show:"88490 88797",site:"www.eaglefitness.in",library:"https://claude.ai/artifact/BZYzAVWZyntyaredWrL4MS"};
+const AREAS=["Ambawadi","Bapunagar","Bodakdev","Bopal","Chandkheda","Ghatlodia","Gota","Isanpur","Jodhpur","Maninagar","Memnagar","Motera","Naranpura","Naroda","Navrangpura","Nikol","Paldi","Prahlad Nagar","Ranip","Sabarmati","Satellite","Science City","SG Highway","Shela","South Bopal","Thaltej","Vastral","Vastrapur","Vejalpur","Other area"];
+const GOALS=[["Weight Loss","weight"],["Muscle Gain","biceps-flexed"],["General Fitness","heart-pulse"],["Strength Training","dumbbell"],["Prenatal / Postnatal","baby"],["Senior Citizen Fitness","accessibility"],["Family Training","users"],["Kids Fitness","smile"],["Sports Training","trophy"],["Other","ellipsis"]];
+const TYPES=[["Home Visit","house","Home","Personal Training"],["Family Training","users","Family","Training"],["Society / Garden","trees","Society / Garden","Training"],["Online","monitor","Online","Training"]];
+const DAYS=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+const TIMES={Morning:["5:00 – 6:00 AM","6:00 – 7:00 AM","7:00 – 8:00 AM","8:00 – 9:00 AM","9:00 – 10:00 AM","10:00 – 11:00 AM"],Evening:["4:00 – 5:00 PM","5:00 – 6:00 PM","6:00 – 7:00 PM","7:00 – 8:00 PM","8:00 – 9:00 PM"],Other:["Flexible"]};
+const DURATIONS=["45 Minutes","60 Minutes","90 Minutes"];
+const BUDGETS=["Under ₹5,000 / month","₹5,000 – ₹10,000 / month","₹10,000 – ₹15,000 / month","₹15,000 – ₹20,000 / month","Above ₹20,000 / month","Not sure yet"];
+/* key: [name, admin line, client line, text colour, chip colour] */
+const STATUS={
+ new:["New","Enquiry received","Aapki requirement mil gayi","#8a4b00","#ffe2a8"],
+ contacted:["Contacted","Client contacted","Hamari team ne aapse baat ki","#0b4a8f","#cfe3ff"],
+ trial:["Trial Booked","Trial session scheduled","Trial session fix ho gaya","#5b2a97","#e4d3fb"],
+ confirmed:["Confirmed","Client confirmed package","Package confirm ho gaya","#0c5c33","#c4efd3"],
+ active:["Active","Training in progress","Training chal rahi hai","#ffffff","#0a5a40"],
+ completed:["Completed","Package completed","Package poora ho gaya","#33413c","#dbe4e0"],
+ lost:["Not Interested","Not interested / closed","Request band kar di gayi","#9c1c1c","#ffd6d3"]};
+const FLOW=Object.keys(STATUS);
+
+/* ---------- Where the data lives. Today: this browser only. ----------
+   For the real app, keep these function names and make each one call your server. */
+const Store=(()=>{
+ const KEY="eagle-app-1",subs=new Set();let mem=null;
+ const read=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}};
+ const H=36e5,sample=()=>{const now=Date.now(),
+  T=[["t1","Mehul","Satellite, Bopal","Weight loss, strength"],["t2","Kinjal","Vastrapur, Bodakdev","Women, prenatal"],["t3","Parth","Gota, Chandkheda","Sports, kids"],["t4","Nisha","Maninagar, Paldi","Seniors, yoga"]].map(([id,name,area,skill])=>({id,name,area,skill})),
+  R=[["Jenil Sir","Satellite",34,"Male",["Weight Loss"],0,"Mon Tue Wed Thu Fri",2,1,3,"new","",.04,"Need early morning trainer. Prefer male trainer."],
+  ["Krupa Ben","Bopal",41,"Female",["Family Training","General Fitness"],1,"Mon Wed Fri",1,1,2,"contacted","",.3,"4 log hain, do bachche."],
+  ["Bhavesh","Gota",29,"Male",["General Fitness"],0,"Tue Thu Sat",10,1,1,"trial","t3",1,""],
+  ["Riya","Vastrapur",31,"Female",["Prenatal / Postnatal"],0,"Mon Wed Fri",8,0,3,"confirmed","t2",3,"Doctor ne halki exercise ki permission di hai. Female trainer chahiye."],
+  ["Harshad Kaka","Maninagar",67,"Male",["Senior Citizen Fitness"],0,"Mon Tue Wed Thu Fri Sat",1,0,2,"active","t4",30,"Ghutne mein dard rehta hai."],
+  ["Sunrise Society group","Shela",38,"Other",["General Fitness","Weight Loss"],2,"Mon Tue Wed Thu Fri",0,1,4,"new","",5,"Society garden mein 12 log. Subah ka batch."],
+  ["Dhruvi","Prahlad Nagar",26,"Female",["Muscle Gain","Strength Training"],0,"Mon Tue Thu Fri",9,1,3,"active","t2",96,""],
+  ["Aarav ke Papa","Bodakdev",9,"Male",["Kids Fitness"],0,"Tue Thu Sat",7,0,1,"trial","t3",26,"Bachcha 9 saal ka hai."],
+  ["Nirali","Thaltej",35,"Female",["Weight Loss"],3,"Mon Wed Fri",3,0,0,"contacted","",20,"Online se shuru karna hai."],
+  ["Yash","Chandkheda",22,"Male",["Sports Training"],2,"Mon Tue Wed Thu Fri",0,2,1,"new","",9,"Cricket ke liye."],
+  ["Pooja & Amit","Satellite",33,"Female",["Family Training"],1,"Sat Sun",4,1,2,"confirmed","t1",50,""],
+  ["Ketan Bhai","Naranpura",48,"Male",["Weight Loss","General Fitness"],0,"Mon Wed Fri",2,1,2,"completed","t1",1500,""],
+  ["Mansi","Navrangpura",24,"Female",["Strength Training"],0,"Tue Thu",10,1,1,"lost","",300,"Budget match nahi hua."],
+  ["Vipul","South Bopal",39,"Male",["Muscle Gain"],0,"Mon Tue Wed Thu Fri",10,1,4,"active","t1",400,""]],
+  tm=Object.values(TIMES).flat();
+  const leads=R.map((r,i)=>{const at=now-r[12]*H,st=r[10],path=FLOW.slice(0,st==="lost"?2:FLOW.indexOf(st)+1);if(st==="lost")path.push("lost");
+   return{id:"EF"+(1014-i),at,name:r[0],area:r[1],age:r[2],gender:r[3],phone:"00000000"+String(10+i),address:"Sample address, "+r[1],goals:r[4],type:TYPES[r[5]][0],days:r[6].split(" "),time:tm[r[7]],per:r[6].split(" ").length,dur:DURATIONS[r[8]],budget:BUDGETS[r[9]],notes:r[13],status:st,trainer:r[11],trial:st==="trial"?new Date(now+(i<4?1:2)*24*H).setHours(i<4?19:17,0,0,0):null,sample:true,
+   log:path.map((s,k)=>({at:at+(now-at)*k/(path.length+1),s}))}});
+  return{leads,trainers:T,next:1015}};
+ const state=()=>mem||(mem=read()||sample());
+ const save=e=>{try{localStorage.setItem(KEY,JSON.stringify(mem))}catch(x){}subs.forEach(f=>f(e||{}))};
+ addEventListener("storage",e=>{if(e.key===KEY){const had=state().leads.length;mem=null;const n=state().leads;subs.forEach(f=>f(n.length>had?{added:n[0]}:{}))}});
+ return{
+  on(f){subs.add(f);return()=>subs.delete(f)},
+  leads:()=>state().leads,lead:id=>state().leads.find(l=>l.id===id),trainers:()=>state().trainers,trainer:id=>state().trainers.find(t=>t.id===id),
+  add(d){const s=state(),l={...d,id:"EF"+s.next++,at:Date.now(),status:"new",trainer:"",trial:null,mine:true,log:[{at:Date.now(),s:"new"}]};s.leads.unshift(l);save({added:l});return l},
+  update(id,p,note){const l=this.lead(id);if(!l)return;if(p.status&&p.status!==l.status)l.log.push({at:Date.now(),s:p.status});if(note)l.log.push({at:Date.now(),t:note});Object.assign(l,p);save({changed:l})},
+  remove(id){const s=state();s.leads=s.leads.filter(l=>l.id!==id);save()},
+  addTrainer(t){state().trainers.push({...t,id:"t"+Date.now()});save()},
+  removeTrainer(id){const s=state();s.trainers=s.trainers.filter(t=>t.id!==id);s.leads.forEach(l=>{if(l.trainer===id)l.trainer=""});save()},
+  reset(){mem=sample();save({reset:true})},
+  get(k,d){try{return JSON.parse(localStorage.getItem("eagle-"+k))??d}catch(e){return d}},
+  put(k,v){try{v==null?localStorage.removeItem("eagle-"+k):localStorage.setItem("eagle-"+k,JSON.stringify(v))}catch(e){}}
+ }})();
