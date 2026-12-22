@@ -9,13 +9,13 @@ const DURATIONS=["45 Minutes","60 Minutes","90 Minutes"];
 const BUDGETS=["Under ₹5,000 / month","₹5,000 – ₹10,000 / month","₹10,000 – ₹15,000 / month","₹15,000 – ₹20,000 / month","Above ₹20,000 / month","Not sure yet"];
 /* key: [name, admin line, client line, text colour, chip colour] */
 const STATUS={
- new:["New","Enquiry received","Aapki requirement mil gayi","#8a4b00","#ffe2a8"],
- contacted:["Contacted","Client contacted","Hamari team ne aapse baat ki","#0b4a8f","#cfe3ff"],
- trial:["Trial Booked","Trial session scheduled","Trial session fix ho gaya","#5b2a97","#e4d3fb"],
- confirmed:["Confirmed","Client confirmed package","Package confirm ho gaya","#0c5c33","#c4efd3"],
- active:["Active","Training in progress","Training chal rahi hai","#ffffff","#0a5a40"],
- completed:["Completed","Package completed","Package poora ho gaya","#33413c","#dbe4e0"],
- lost:["Not Interested","Not interested / closed","Request band kar di gayi","#9c1c1c","#ffd6d3"]};
+ new:["New","Enquiry received","We have received your requirement","#8a4b00","#ffe2a8"],
+ contacted:["Contacted","Client contacted","Our team has contacted you","#0b4a8f","#cfe3ff"],
+ trial:["Trial Booked","Trial session scheduled","Your trial session is booked","#5b2a97","#e4d3fb"],
+ confirmed:["Confirmed","Client confirmed package","Your package is confirmed","#0c5c33","#c4efd3"],
+ active:["Active","Training in progress","Your training is in progress","#ffffff","#0a5a40"],
+ completed:["Completed","Package completed","Your package is complete","#33413c","#dbe4e0"],
+ lost:["Not Interested","Not interested / closed","This request is closed","#9c1c1c","#ffd6d3"]};
 const FLOW=Object.keys(STATUS);
 
 /* small things kept on this phone: the draft, the login, my own requests */
@@ -25,23 +25,23 @@ const Local={
 
 /* ---------- Demo store: sample data in this browser. The real one is live.js, with the same functions. ---------- */
 const DemoStore=()=>{
- const KEY=CONFIG.whatsapp?"eagle-wa-1":"eagle-app-1",subs=new Set();let mem=null;
+ const KEY=CONFIG.whatsapp?"eagle-wa-1":"eagle-app-2",subs=new Set();let mem=null;
  const read=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}};
  const H=36e5,sample=()=>{const now=Date.now(),
   T=[["t1","Mehul","Satellite, Bopal","Weight loss, strength"],["t2","Kinjal","Vastrapur, Bodakdev","Women, prenatal"],["t3","Parth","Gota, Chandkheda","Sports, kids"],["t4","Nisha","Maninagar, Paldi","Seniors, yoga"]].map(([id,name,area,skill])=>({id,name,area,skill})),
   R=[["Jenil Sir","Satellite",34,"Male",["Weight Loss"],0,"Mon Tue Wed Thu Fri",2,1,3,"new","",.04,"Need early morning trainer. Prefer male trainer."],
-  ["Krupa Ben","Bopal",41,"Female",["Family Training","General Fitness"],1,"Mon Wed Fri",1,1,2,"contacted","",.3,"4 log hain, do bachche."],
+  ["Krupa Ben","Bopal",41,"Female",["Family Training","General Fitness"],1,"Mon Wed Fri",1,1,2,"contacted","",.3,"Four people, including two children."],
   ["Bhavesh","Gota",29,"Male",["General Fitness"],0,"Tue Thu Sat",10,1,1,"trial","t3",1,""],
-  ["Riya","Vastrapur",31,"Female",["Prenatal / Postnatal"],0,"Mon Wed Fri",8,0,3,"confirmed","t2",3,"Doctor ne halki exercise ki permission di hai. Female trainer chahiye."],
-  ["Harshad Kaka","Maninagar",67,"Male",["Senior Citizen Fitness"],0,"Mon Tue Wed Thu Fri Sat",1,0,2,"active","t4",30,"Ghutne mein dard rehta hai."],
-  ["Sunrise Society group","Shela",38,"Other",["General Fitness","Weight Loss"],2,"Mon Tue Wed Thu Fri",0,1,4,"new","",5,"Society garden mein 12 log. Subah ka batch."],
+  ["Riya","Vastrapur",31,"Female",["Prenatal / Postnatal"],0,"Mon Wed Fri",8,0,3,"confirmed","t2",3,"Doctor has approved light exercise. Female trainer preferred."],
+  ["Harshad Kaka","Maninagar",67,"Male",["Senior Citizen Fitness"],0,"Mon Tue Wed Thu Fri Sat",1,0,2,"active","t4",30,"Has ongoing knee pain."],
+  ["Sunrise Society group","Shela",38,"Other",["General Fitness","Weight Loss"],2,"Mon Tue Wed Thu Fri",0,1,4,"new","",5,"12 people in the society garden. Morning batch."],
   ["Dhruvi","Prahlad Nagar",26,"Female",["Muscle Gain","Strength Training"],0,"Mon Tue Thu Fri",9,1,3,"active","t2",96,""],
-  ["Aarav ke Papa","Bodakdev",9,"Male",["Kids Fitness"],0,"Tue Thu Sat",7,0,1,"trial","t3",26,"Bachcha 9 saal ka hai."],
-  ["Nirali","Thaltej",35,"Female",["Weight Loss"],3,"Mon Wed Fri",3,0,0,"contacted","",20,"Online se shuru karna hai."],
-  ["Yash","Chandkheda",22,"Male",["Sports Training"],2,"Mon Tue Wed Thu Fri",0,2,1,"new","",9,"Cricket ke liye."],
+  ["Aarav (parent)","Bodakdev",9,"Male",["Kids Fitness"],0,"Tue Thu Sat",7,0,1,"trial","t3",26,"The child is 9 years old."],
+  ["Nirali","Thaltej",35,"Female",["Weight Loss"],3,"Mon Wed Fri",3,0,0,"contacted","",20,"Wants to start online."],
+  ["Yash","Chandkheda",22,"Male",["Sports Training"],2,"Mon Tue Wed Thu Fri",0,2,1,"new","",9,"Training for cricket."],
   ["Pooja & Amit","Satellite",33,"Female",["Family Training"],1,"Sat Sun",4,1,2,"confirmed","t1",50,""],
   ["Ketan Bhai","Naranpura",48,"Male",["Weight Loss","General Fitness"],0,"Mon Wed Fri",2,1,2,"completed","t1",1500,""],
-  ["Mansi","Navrangpura",24,"Female",["Strength Training"],0,"Tue Thu",10,1,1,"lost","",300,"Budget match nahi hua."],
+  ["Mansi","Navrangpura",24,"Female",["Strength Training"],0,"Tue Thu",10,1,1,"lost","",300,"Budget did not match."],
   ["Vipul","South Bopal",39,"Male",["Muscle Gain"],0,"Mon Tue Wed Thu Fri",10,1,4,"active","t1",400,""]],
   tm=Object.values(TIMES).flat();
   const leads=R.map((r,i)=>{const at=now-r[12]*H,st=r[10],path=FLOW.slice(0,st==="lost"?2:FLOW.indexOf(st)+1);if(st==="lost")path.push("lost");
@@ -56,7 +56,7 @@ const DemoStore=()=>{
   leads:()=>state().leads,lead:id=>state().leads.find(l=>l.id===id),trainers:()=>state().trainers,trainer:id=>state().trainers.find(t=>t.id===id),
   live:false,ready:true,mine:()=>CONFIG.whatsapp?[]:state().leads.filter(l=>l.mine),req(id){return this.lead(id)},trName(l){return this.trainer(l.trainer)?.name},
   isIn:()=>Local.get("in",false),isOwner:()=>true,
-  async login(u,p){if(u.toLowerCase()!=="admin"||p!=="eagle123")throw Error("Username ya password galat hai");Local.put("in",true)},
+  async login(u,p){if(u.toLowerCase()!=="admin"||p!=="eagle123")throw Error("Wrong username or password");Local.put("in",true)},
   async logout(){Local.put("in",null)},
   async add(d){const s=state(),l={...d,id:CONFIG.whatsapp?"W"+Date.now().toString(36).slice(-6).toUpperCase():"EF"+s.next++,at:Date.now(),status:"new",trainer:"",trial:null,mine:true,log:[{at:Date.now(),s:"new"}]};s.leads.unshift(l);save({added:l});return l},
   async update(id,p,note){const l=this.lead(id);if(!l)return;if(p.status&&p.status!==l.status)l.log.push({at:Date.now(),s:p.status});if(note)l.log.push({at:Date.now(),t:note});Object.assign(l,p);save({changed:l})},

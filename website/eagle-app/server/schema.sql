@@ -106,9 +106,9 @@ begin
   select * into r from public.leads where token=tok;
   if found then return jsonb_build_object('id','EF'||r.id,'at',r.created_at); end if;
   if (select count(*) from public.leads where phone=ph and created_at>now()-interval '1 day')>=3 then
-    raise exception 'Is number se aaj 3 requirement aa chuki hain. Humein call kijiye.'; end if;
+    raise exception 'This number has already sent 3 requirements today. Please call us.'; end if;
   if (select count(*) from public.leads where created_at>now()-interval '1 hour')>=200 then
-    raise exception 'Abhi bahut requests aa rahi hain. Thodi der baad try kijiye.'; end if;
+    raise exception 'We are receiving many requests right now. Please try again later.'; end if;
   insert into public.leads(token,name,phone,age,gender,area,address,goals,type,days,time,per,dur,budget,notes)
   values(tok,btrim(p->>'name'),ph,(p->>'age')::int,p->>'gender',p->>'area',coalesce(btrim(p->>'address'),''),
     array(select jsonb_array_elements_text(p->'goals')),p->>'type',array(select jsonb_array_elements_text(p->'days')),
@@ -137,30 +137,30 @@ begin
     status=coalesce(p->>'status',status),
     trial_at=case when p?'trial' then (p->>'trial')::timestamptz else trial_at end,
     trainer_id=case when p?'trainer' then (p->>'trainer')::bigint else trainer_id end where id=lead;
-  if not found then raise exception 'Enquiry nahi mili ya permission nahi hai.'; end if;
+  if not found then raise exception 'Enquiry not found, or you do not have permission.'; end if;
 end$$;
 create or replace function public.add_note(lead bigint,note text) returns void language sql security invoker set search_path='' as $$insert into public.lead_log(lead_id,note) values(lead,btrim(add_note.note))$$;
 create or replace function public.delete_lead(lead bigint) returns void language plpgsql security invoker set search_path='' as $$
-begin delete from public.leads where id=lead;if not found then raise exception 'Sirf owner enquiry delete kar sakta hai.';end if;end$$;
+begin delete from public.leads where id=lead;if not found then raise exception 'Only the owner can delete an enquiry.';end if;end$$;
 create or replace function public.add_trainer(name text,area text,skill text) returns void language sql security invoker set search_path='' as $$insert into public.trainers(name,area,skill) values(btrim(add_trainer.name),btrim(add_trainer.area),btrim(add_trainer.skill))$$;
 create or replace function public.remove_trainer(trainer bigint) returns void language plpgsql security invoker set search_path='' as $$
-begin delete from public.trainers where id=trainer;if not found then raise exception 'Sirf owner trainer hata sakta hai.';end if;end$$;
+begin delete from public.trainers where id=trainer;if not found then raise exception 'Only the owner can remove a trainer.';end if;end$$;
 
 -- team: the owner adds a person whose login already exists (Supabase > Authentication > Add user)
 create or replace function public.add_staff(email text,name text,role text) returns void language plpgsql security definer set search_path='' as $$
 declare u uuid;
 begin
-  if not private.is_owner() then raise exception 'Sirf owner team badal sakta hai.'; end if;
+  if not private.is_owner() then raise exception 'Only the owner can change the team.'; end if;
   select id into u from auth.users a where lower(a.email)=lower(btrim(add_staff.email)) and a.email_confirmed_at is not null;
-  if u is null then raise exception 'Is email ka login abhi nahi bana. Pehle Supabase mein Add user kijiye.'; end if;
-  if u=auth.uid() then raise exception 'Apna role yahan se nahi badal sakte.'; end if;
+  if u is null then raise exception 'There is no login for this email yet. Add the user in Supabase first.'; end if;
+  if u=auth.uid() then raise exception 'You cannot change your own role here.'; end if;
   insert into public.staff(user_id,name,role) values(u,btrim(add_staff.name),add_staff.role)
   on conflict(user_id) do update set name=excluded.name,role=excluded.role;
 end$$;
 create or replace function public.remove_staff(person uuid) returns void language plpgsql security definer set search_path='' as $$
 begin
-  if not private.is_owner() then raise exception 'Sirf owner team badal sakta hai.'; end if;
-  if person=auth.uid() then raise exception 'Aap khud ko nahi hata sakte.'; end if;
+  if not private.is_owner() then raise exception 'Only the owner can change the team.'; end if;
+  if person=auth.uid() then raise exception 'You cannot remove yourself.'; end if;
   delete from public.staff where user_id=person;
 end$$;
 
