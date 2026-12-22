@@ -48,6 +48,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | Stills + voice -> reel, cut/trim/captions/export | **ffmpeg-skill** (via tools/assemble_reel.py) |
 | User's own talking-head video -> edited reel | **ghost-editor** (Mac Apple-silicon only) |
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
+| Topic -> narrated documentary with real archive photos (history, true crime) | **cinematic-film** (see below) |
 | Topic -> narrated motion-graphics explainer | **anything2explainer** (personal use only) |
 | Script -> full produced video, charts, Piper offline voice | **OpenMontage** (`cd openmontage && claude`) |
 
@@ -69,6 +70,16 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 `pip install piper-tts`, then `python3 -m piper.download_voices --download-dir ~/.piper/models hi_IN-pratham-medium`.
 hi_IN-pratham-medium (male) was the clearest in a whisper test; rohan (male) and priyamvada (female) also work.
 edge-tts (anything2explainer) is blocked by this environment's network.
+
+## cinematic-film (https://github.com/Moh4696/cinematic-skill, MIT)
+
+- Before the first photo download in a new session, apply our fix, or Wikimedia answers 429:
+  `patch -N -p1 -d ~/.claude/skills/cinematic-film < tools/cinematic-film-wikimedia.patch`
+- Run `prep_assets.py` before `render.py`, even with no photos. Without it the render hangs silently.
+- `make_map.py` sources: cdn.jsdelivr.net is blocked here. `npm pack us-atlas@3 world-atlas@2`,
+  unpack them, and put the local JSON path in `map.json`.
+- The shipped layouts are 16:9. For a reel render `--size 1080x1920` and lay the scene out for 9:16.
+- Stop for the user's OK after the beat table, the look and the 30 second draft.
 
 ## Proven voices (ElevenLabs, Hindi)
 
