@@ -12,7 +12,7 @@ Claude request dekh kar khud sahi skill uthata hai.
 | 3 | `impeccable` | Review aur polish: `/impeccable critique`, `audit`, `polish` | https://github.com/pbakaus/impeccable |
 | 4 | `ui-ux-pro-max` | Business ke hisaab se style, rang, type | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill |
 | 5 | `gsap-*` (8) | Scroll animation, word reveal | https://github.com/greensock/gsap-skills |
-| 6 | Emil Kowalski (22) | Smooth motion: `animate`, `review-animations`, `mobile-native` | https://github.com/emilkowalski/skills |
+| 6 | Emil Kowalski (23) | Smooth motion: `animate`, `review-animations`, `mobile-native` | https://github.com/emilkowalski/skills |
 | 7 | `threejs-*` (18) | 3D objects | https://github.com/CloudAI-X/threejs-skills |
 | 8 | ThreeUI | React 3D components (npm package, `package.json` me) | https://github.com/MengTo/threeui |
 | 9 | Meng To (3) | `cinematic-scroll-storytelling`, `staggered-word-reveal`, `masked-reveal` | https://github.com/MengTo/Skills |
@@ -49,3 +49,12 @@ Pasand ki site: [LINK, ya "none"]
   `npx -y skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend -a claude-code -p --copy -y --no-lockfile`
 - Root container me Taste ka `look.mjs` Chrome start nahi kar pata. Ek chhota wrapper script banao jo
   `exec /opt/pw-browsers/chromium --no-sandbox "$@"` chalaye, aur uska path `CHROME_PATH` me do.
+
+## Safety scan (22 Dec 2026, installer ka audit: Agent Trust Hub / Socket / Snyk)
+
+- `impeccable`: Safe / **Critical** / **Critical**. Pehli baar chalne par GitHub releases se ek binary
+  download karke chalata hai (checksum check hota hai).
+- `design-taste-frontend`: **Critical** / Safe / Medium. Browser chalata hai aur photos download karta hai;
+  Stop hook hai jo sirf uska apna build chalu hone par kaam karta hai.
+- Baaki jinka result aaya, sab Safe se Medium. Kai skills ka scan data available nahi tha.
+- Hatana ho to folder delete karo; impeccable ke liye `.claude/agents/impeccable-*.md` bhi.
