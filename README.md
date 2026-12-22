@@ -49,4 +49,5 @@ Gaana, apni photos aur bani hui images GitHub pe mat daalo (repo public hai).
 | Ghost Editor (sirf Mac M-chip) | https://github.com/kurbaitaev/ghost-editor |
 | Anything2Explainer (sirf personal use) | https://github.com/Vincentwei1021/anything2explainer |
 | Claude Shorts | https://github.com/AgriciDaniel/claude-shorts |
+| rea-video (reference video ka breakdown) | https://github.com/JuneYaooo/rea-video |
 | OpenMontage | https://github.com/calesthio/OpenMontage |

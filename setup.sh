@@ -42,6 +42,29 @@ else
   echo "         run 'bash setup.sh' inside a claude-shorts clone for its Python deps"
 fi
 
+# 5. rea-video - breaks a reference video down shot by shot (Claude plugin + CLI)
+if ! command -v claude >/dev/null; then
+  echo "  [skip] rea-video plugin (needs the 'claude' command)"
+elif claude plugin list 2>/dev/null | grep -q "rea-video@rea-video"; then
+  echo "  [skip] rea-video plugin already installed"
+elif claude plugin marketplace add JuneYaooo/rea-video >/dev/null &&
+     claude plugin install rea-video@rea-video >/dev/null; then
+  echo "  [ok]   rea-video plugin"
+else
+  echo "  WARNING: rea-video plugin did not install"
+fi
+# The CLI gets its own environment so its OpenCV does not clash with other tools.
+# Its models (~470 MB) download on the first breakdown.
+REA="rea-video[ocr,asr] @ git+https://github.com/JuneYaooo/rea-video"
+if command -v rea-video >/dev/null; then echo "  [skip] rea-video CLI already installed"
+elif command -v uv >/dev/null; then
+  uv tool install -q "$REA" && echo "  [ok]   rea-video CLI" || echo "  WARNING: rea-video CLI did not install"
+elif command -v pipx >/dev/null; then
+  pipx install "$REA" >/dev/null && echo "  [ok]   rea-video CLI" || echo "  WARNING: rea-video CLI did not install"
+else
+  echo "  WARNING: rea-video CLI needs 'uv' or 'pipx' - install one, then run this again"
+fi
+
 echo "==> OpenMontage"
 OM="$(dirname "$HERE")/OpenMontage"
 clone https://github.com/calesthio/OpenMontage.git "$OM"
