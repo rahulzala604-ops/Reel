@@ -14,7 +14,7 @@ const minrot=(a,b)=>{const c=X3(a,b),s=len(c),k=dot(a,b);if(s<1e-5)return k>0?[[
 const twist=(from,to,ax)=>{const r=mm(to,tr(from)),p=nm(Math.abs(ax[0])<.8?X3(ax,[1,0,0]):X3(ax,[0,1,0])),q=mv(r,p);return Math.atan2(dot(X3(p,q),ax),dot(p,q))};
 const D2=a=>[Math.cos(a*R_),Math.sin(a*R_),0];
 let H=null;
-async function load(dir){if(H)return H;const b=await(await fetch(dir+"body.bin")).arrayBuffer();const n=new DataView(b).getUint32(0,true),h=JSON.parse(new TextDecoder().decode(new Uint8Array(b,4,n))),o=4+n;
+async function load(dir){if(H)return H;const b=Uint8Array.from(atob((await(await fetch(dir+"body.json")).json()).b64),c=>c.charCodeAt(0)).buffer;const n=new DataView(b).getUint32(0,true),h=JSON.parse(new TextDecoder().decode(new Uint8Array(b,4,n))),o=4+n;
   const I={};h.bones.forEach((x,i)=>I[x]=i);const r=k=>h.rest[I[k]];
   for(const p of h.parts){const g=(T,[s,c])=>new T(b.slice(o+s,o+s+c*T.BYTES_PER_ELEMENT));p.pos=Float32Array.from(g(Int16Array,p.p),x=>x/100);p.nor=Float32Array.from(g(Int8Array,p.nr),x=>x/127);p.uvs=p.uf?g(Float32Array,p.uv):Float32Array.from(g(Uint16Array,p.uv),x=>x/65535);p.bi=g(Uint8Array,p.bi);p.bw=g(Uint8Array,p.bw);p.idx=g(Uint16Array,p.t)}
   const L={u:len(S3(r("lowerarm01.L"),r("upperarm01.L"))),fa:len(S3(r("wrist.L"),r("lowerarm01.L"))),t:len(S3(r("lowerleg01.L"),r("upperleg01.L"))),s:len(S3(r("foot.L"),r("lowerleg01.L"))),b:r("upperarm01.L")[1]-r("upperleg01.L")[1],hx:r("upperleg01.L")[0],sx:r("upperarm01.L")[0],ah:r("foot.L")[1]+.6};
