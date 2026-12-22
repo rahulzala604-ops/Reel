@@ -71,6 +71,14 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 hi_IN-pratham-medium (male) was the clearest in a whisper test; rohan (male) and priyamvada (female) also work.
 edge-tts (anything2explainer) is blocked by this environment's network.
 
+## VoiceStudio voice (https://github.com/debpalash/VoiceStudio, free, offline)
+
+- Better than Piper: 48 kHz, voice designed from a text description. Script: `tools/voicestudio_take.py` (install steps in its docstring).
+- Use the VoxCPM2 engine (Apache-2.0, Hindi). The default OmniVoice weights are CC-BY-NC, so not for earning reels.
+- Slow without a GPU: about 13 s per second of voice, ~5 GB download, ~11 GB RAM. Run it in the background.
+- One designed voice as reference keeps every line the same speaker. Check pitch: a deep male voice is 90-120 Hz.
+- For cinematic-film, copy the lines to `audio/lines/segNN.wav` and run `build_narration.py`; skip `split_takes.py`.
+
 ## cinematic-film (https://github.com/Moh4696/cinematic-skill, MIT)
 
 - In a new session apply our fixes first (Wikimedia 429 errors, and word timing for Devanagari text):

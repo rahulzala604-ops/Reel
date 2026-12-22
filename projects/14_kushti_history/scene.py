@@ -160,7 +160,7 @@ def build_film(doc):
     film.add(Card(0, CY + 300, 4900, 5200, L(16) + 0.05, "1989", ("WWF, America", "Sarkar ke saamne", "khud maana"), accent=HILITE, rot=0.8, **ck))
     film.add(Stamp("SHOW", 200, CY + 1900, size=1000, rot=-8, t_in=W(16, "मनोरंजन") - 0.25))
     film.add(Card(5400, CY, 4900, 5200, L(17) + 0.05, "2016", ("SAKSHI MALIK", "Rio Olympics", "Bronze"), accent=(176, 24, 20), rot=1.0, **ck))
-    film.add(Medal(6500, CY + 1650, 620, W(17, "मेडल") - 0.2))
+    film.add(Medal(6500, CY + 1650, 620, W(17, "मेडल") + 0.55))
     string((0, 36900), (-5400, CY - 2450), L(15) - 0.3)
     string((-5400, CY - 2450), (0, CY - 2150), L(16) - 0.2)
     string((0, CY - 2150), (5400, CY - 2450), L(17) - 0.2)
