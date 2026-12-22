@@ -26,6 +26,7 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;ba
 .btn.gold{background:var(--gold);color:#1d1503}.btn.gold:hover{background:#e8bf74}.btn.dark{background:var(--ink)}.btn.red{background:var(--red)}.btn.wa{background:#0b7a55}
 
 /* ---- client home ---- */
+
 .home{height:100%;overflow-y:auto;background:var(--deep);color:#fff;display:flex;flex-direction:column}
 .hero{position:relative;flex:1 0 auto;min-height:400px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;padding:16px 18px 18px;background:linear-gradient(#04211a66,#04211a00 30%,#04211a4d 55%,#04211ae0 78%,#04211a),url(hero.webp) 50% 34%/cover}
 .mn{position:absolute;right:8px;top:8px}

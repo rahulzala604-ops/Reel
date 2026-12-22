@@ -25,7 +25,7 @@ const Local={
 
 /* ---------- Demo store: sample data in this browser. The real one is live.js, with the same functions. ---------- */
 const DemoStore=()=>{
- const KEY="eagle-app-1",subs=new Set();let mem=null;
+ const KEY=CONFIG.whatsapp?"eagle-wa-1":"eagle-app-1",subs=new Set();let mem=null;
  const read=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}};
  const H=36e5,sample=()=>{const now=Date.now(),
   T=[["t1","Mehul","Satellite, Bopal","Weight loss, strength"],["t2","Kinjal","Vastrapur, Bodakdev","Women, prenatal"],["t3","Parth","Gota, Chandkheda","Sports, kids"],["t4","Nisha","Maninagar, Paldi","Seniors, yoga"]].map(([id,name,area,skill])=>({id,name,area,skill})),
@@ -48,17 +48,17 @@ const DemoStore=()=>{
    return{id:"EF"+(1014-i),at,name:r[0],area:r[1],age:r[2],gender:r[3],phone:"00000000"+String(10+i),address:"Sample address, "+r[1],goals:r[4],type:TYPES[r[5]][0],days:r[6].split(" "),time:tm[r[7]],per:r[6].split(" ").length,dur:DURATIONS[r[8]],budget:BUDGETS[r[9]],notes:r[13],status:st,trainer:r[11],trial:st==="trial"?new Date(now+(i<4?1:2)*24*H).setHours(i<4?19:17,0,0,0):null,sample:true,
    log:path.map((s,k)=>({at:at+(now-at)*k/(path.length+1),s}))}});
   return{leads,trainers:T,next:1015}};
- const state=()=>mem||(mem=read()||sample());
+ const state=()=>mem||(mem=read()||(CONFIG.whatsapp?{leads:[],trainers:[],next:1}:sample()));
  const save=e=>{try{localStorage.setItem(KEY,JSON.stringify(mem))}catch(x){}subs.forEach(f=>f(e||{}))};
  addEventListener("storage",e=>{if(e.key===KEY){const had=state().leads.length;mem=null;const n=state().leads;subs.forEach(f=>f(n.length>had?{added:n[0]}:{}))}});
  return{
   on(f){subs.add(f);return()=>subs.delete(f)},
   leads:()=>state().leads,lead:id=>state().leads.find(l=>l.id===id),trainers:()=>state().trainers,trainer:id=>state().trainers.find(t=>t.id===id),
-  live:false,ready:true,mine:()=>state().leads.filter(l=>l.mine),req(id){return this.lead(id)},trName(l){return this.trainer(l.trainer)?.name},
+  live:false,ready:true,mine:()=>CONFIG.whatsapp?[]:state().leads.filter(l=>l.mine),req(id){return this.lead(id)},trName(l){return this.trainer(l.trainer)?.name},
   isIn:()=>Local.get("in",false),isOwner:()=>true,
   async login(u,p){if(u.toLowerCase()!=="admin"||p!=="eagle123")throw Error("Username ya password galat hai");Local.put("in",true)},
   async logout(){Local.put("in",null)},
-  async add(d){const s=state(),l={...d,id:"EF"+s.next++,at:Date.now(),status:"new",trainer:"",trial:null,mine:true,log:[{at:Date.now(),s:"new"}]};s.leads.unshift(l);save({added:l});return l},
+  async add(d){const s=state(),l={...d,id:CONFIG.whatsapp?"W"+Date.now().toString(36).slice(-6).toUpperCase():"EF"+s.next++,at:Date.now(),status:"new",trainer:"",trial:null,mine:true,log:[{at:Date.now(),s:"new"}]};s.leads.unshift(l);save({added:l});return l},
   async update(id,p,note){const l=this.lead(id);if(!l)return;if(p.status&&p.status!==l.status)l.log.push({at:Date.now(),s:p.status});if(note)l.log.push({at:Date.now(),t:note});Object.assign(l,p);save({changed:l})},
   async remove(id){const s=state();s.leads=s.leads.filter(l=>l.id!==id);save()},
   async addTrainer(t){state().trainers.push({...t,id:"t"+Date.now()});save()},
