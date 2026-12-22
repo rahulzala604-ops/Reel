@@ -52,7 +52,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
 | Topic -> narrated motion-graphics explainer | **anything2explainer** (personal use only) |
 | Script -> full produced video, charts, Piper offline voice | **OpenMontage** (`cd openmontage && claude`) |
-| Trending topics from the last 30 days | **last30days** (needs reddit.com, hn.algolia.com allowed in the network) |
+| Trending topics from the last 30 days | **last30days** (cloud: Hacker News works, reddit.com is blocked by the network) |
 | Read / scrape a website | **scrapling-official** (`~/.venvs/scrapling/bin/python`) |
 | Web page / UI design and polish | **hallmark** (new page), **impeccable** (polish, audit), **ui-ux-pro-max** (styles, palettes) |
 | Diagram | **diagram-design** |
