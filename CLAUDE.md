@@ -53,6 +53,17 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | Script -> full produced video, charts, Piper offline voice | **OpenMontage** (`cd openmontage && claude`) |
 | Website / landing page | design skills, see `website/README.md` (frontend-design plans, GSAP animates, impeccable reviews) |
 
+## Plugins (`.claude/settings.json`)
+
+| Plugin | Use |
+|---|---|
+| superpowers | Brainstorm and plan before big code work. Small changes and quick questions do not need the full process |
+| context7 | Latest library docs. Needs `mcp.context7.com` in the environment's allowed hosts |
+| marketing, sales, finance, legal, small-business | Business work (campaigns, follow-ups, contracts, cash flow). Accounts such as Gmail or HubSpot must be connected by the user |
+| motionsites-web-builder | Cinematic web pages |
+
+`claude-mem` is not used here: its memory lives in `~/.claude-mem`, which a cloud session loses. Project notes go in this file and the READMEs.
+
 ## Rules
 
 - Make original stories and characters. A reference video sets the style and

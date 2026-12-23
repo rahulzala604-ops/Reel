@@ -1,13 +1,32 @@
 {
+  "enabledPlugins": {
+    "motionsites-web-builder@motionsites": true,
+    "superpowers@claude-plugins-official": true,
+    "context7@claude-plugins-official": true,
+    "marketing@knowledge-work-plugins": true,
+    "sales@knowledge-work-plugins": true,
+    "finance@knowledge-work-plugins": true,
+    "legal@knowledge-work-plugins": true,
+    "small-business@knowledge-work-plugins": true
+  },
   "extraKnownMarketplaces": {
     "motionsites": {
       "source": {
         "source": "git",
         "url": "https://github.com/Motionsites-AI/claude-skill.git"
       }
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    },
+    "knowledge-work-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/knowledge-work-plugins"
+      }
     }
-  },
-  "enabledPlugins": {
-    "motionsites-web-builder@motionsites": true
   }
 }
