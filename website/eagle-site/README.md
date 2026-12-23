@@ -12,3 +12,9 @@
 Domain par pehle se koi website ho to upload se pehle uska backup lijiye.
 
 Photos AI se bani hain. Apni asli training photos `img/` mein usi naam se rakhkar badal sakte hain.
+
+## Hero (subah / shaam)
+
+Hero me 3 parat hain: background, headline, log. Photo badalni ho to `tools/hero_layers.py` se
+`img/hero/` ki 4 files dobara banti hain (logon ka mask `@imgly/background-removal-node` se nikala tha).
+Morning / Evening button aur sentence ka time ek doosre se jude hain.
