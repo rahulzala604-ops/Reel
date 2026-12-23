@@ -1,0 +1,70 @@
+{
+ "title": "Roundabout: turning right",
+ "takes": [
+  {
+   "take": "T01",
+   "lines": [
+    {
+     "id": 1,
+     "key": "hook",
+     "text": "UK driving test mein roundabout se darr lagta hai? Bas teen baatein yaad rakho.",
+     "spoken": "यूके ड्राइविंग टेस्ट में राउंडअबाउट से डर लगता है? बस तीन बातें याद रखो।"
+    },
+    {
+     "id": 2,
+     "key": "quiz",
+     "text": "Theory ka sawaal: aapko right jaana hai. Kaunsi lane, aur kaunsa signal?",
+     "spoken": "थ्योरी का सवाल। आपको राइट जाना है। कौन सी लेन, और कौन सा सिग्नल?"
+    },
+    {
+     "id": 3,
+     "key": "answer",
+     "text": "Sahi jawab hai B. Right lane, aur right signal.",
+     "spoken": "सही जवाब है, बी। राइट लेन, और राइट सिग्नल।"
+    },
+    {
+     "id": 4,
+     "key": "approach",
+     "text": "Ab practical. Pehle mirror dekho, phir right signal do, phir right lane mein aao.",
+     "spoken": "अब प्रैक्टिकल। पहले मिरर देखो, फिर राइट सिग्नल दो, फिर राइट लेन में आओ।"
+    },
+    {
+     "id": 5,
+     "key": "giveway",
+     "text": "Give way line par ruko. Right se aane wali gaadi ko pehle jaane do.",
+     "spoken": "गिव वे लाइन पर रुको। राइट से आने वाली गाड़ी को पहले जाने दो।"
+    },
+    {
+     "id": 6,
+     "key": "go",
+     "text": "Rasta saaf? Ab chalo, clockwise. Right signal chalu rakho.",
+     "spoken": "रास्ता साफ़? अब चलो, क्लॉकवाइज़। राइट सिग्नल चालू रखो।"
+    },
+    {
+     "id": 7,
+     "key": "left",
+     "text": "Seedha wala exit nikalte hi mirror dekho, aur left signal do.",
+     "spoken": "सीधा वाला एग्ज़िट निकलते ही मिरर देखो, और लेफ़्ट सिग्नल दो।"
+    },
+    {
+     "id": 8,
+     "key": "exit",
+     "text": "Aur aaram se apne exit se bahar.",
+     "spoken": "और आराम से अपने एग्ज़िट से बाहर।"
+    },
+    {
+     "id": 9,
+     "key": "recap",
+     "text": "Yaad rakho: right lane, right wale ko priority, aur nikalne se pehle left signal.",
+     "spoken": "याद रखो। राइट लेन, राइट वाले को प्रायोरिटी, और निकलने से पहले लेफ़्ट सिग्नल।"
+    },
+    {
+     "id": 10,
+     "key": "cta",
+     "text": "Agla topic kaunsa chahiye? Comment mein batao.",
+     "spoken": "अगला टॉपिक कौन सा चाहिए? कमेंट में बताओ।"
+    }
+   ]
+  }
+ ]
+}
