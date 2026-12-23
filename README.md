@@ -9,7 +9,7 @@ Zaroori: Git, Python 3.10+, Node.js 22.23.4+, FFmpeg, aur Claude Code (Pro ya us
 ```bash
 git clone <is repo ka link> reel
 cd reel
-bash setup.sh        # saari skills + OpenMontage install
+bash setup.sh        # saari skills + OpenMontage + Open Generative AI install
 claude               # Claude Code kholo
 ```
 
@@ -51,3 +51,4 @@ Gaana, apni photos aur bani hui images GitHub pe mat daalo (repo public hai).
 | Claude Shorts | https://github.com/AgriciDaniel/claude-shorts |
 | rea-video (reference video ka breakdown) | https://github.com/JuneYaooo/rea-video |
 | OpenMontage | https://github.com/calesthio/OpenMontage |
+| Open Generative AI (photo/video studio, MuAPI key chahiye) | https://github.com/Anil-matcha/Open-Generative-AI |

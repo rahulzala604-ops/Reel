@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # One-time setup for the "reel" project on a new computer (Mac / Linux / WSL).
-# Installs the Claude Code skills into ~/.claude/skills and OpenMontage next to
-# this folder. Safe to run again: anything already installed is skipped.
+# Installs the Claude Code skills into ~/.claude/skills, and OpenMontage and
+# Open Generative AI next to this folder. Safe to run again: anything already installed is skipped.
 # These are third-party open-source projects; read their READMEs before use.
 set -euo pipefail
 
@@ -70,6 +70,26 @@ OM="$(dirname "$HERE")/OpenMontage"
 clone https://github.com/calesthio/OpenMontage.git "$OM"
 [ -e "$HERE/openmontage" ] || ln -s "$OM" "$HERE/openmontage"
 if [ ! -x "$OM/.venv/bin/python" ]; then (cd "$OM" && make setup); fi
+
+# Open Generative AI - image/video/lip-sync studio in the browser. The app is free;
+# its cloud models need a MuAPI key and can cost money (https://muapi.ai).
+echo "==> Open Generative AI"
+OGA="$(dirname "$HERE")/Open-Generative-AI"
+if [ -f "$OGA/.next/BUILD_ID" ]; then echo "  [skip] Open-Generative-AI already built"
+elif ! command -v npm >/dev/null; then echo "  [skip] Open-Generative-AI (needs Node.js 20+ and npm)"
+else
+  # The Electron download is skipped: this builds the browser version only.
+  if { [ -d "$OGA" ] || git clone --depth 1 -q https://github.com/Anil-matcha/Open-Generative-AI.git "$OGA"; } &&
+     (cd "$OGA" && export ELECTRON_SKIP_BINARY_DOWNLOAD=1 &&
+      git submodule update --init --recursive --depth 1 -q &&
+      npm install --no-audit --no-fund && npm run build:packages && npm run build) >"$HERE/.oga-setup.log" 2>&1; then
+    rm -f "$HERE/.oga-setup.log"
+    echo "  [ok]   Open-Generative-AI - start it with:"
+    echo "         cd \"$OGA\" && npm start -- -H 127.0.0.1    then open http://localhost:3000"
+  else
+    echo "  WARNING: Open-Generative-AI did not install (see .oga-setup.log), run this again to retry"
+  fi
+fi
 
 echo
 echo "Done. Restart Claude Code, then open this folder:  cd \"$HERE\" && claude"
