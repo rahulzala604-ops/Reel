@@ -1,15 +1,17 @@
 """Hindi narration takes with VoiceStudio (https://github.com/debpalash/VoiceStudio), VoxCPM2 engine: free, offline, CPU.
 
-Run with VoiceStudio's own Python (`uv sync --frozen --no-group cuda --group cpu --no-dev`, then
-`uv pip install "voxcpm>=2.0.3"` in its folder):
-  VS=~/ext/VoiceStudio; $VS/.venv/bin/python voicestudio_take.py design "<voice description>" "<sample line>" ref.wav [seed]
-  $VS/.venv/bin/python voicestudio_take.py say script.json ref.wav out_dir [line ids]
+setup.sh installs it next to the reel folder. Run this from the reel folder with VoiceStudio's own Python:
+  VS=../VoiceStudio; $VS/.venv/bin/python tools/voicestudio_take.py design "<voice description>" "<sample line>" ref.wav [seed]
+  $VS/.venv/bin/python tools/voicestudio_take.py say script.json ref.wav out_dir [line ids]
 `design` invents one synthetic voice; `say` reads every line of a cinematic-film script.json in that voice."""
 import json, os, pathlib, sys, time
 
-VS = pathlib.Path(os.environ.get("VOICESTUDIO_DIR", pathlib.Path.home() / "ext/VoiceStudio"))
-if not VS.exists():
-    VS = pathlib.Path("/home/user/ext/VoiceStudio")
+# setup.sh puts VoiceStudio next to the reel folder; VOICESTUDIO_DIR overrides that.
+SPOTS = [os.environ.get("VOICESTUDIO_DIR"), pathlib.Path(__file__).resolve().parents[2] / "VoiceStudio",
+         pathlib.Path.home() / "ext/VoiceStudio", "/home/user/ext/VoiceStudio"]
+VS = next((pathlib.Path(p) for p in SPOTS if p and pathlib.Path(p).exists()), None)
+if VS is None:
+    sys.exit("VoiceStudio not found: run setup.sh, or set VOICESTUDIO_DIR to its folder")
 sys.path.insert(0, str(VS / "backend")); sys.path.insert(0, str(VS))
 import soundfile as sf
 import torch
@@ -23,7 +25,9 @@ def load():
     """VoxCPM2 through VoiceStudio. CPUs without native bf16 emulate it slowly, so run those in float32 (needs ~11 GB RAM)."""
     eng = VoxCPM2Backend(); eng._ensure_loaded()
     m = eng._model.tts_model
-    if m.device == "cpu" and "avx512_bf16" not in open("/proc/cpuinfo").read():
+    info = pathlib.Path("/proc/cpuinfo")
+    cpu = info.read_text() if info.exists() else ""
+    if m.device == "cpu" and "avx512_bf16" not in cpu:
         for part in list(m.children()):
             if part is not m.audio_vae:
                 part.to(torch.float32)

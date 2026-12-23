@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # One-time setup for the "reel" project on a new computer (Mac / Linux / WSL).
-# Installs the Claude Code skills into ~/.claude/skills, and OpenMontage and
-# Open Generative AI next to this folder. Safe to run again: anything already installed is skipped.
+# Installs the Claude Code skills into ~/.claude/skills, and OpenMontage, Open
+# Generative AI and VoiceStudio next to this folder. Safe to run again: anything
+# already installed is skipped.
 # These are third-party open-source projects; read their READMEs before use.
 set -euo pipefail
 
@@ -88,6 +89,29 @@ else
     echo "         cd \"$OGA\" && npm start -- -H 127.0.0.1    then open http://localhost:3000"
   else
     echo "  WARNING: Open-Generative-AI did not install (see .oga-setup.log), run this again to retry"
+  fi
+fi
+
+# VoiceStudio - free offline Hindi voiceover, used by tools/voicestudio_take.py.
+# Only the VoxCPM2 engine (Apache-2.0) is added: VoiceStudio's default voice model is
+# non-commercial. The voice model (~5 GB) downloads the first time a voice is made.
+echo "==> VoiceStudio"
+VS="$(dirname "$HERE")/VoiceStudio"
+has_voxcpm() { "$VS/.venv/bin/python" -c 'import importlib.util as u, sys; sys.exit(not u.find_spec("voxcpm"))' 2>/dev/null; }
+if has_voxcpm; then echo "  [skip] VoiceStudio already installed"
+elif ! command -v uv >/dev/null; then
+  echo "  WARNING: VoiceStudio needs 'uv' (https://docs.astral.sh/uv) - install it, then run this again"
+else
+  # NVIDIA GPU: CUDA build of PyTorch. Anything else: the much smaller CPU / Mac build.
+  if command -v nvidia-smi >/dev/null && nvidia-smi >/dev/null 2>&1; then VS_GROUP="--group cuda"
+  else VS_GROUP="--no-group cuda --group cpu"; fi
+  if { [ -d "$VS" ] || git clone --depth 1 -q https://github.com/debpalash/VoiceStudio.git "$VS"; } &&
+     (cd "$VS" && uv sync --frozen --no-dev $VS_GROUP &&
+      uv pip install --python .venv/bin/python "voxcpm>=2.0.3") >"$HERE/.voicestudio-setup.log" 2>&1 && has_voxcpm; then
+    rm -f "$HERE/.voicestudio-setup.log"
+    echo "  [ok]   VoiceStudio (how to use it: tools/voicestudio_take.py)"
+  else
+    echo "  WARNING: VoiceStudio did not install (see .voicestudio-setup.log), run this again to retry"
   fi
 fi
 

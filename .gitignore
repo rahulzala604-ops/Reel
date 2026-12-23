@@ -12,3 +12,4 @@ projects/11_juice_ka_jhol/audio/
 .DS_Store
 __pycache__/
 .oga-setup.log
+.voicestudio-setup.log
