@@ -1,0 +1,70 @@
+{
+ "title": "Roundabout: turning right (English)",
+ "takes": [
+  {
+   "take": "T01",
+   "lines": [
+    {
+     "id": 1,
+     "key": "hook",
+     "text": "Scared of roundabouts on your UK driving test? Just remember three things.",
+     "spoken": "Scared of roundabouts on your UK driving test? Just remember three things."
+    },
+    {
+     "id": 2,
+     "key": "quiz",
+     "text": "Theory question. You want to turn right. Which lane, and which signal?",
+     "spoken": "Theory question. You want to turn right. Which lane, and which signal?"
+    },
+    {
+     "id": 3,
+     "key": "answer",
+     "text": "The answer is B. Right-hand lane, and signal right.",
+     "spoken": "The answer is B. Right-hand lane, and signal right."
+    },
+    {
+     "id": 4,
+     "key": "approach",
+     "text": "Now the practical. First, check your mirrors. Then signal right. Then move into the right-hand lane.",
+     "spoken": "Now the practical. First, check your mirrors. Then signal right. Then move into the right-hand lane."
+    },
+    {
+     "id": 5,
+     "key": "giveway",
+     "text": "Stop at the give way line. Let traffic from your right go first.",
+     "spoken": "Stop at the give way line. Let traffic from your right go first."
+    },
+    {
+     "id": 6,
+     "key": "go",
+     "text": "All clear? Go, clockwise. Keep your right signal on.",
+     "spoken": "All clear? Go, clockwise. Keep your right signal on."
+    },
+    {
+     "id": 7,
+     "key": "left",
+     "text": "Once you pass the exit before yours, check your mirrors, and signal left.",
+     "spoken": "Once you pass the exit before yours, check your mirrors, and signal left."
+    },
+    {
+     "id": 8,
+     "key": "exit",
+     "text": "Then exit, nice and smoothly.",
+     "spoken": "Then exit, nice and smoothly."
+    },
+    {
+     "id": 9,
+     "key": "recap",
+     "text": "Remember. Right-hand lane, give way to the right, and signal left before you leave.",
+     "spoken": "Remember. Right-hand lane, give way to the right, and signal left before you leave."
+    },
+    {
+     "id": 10,
+     "key": "cta",
+     "text": "Which topic should we do next? Tell us in the comments.",
+     "spoken": "Which topic should we do next? Tell us in the comments."
+    }
+   ]
+  }
+ ]
+}

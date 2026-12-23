@@ -21,3 +21,8 @@
     ffmpeg -i build/v.mp4 -i audio/mix.wav -c:v copy -af loudnorm=I=-14:TP=-1.5 -c:a aac -shortest final/reel.mp4
 
 `words.py` checks the voice with Whisper. Caption times are `CUES` in soundtrack.py, caption text is `CAP` in scene.js.
+
+## English edition
+script_en.json, timing_en.json. Voice: `VOICE_LANG=en`, output `audio/en`. Then run the same steps with
+`EDITION=en` (soundtrack.py, writes audio/mix_en.wav) and `TIMING=timing_en.json` (render.js, 1377 frames).
+On-screen English is `TR` and `CAP` in scene.js.

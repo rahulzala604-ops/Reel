@@ -3,6 +3,7 @@
 setup.sh installs it next to the reel folder. Run this from the reel folder with VoiceStudio's own Python:
   VS=../VoiceStudio; $VS/.venv/bin/python tools/voicestudio_take.py design "<voice description>" "<sample line>" ref.wav [seed]
   $VS/.venv/bin/python tools/voicestudio_take.py say script.json ref.wav out_dir [line ids]
+VOICE_LANG=en reads English (default hi).
 `design` invents one synthetic voice; `say` reads every line of a cinematic-film script.json in that voice."""
 import json, os, pathlib, sys, time
 
@@ -39,7 +40,7 @@ def load():
 
 def speak(eng, text, out, seed=7, **kw):
     t = time.time(); torch.manual_seed(seed)
-    wav = eng.generate(text, language="hi", num_step=STEPS, **kw)
+    wav = eng.generate(text, language=os.environ.get("VOICE_LANG", "hi"), num_step=STEPS, **kw)
     sf.write(str(out), wav.squeeze(0).float().cpu().numpy(), eng.sample_rate)
     print(f"{out}  {wav.shape[-1] / eng.sample_rate:.1f}s of voice in {time.time() - t:.0f}s", flush=True)
 

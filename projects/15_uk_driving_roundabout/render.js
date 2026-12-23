@@ -3,7 +3,7 @@ const { chromium } = require('playwright'), fs = require('fs'), { spawn } = requ
 (async () => {
   const [mode, a, b, c] = process.argv.slice(2), br = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await br.newPage();
   p.on('pageerror', e => console.log('PAGEERR', e.stack.slice(0, 500))); p.on('console', m => m.type() === 'error' && console.log(m.text().slice(0, 300)));
-  await p.goto('file://' + __dirname + '/index.html'); await p.evaluate(t => { window.TIMING = t; }, JSON.parse(fs.readFileSync(__dirname + '/timing.json')));
+  await p.goto('file://' + __dirname + '/index.html'); await p.evaluate(t => { window.TIMING = t; }, JSON.parse(fs.readFileSync(__dirname + '/' + (process.env.TIMING || 'timing.json'))));
   await p.addScriptTag({ path: __dirname + '/bundle.js' }); await p.evaluate(() => window.ready);
   const shot = async (t, q) => Buffer.from((await p.evaluate(([t, q]) => { window.draw(t); return document.getElementById('c').toDataURL('image/jpeg', q); }, [t, q])).split(',')[1], 'base64');
   if (mode === 'info') console.log(JSON.stringify(await p.evaluate(() => ({ signals: window.signals, col: window.checkCollisions() }))));
