@@ -42,6 +42,22 @@ else
   echo "         run 'bash setup.sh' inside a claude-shorts clone for its Python deps"
 fi
 
+# 5. Lemo-Opuscar - 99 code-drawn film styles (a Claude Code plugin, not a skill folder)
+if ! command -v claude >/dev/null; then
+  echo "  [skip] lemo-opuscar (needs the 'claude' command - install Claude Code, then run this again)"
+elif claude plugin list 2>/dev/null | grep -q "lemo-opuscar@lemolab"; then
+  echo "  [skip] lemo-opuscar already installed"
+elif claude plugin marketplace add lemomo-ai/lemo-opuscar >/dev/null &&
+     claude plugin install lemo-opuscar@lemolab >/dev/null; then
+  echo "  [ok]   lemo-opuscar"
+else
+  echo "  [fail] lemo-opuscar did not install; the rest of the setup continues"
+fi
+ffv="$(ffmpeg -version 2>/dev/null | sed -n '1s/^ffmpeg version n\{0,1\}\([0-9][0-9]*\)\..*/\1/p' || true)"
+if [ -n "$ffv" ] && [ "$ffv" -lt 7 ]; then
+  echo "         WARNING: lemo-opuscar needs ffmpeg 7 or newer, found $ffv.x"
+fi
+
 echo "==> OpenMontage"
 OM="$(dirname "$HERE")/OpenMontage"
 clone https://github.com/calesthio/OpenMontage.git "$OM"

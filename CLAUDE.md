@@ -49,6 +49,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | User's own talking-head video -> edited reel | **ghost-editor** (Mac Apple-silicon only) |
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
 | Topic -> narrated motion-graphics explainer | **anything2explainer** (personal use only) |
+| Film in a code-drawn style (crayon, watercolor, paper pop-up, manga...) | **lemo-opuscar** plugin (needs ffmpeg 7+; its voices are English/Chinese, so use ElevenLabs or Piper for Hindi) |
 | Script -> full produced video, charts, Piper offline voice | **OpenMontage** (`cd openmontage && claude`) |
 
 ## Rules

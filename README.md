@@ -50,3 +50,4 @@ Gaana, apni photos aur bani hui images GitHub pe mat daalo (repo public hai).
 | Anything2Explainer (sirf personal use) | https://github.com/Vincentwei1021/anything2explainer |
 | Claude Shorts | https://github.com/AgriciDaniel/claude-shorts |
 | OpenMontage | https://github.com/calesthio/OpenMontage |
+| Lemo-Opuscar | https://github.com/lemomo-ai/lemo-opuscar |
