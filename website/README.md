@@ -15,6 +15,11 @@ Claude request dekh kar khud sahi skill uthata hai.
 | 6 | `threejs-*` (18) | 3D objects | https://github.com/CloudAI-X/threejs-skills |
 | 7 | ThreeUI | React 3D components (npm package, `package.json` me) | https://github.com/MengTo/threeui |
 | 8 | Meng To (3) | `cinematic-scroll-storytelling`, `staggered-word-reveal`, `masked-reveal` | https://github.com/MengTo/Skills |
+| 9 | `motionsites-web-builder` (plugin) | Asli designs se cinematic hero / landing page, 16 free designs | https://github.com/Motionsites-AI/claude-skill |
+| 10 | `scroll-world` | Scroll par chalne wali 3D duniya. **Paid**: videos Monid, photos Higgsfield (6 scene 1080p ~ $27) | https://github.com/oso95/scroll-world |
+
+`motionsites-web-builder` `../.claude/settings.json` se plugin ki tarah judta hai. Uske `examples/` aur `media/` files repo me copy mat karo (redistribute karna mana hai, repo public hai).
+`scroll-world`: pehle scenes aur estimate dikhao. User ke haan kehne se pehle kuch generate mat karo.
 
 Meng To ka aur koi effect: `npx skills add MengTo/Skills --skill <name> -a claude-code --copy` (repo root se).
 Licences: `../.claude/skills-licenses/` (`frontend-design` ka uske apne folder me).
