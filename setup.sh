@@ -66,6 +66,35 @@ else
   echo "  WARNING: rea-video CLI needs 'uv' or 'pipx' - install one, then run this again"
 fi
 
+# 6. Cinematic Skill (MIT) - narrated documentary films drawn in code
+CF="$SKILLS/cinematic-film"
+if [ -d "$CF" ]; then echo "  [skip] cinematic-film already installed"
+else
+  tmp="$(mktemp -d)"
+  if git clone --depth 1 -q https://github.com/Moh4696/cinematic-skill.git "$tmp/cinematic-skill"; then
+    cp -R "$tmp/cinematic-skill/skills/cinematic-film" "$CF" && echo "  [ok]   cinematic-film"
+  else echo "  WARNING: cinematic-film did not install"; fi
+  rm -rf "$tmp"
+fi
+if [ -d "$CF" ]; then
+  # Our fixes: Wikimedia photo downloads, and word timing for Hindi (Devanagari) text.
+  FIX="$HERE/tools/cinematic-film-fixes.patch"
+  if patch -R -p1 -f -s --dry-run -d "$CF" <"$FIX" >/dev/null 2>&1; then echo "  [skip] cinematic-film fixes already applied"
+  elif patch -N -p1 -f -s --dry-run -d "$CF" <"$FIX" >/dev/null 2>&1; then
+    patch -N -p1 -f -s -d "$CF" <"$FIX" && echo "  [ok]   cinematic-film fixes"
+  else echo "  WARNING: cinematic-film fixes do not fit this version of the skill; Hindi word timing may be off"; fi
+  # Its Python packages. On Linux skia also needs the system libraries libegl1 and libgl1.
+  if ! python3 -c 'import skia, numpy, PIL' 2>/dev/null; then
+    python3 -m pip install -q "skia-python>=87.6" "numpy>=1.24" "pillow>=10" "scipy>=1.10" >/dev/null 2>&1 || true
+    if python3 -c 'import skia, numpy, PIL' 2>/dev/null; then echo "  [ok]   cinematic-film Python packages"
+    else
+      echo "  WARNING: cinematic-film cannot load its Python packages. Run these, then this script again:"
+      echo "           python3 -m pip install skia-python numpy pillow scipy"
+      [ "$(uname -s)" != "Linux" ] || echo "           sudo apt install libegl1 libgl1"
+    fi
+  fi
+fi
+
 echo "==> OpenMontage"
 OM="$(dirname "$HERE")/OpenMontage"
 clone https://github.com/calesthio/OpenMontage.git "$OM"

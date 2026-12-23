@@ -81,7 +81,8 @@ edge-tts (anything2explainer) is blocked by this environment's network.
 
 ## cinematic-film (https://github.com/Moh4696/cinematic-skill, MIT)
 
-- In a new session apply our fixes first (Wikimedia 429 errors, and word timing for Devanagari text):
+- `setup.sh` installs the skill with our fixes (Wikimedia 429 errors, and word timing for Devanagari text).
+  Installed another way, for example in a new cloud session? Apply them first:
   `patch -N -p1 -d ~/.claude/skills/cinematic-film < tools/cinematic-film-fixes.patch`
 - Free Hindi voice: `tts_say.py --cmd "python3 piper_take.py {txt} {out}"` (script in `projects/14_kushti_history`).
 - Run `prep_assets.py` before `render.py`, even with no photos. Without it the render hangs silently.

@@ -50,6 +50,7 @@ Gaana, apni photos aur bani hui images GitHub pe mat daalo (repo public hai).
 | Anything2Explainer (sirf personal use) | https://github.com/Vincentwei1021/anything2explainer |
 | Claude Shorts | https://github.com/AgriciDaniel/claude-shorts |
 | rea-video (reference video ka breakdown) | https://github.com/JuneYaooo/rea-video |
+| Cinematic Skill (documentary film) | https://github.com/Moh4696/cinematic-skill |
 | OpenMontage | https://github.com/calesthio/OpenMontage |
 | Open Generative AI (photo/video studio, MuAPI key chahiye) | https://github.com/Anil-matcha/Open-Generative-AI |
 | VoiceStudio (free offline Hindi awaaz, `uv` chahiye) | https://github.com/debpalash/VoiceStudio |
