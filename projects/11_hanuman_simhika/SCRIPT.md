@@ -49,3 +49,13 @@ Sheet ko har shot mein reference ki tarah jodna hai.
 
 Music prompt: epic Indian cinematic instrumental, dhol and taiko, conch shell, low
 strings, silence at 28s, golden burst at 33s, peaceful bansuri ending, no vocals, 47 seconds.
+
+## Free 3D version (Blender, ElevenLabs credits nahi lagte)
+
+Upar ke prompts AI video ke liye hain. Free version `film/` mein hai, 10 shots, 45 sec:
+Python 3.13 venv mein `pip install bpy numpy scipy scikit-image pillow`, phir is folder se:
+
+1. `python film/sculpt.py` characters banata hai
+2. `BPY=<venv python> film/render_all.sh` saare frames (`film/jobs.txt` ko `build/` mein copy karke), ~1h40 on 4 cores
+3. `python film/score.py` music + sound effects
+4. `python film/finish.py final/hanuman_simhika.mp4` glow, title, final mp4
