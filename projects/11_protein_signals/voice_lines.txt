@@ -1,0 +1,22 @@
+# scene.line|Devanagari (Piper)|Roman captions, chunks split by /
+1.1|खाना खाए एक घंटा हुआ, और फिर से भूख?|Khana khaaye ek ghanta hua/aur phir se bhookh?
+1.2|ये लालच नहीं है।|Ye laalach nahi hai
+1.3|हो सकता है, प्लेट में प्रोटीन कम हो।|Ho sakta hai plate mein/PROTEIN kam ho
+1.4|शरीर ऐसे पाँच सिग्नल देता है। ये था पहला।|Shareer aise 5 signal deta hai/Ye tha pehla
+2.1|दूसरा। कंघी में रोज़, बालों का गुच्छा?|Doosra: kanghi mein roz/baalon ka guchha?
+2.2|गलती हमेशा शैम्पू की नहीं होती।|Galti hamesha/shampoo ki nahi hoti
+2.3|प्रोटीन या आयरन की कमी से भी, बाल झड़ सकते हैं।|Protein ya iron ki kami se bhi/baal jhad sakte hain
+3.1|तीसरा। दो मंज़िल सीढ़ी, और पैर जवाब दे गए?|Teesra: do manzil seedhi/aur pair jawab de gaye?
+3.2|हर बार उम्र को दोष मत दो।|Har baar umar ko/dosh mat do
+3.3|प्रोटीन कम हो, तो मांसपेशियाँ कमज़ोर पड़ सकती हैं।|Protein kam ho, toh muscles/kamzor pad sakti hain
+4.1|चौथा। घर में सबसे पहले, ज़ुकाम तुम्हें ही होता है?|Chautha: ghar mein sabse pehle/zukaam tumhe hi hota hai?
+4.2|वजह सिर्फ़ मौसम नहीं।|Wajah sirf mausam nahi
+4.3|शरीर की सुरक्षा को भी, प्रोटीन चाहिए।|Shareer ki suraksha ko bhi/PROTEIN chahiye
+5.1|पाँचवाँ। छोटी सी चोट, और हफ़्तों तक भरती नहीं?|Paanchva: chhoti si chot/aur hafton tak bharti nahi?
+5.2|बात सिर्फ़ क्रीम की नहीं है।|Baat sirf cream ki nahi hai
+5.3|घाव भरने में भी, प्रोटीन लगता है।|Ghaav bharne mein bhi/PROTEIN lagta hai
+6.1|तो करना क्या है? हर खाने में, एक प्रोटीन जोड़ो।|Toh karna kya hai?/Har khaane mein ek protein jodo
+6.2|दाल, दही, पनीर, चना, या अंडा।|Dal, dahi, paneer/chana, ya anda
+6.3|दिक्कत बनी रहे, तो डॉक्टर से जाँच ज़रूर करवाओ।|Dikkat bani rahe toh/doctor se jaanch zaroor karwao
+7.1|इनमें से कौन सा सिग्नल, तुम्हें मिल रहा है?|Inme se kaunsa signal/tumhe mil raha hai?
+7.2|नंबर कमेंट करो।|Number comment karo!

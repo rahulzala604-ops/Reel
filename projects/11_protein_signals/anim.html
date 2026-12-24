@@ -1,0 +1,282 @@
+<!doctype html><meta charset="utf-8"><title>11 protein signals</title>
+<style>@font-face{font-family:B;src:url(fonts/baloo-2-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:B;src:url(fonts/baloo-2-latin-600-normal.woff2);font-weight:600}
+body{margin:0;background:#222}canvas{height:100vh;display:block;margin:auto}</style>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="build/timeline.js"></script>
+<script>
+// Everything is a pure function of t: draw(t) paints one frame. Open in a browser to preview (plays by itself).
+const c = document.getElementById('c'), g = c.getContext('2d'), W = 1080, H = 1920, INK = '#2A1A3E', TAU = Math.PI * 2;
+const SK = '#D2935F', ORG = '#FF8A2B', IN = '#3A2468', CREAM = '#FFF6E4', GRN = '#1FA463', RED = '#E23B4E';
+const L = {}; TL.lines.forEach(l => L[l.id] = l);
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, k) => a + (b - a) * k;
+const pr = (t, a, d) => cl((t - a) / d), out = x => 1 - (1 - x) ** 3, io = x => x < .5 ? 4 * x ** 3 : 1 - (2 - 2 * x) ** 3 / 2;
+const back = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 + 2.7 * (x - 1) ** 3 + 1.7 * (x - 1) ** 2;
+const rnd = i => { const x = Math.sin(i * 127.1 + 11.7) * 43758.5453; return x - Math.floor(x) };
+const S = Math.sin;
+function at(x, y, s, r, f) { g.save(); g.translate(x, y); if (r) g.rotate(r); if (Array.isArray(s)) g.scale(s[0], s[1]); else g.scale(s, s); if (s !== 0) f(); g.restore() }
+function fs(fill, lw = 9, st = INK) { if (fill) { g.fillStyle = fill; g.fill() } if (lw) { g.lineWidth = lw; g.strokeStyle = st; g.lineJoin = g.lineCap = 'round'; g.stroke() } }
+function rr(x, y, w, h, r, fill, lw, st) { g.beginPath(); g.roundRect(x, y, w, h, r); fs(fill, lw, st) }
+function el(x, y, a, b, fill, lw, st, r = 0) { g.beginPath(); g.ellipse(x, y, a, b, r, 0, TAU); fs(fill, lw, st) }
+function path(d, fill, lw, st) { const p = new Path2D(d); if (fill) { g.fillStyle = fill; g.fill(p) } if (lw !== 0) { g.lineWidth = lw || 9; g.strokeStyle = st || INK; g.lineJoin = g.lineCap = 'round'; g.stroke(p) } }
+function ln(pts, w, col) { g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(...p) : g.moveTo(...p)); g.lineWidth = w; g.strokeStyle = col; g.lineJoin = g.lineCap = 'round'; g.stroke() }
+function txt(s, x, y, size, col = INK, o = {}) {
+  g.font = `${o.w || 800} ${size}px B`; g.textAlign = o.al || 'center'; g.textBaseline = 'middle';
+  if (o.max) { const m = g.measureText(s).width; if (m > o.max) { size *= o.max / m; g.font = `${o.w || 800} ${size}px B` } }
+  if (o.st) { g.lineWidth = o.sw || 14; g.strokeStyle = o.st; g.lineJoin = 'round'; g.strokeText(s, x, y + size * .07) }
+  g.fillStyle = col; g.fillText(s, x, y + size * .07); return g.measureText(s).width
+}
+function ik(ax, ay, bx, by, l1, l2, dir) { let dx = bx - ax, dy = by - ay, d = Math.hypot(dx, dy) || 1; const m = l1 + l2 - 1; if (d > m) { bx = ax + dx * m / d; by = ay + dy * m / d; dx = bx - ax; dy = by - ay; d = m } const a = Math.acos(cl((l1 * l1 + d * d - l2 * l2) / (2 * l1 * d), -1, 1)) * dir + Math.atan2(dy, dx); return [[ax, ay], [ax + l1 * Math.cos(a), ay + l1 * Math.sin(a)], [bx, by]] }
+function limb(p, w, col) { ln(p, w + 17, INK); ln(p, w, col) }
+
+// ---------- people. origin = hips; shoulders -230, head centre -365
+function eyes(e, t, seed = 0) {
+  const bl = ((t + seed) % 3.1) < .12;
+  for (const s of [-1, 1]) {
+    const x = s * 40;
+    if (e.eyes === 'shut' || bl && e.eyes !== 'happy') ln([[x - 16, 2], [x, 9], [x + 16, 2]], 8, INK);
+    else if (e.eyes === 'happy') ln([[x - 16, 6], [x, -9], [x + 16, 6]], 8, INK);
+    else if (e.eyes === 'squeeze') ln([[x - s * 16 * -1, -10], [x - s * 12, 2], [x + s * 16, 12]], 8, INK);
+    else { const big = e.eyes === 'wide' ? 1.25 : 1; el(x, 0, 19 * big, 23 * big, '#fff', 6); el(x + (e.lx || 0) * 8, 2 + (e.ly || 0) * 9, 10, 12, INK, 0); el(x + 4 + (e.lx || 0) * 8, -3 + (e.ly || 0) * 9, 4, 4, '#fff', 0); if (e.eyes === 'tired') { g.save(); g.beginPath(); g.rect(x - 28, -34, 56, 32); g.clip(); el(x, 0, 20, 24, e.sk || SK, 6); g.restore(); ln([[x - 20, -3], [x + 20, -3]], 7, INK) } }
+    const b = e.brow || 0; ln([[x - 20, -42 + (s < 0 ? -b : b) * 10], [x + 20, -42 + (s < 0 ? b : -b) * 10]], 8, INK);
+  }
+}
+function mouth(m, t) {
+  if (m === 'smile') path('M-26 0Q0 34 26 0', null, 8);
+  else if (m === 'grin') path('M-32 -4Q0 -2 32 -4Q26 36 0 36Q-26 36 -32 -4Z', '#8C2138', 7), path('M-24 1Q0 4 24 1L20 9Q0 13 -20 9Z', '#fff', 0);
+  else if (m === 'sad') path('M-24 14Q0 -12 24 14', null, 8);
+  else if (m === 'o') el(0, 8, 14, 18, '#8C2138', 7);
+  else if (m === 'pant') el(0, 10, 20, 12 + 8 * S(t * 11), '#8C2138', 7);
+  else if (m === 'wavy') path('M-28 6Q-18 -6 -8 6T12 6T30 4', null, 8);
+  else ln([[-16, 4], [16, 4]], 8, INK);
+}
+function person(o, t) {
+  const { x, y, s = 1, sk = SK, top = '#1FA7A0', trim = '#FFD35C', hair = 'braid', hc = '#30203F', e = {}, tilt = 0, lean = 0 } = o;
+  e.sk = sk; const br = S(t * 2.4 + x) * 3;
+  at(x, y, s, 0, () => {
+    if (o.feet) { const cols = o.pants || '#F5E9D2'; [[-42, o.feet[0]], [42, o.feet[1]]].forEach(([hx, f], i) => { const p = ik(hx, 20, f[0], f[1], 165, 165, o.knee || (i ? -1 : 1)); limb(p, 48, cols); path(`M${f[0] - 24} ${f[1] - 6}q0 -22 24 -22q42 4 48 34h-72z`, o.shoe || RED, 8) }) }
+    at(0, 0, 1, lean, () => {
+      if (hair === 'open') path(`M-112 -380Q-150 -200 -128 ${-90 + S(t * 2) * 6}Q-60 -70 0 -90Q70 -70 128 ${-90 - S(t * 2) * 6}Q150 -200 112 -380Z`, hc);
+      const aL = ik(-84, -196 + br, o.L[0], o.L[1], 118, 118, o.eL || (o.L[1] < -196 ? -1 : 1)), aR = ik(84, -196 + br, o.R[0], o.R[1], 118, 118, o.eR || (o.R[1] < -196 ? 1 : -1));
+      if (o.backL) armDraw(aL); if (o.backR) armDraw(aR);
+      if (o.long) path(`M-${o.wide || 118} 30L-150 520L150 520L${o.wide || 118} 30Z`, top);
+      path(`M-84 ${-232 + br}Q0 ${-262 + br} 84 ${-232 + br}Q108 ${-220 + br} 104 -150L${o.wide || 122} 66Q0 92 ${-(o.wide || 122)} 66L-104 -150Q-108 ${-220 + br} -84 ${-232 + br}Z`, top);
+      if (o.coat) { path(`M-34 ${-244 + br}L0 -150L34 ${-244 + br}Z`, '#6CB6F5', 7); ln([[0, -150], [0, 72]], 7, INK); path('M-50 -236Q-60 -120 0 -110Q60 -120 50 -236', null, 11, '#4B4B66'); el(0, -104, 17, 17, '#C9D2E3', 7) }
+      else { path(`M-34 ${-246 + br}Q0 ${-190 + br} 34 ${-246 + br}`, sk, 7); if (!o.long) ln([[-118, 48], [0, 66], [118, 48]], 12, trim) }
+      if (o.long) { g.fillStyle = top; g.fillRect(-111, 20, 222, 80); if (o.coat) ln([[0, 0], [0, 520]], 7, INK) }
+      if (o.shawl) path('M-104 -236Q0 -180 104 -236Q150 -150 134 30Q60 -20 0 -60Q-60 -20 -134 30Q-150 -150 -104 -236Z', o.shawl);
+      at(0, -268 + br, 1, tilt, () => {
+        limb([[0, 22], [0, -20]], 44, sk);
+        at(0, -100, 1, 0, () => {
+          if (hair === 'braid') { path('M-104 40Q-138 -120 0 -132Q138 -120 104 40Q90 70 0 70Q-90 70 -104 40Z', hc); const sw = S(t * 2.2) * 8; for (let i = 0; i < 5; i++) el(104 + sw * i / 4 - i * 3, 52 + i * 38, 30 - i * 2, 28, hc, 8); el(92 + sw, 244, 13, 26, hc, 7); rr(76 + sw, 214, 36, 16, 8, RED, 6) }
+          el(-98, 12, 20, 26, sk, 8); el(98, 12, 20, 26, sk, 8);
+          path('M-96 -20Q-98 -112 0 -112Q98 -112 96 -20Q98 98 0 106Q-98 98 -96 -20Z', sk);
+          if (hair === 'braid' || hair === 'open') { path('M0 -120Q-128 -118 -106 26Q-94 -52 0 -86Q94 -52 106 26Q128 -118 0 -120Z', hc); el(-99, 48, 9, 13, '#FFD35C', 5); el(99, 48, 9, 13, '#FFD35C', 5); el(0, -36, 7, 9, RED, 0) }
+          if (hair === 'short') path('M-104 -4Q-120 -134 0 -136Q120 -134 104 -4Q92 -62 60 -76Q-10 -50 -76 -74Q-96 -52 -104 -4Z', hc);
+          if (hair === 'old') { path('M-104 14Q-130 -30 -98 -72Q-84 -40 -90 4Z', '#EDEBF2', 7); path('M104 14Q130 -30 98 -72Q84 -40 90 4Z', '#EDEBF2', 7) }
+          if (o.blush !== 0) { el(-60, 38, 17, 11, 'rgba(226,59,78,.32)', 0); el(60, 38, 17, 11, 'rgba(226,59,78,.32)', 0) }
+          eyes(e, t, x / 300);
+          if (o.glasses) { g.globalAlpha = 1; el(-40, 2, 31, 31, null, 7); el(40, 2, 31, 31, null, 7); ln([[-9, 0], [9, 0]], 7, INK) }
+          if (o.rednose) el(0, 28, 17, 14, '#F0566A', 6); else path('M-6 20Q0 34 9 25', null, 6);
+          at(0, 58, 1, 0, () => mouth(e.mouth, t));
+          if (o.mus) path('M0 44Q-24 30 -50 54Q-20 66 0 52Q20 66 50 54Q24 30 0 44Z', o.mus, 6);
+          if (o.sweat) for (let i = 0; i < 3; i++) { const k = (t * .9 + i / 3) % 1; at(112 + k * 26, -50 + k * 100 - i * 8, .8 * S(k * Math.PI), .2, () => path('M0 -24Q20 6 0 16Q-20 6 0 -24Z', '#9BE0FF', 6)) }
+        });
+      });
+      if (!o.backL) armDraw(aL); if (!o.backR) armDraw(aR);
+      if (o.held) o.held(aL[2], aR[2]);
+      function armDraw(a) { limb(a, 38, sk); const m = [mix(a[0][0], a[1][0], .62), mix(a[0][1], a[1][1], .62)]; limb([a[0], m], 48, o.shawl || top); el(a[2][0], a[2][1], 25, 25, sk, 8) }
+    });
+  });
+}
+const GIRL = { top: '#1FA7A0', trim: '#FFD35C', hair: 'braid' };
+
+// ---------- the protein block: hair, shield and skin are all built from it
+function block(x, y, s, t, o = {}) {
+  at(x, y, s, o.r || 0, () => {
+    rr(-50, -38, 100, 76, 20, o.col || ORG, 8); g.globalAlpha *= .35; rr(-36, -29, 46, 12, 6, '#fff', 0); g.globalAlpha = 1;
+    if (o.face !== 0) { el(-18, 0, 6, 8, INK, 0); el(18, 0, 6, 8, INK, 0); if (o.sad) path('M-10 19Q0 9 10 19', null, 5); else path('M-11 12Q0 24 11 12', null, 5) }
+    if (o.hat) { path('M-40 -38Q-36 -80 0 -80Q36 -80 40 -38Z', '#FFD35C', 7); ln([[-52, -38], [52, -38]], 11, INK) }
+  });
+}
+function gap(x, y, w, h, t, r = 20) { g.save(); g.setLineDash([20, 16]); g.lineDashOffset = -t * 40; rr(x - w / 2, y - h / 2, w, h, r, 'rgba(255,255,255,.12)', 7, '#fff'); g.restore() }
+function suspect(kind, x, y, s, t) { // the wrongly blamed product, shaking its head
+  at(x, y, s, S(t * 13) * .09, () => {
+    if (kind === 'shampoo') { rr(-30, -190, 60, 46, 10, '#fff', 9); rr(-92, -146, 184, 300, 44, '#F45B9A'); rr(-92, -10, 184, 96, 0, '#fff', 8); txt('SHAMPOO', 0, 38, 36) }
+    else { path('M-84 -160L84 -160L62 130L-62 130Z', '#fff'); rr(-48, 130, 96, 50, 10, '#4C7DF0'); rr(-92, -176, 184, 34, 8, '#4C7DF0'); txt('CREAM', 0, 62, 40, '#4C7DF0') }
+    at(0, -68, 1, 0, () => { eyes({ eyes: 'wide', brow: -1, sk: '#fff' }, t); at(0, 42, .7, 0, () => mouth('wavy', t)) });
+    if (kind === 'shampoo') for (const s of [-1, 1]) limb([[s * 96, 10], [s * 142, -20], [s * 128 + S(t * 13) * 8, -76]], 18, '#F45B9A');
+  });
+}
+
+// ---------- shared overlay parts
+function bars(x, y, s, n, t, lit = 1) { for (let i = 0; i < 5; i++) { const h = 22 + i * 13; rr(x + i * 23 * s, y - h * s, 16 * s, h * s, 5 * s, i < n - 1 || i === n - 1 && lit ? ORG : 'rgba(255,255,255,.28)', 0) } }
+function badge(n, t, t0) { const k = back(pr(t, t0, .4)); at(540, 262, k, 0, () => { rr(-190, -50, 380, 100, 50, INK, 0); bars(-150, 34, .94, n, t, (t - t0) % .7 < .45 || t - t0 > 2.4); txt('SIGNAL ' + n, 64, 0, 52, '#fff') }) }
+function bubble(s, t, t0, t1, tx = 540) {
+  const k = back(pr(t, t0, .35)) * (1 - pr(t, t1 - .15, .15)); if (k <= 0) return;
+  at(540, 420, k, 0, () => { g.font = '800 62px B'; const w = Math.min(960, g.measureText(s).width + 90); g.beginPath(); g.roundRect(-w / 2, -62, w, 124, 50); fs('#fff', 18); path(`M${tx - 575} 50L${tx - 540} 118L${tx - 500} 50Z`, '#fff', 9); g.beginPath(); g.roundRect(-w / 2 + 5, -57, w - 10, 114, 46); g.fillStyle = '#fff'; g.fill(); txt(s, 0, 0, 62, INK, { max: 870 }) })
+}
+function cards(m, r, n, t, sub) {
+  const a = L[n + '.2'], b = L[n + '.3'], k = back(pr(t, a.s, .32)); if (k <= 0 || t > (n === 1 ? b.e + .1 : 1e9)) return;
+  const up = io(pr(t, b.s - .05, .3));
+  at(540, mix(425, 382, up), k * mix(1, .74, up), mix(-.03, 0, up), () => { g.font = '800 64px B'; const w = Math.min(900, g.measureText(m).width + 170); rr(-w / 2, -58, w, 116, 30, '#fff'); txt(m, 44, 0, 64, INK, { max: w - 150 }); at(-w / 2 + 62, 0, 1, 0, () => { ln([[-22, -22], [22, 22]], 15, RED); ln([[22, -22], [-22, 22]], 15, RED) }); const q = out(pr(t, a.s + .5, .35)); if (q > 0) ln([[-w / 2 + 108, 6], [-w / 2 + 108 + (w - 148) * q, -4]], 13, RED) });
+  const j = back(pr(t, b.s + .08, .36)); if (j > 0) at(540, 508, j, 0, () => { g.font = '800 60px B'; const w = Math.min(960, g.measureText(r).width + 170); rr(-w / 2, -60, w, 120, 30, GRN); txt(r, 44, 0, 60, '#fff', { max: w - 150 }); ln([[-w / 2 + 40, 2], [-w / 2 + 58, 22], [-w / 2 + 92, -22]], 15, '#fff') });
+  if (sub) { const q = back(pr(t, b.s + .35, .35)); if (q > 0) at(540, 612, q, 0, () => { rr(-370, -40, 740, 80, 40, INK, 0); txt(sub, 0, 0, 46, '#FFD35C', { w: 600, max: 680 }) }) }
+}
+function caption(t) {
+  for (const l of TL.lines) for (const [a, b, s] of l.caps) if (t >= a && t < b + (b === l.caps.at(-1)[1] ? .14 : 0)) {
+    const hot = s.split(' ').map(w => /^(PROTEIN|protein|Protein|iron|5|signal|NUMBER|Number)/.test(w)); g.font = '800 82px B';
+    const ws = s.split(' '), sp = 22, wd = ws.map(w => g.measureText(w).width), tot = wd.reduce((p, q) => p + q, 0) + sp * (ws.length - 1), z = Math.min(1, 960 / tot);
+    at(540, 1470, z * mix(.86, 1, back(pr(t, a, .2))), 0, () => { let x = -tot / 2; ws.forEach((w, i) => { txt(w, x, 0, 82, hot[i] ? '#FFD84A' : '#fff', { al: 'left', st: INK, sw: 24 }); x += wd[i] + sp }) });
+  }
+}
+function bg(col, dot) { g.fillStyle = col; g.fillRect(0, 0, W, H); g.fillStyle = dot; for (let i = 0; i < 9; i++) for (let j = 0; j < 14; j++) { g.beginPath(); g.arc(i * 135 + (j % 2) * 68, j * 145 + 30, 9, 0, TAU); g.fill() } }
+function inner(t, t0, t1, f) { // "andar ka scene" opens as an iris
+  const r = 1250 * io(pr(t, t0, .45)) * (1 - io(pr(t, t1, .35))); if (r < 2) return;
+  g.save(); g.beginPath(); g.arc(540, 990, r, 0, TAU); g.clip(); g.fillStyle = IN; g.fillRect(0, 0, W, H);
+  g.fillStyle = 'rgba(255,255,255,.045)'; for (let i = 5; i > 0; i--) { g.beginPath(); g.arc(540, 990, i * 190 + S(t * 1.5) * 10, 0, TAU); g.fill() } f(); g.restore();
+  if (r < 1200) { g.beginPath(); g.arc(540, 990, r, 0, TAU); fs(null, 16) }
+}
+function floor(y, col) { g.fillStyle = col; g.fillRect(0, y, W, H - y); ln([[0, y], [W, y]], 9, INK) }
+
+// ---------- food
+function thali(x, y, s, t, slot = 1) { at(x, y, s, 0, () => { el(0, 14, 372, 372, 'rgba(0,0,0,.22)', 0); el(0, 0, 370, 370, '#D9DEE8'); el(0, 0, 322, 322, '#EEF1F6', 6, '#A8B0C2') }) }
+function rice(x, y, s) { at(x, y, s, 0, () => { path('M-120 20Q-140 -70 -50 -84Q30 -120 92 -64Q150 -10 104 56Q30 104 -50 84Q-110 74 -120 20Z', '#fff'); for (let i = 0; i < 26; i++) { const a = rnd(i) * TAU, r = Math.sqrt(rnd(i + 50)) * 84; el(r * Math.cos(a) * 1.1, r * S(a) * .8, 11, 4.5, null, 4, '#CFC7B8', a * 3) } }) }
+function roti(x, y, s) { at(x, y, s, 0, () => { el(16, 12, 112, 108, '#D9A25A'); el(0, 0, 112, 108, '#EDBF7C'); [[-40, -30, 18], [30, -44, 13], [44, 24, 20], [-24, 40, 15], [4, 0, 9]].forEach(p => el(p[0], p[1], p[2], p[2] * .75, '#B9783B', 0)) }) }
+function aloo(x, y, s) { at(x, y, s, 0, () => { el(0, 0, 92, 92, '#C7CEDB'); el(0, 0, 74, 74, '#E8A23A', 6); [[-26, -18], [24, -26], [0, 24], [38, 18], [-40, 24]].forEach((p, i) => rr(p[0] - 17, p[1] - 15, 34, 30, 9, '#FFDF7E', 6)) }) }
+function bowl(kind, x, y, s, t) {
+  at(x, y, s, 0, () => {
+    if (kind === 'ANDA') { for (const [a, b, r] of [[-34, 6, -.3], [36, -4, .35]]) at(a, b, 1, r, () => { path('M0 -66Q50 -20 46 20Q36 58 0 58Q-36 58 -46 20Q-50 -20 0 -66Z', '#fff', 8); el(0, 14, 25, 25, '#FFB52E', 6) }); return }
+    el(0, 0, 90, 90, '#C7CEDB'); el(0, 0, 72, 72, { DAL: '#F2B731', DAHI: '#fff', PANEER: '#E8743B', CHANA: '#8A4B25' }[kind], 6);
+    if (kind === 'DAL') { [[-20, -16], [22, 12], [-8, 30]].forEach(p => path(`M${p[0]} ${p[1]}q14 -16 28 0q-14 14 -28 0z`, '#4CAF50', 4)); el(26, -26, 7, 7, RED, 0) }
+    if (kind === 'DAHI') path('M-36 6Q-18 -26 6 -4T42 -8', null, 7, '#CBD3E4');
+    if (kind === 'PANEER') [[-32, -26], [18, -32], [-6, 8], [34, 18], [-40, 30]].forEach(p => rr(p[0] - 17, p[1] - 15, 34, 32, 6, '#FFF9E8', 6));
+    if (kind === 'CHANA') for (let i = 0; i < 9; i++) el(Math.cos(i * 2.4) * (i * 5.6), S(i * 2.4) * (i * 5.6), 17, 15, '#D89A50', 6);
+  });
+}
+
+// ---------- scenes
+const scenes = [
+  t => { // 1 hunger
+    const a = L['1.1'], u = t;
+    bg('#FFC445', '#FFD06A');
+    rr(100, 640, 240, 270, 16, '#BDEBFF'); ln([[220, 640], [220, 910]], 9, INK); ln([[100, 775], [340, 775]], 9, INK);
+    el(890, 730, 104, 104, '#fff', 11); for (let i = 0; i < 12; i++) ln([[890 + 82 * S(i * TAU / 12), 730 - 82 * Math.cos(i * TAU / 12)], [890 + 90 * S(i * TAU / 12), 730 - 90 * Math.cos(i * TAU / 12)]], 7, INK);
+    const k = io(pr(u, .15, 1.5)), m = k * TAU, h = TAU / 12 * (1 + k); ln([[890, 730], [890 + 72 * S(m), 730 - 72 * Math.cos(m)]], 9, RED); ln([[890, 730], [890 + 46 * S(h), 730 - 46 * Math.cos(h)]], 12, INK); el(890, 730, 9, 9, INK, 0);
+    if (k > .9) { const q = back(pr(u, 1.5, .3)); at(890, 890, q, -.05, () => { rr(-100, -34, 200, 68, 20, INK, 0); txt('+1 GHANTA', 0, 0, 38, '#fff') }) }
+    const gr = pr(u, .7, .2) * (1 - pr(u, 2.7, .3)), sh = gr * S(u * 40) * 4, no = t > L['1.2'].s;
+    person({ ...GIRL, x: 540 + sh, y: 1235, s: 1.22, tilt: no ? S(u * 7) * .06 : -.05 + S(u * 2) * .03, L: [-30, -70], eL: 1, R: no ? [170, -200] : [165, -110 + S(u * 9) * 10], eR: 1, e: { eyes: no ? '' : u < .7 ? '' : 'wide', brow: no ? -.6 : -1, ly: no ? 0 : 1, mouth: no ? 'flat' : u < .7 ? 'o' : 'wavy' }, held: (l, r) => { if (!no) at(r[0], r[1], 1, .25, () => { ln([[0, 30], [0, -60]], 20, INK); ln([[0, 30], [0, -60]], 9, '#C7CEDB'); el(0, -86, 20, 28, '#C7CEDB', 7) }) } }, u);
+    if (gr) for (let i = 0; i < 3; i++) { const q = (u * 1.3 + i / 3) % 1; g.globalAlpha = gr * (1 - q); for (const s of [-1, 1]) path(`M${540 + s * (120 + q * 130)} 1085q${s * 22} 24 0 48t0 48`, null, 11, RED); g.globalAlpha = 1 }
+    if (gr) at(800, 1100, back(pr(u, .85, .3)) * gr, .1, () => txt('GURRR...', 40, 0, 58, RED, { st: '#fff', sw: 14 }));
+    floor(1215, '#B5653A'); g.fillStyle = '#9A5230'; g.fillRect(0, 1262, W, 12);
+    el(540, 1246, 220, 32, '#A8B0C2'); el(540, 1238, 220, 32, '#EEF1F6'); for (let i = 0; i < 6; i++) el(440 + i * 38, 1236 + (i % 3) * 7 - 5, 6, 4, '#D9A25A', 0);
+    inner(t, L['1.3'].s - .1, L['1.4'].s - .2, () => {
+      const z = 1 + .04 * pr(t, L['1.3'].s, 3); thali(540, 1000, z, t); rice(430, 890, 1.1); roti(680, 920, 1.05); aloo(425, 1130, 1);
+      const p = 1 + .06 * S(t * 7); at(660, 1135, p, 0, () => { gap(0, 0, 200, 200, t, 100); g.beginPath(); g.arc(0, 0, 96, 0, TAU); g.fillStyle = '#5A3FA0'; g.fill(); txt('PROTEIN', 0, -20, 42, '#FFD84A'); txt('?', 0, 32, 70, '#fff') })
+    });
+    if (t > L['1.4'].s - .12) { const q = L['1.4'].s; inner(t, q - .12, 1e9, () => { for (let i = 0; i < 5; i++) { const k = back(pr(t, q + .12 + i * .15, .35)), h = (200 + i * 95) * k; rr(170 + i * 155, 1270 - h, 118, Math.max(1, h), 26, i === 0 && t > q + 1.7 ? ((t * 3 % 1) < .7 ? ORG : '#FFC445') : '#6A50B5', 9); if (k > .8) txt(i + 1, 229 + i * 155, 1270 - h + 62, 66, '#fff') } txt('5 SIGNAL', 540, 470, 150 * back(pr(t, q + .3, .4)) || 1, '#FFD84A', { st: INK, sw: 26 }); txt('jo protein ki kami mein dikh sakte hain', 540, 585, 46, '#fff', { w: 600 }) }) }
+    if (t < L['1.4'].s - .1) { badge(1, t, .1); bubble('“Yaar, abhi toh khaaya tha!”', t, .25, L['1.2'].s); cards('LAALACH HAI', 'PLATE MEIN PROTEIN KAM?', 1, t) }
+  },
+  t => { // 2 hair
+    const u = t - L['2.1'].s; bg('#58C9C2', '#6FD3CC');
+    rr(200, 590, 680, 640, 330, '#fff', 12); rr(228, 618, 624, 584, 300, '#C9F2FF', 7); ln([[320, 800], [430, 690]], 16, '#fff'); ln([[330, 880], [500, 710]], 16, '#fff');
+    floor(1340, '#3B8F96');
+    const cy = (u * .75) % 1, down = cl(cy / .6), hy = mix(-430, -150, io(down)), no = t > L['2.2'].s, gx = mix(0, -190, io(pr(t, L['2.2'].s - .1, .4)));
+    person({ ...GIRL, hair: 'open', x: 540 + gx, y: 1390, s: 1.28, tilt: no ? .08 : .09, long: 1, L: [-122, -262], eL: -1, R: no ? [150, -170] : [158, hy], eR: 1, e: { eyes: 'wide', brow: -1, lx: 1, ly: no ? 0 : .6, mouth: no ? 'o' : 'sad' }, held: (l, r) => at(r[0], r[1], 1, -.1, () => { rr(-66, -18, 132, 26, 10, '#7B4BD8', 8); for (let i = 0; i < 8; i++) ln([[-56 + i * 16, 10], [-56 + i * 16, 40]], 7, '#7B4BD8'); const n = cl(u / 2.4) * 12; for (let i = 0; i < n; i++) path(`M${-54 + i * 9} 20q${-30 + rnd(i) * 70} ${30 + rnd(i + 9) * 40} ${-10 + rnd(i + 5) * 30} ${70 + rnd(i + 3) * 50}`, null, 6, '#30203F') }) }, u);
+    for (let i = 0; i < 16; i++) { const q = u * .55 - i * .11; if (q < 0) continue; const f = q % 1, x = 640 + gx + rnd(i) * 260 - 60, y = 950 + f * 560; if (y < 1420) at(x + S(q * 9 + i) * 26, y, 1, S(q * 5 + i) * 1.2, () => path('M-34 0Q-10 -30 6 0T44 0', null, 7, '#30203F')) }
+    for (let i = 0; i < 9 * cl(u / 3); i++) at(250 + i * 78, 1375 + (i % 3) * 13, 1, i, () => path('M-34 0Q-10 -24 6 0T44 0', null, 6, '#1C3E48'));
+    const sx = back(pr(t, L['2.2'].s, .45)); if (sx > 0) suspect('shampoo', mix(1300, 800, sx), 1120, 1.1, t);
+    inner(t, L['2.3'].s - .1, 1e9, () => { // strands built of protein blocks
+      const v = t - L['2.3'].s; path('M-20 1290Q540 1190 1100 1290L1100 1960L-20 1960Z', SK, 11);
+      [230, 540, 850].forEach((x, i) => { el(x, 1262 - (i === 1 ? 14 : 0), 52, 17, '#9A5F38', 7); const sw = j => S(v * 2 + i + j * .4) * j * 3.2; const brk = i === 1 ? pr(v, 1.25, .1) : 0, fl = i === 1 ? pr(v, 1.25, 1.1) : 0;
+        for (let j = 0; j < 6; j++) { const y = 1206 - j * 86; if (i === 1 && j === 2) { if (!brk) gap(x + sw(j), y, 96, 72, t); continue } const off = i === 1 && j > 2; at(off ? fl * fl * 330 : 0, off ? fl * fl * 640 : 0, 1, 0, () => { g.globalAlpha = 1; block(x + sw(j) + (off ? -brk * S(v * 20) * 0 : 0), y, 1.02, t, { sad: i === 1, col: i === 1 ? '#C98FE0' : ORG, r: off ? fl * .5 : 0 }) }) } });
+    });
+    badge(2, t, L['2.1'].s); bubble('“Har taraf mere hi baal!”', t, L['2.1'].s + .7, L['2.2'].s); cards('SIRF SHAMPOO KHARAB', 'PROTEIN / IRON KI KAMI?', 2, t);
+  },
+  t => { // 3 stairs
+    const u = t - L['3.1'].s; bg('#FF8468', '#FF9680');
+    rr(90, 640, 210, 130, 14, '#fff'); txt('FLOOR 2', 195, 706, 48);
+    const st = k => [k * 190 - 60, 1400 - k * 50];
+    let d = 'M-60 2000'; for (let k = 0; k < 8; k++) { const [x, y] = st(k); d += `L${x} ${y}L${x + 190} ${y}` } path(d + 'L1400 2000Z', '#C9A2E8', 10);
+    for (let k = 0; k < 7; k++) { const [x, y] = st(k); g.fillStyle = '#E3CBF6'; g.fillRect(x + 5, y + 5, 185, 18) }
+    ln([[-20, 1130], [1100, 835]], 30, INK); ln([[-20, 1130], [1100, 835]], 14, '#FFD35C'); for (let k = 0; k < 6; k++) { const [x, y] = st(k); ln([[x + 95, y], [x + 95, 1130 - (x + 115) * .263]], 13, INK) }
+    const w = cl(u / 1.7), stp = Math.min(1.999, w * 2), n = Math.floor(stp), f = io(stp - n), px = mix(130, 510, (n + f) / 2), py = mix(1350, 1250, (n + f) / 2), stop = pr(u, 1.7, .4), wob = S(u * 34) * 7;
+    const dd = pr(t, L['3.1'].s + 1.7, 3.4), ds = dd * 6, dn = Math.floor(ds), df = ds - dn; // dada ji walks past, easily
+    if (dd > 0 && dd < 1) { const x = -120 + (dn + df) * 215, y = 1418 - (dn + df) * 57 - S(df * Math.PI) * 18; person({ x, y: y - 302, s: .85, hair: 'old', top: '#FFF6E4', trim: '#FF8A2B', mus: '#EDEBF2', glasses: 1, pants: '#fff', shoe: '#7A4A2A', sk: '#C98A5E', e: { eyes: 'happy', mouth: 'smile' }, L: [-120, -40 + S(ds * 6) * 20], R: [130, -90], feet: [[-50 + S(ds * Math.PI) * 60, 350 - Math.max(0, Math.cos(ds * Math.PI)) * 50], [50 - S(ds * Math.PI) * 60, 350 - Math.max(0, -Math.cos(ds * Math.PI)) * 50]], held: (l, r) => ln([[r[0], r[1] - 20], [r[0] + 14, 340]], 15, '#7A4A2A') }, t) }
+    person({ ...GIRL, x: px, y: py - 304 + stop * 36, s: .9, lean: mix(.06, .3, stop) + S(u * 5) * .02, tilt: stop * .1, sweat: 1, feet: [[-60 + (n === 0 ? f * 40 : 0) + stop * (-20 + wob), 338 - S(f * Math.PI) * 40 - stop * 10], [90 + wob * stop, 286 - (1 - f) * 10 + stop * 0]], knee: -1, L: stop > .5 ? [10, 70] : [-120, -60 + S(u * 9) * 30], eL: 1, eR: 1, R: [160, -190 + stop * 40], e: { eyes: stop > .5 ? (dd > .45 && dd < .95 ? 'wide' : 'tired') : 'tired', brow: -1, lx: 1, mouth: 'pant' } }, u);
+    inner(t, L['3.3'].s - .1, 1e9, () => { // flexed arm: bicep sinks
+      const v = t - L['3.3'].s, m = mix(1, .18, io(pr(v, .7, 1.2))) + S(v * 5) * .02, tr = pr(v, 1.6, .3) * S(v * 38) * 5;
+      at(560 + tr, 1100, 1.15, 0, () => { path(`M-420 210L-420 30Q-300 ${20 - 40 * m} -190 ${0 - 60 * m}Q-60 ${-20 - 210 * m} 70 ${-10 - 60 * m}Q90 -90 70 -220Q60 -260 84 -300L210 -300Q232 -190 226 -60Q222 110 130 170Q-20 230 -190 200Z`, SK, 12); path('M62 -290Q50 -390 110 -400Q230 -420 236 -340Q238 -290 206 -270Q120 -250 62 -290Z', SK, 12); for (let i = 0; i < 3; i++) ln([[112 + i * 34, -396 + (i === 1 ? -4 : 0)], [116 + i * 32, -340]], 8, INK); path('M-430 240L-430 -10Q-330 -20 -290 10Q-270 120 -290 235Z', '#1FA7A0', 12);
+        at(-60, 0 - 60 * m, 1.15, 0, () => { eyes({ eyes: m > .6 ? '' : 'tired', brow: m > .6 ? .4 : -1 }, t); at(0, 46, .9, 0, () => mouth(m > .6 ? 'smile' : 'sad', t)) }); g.save(); g.setLineDash([18, 16]); if (m < .8) path('M-190 -60Q-60 -230 70 -70', null, 7, '#fff'); g.restore() });
+      [0, 1, 2].forEach(i => { const k = pr(v, .5 + i * .3, .9); if (k < 1) at(470 + i * 70 + k * (i - 1) * 180, 960 - k * 380, 1 - k * .5, k * (i - 1), () => block(0, 0, .8, t, { sad: 1 })) });
+    });
+    badge(3, t, L['3.1'].s); bubble('“Bas... do minute ruk jao!”', t, L['3.1'].s + 1.3, L['3.2'].s); cards('BAS UMAR HO GAYI', 'MUSCLES KO PROTEIN CHAHIYE', 3, t);
+  },
+  t => { // 4 cold
+    const u = t - L['4.1'].s, z = 1; bg('#8FA8FF', '#A0B5FF');
+    rr(390, 620, 300, 190, 14, '#FFF6E4'); path('M400 800L480 700L540 760L600 690L680 800Z', '#58C9C2', 7); el(610, 670, 22, 22, '#FFC445', 6);
+    rr(60, 890, 960, 380, 70, '#E2574C', 11);
+    const sn = 1.0, a = pr(u, .35, .6) * (1 - pr(u, sn, .06)), b = pr(u, sn, .08) * (1 - pr(u, sn + .35, .3)), s2 = pr(u, 4.3, .08) * (1 - pr(u, 4.6, .3)), j = Math.max(b, s2);
+    const away = pr(u, sn, .15);
+    person({ x: 225 - away * 14, y: 1240, s: 1, hair: 'short', top: '#3E7BD6', mus: '#30203F', tilt: -.12 * away, L: [-90, -40], R: [70, -40], e: { eyes: j > .3 ? 'wide' : '', brow: -away * .8, lx: 1, mouth: away ? 'o' : 'smile' } }, t);
+    person({ x: 865 + away * 14, y: 1262, s: .84, hair: 'short', hc: '#54301F', top: '#FF9F2E', tilt: .14 * away, L: [-70, -40], R: [90, -40], e: { eyes: j > .3 ? 'wide' : '', brow: -away * .8, lx: -1, mouth: away ? 'o' : 'grin' } }, t);
+    person({ ...GIRL, x: 540, y: 1270 + j * 14, s: 1.14, shawl: '#B84A8F', rednose: 1, tilt: -.2 * a + .16 * j, L: [-46, j > .2 ? -262 : -120], R: [60, j > .2 ? -262 : -120], e: { eyes: a > .3 || j > .2 ? 'squeeze' : 'tired', brow: -1, mouth: a > .3 ? 'o' : 'wavy' }, held: (l, r) => path(`M${(l[0] + r[0]) / 2 - 52} ${l[1] - 34}q26 -18 52 0t52 0l-8 62q-44 20 -88 0z`, '#fff', 7) }, u);
+    for (const s0 of [sn, 4.3]) { const q = pr(u, s0, .7); if (q > 0 && q < 1) { for (let i = 0; i < 18; i++) { const an = -Math.PI * rnd(i + 3), r = out(q) * (170 + rnd(i) * 300); g.globalAlpha = 1 - q; el(540 + Math.cos(an) * r, 940 + S(an) * r * .7, 9 + rnd(i + 8) * 10, 9 + rnd(i + 8) * 10, '#D6F3FF', 5); g.globalAlpha = 1 } at(780, 760, back(cl(q * 3)) * (1 - pr(q, .8, .2)), .12, () => txt('AACHHOO!', 0, 0, 92, '#FFD84A', { st: INK, sw: 24 })) } }
+    path('M40 1240Q40 1190 100 1190L980 1190Q1040 1190 1040 1240L1040 1370L40 1370Z', '#F0695E', 11); floor(1370, '#5C6FC9');
+    [[250, 1400], [350, 1384], [760, 1398], [860, 1384], [680, 1410]].forEach((p, i) => { if (u > .3 + i * .5) at(p[0], p[1], back(pr(u, .3 + i * .5, .3)), i, () => path('M-34 12Q-44 -20 -12 -22Q6 -40 22 -18Q46 -6 30 16Q0 30 -34 12Z', '#fff', 7)) });
+    inner(t, L['4.3'].s - .1, 1e9, () => { // shield of blocks with holes
+      const v = t - L['4.3'].s, cx = 540; const rows = [5, 5, 5, 3, 1]; path('M250 760Q400 790 540 720Q680 790 830 760Q850 1120 540 1310Q230 1120 250 760Z', '#8FA8FF', 14);
+      const holes = [[1, 3], [2, 1]], fill = pr(v, 1.75, .35);
+      rows.forEach((n, r) => { for (let i = 0; i < n; i++) { const x = cx + (i - (n - 1) / 2) * 104, y = 838 + r * 88; const h = holes.findIndex(q => q[0] === r && q[1] === i); if (h >= 0) { if (fill < 1) gap(x, y, 90, 68, t); const k = pr(v, 1.65 + h * .22, .35); if (k > 0) block(mix(h ? 100 : 980, x, out(k)), mix(1500, y, out(k)), .96, t) } else block(x, y, .96, t, { sad: fill < 1 && r < 2 }) } });
+      for (let i = 0; i < 6; i++) { const q = (v * .55 + i / 6) % 1, sd = i % 2 ? 1 : -1, hit = .5, k = q < hit ? q / hit : 1 - (q - hit) / hit, x = 540 + sd * mix(620, 360, k), y = 700 + rnd(i) * 420 - (q > hit ? (q - hit) * 260 : 0); at(x, y, .9, q * 7 * sd, () => { for (let j = 0; j < 8; j++) ln([[0, 0], [Math.cos(j * TAU / 8) * 56, S(j * TAU / 8) * 56]], 11, INK); el(0, 0, 40, 40, '#7DDB6B', 8); el(-13, -4, 6, 8, INK, 0); el(13, -4, 6, 8, INK, 0); path('M-12 16Q0 6 12 16', null, 5) }) }
+    });
+    badge(4, t, L['4.1'].s); bubble('“Phir se zukaam? Seriously?”', t, L['4.1'].s + 2, L['4.2'].s); cards('SIRF MAUSAM', 'SURAKSHA KO PROTEIN CHAHIYE', 4, t);
+  },
+  t => { // 5 wound
+    const u = t - L['5.1'].s; bg('#FF9DBB', '#FFAFC8'); floor(1390, '#D9668E');
+    const ds = [1, 7, 14, 21], q = cl((u - .5) / .7, 0, 3.0), i = Math.min(3, Math.floor(q)), f = i < 3 ? pr(q - i, .55, .45) : 0;
+    at(270, 820, 1, -.03, () => { rr(-150, -150, 300, 330, 22, '#fff', 11); path('M-150 -80L-150 -128Q-150 -150 -128 -150L128 -150Q150 -150 150 -128L150 -80Z', RED, 11); for (const x of [-70, 70]) ln([[x, -176], [x, -126]], 15, INK); txt('DIN', 0, -112, 54, '#fff'); txt(ds[Math.min(3, i + (f > 0 ? 1 : 0))], 0, 56, 170); if (f > 0 && f < 1) at(0, -78, [1, 1 - f * 1.8], 0, () => { rr(-144, 0, 288, 250, 14, '#FFF3D9', 8); txt(ds[i], 0, 134, 170) }) });
+    const no = t > L['5.2'].s, gx = mix(0, -120, io(pr(t, L['5.2'].s - .1, .4))), th = S(u * 6) * 6;
+    person({ ...GIRL, x: 640 + gx, y: 1420, s: 1.34, tilt: .1, lean: -.02, L: [-60, -60], long: 1, R: [190, -290 + th], eR: 1, e: { eyes: no ? '' : 'wide', brow: -1, lx: 1, ly: no ? 0 : .1, mouth: no ? 'flat' : 'sad' }, held: (l, r) => { limb([[r[0], r[1] - 14], [r[0] + 2, r[1] - 92]], 26, SK); rr(r[0] - 22, r[1] - 84, 46, 40, 8, '#FFE3B8', 7); rr(r[0] - 7, r[1] - 76, 16, 22, 4, RED, 0); for (let k = 0; k < 3; k++) { const an = -2.2 + k * .62, z = 24 + 8 * S(u * 10); ln([[r[0] + Math.cos(an) * (66 + z * .2), r[1] - 82 + S(an) * (50 + z * .2)], [r[0] + Math.cos(an) * (76 + z), r[1] - 82 + S(an) * (60 + z)]], 9, RED) } } }, u);
+    const sx = back(pr(t, L['5.2'].s, .45)); if (sx > 0) suspect('cream', mix(1300, 910, sx), 1230, .95, t);
+    inner(t, L['5.3'].s - .1, 1e9, () => { // skin wall being repaired
+      const v = t - L['5.3'].s, need = [[0, 4], [0, 5], [1, 4], [1, 5], [2, 5], [0, 6]]; g.fillStyle = '#E8566B'; g.fillRect(0, 960, W, 480); g.fillStyle = '#C23A54'; g.fillRect(0, 1300, W, 700); ln([[0, 1300], [W, 1300]], 9, INK);
+      for (let r = 0; r < 4; r++) for (let k = -1; k < 11; k++) { const x = k * 110 + (r % 2 ? 55 : 0), y = 960 + r * 84; const h = need.findIndex(n => n[0] === r && n[1] === k); if (h < 0) block(x, y, 1.06, t, { col: SK, face: 0 }) }
+      need.sort((a, b) => b[0] - a[0]).forEach((n, h) => { const x = n[1] * 110 + (n[0] % 2 ? 55 : 0), y = 960 + n[0] * 84, k = pr(v, .25 + h * .26, .34); if (k < 1) gap(x, y, 100, 74, t); if (k > 0) block(x, mix(y - 420, y, k * k), 1.06, t) });
+      [[150, 1], [330, 1], [840, -1], [980, -1]].forEach(([x, d], k) => { const y = 886 - Math.abs(S(v * 7 + k)) * 22; block(x, y, 1, t, { hat: 1 }) });
+    });
+    badge(5, t, L['5.1'].s); bubble('“Ye ab tak theek nahi hua?”', t, L['5.1'].s + 1.2, L['5.2'].s); cards('BAS CREAM LAGA LO', 'REPAIR KO PROTEIN CHAHIYE', 5, t, 'Diabetes ki jaanch bhi karwao');
+  },
+  t => { // 6 fix
+    const a = L['6.1'], b = L['6.2'], d = L['6.3']; bg('#8BD17C', '#9ADB8C');
+    const u = t - a.s, k = back(pr(t, a.s - .1, .5)), r0 = io(pr(t, b.s - .25, .4));
+    at(540, 1000, k, 0, () => { thali(0, 0, 1.12, t); at(0, 0, 1, 0, () => { rice(mix(-120, -62, r0), mix(-60, 0, r0), mix(1.15, .72, r0)); roti(mix(130, 66, r0), mix(-60, 4, r0), mix(1.1, .72, r0)) });
+      if (r0 < 1) { g.globalAlpha = 1 - r0; at(0, 190, 1 + .06 * S(t * 7), 0, () => { rr(-150, -62, 300, 124, 62, ORG, 0); gap(0, 0, 300, 124, t, 62); txt('+1 PROTEIN', 0, 0, 52, '#fff') }); g.globalAlpha = 1 }
+      ['DAL', 'DAHI', 'PANEER', 'CHANA', 'ANDA'].forEach((n, i) => { const s = b.s + (b.e - b.s) * i / 5, q = pr(t, s, .32); if (q <= 0) return; const an = -Math.PI / 2 + i * TAU / 5, R = 258; at(R * Math.cos(an), R * S(an) - (1 - q) * 500, back(q), 0, () => { bowl(n, 0, 0, 1.08, t); rr(-74, 66, 148, 52, 26, INK, 0); txt(n, 0, 92, 36, '#fff') }) }) });
+    at(540, 300, back(pr(t, a.s, .4)), 0, () => { rr(-400, -72, 800, 144, 40, INK, 0); txt('HAR KHAANE MEIN +1', 0, 0, 78, '#FFD84A') });
+    const h = back(pr(t, b.s + .9, .4)); at(540, 452, h, 0, () => { rr(-440, -52, 880, 104, 34, '#fff', 8); txt('Anaaj : Daal = 3 : 1  (ICMR-NIN)', 0, 0, 52, INK, { max: 820 }) });
+    inner(t, d.s - .15, 1e9, () => { const v = t - d.s; g.fillStyle = '#58C9C2'; g.fillRect(0, 0, W, H); floor(1370, '#3B8F96'); rr(90, 700, 200, 200, 26, '#fff'); rr(168, 735, 44, 130, 6, RED, 0); rr(125, 778, 130, 44, 6, RED, 0);
+      person({ x: 700, y: 1400, s: 1.3, hair: 'short', hc: '#4A3A55', top: '#fff', coat: 1, long: 1, glasses: 1, sk: '#C58352', tilt: S(v * 3) * .05, L: [-120, -120], R: [30, -110], e: { eyes: '', lx: -1, mouth: v % .5 < .25 && v < 2.6 ? 'o' : 'smile' }, held: (l) => at(l[0] + 10, l[1] - 30, 1, -.08, () => { rr(-78, -100, 156, 200, 14, '#B5773F', 8); rr(-62, -78, 124, 164, 6, '#fff', 5); rr(-30, -112, 60, 28, 8, '#A8B0C2', 6); for (let i = 0; i < 3; i++) { ln([[-14, -44 + i * 46], [44, -44 + i * 46]], 8, '#A8B0C2'); if (v > .7 + i * .45) ln([[-46, -46 + i * 46], [-38, -36 + i * 46], [-24, -56 + i * 46]], 9, GRN) } }) }, t);
+      person({ ...GIRL, x: 285, y: 1430, s: 1.06, long: 1, tilt: .06 + S(v * 5) * .04, L: [-80, -40], R: [80, -50], e: { eyes: '', lx: 1, ly: -.3, mouth: 'smile' } }, t);
+      at(540, 370, back(pr(v, .15, .4)), 0, () => { rr(-440, -110, 880, 220, 44, INK, 0); txt('Ye sirf jaankari hai, diagnosis nahi', 0, -42, 50, '#FFD84A', { max: 800 }); txt('In sabki aur bhi wajah ho sakti hain', 0, 42, 46, '#fff', { w: 600, max: 800 }) }) });
+  },
+  t => { // 7 comment
+    const a = L['7.1'], b = L['7.2'], u = t - a.s; bg('#6D4BDB', '#7B5BE3'); floor(1340, '#4A2FA8');
+    const pt = pr(t, b.s, .3); person({ ...GIRL, x: 235, y: 1200 - Math.abs(S(u * 5)) * 10, s: 1.1, tilt: S(u * 3) * .06, L: [-120, -150], eL: 1, R: [160, mix(-230, -330, pt)], eR: 1, e: { eyes: pt ? 'happy' : '', lx: 1, mouth: 'grin' } }, t);
+    ['BHOOKH', 'BAAL', 'THAKAAN', 'ZUKAAM', 'CHOT'].forEach((n, i) => { const k = back(pr(t, a.s + .2 + i * .16, .4)), h = (230 + i * 105) * k, x = 60 + i * 194, on = Math.floor(u * 2.6) % 5 === i && u > 1.2; rr(x, 1340 - h, 176, Math.max(1, h), 30, on ? '#FFC445' : ORG, 10); if (k > .7) { txt(i + 1, x + 88, 1340 - h + 82, 120, '#fff', { st: INK, sw: 16 }); txt(n, x + 88, 1340 - 46, 40, INK, { max: 156 }) } });
+    txt('Tumhara signal', 540, 285, 92 * Math.max(.01, back(pr(t, a.s, .4))), '#fff', { st: INK, sw: 22 }); txt('kaunsa hai?', 540, 385, 92 * Math.max(.01, back(pr(t, a.s + .12, .4))), '#FFD84A', { st: INK, sw: 22 });
+    at(540, 545, back(pr(t, b.s - .1, .35)), 0, () => { rr(-330, -56, 660, 112, 56, '#fff', 9); el(-272, 0, 34, 34, '#1FA7A0', 7); const s = 'Mera signal: 3'.slice(0, Math.floor(cl((t - b.s) / .9) * 14)); const w = txt(s, -218, 0, 50, INK, { al: 'left' }); if (t % .6 < .35) ln([[-208 + w, -22], [-208 + w, 22]], 6, INK); path('M250 -24L300 0L250 24L260 0Z', '#4C7DF0', 7) });
+  }];
+
+function draw(t) {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; let i = 0; while (i < 6 && t >= TL.scenes[i + 1]) i++;
+  const k = i ? io(pr(t, TL.scenes[i], .42)) : 1;
+  if (k < 1) at(0, -k * H, 1, 0, () => { g.beginPath(); g.rect(0, 0, W, H); g.clip(); scenes[i - 1](t) });
+  g.save(); if (k < 1) g.translate(0, (1 - k) * H); g.beginPath(); g.rect(0, 0, W, H); g.clip(); scenes[i](t); g.restore();
+  if (k < 1) ln([[0, (1 - k) * H], [W, (1 - k) * H]], 14, INK);
+  caption(t);
+}
+window.frame = t => { draw(t); return c.toDataURL('image/jpeg', .94) };
+window.ready = Promise.all([document.fonts.load('800 60px B'), document.fonts.load('600 60px B')]);
+if (!navigator.webdriver) ready.then(() => { const s = performance.now(); (function f() { draw(((performance.now() - s) / 1000) % TL.total); requestAnimationFrame(f) })() });
+</script>
