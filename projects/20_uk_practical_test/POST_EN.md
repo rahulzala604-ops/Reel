@@ -56,7 +56,7 @@ https://www.gov.uk/government/publications/car-show-me-tell-me-vehicle-safety-qu
 
 **Caption:**
 
-Seven more tell me questions. Do you know all the answers?
+Seven more tell me questions. Can you answer them all?
 
 ✅ Brake lights: use a reflection
 ✅ Power steering: it moves a little
