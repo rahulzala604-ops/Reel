@@ -1,12 +1,13 @@
 """One clock for picture and sound: every event of the film lives here."""
 import numpy as np
-FPS, DUR = 30, 10.0
+FPS, DUR = 30, 11.5
 W, L, Z0, N = 1.15, 1.7, 1.5, 14            # lane half-width, house length, first house, side diyas
 WICK = np.array([0.0, 0.655, -0.10])         # hero wick
 FLASH = 1.30                                 # lightning
 SPARK = 4.35                                 # the wind takes the spark
 IGN = [5.25, 5.68, 6.02, 6.29, 6.51, 6.69, 6.84, 6.97, 7.08, 7.18, 7.27, 7.35, 7.42, 7.48]
 TEMPLE = 7.66
+TEXT = (8.95, 9.95)                         # a spark writes the greeting in the sky
 RETURN = 8.42                                # a spark comes home
 GUSTS = [(0.62, .75), (1.75, .9), (2.55, 1.05), (3.3, 1.2), (4.3, .85)]
 
@@ -48,13 +49,13 @@ def hero(t):
                    (3.1, .6), (3.3, .5), (3.42, .08), (4.05, .08), (4.25, .8), (8.42, 1.0)])
     for b in (.30, 5.0, 7.0, 9.1):
         eye *= 1 - .95 * np.exp(-((t - b) / .05) ** 2)
-    if 9.15 < t < 9.75: eye = 2.          # happy eyes
+    if 9.15 < t < 9.75 or t > 10.55: eye = 2.          # happy eyes
     return H, bend, I, float(np.clip(eye, .06, 2))
 def camera(t):
     k = lambda ks: keys(t, ks)
     pos = np.array([k([(0, -.05), (4.2, .04), (6.6, .10), (10, 0)]),
                     k([(0, .80), (4.25, .74), (5.3, 1.02), (7.4, 1.38), (8.3, 1.36), (9.6, .92)]),
-                    k([(0, -1.18), (3.9, -.74), (4.25, -.74), (5.3, -1.75), (7.5, -2.3), (8.3, -2.3), (9.6, -1.22)])])
+                    k([(0, -1.18), (3.9, -.74), (4.25, -.74), (5.3, -1.75), (7.5, -2.3), (8.3, -2.3), (9.6, -1.22), (11.5, -1.13)])])
     look = np.array([k([(0, 0), (4.2, .02), (10, 0)]),
                      k([(0, .77), (3.9, .72), (4.25, .72), (5.3, .92), (7.2, 1.10), (8.3, 1.08), (9.6, .84)]), 0.])
     foc = k([(0, 1.55), (4.25, 1.55), (5.3, 1.38), (7.4, 1.32), (10, 1.3)])

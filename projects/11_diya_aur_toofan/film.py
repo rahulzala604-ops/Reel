@@ -1,6 +1,8 @@
 """Diya aur Toofan: renders the picture. python3 film.py [width] [out.mp4] | film.py still W t1 t2 ..."""
 import sys, subprocess, numpy as np, moderngl, cv2, os
+from PIL import Image, ImageDraw, ImageFont
 from story import *
+FONT = os.environ.get('FONT', '/usr/share/fonts/truetype/noto/NotoSerifDisplay-BoldItalic.ttf')
 HERE = os.path.dirname(os.path.abspath(__file__))
 class Film:
     def __init__(s, w):
@@ -15,6 +17,37 @@ class Film:
                          s=r.uniform(.018, .034), a=r.uniform(0, 6), w=r.uniform(8, 17)) for i in range(26)]
         s.embers = [(k, r.uniform(-1, 1, 3), r.uniform(.4, 1.1)) for k in range(N) for _ in range(9)] + [(-1, r.uniform(-1, 1, 3), r.uniform(.5, 1.3)) for _ in range(26)]
         s.grain = r.normal(0, 1, (s.h + 64, s.w + 64)).astype('f4')
+    def text_setup(s):                           # the greeting, as a mask plus the pen's path
+        S = s.w / 1080; s.pen, s.masks, s.halos = [], [], []
+        for txt, y, sz in [('Shubh', 300, 150), ('Deepavali', 455, 168)]:
+            m = Image.new('L', (s.w, s.h)); d = ImageDraw.Draw(m); f = ImageFont.truetype(FONT, int(sz * S)); d.text((s.w / 2, y * S), txt, 255, f, anchor='mm'); w = f.getlength(txt)
+            s.pen.append((s.w / 2 - w / 2 - 12 * S, s.w / 2 + w / 2 + 12 * S, y * S, sz * S))
+            s.masks.append(np.asarray(m, 'f4') / 255); s.halos.append(cv2.GaussianBlur(s.masks[-1], (0, 0), 16 * S))
+    def greeting(s, img, t):
+        if t <= TEXT[0] - .4: return
+        if not hasattr(s, 'masks'): s.text_setup()
+        S = s.w / 1080; u = (t - TEXT[0]) / (TEXT[1] - TEXT[0]); cut = .36; msk, halo, hot = (np.zeros((s.h, s.w), 'f4') for _ in range(3)); xx = np.arange(s.w, dtype='f4')
+        def pen(u):
+            if u < 0:                            # rises out of the diya
+                k = ss(-.4, 0, u); a = s.proj(WICK + [0, .2, 0], s.cam(t)); b = np.array([s.pen[0][0], s.pen[0][2]]); return a[:2] * (1 - k) + b * k + np.array([-130 * S * np.sin(np.pi * k), 0])
+            i = 0 if u < cut else 1; v = u / cut if i == 0 else (u - cut) / (1 - cut); x0, x1, y, sz = s.pen[i]
+            return np.array([x0 + (x1 - x0) * min(v, 1), y + .20 * sz * np.sin(v * (5 + 4 * i) * 2 * np.pi)])
+        for i, (x0, x1, y, sz) in enumerate(s.pen):
+            v = u / cut if i == 0 else (u - cut) / (1 - cut); e = x0 + (x1 - x0) * v
+            if v <= 0: continue
+            r = np.clip((e - xx) / (14 * S), 0, 1); r = r if v < 1.02 else np.ones_like(r); msk = np.maximum(msk, s.masks[i] * r); halo = halo + s.halos[i] * r; hot = np.maximum(hot, s.masks[i] * r * np.exp(-np.maximum(e - xx, 0) / (150 * S)))
+        fl = 1 + .05 * np.sin(23 * t) + .04 * np.sin(37 * t); m = msk[..., None]
+        img *= 1 - .45 * np.clip(halo * 1.6, 0, 1)[..., None]     # quiet the sky behind the letters
+        img += halo[..., None] * np.array([.30, .10, .015], 'f4') * fl
+        img[:] = img * (1 - m) + m * (np.array([2.3, 1.15, .24], 'f4') * fl + hot[..., None] * np.array([3., 2.2, 1.], 'f4'))
+        if u < 1.0:
+            us = np.linspace(u - .16, u, 16); q = [pen(k) for k in us if k > -.4 and not (u >= cut > k)]
+            for k in range(len(q) - 1): e = ((k + 1) / len(q)) ** 1.6; s.splat(img, q[k], q[k + 1], 5 * S * (.4 + .6 * e), np.array([2.4, 1., .22]) * e)
+            if u > -.4: p = pen(u); s.splat(img, p, p, 9 * S, [8, 5.5, 2.4]); s.splat(img, p, p, 42 * S, [.5, .2, .05])
+        rg = np.random.default_rng(11)               # gold dust shaken off the pen
+        for _ in range(46):
+            b = rg.uniform(0, 1); v = rg.uniform(-1, 1, 2); L_ = rg.uniform(.4, 1.); x = (u - b) * (TEXT[1] - TEXT[0])
+            if 0 < x < L_: p = pen(b) + np.array([v[0] * 60 * x, v[1] * 40 * x + 150 * x * x]) * S; s.splat(img, p, p, 2.1 * S, np.array([3., 1.4, .35]) * (1 - x / L_) ** 1.5)
     def cam(s, t):
         P, K, foc = camera(t); F = K - P; F /= np.linalg.norm(F); Rr = np.cross([0, 1, 0], F); Rr /= np.linalg.norm(Rr); U = np.cross(F, Rr)
         return P, F, Rr, U, foc
@@ -90,6 +123,7 @@ class Film:
             o = WICK if k < 0 else diya(k); pos = lambda x: o + [0, .06, 0] + v * [.32, .22, .2] * (1 - np.exp(-3 * x)) + [.05 * np.sin(9 * x + v[0] * 9), .42 * x, 0]
             a_, b_ = s.proj(pos(max(x - .02, 0)), cam), s.proj(pos(x), cam)
             if vis(b_, b_[2]): s.splat(img, a_, b_, max(1.0 * s.w / 1080, .0035 * px(b_[2])), np.array([3.2, 1.3, .28]) * (1 - x / life) ** 1.5)
+        s.greeting(img, t)
         # lens: bloom, tone, vignette, grain
         sm = cv2.resize(np.minimum(img, 6), (s.w // 4, s.h // 4), interpolation=cv2.INTER_AREA); k = s.w / 1080
         bl = .10 * cv2.GaussianBlur(sm, (0, 0), 5 * k) + .06 * cv2.GaussianBlur(sm, (0, 0), 18 * k) + .035 * cv2.GaussianBlur(sm, (0, 0), 55 * k)

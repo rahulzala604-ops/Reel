@@ -1,6 +1,6 @@
-# Diya aur Toofan — 10 sec short film
+# Diya aur Toofan — 11.5 sec short film
 
-Style: clay-miniature gali, raat ka toofan, vertical 9:16. Koi dialogue ya caption nahi.
+Style: clay-miniature gali, raat ka toofan, vertical 9:16. Koi dialogue nahi; end mein "Shubh Deepavali".
 Poori film code se bani hai (GLSL renderer + synthesised sound), ElevenLabs credits: 0.
 
 **Kahani:** Toofan ek chhote diye ko lagbhag bujha deta hai, par wahi hawa uski aakhri
@@ -16,7 +16,8 @@ gali roshan ho jaati hai, aur ek chingaari ghar lautkar pehle diye ko phir se ja
 | 5.25–7.5s | 14 diye ek ke baad ek | har diye par santoor note |
 | 7.66s | Mandir roshan | ghanti |
 | 8.42s | Chingaari laut aati hai, diya bhadakta hai | poora chord |
-| 9.2s | Diya muskurata hai | do halke notes |
+| 8.95–9.95s | Diye ki chingaari aasman mein "Shubh Deepavali" likhti hai | shimmer, do notes |
+| 10.55s | Diya muskurata hai | halka note |
 
 ## Banana
 

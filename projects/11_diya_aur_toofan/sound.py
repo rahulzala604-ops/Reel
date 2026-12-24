@@ -52,6 +52,7 @@ put(bell, TEMPLE, .20, 0, .9); put(shimmer(TEMPLE, RETURN, -1), TEMPLE, .07, 0, 
 put(whoomp(), RETURN, .75, 0, .4)
 for k, dt in [(0, 0), (3, .03), (5, .06), (7, .09), (10, .13)]: put(pluck(note(k), 1.6 if 0 else 2.5), RETURN + dt, .30, (k - 5) / 14, .7)
 put(bell * .8, RETURN + .02, .10, 0, .9); put(pluck(note(12)), 9.18, .16, .2, .9); put(pluck(note(10)), 9.36, .12, -.2, .9)
+put(shimmer(TEXT[0], TEXT[1], 1), TEXT[0], .07, 0, 1.); put(pluck(note(10)), TEXT[1], .16, .1, .9); put(pluck(note(15)), TEXT[1] + .16, .14, -.1, .9); put(pluck(note(5)), 10.55, .15, 0, .9)
 # tanpura drone wakes with the first neighbour
 env = .25 * ss(5.2, 6.2, T) + .75 * ss(6.2, 8.5, T)
 for ch in (0, 1):
@@ -64,5 +65,5 @@ for ch in (0, 1): ir[:, ch] = lpf(ir[:, ch], 5200)
 ir /= np.sqrt((ir ** 2).sum(0)); mix += np.stack([fftconvolve(wet[:, c], ir[:, c])[:n] for c in (0, 1)], 1) * .8
 for c in (0, 1): mix[:, c] = sosfilt(butter(2, 32, 'high', fs=SR, output='sos'), mix[:, c])
 mix = np.tanh(mix * float(sys.argv[2]) if len(sys.argv) > 2 else mix * 1.4) * .74
-mix *= (np.minimum(T / .03, 1) * (1 - ss(9.75, 10., T)))[:, None]
+mix *= (np.minimum(T / .03, 1) * (1 - ss(DUR - .7, DUR, T)))[:, None]
 wavfile.write(sys.argv[1], SR, (mix * 32767).astype('<i2'))
