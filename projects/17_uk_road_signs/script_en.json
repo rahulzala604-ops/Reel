@@ -390,6 +390,71 @@
      "spoken": "What was your score out of eight? Send this to a learner driver."
     }
    ]
+  },
+  {
+   "take": "E7",
+   "lines": [
+    {
+     "id": 700,
+     "key": "7:intro",
+     "text": "Would you know where to go on a motorway? Try these eight signs.",
+     "spoken": "Would you know where to go on a motorway? Try these eight signs."
+    },
+    {
+     "id": 701,
+     "key": "7:s1",
+     "text": "The motorway starts here. Learners need an approved instructor, and a car with dual controls.",
+     "spoken": "The motorway starts here. Learners need an approved instructor, and a car with dual controls."
+    },
+    {
+     "id": 702,
+     "key": "7:s2",
+     "text": "Each bar means about one hundred yards, so the exit is about three hundred yards away.",
+     "spoken": "Each bar means about one hundred yards, so the exit is about three hundred yards away."
+    },
+    {
+     "id": 703,
+     "key": "7:s3",
+     "text": "This lane is closed. You must not drive in it, even if it looks empty.",
+     "spoken": "This lane is closed. You must not drive in it, even if it looks empty."
+    },
+    {
+     "id": 704,
+     "key": "7:s4",
+     "text": "The arrow points to the nearest emergency telephone. Use it if you break down.",
+     "spoken": "The arrow points to the nearest emergency telephone. Use it if you break down."
+    },
+    {
+     "id": 705,
+     "key": "7:s5",
+     "text": "The motorway ends here. Check your speedometer, because you may be going faster than you think.",
+     "spoken": "The motorway ends here. Check your speedometer, because you may be going faster than you think."
+    },
+    {
+     "id": 706,
+     "key": "7:s6",
+     "text": "Green signs are for primary routes. White signs are for non-primary routes.",
+     "spoken": "Green signs are for primary routes. White signs are for non-primary routes."
+    },
+    {
+     "id": 707,
+     "key": "7:s7",
+     "text": "Brown signs show the way to tourist attractions.",
+     "spoken": "Brown signs show the way to tourist attractions."
+    },
+    {
+     "id": 708,
+     "key": "7:s8",
+     "text": "This is a diversion route. Keep following the same symbol.",
+     "spoken": "This is a diversion route. Keep following the same symbol."
+    },
+    {
+     "id": 709,
+     "key": "7:outro",
+     "text": "How many did you get out of eight? Follow for more signs and signals.",
+     "spoken": "How many did you get out of eight? Follow for more signs and signals."
+    }
+   ]
   }
  ]
 }

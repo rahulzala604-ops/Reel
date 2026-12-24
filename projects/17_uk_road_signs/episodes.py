@@ -38,7 +38,7 @@ EP = {
   ("550.1", ["No horse riding", "Racecourse", "Horses may be in the road"], 2, "Horses and riders may be in the road. Pass at under ten miles an hour, and leave two metres."),
   ("770", ["Level crossing with barrier", "Farm gate ahead", "Road closed"], 0, "Level crossing with a gate or barrier ahead. You must stop when the red lights flash."),
   ("771", ["Railway station", "Level crossing, no barrier", "Steam museum"], 1, "Level crossing with no gate or barrier. Look both ways, listen, and make sure no train is coming.")]),
- # Part 5: "@name" is a 3D prop in scene.js instead of a sign image; the 5th item is the on-screen hint.
+ # Part 5: "@name" is a 3D prop in scene.js instead of a sign image; a 5th item is the on-screen hint (any part).
  5: dict(title="LIGHTS & POLICE", sub="What does the signal mean?", intro="Red means stop. But do you know what these eight signals mean?", place="town", word="SIGNAL",
   note="Rules: Highway Code, gov.uk © Crown copyright · Open Government Licence v3.0", signs=[
   ("@redamber", ["Get ready and go", "Stop, wait for green", "The lights are broken"], 1, "Red and amber together still means stop. Do not start until green shows.", "Red and amber together"),
@@ -60,8 +60,17 @@ EP = {
   ("#box", ["Wait in the box", "Parking space", "Enter only if your exit is clear"], 2, "Do not enter until your exit is clear. You may wait in the box to turn right, if only oncoming traffic is stopping you.", "Yellow box junction"),
   ("#yellow", ["No waiting at any time", "No waiting at night", "Loading bay"], 0, "Double yellow lines mean no waiting at any time, even if there is no sign.", "Double yellow lines"),
   ("#zigzag", ["Short stops only", "No parking, no overtaking", "School entrance"], 1, "Never park on the zigzag lines, and never overtake the moving vehicle nearest the crossing.", "White zigzag lines")]),
+ 7: dict(title="MOTORWAY SIGNS", sub="And what the colours mean", intro="Would you know where to go on a motorway? Try these eight signs.", place="motorway", signs=[
+  ("2901", ["Motorway starts here", "Bridge ahead", "Railway station"], 0, "The motorway starts here. Learners need an approved instructor, and a car with dual controls."),
+  ("823", ["Three lanes ahead", "Steep hill", "300 yards to the exit"], 2, "Each bar means about one hundred yards, so the exit is about three hundred yards away."),
+  ("6031.1", ["Slow down only", "Do not use this lane", "Services closed"], 1, "This lane is closed. You must not drive in it, even if it looks empty.", "Shown above your lane"),
+  ("2713", ["Nearest emergency phone", "No phones allowed", "Call centre"], 0, "The arrow points to the nearest emergency telephone. Use it if you break down."),
+  ("2931", ["Motorway closed", "No entry", "End of motorway"], 2, "The motorway ends here. Check your speedometer, because you may be going faster than you think."),
+  ("2025", ["Motorway", "Primary route", "Tourist route"], 1, "Green signs are for primary routes. White signs are for non-primary routes.", "What does a green sign mean?"),
+  ("2209", ["Tourist attraction", "Motorway services", "Road works"], 0, "Brown signs show the way to tourist attractions.", "What does a brown sign mean?"),
+  ("2703V", ["Loading area", "No through road", "Diversion route"], 2, "This is a diversion route. Keep following the same symbol.")]),
 }
-OUTRO = {1: "How many did you get out of eight? Follow for part two.", 2: "What was your score out of eight? Tell us in the comments.", 3: "How many did you know? Follow for part four.", 4: "What was your score out of eight? Send this to a learner driver.", 5: "How many did you get out of eight? Follow for more signs and signals.", 6: "What was your score out of eight? Send this to a learner driver."}
+OUTRO = {1: "How many did you get out of eight? Follow for part two.", 2: "What was your score out of eight? Tell us in the comments.", 3: "How many did you know? Follow for part four.", 4: "What was your score out of eight? Send this to a learner driver.", 5: "How many did you get out of eight? Follow for more signs and signals.", 6: "What was your score out of eight? Send this to a learner driver.", 7: "How many did you get out of eight? Follow for more signs and signals."}
 def lines(n):
     e = EP[n]; return [("intro", e["intro"])] + [(f"s{i+1}", s[3]) for i, s in enumerate(e["signs"])] + [("outro", OUTRO[n])]
 if __name__ == "__main__":

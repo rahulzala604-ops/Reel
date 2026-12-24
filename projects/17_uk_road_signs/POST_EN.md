@@ -1,4 +1,4 @@
-# Post text (English): UK road signs and signals, 6 parts
+# Post text (English): UK road signs and signals, 7 parts
 
 ## Part 1: RED CIRCLES
 
@@ -101,3 +101,20 @@ Contains public sector information licensed under the Open Government Licence v3
 These are original practice questions. This page is not connected to the DVSA.
 
 #roadmarkings #theorytest #ukdrivingtest #learnerdriver #learntodrive
+
+## Part 7: MOTORWAY SIGNS
+
+**YouTube Shorts title:** 8 Motorway & Direction Signs Every UK Learner Should Know #shorts
+
+**Instagram / Facebook caption:**
+Blue, green, brown, yellow. Do you know what the colours mean? 8 signs, 3 seconds each.
+
+How many did you get out of 8? Tell us in the comments.
+
+Answers: 1 Motorway starts here, 2 300 yards to the exit, 3 Do not use this lane, 4 Nearest emergency phone, 5 End of motorway, 6 Primary route, 7 Tourist attraction, 8 Diversion route
+
+Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs, and The Highway Code
+Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
+These are original practice questions. This page is not connected to the DVSA.
+
+#motorway #roadsigns #theorytest #ukdrivingtest #learnerdriver

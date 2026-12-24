@@ -2,20 +2,25 @@
 import { prop } from './props.js';
 import { marking, focus, junction, carAt } from './marks.js';
 import { THREE, W, H, T, S, clamp, ease, pop, rnd, gl, g, renderer, scene, sun, cam, mat, add, flat, box, white, leaves, tree, house, vehicle, F, rr, label, caption, lerp, mix } from '../../tools/drive3d/kit.js';
-const Q = T.signs, GAP = 30, SX = -6.7, SY = 2.75, zs = i => -40 - i * GAP, town = T.place === 'town', GUESS = T.guess;
+const Q = T.signs, GAP = 30, SX = -6.7, SY = 2.75, zs = i => -40 - i * GAP, town = T.place === 'town', mway = T.place === 'motorway', MX = mway ? -.8 : -1.9, // learner car's lane
+   GUESS = T.guess;
 scene.fog.near = 60; scene.fog.far = town ? 200 : 260;
 const imgs = Q.map(q => { if (q.prop || q.mark) { const c = document.createElement('canvas'); c.width = c.height = 540; return c; } const im = new Image(); im.src = q.img; return im; }); // props get their picture from the 3D scene, see ready
 
 // ---------- place ----------
 const strip = (w, x, y, m) => { const o = flat(new THREE.PlaneGeometry(w, 620), m, y); o.position.set(x, y, -150); return o; };
 strip(760, 0, 0, mat(town ? '#7fbf57' : '#86c25a')); strip(10.9, 0, .06, mat('#4a4f57', { roughness: .95 }));
+if (mway) motorway();
 const road = !!Q[0].mark, side = Q.flatMap((q, i) => junction[q.mark] ? [zs(i) - (junction[q.mark][0] + junction[q.mark][1]) / 2] : []), free = z => side.every(s => Math.abs(z - s) > 11); // markings episode: keep houses out of side roads
-for (let z = 140; z > -420; z -= 6) if (!road || z > zs(0) + 16 || z < zs(7) - 16) add(new THREE.PlaneGeometry(.14, 2.6).rotateX(-Math.PI / 2), white, 0, .08, z, scene, false);
+for (let z = 140; z > -420; z -= 6) if (!mway && (!road || z > zs(0) + 16 || z < zs(7) - 16)) add(new THREE.PlaneGeometry(.14, 2.6).rotateX(-Math.PI / 2), white, 0, .08, z, scene, false);
+function motorway() { // hard shoulder, three lanes, central barrier, three lanes the other way
+  const tar = mat('#4a4f57', { roughness: .95 }), rail = mat('#aab0b5', { metalness: .4, roughness: .4 }); strip(18, 14, .055, tar); strip(1.6, 9.4, .07, mat('#8f9a78')); strip(.2, -2.7, .085, white); strip(.2, 8.3, .085, white); strip(.2, 10.5, .085, white); strip(.2, 21.3, .085, white);
+  for (const y of [.55, .8]) { add(box(.08, .16, 620), rail, 9.25, y, -150); add(box(.08, .16, 620), rail, 9.55, y, -150); } for (let z = 130; z > -420; z -= 5) { add(box(.12, .9, .12), rail, 9.4, .45, z, scene, false); for (const x of [1, 4.6, 14.1, 17.7]) if (z % 10 === 0) add(new THREE.PlaneGeometry(.15, 2.4).rotateX(-Math.PI / 2), white, x, .09, z, scene, false); } }
 const cull = [], G = z => { const q = new THREE.Group(); scene.add(q); cull.push([q, z]); return q; }; let n = 0;
 if (town) { for (const s of [-1, 1]) { add(box(.3, .16, 620), mat('#cfd2d0'), s * 5.6, .08, -150); add(box(3, .13, 620), mat('#c9c0b2'), s * 7.2, .065, -150); }
   for (let z = 110; z > -400; z -= 12.5) for (const s of [-1, 1]) if (free(z)) { cull.push([house(s * 18, z, s < 0 ? Math.PI / 2 : -Math.PI / 2, n++), z]); if (n % 2) tree(s * 11, z + 6, .7, G(z)); } }
-else { const hedge = mat('#4f8f3f', { flatShading: true }), hill = ['#79b552', '#8fca60', '#6aa84c', '#b9c95a'].map(c => mat(c)); strip(.16, -5.2, .08, white); strip(.16, 5.2, .08, white);
-  for (let z = 110; z > -400; z -= 7) for (const s of [-1, 1]) { const q = G(z); if (s > 0 || Math.abs(((z + 40) % GAP + GAP) % GAP) > 0) add(box(1.3, 1.1 + rnd() * .3, 6.6), hedge, s * 11, .6, z, q); if (rnd() < .55) tree(s * (13 + rnd() * 12), z, .9 + rnd() * .8, q); if (rnd() < .3) tree(s * (28 + rnd() * 25), z, 1.3 + rnd() * .6, q); }
+else { const hedge = mat('#4f8f3f', { flatShading: true }), hill = ['#79b552', '#8fca60', '#6aa84c', '#b9c95a'].map(c => mat(c)); if (!mway) { strip(.16, -5.2, .08, white); strip(.16, 5.2, .08, white); }
+  for (let z = 110; z > -400; z -= 7) for (const s of [-1, 1]) { const q = G(z); if (s > 0 || Math.abs(((z + 40) % GAP + GAP) % GAP) > 0) add(box(1.3, 1.1 + rnd() * .3, 6.6), hedge, s > 0 && mway ? 27 : s * 11, .6, z, q); if (rnd() < .55) tree((s > 0 && mway ? 16 : 0) + s * (13 + rnd() * 12), z, .9 + rnd() * .8, q); if (rnd() < .3) tree(s * (28 + rnd() * 25), z, 1.3 + rnd() * .6, q); }
   for (let i = 0; i < 16; i++) { const o = add(new THREE.SphereGeometry(40, 28, 14), hill[i % 4], (i % 2 ? 1 : -1) * (75 + rnd() * 50), -26 + rnd() * 6, 60 - i * 32, scene, false); o.scale.set(1.5, .8, 1.3); }
   const farm = house(34, -120, -Math.PI / 2, 3); cull.push([farm, -120]); cull.push([house(-36, -230, Math.PI / 2, 1), -230]); }
 const cloudM = new THREE.MeshBasicMaterial({ color: '#fff', fog: false }), clouds = new THREE.Group(); scene.add(clouds);
@@ -33,12 +38,12 @@ const lampsOff = v => { for (const s of ['l', 'r']) for (const [m, sp] of v.blin
 // ---------- camera ----------
 const near = i => Q[i].mark ? (([x, f, k]) => ({ p: [x * .75, 11 * k, zs(i) - f + 10 * k], l: [x, 0, zs(i) - f + 2.4 * k], f: 56 }))(focus[Q[i].mark]) : signs[i].userData.prop?.person ? { p: [SX + .9, 1.7, zs(i) + 6.3], l: [SX, 1.02, zs(i)], f: 44 } : ({ p: [SX + 1.5, 2.15, zs(i) + 9.3], l: [SX, SY - 1.0, zs(i)], f: 44 });
 const drift = (i, d) => { const c = near(i), u = clamp(d / 7); if (Q[i].mark === 'hazard') { c.p[2] -= u * 8; c.l[2] -= u * 8; } else c.p[2] -= u * .9; return c; }; // slow push-in while a sign is on screen
-const chase = (z, u) => ({ p: [lerp(4.2, 2.6, u), lerp(5.4, 4.3, u), z + lerp(12, 10, u)], l: [-2.2, 1.3, z - 6], f: 52 });
+const CX = mway ? 1.4 : 0, chase = (z, u) => ({ p: [CX + lerp(4.2, 2.6, u), lerp(5.4, 4.3, u), z + lerp(12, 10, u)], l: [CX - 2.2, 1.3, z - 6], f: 52 });
 function state(t) { // camera and car
   if (t < Q[0].a - .9) { const z = 30 - t * 6.5; return [chase(z, ease(t / 5)), z]; }
   const zi = 30 - (Q[0].a - .9) * 6.5; let i = 0; while (i < 7 && t >= Q[i + 1].a - .75) i++;
   if (i === 0 && t < Q[0].a + .55) return [mix(chase(zi, 1), near(0), ease((t - Q[0].a + .9) / 1.45)), zi - (t - Q[0].a + .9) * 9];
-  if (t > S.outro.start - .5) { const z = zs(7) - 6 - (t - S.outro.start + .5) * 6; const u = ease((t - S.outro.start + .5) / 1.2); return [mix(drift(7, S.outro.start - Q[7].a - .5 - .6), { p: [1.6, 4.6, z + 12], l: [-2.2, 3.4, z - 6], f: 54 }, u), z]; }
+  if (t > S.outro.start - .5) { const z = zs(7) - 6 - (t - S.outro.start + .5) * 6; const u = ease((t - S.outro.start + .5) / 1.2); return [mix(drift(7, S.outro.start - Q[7].a - .5 - .6), { p: [CX + 1.6, 4.6, z + 12], l: [CX - 2.2, 3.4, z - 6], f: 54 }, u), z]; }
   const c = near(i); if (i) { const u = ease((t - Q[i].a + .75) / 1.35); if (u < 1) { const m = mix(drift(i - 1, Q[i].a - Q[i - 1].a - .75 - .6), c, u); if (road) return [m, zs(i) - 4]; m.p[0] += Math.sin(u * Math.PI) * 3; m.l[0] += Math.sin(u * Math.PI) * 3.4; m.l[2] -= Math.sin(u * Math.PI) * 6; return [m, zs(i) - 4]; } }
   return [drift(i, t - Q[i].a - .6), zs(i) - 4 - (t - Q[i].a) * 5];
 }
@@ -52,8 +57,8 @@ function fit(txt, max, size, w = 800) { g.font = F(size, w); while (g.measureTex
 function note(y = 1545) { g.font = F(25, 700); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.strokeStyle = 'rgba(8,16,30,.9)'; g.lineWidth = 8; const n = T.note; g.strokeText(n, W / 2, y); g.fillStyle = '#fff'; g.fillText(n, W / 2, y); }
 window.draw = t => {
   const [C, z] = state(t); cam.position.set(...C.p); cam.lookAt(...C.l); cam.fov = C.f; cam.updateProjectionMatrix(); clouds.position.z = C.p[2];
-  me.position.set(-1.9, .08, z); for (const [w, r] of me.wheels) w.rotation.x = z / r; if (road && t > Q[0].a + .3 && t < S.outro.start - .5) { let i = 0; while (i < 7 && t >= Q[i + 1].a - .1) i++; const o = carAt(Q[i].mark, clamp(t - Q[i].a, 0, 12)); me.visible = o !== null; me.position.set(-2.9, .08, zs(i) + (o || 0)); } else me.visible = true;
-  others.forEach((v, i) => { v.visible = !road || t < Q[0].a - .4 || t > S.outro.start; v.position.set(1.9, .08, ((t * 9 + i * 130) % 300) - 330); for (const [w, r] of v.wheels) w.rotation.x = -t * 9 / r; });
+  me.position.set(MX, .08, z); for (const [w, r] of me.wheels) w.rotation.x = z / r; if (road && t > Q[0].a + .3 && t < S.outro.start - .5) { let i = 0; while (i < 7 && t >= Q[i + 1].a - .1) i++; const o = carAt(Q[i].mark, clamp(t - Q[i].a, 0, 12)); me.visible = o !== null; me.position.set(-2.9, .08, zs(i) + (o || 0)); } else me.visible = true;
+  others.forEach((v, i) => { v.visible = !road || t < Q[0].a - .4 || t > S.outro.start; if (mway) { v.rotation.y = i ? Math.PI : 0; v.position.set(i ? 15.9 : 2.8, .08, i ? ((t * 24 + 40) % 260) - 290 : 60 - ((t * 15 + 20) % 330)); } else v.position.set(1.9, .08, ((t * 9 + i * 130) % 300) - 330); for (const [w, r] of v.wheels) w.rotation.x = -t * 9 / r; });
   for (const [q, qz] of cull) q.visible = qz < C.p[2] + 20 && qz > C.p[2] - 170;
   Q.forEach((q, i) => { const o = signs[i], d = t - q.a - GUESS; o.visible = true; const pr = o.userData.prop; if (q.mark) { o.userData.mark(t); return; } if (pr) { pr.update(t); if (!pr.person) o.scale.setScalar(.87 * (d > 0 ? 1 + .08 * Math.sin(clamp(d / .7) * Math.PI) : 1)); return; } o.rotation.y = d > 0 && d < .7 ? ease(d / .7) * Math.PI * 2 : Math.sin(t * 1.6) * .05; const k = d > 0 ? 1 + .1 * Math.sin(clamp(d / .7) * Math.PI) : 1; o.scale.setScalar(k); });
   const e = 24, sc = sun.shadow.camera, fz = C.p[2] - 12; sc.left = sc.bottom = -e; sc.right = sc.top = e; sc.near = 1; sc.far = 200; sc.updateProjectionMatrix(); sun.position.set(30, 70, fz + 44); sun.target.position.set(-3, 0, fz); sun.target.updateMatrixWorld();
