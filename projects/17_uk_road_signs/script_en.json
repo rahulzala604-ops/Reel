@@ -325,6 +325,71 @@
      "spoken": "How many did you get out of eight? Follow for more signs and signals."
     }
    ]
+  },
+  {
+   "take": "E6",
+   "lines": [
+    {
+     "id": 600,
+     "key": "6:intro",
+     "text": "The road is talking to you. Can you read these eight markings?",
+     "spoken": "The road is talking to you. Can you read these eight markings?"
+    },
+    {
+     "id": 601,
+     "key": "6:s1",
+     "text": "Give way to traffic on the main road. The triangle warns you just before the line.",
+     "spoken": "Give way to traffic on the main road. The triangle warns you just before the line."
+    },
+    {
+     "id": 602,
+     "key": "6:s2",
+     "text": "When the lines get longer and the gaps get shorter, there is a hazard ahead.",
+     "spoken": "When the lines get longer and the gaps get shorter, there is a hazard ahead."
+    },
+    {
+     "id": 603,
+     "key": "6:s3",
+     "text": "The line nearer to you is broken, so you may cross to overtake, if it is safe.",
+     "spoken": "The line nearer to you is broken, so you may cross to overtake, if it is safe."
+    },
+    {
+     "id": 604,
+     "key": "6:s4",
+     "text": "The line nearer to you is solid, so do not cross it. There are only a few exceptions, like passing a stationary vehicle.",
+     "spoken": "The line nearer to you is solid, so do not cross it. There are only a few exceptions, like passing a stationary vehicle."
+    },
+    {
+     "id": 605,
+     "key": "6:s5",
+     "text": "Chevrons with solid edges. You must not enter, except in an emergency.",
+     "spoken": "Chevrons with solid edges. You must not enter, except in an emergency."
+    },
+    {
+     "id": 606,
+     "key": "6:s6",
+     "text": "Do not enter until your exit is clear. You may wait in the box to turn right, if only oncoming traffic is stopping you.",
+     "spoken": "Do not enter until your exit is clear. You may wait in the box to turn right, if only oncoming traffic is stopping you."
+    },
+    {
+     "id": 607,
+     "key": "6:s7",
+     "text": "Double yellow lines mean no waiting at any time, even if there is no sign.",
+     "spoken": "Double yellow lines mean no waiting at any time, even if there is no sign."
+    },
+    {
+     "id": 608,
+     "key": "6:s8",
+     "text": "Never park on the zigzag lines, and never overtake the moving vehicle nearest the crossing.",
+     "spoken": "Never park on the zigzag lines, and never overtake the moving vehicle nearest the crossing."
+    },
+    {
+     "id": 609,
+     "key": "6:outro",
+     "text": "What was your score out of eight? Send this to a learner driver.",
+     "spoken": "What was your score out of eight? Send this to a learner driver."
+    }
+   ]
   }
  ]
 }

@@ -49,8 +49,19 @@ EP = {
   ("@stopfront", ["Come forward", "Turn right", "Stop"], 2, "A raised arm facing you means stop. You must obey signals from police officers.", "Officer facing you"),
   ("@stopback", ["Drive past", "Stop behind the officer", "Turn left"], 1, "Stop. This signal is for traffic coming from behind the officer.", "Officer facing away from you"),
   ("@beckon", ["Come forward", "Slow down", "Stop here"], 0, "The officer is waving you on. Move forward when it is safe.", "Officer facing you, waving")]),
+ # Part 6: "#name" is a marking drawn on the road in marks.js.
+ 6: dict(title="ROAD MARKINGS", sub="Can you read the road?", intro="The road is talking to you. Can you read these eight markings?", place="town", word="MARKING",
+  note="Rules: Highway Code, gov.uk © Crown copyright · Open Government Licence v3.0", signs=[
+  ("#giveway", ["Stop every time", "Give way", "No entry"], 1, "Give way to traffic on the main road. The triangle warns you just before the line.", "Double broken lines across your lane"),
+  ("#hazard", ["Hazard ahead", "Overtake now", "Road is ending"], 0, "When the lines get longer and the gaps get shorter, there is a hazard ahead.", "The centre line gets longer"),
+  ("#broken", ["Never cross it", "Park here", "Cross only if it is safe"], 2, "The line nearer to you is broken, so you may cross to overtake, if it is safe.", "Broken line on your side"),
+  ("#solid", ["Do not cross it", "Cross to overtake cars", "Bus lane"], 0, "The line nearer to you is solid, so do not cross it. There are only a few exceptions, like passing a stationary vehicle.", "Solid line on your side"),
+  ("#chevron", ["Overtaking lane", "Emergencies only", "Waiting area"], 1, "Chevrons with solid edges. You must not enter, except in an emergency.", "Chevrons with solid edges"),
+  ("#box", ["Wait in the box", "Parking space", "Enter only if your exit is clear"], 2, "Do not enter until your exit is clear. You may wait in the box to turn right, if only oncoming traffic is stopping you.", "Yellow box junction"),
+  ("#yellow", ["No waiting at any time", "No waiting at night", "Loading bay"], 0, "Double yellow lines mean no waiting at any time, even if there is no sign.", "Double yellow lines"),
+  ("#zigzag", ["Short stops only", "No parking, no overtaking", "School entrance"], 1, "Never park on the zigzag lines, and never overtake the moving vehicle nearest the crossing.", "White zigzag lines")]),
 }
-OUTRO = {1: "How many did you get out of eight? Follow for part two.", 2: "What was your score out of eight? Tell us in the comments.", 3: "How many did you know? Follow for part four.", 4: "What was your score out of eight? Send this to a learner driver.", 5: "How many did you get out of eight? Follow for more signs and signals."}
+OUTRO = {1: "How many did you get out of eight? Follow for part two.", 2: "What was your score out of eight? Tell us in the comments.", 3: "How many did you know? Follow for part four.", 4: "What was your score out of eight? Send this to a learner driver.", 5: "How many did you get out of eight? Follow for more signs and signals.", 6: "What was your score out of eight? Send this to a learner driver."}
 def lines(n):
     e = EP[n]; return [("intro", e["intro"])] + [(f"s{i+1}", s[3]) for i, s in enumerate(e["signs"])] + [("outro", OUTRO[n])]
 if __name__ == "__main__":

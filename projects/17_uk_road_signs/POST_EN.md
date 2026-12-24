@@ -1,4 +1,4 @@
-# Post text (English): UK road signs and signals, 5 parts
+# Post text (English): UK road signs and signals, 6 parts
 
 ## Part 1: RED CIRCLES
 
@@ -84,3 +84,20 @@ Contains public sector information licensed under the Open Government Licence v3
 These are original practice questions. This page is not connected to the DVSA.
 
 #trafficlights #theorytest #ukdrivingtest #learnerdriver #learntodrive
+
+## Part 6: ROAD MARKINGS
+
+**YouTube Shorts title:** Can You Read the Road? 8 UK Road Markings for Your Theory Test #shorts
+
+**Instagram / Facebook caption:**
+The road is talking to you. 8 markings, 3 seconds each.
+
+How many did you get out of 8? Tell us in the comments.
+
+Answers: 1 Give way, 2 Hazard ahead, 3 Cross only if it is safe, 4 Do not cross it, 5 Emergencies only, 6 Enter only if your exit is clear, 7 No waiting at any time, 8 No parking, no overtaking
+
+Source: The Highway Code, gov.uk/guidance/the-highway-code/road-markings
+Contains public sector information licensed under the Open Government Licence v3.0.
+These are original practice questions. This page is not connected to the DVSA.
+
+#roadmarkings #theorytest #ukdrivingtest #learnerdriver #learntodrive
