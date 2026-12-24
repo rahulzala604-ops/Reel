@@ -7,6 +7,6 @@ for n in "$@"; do O=final/UK_Theory_$n.mp4; python3 soundtrack.py "$n"; export T
   N=$(python3 -c "import json;print(int(json.load(open('$TIMING'))['duration']*30))"); M=$((N/2))
   node render.js video 0 $M build/a$n.mp4 > build/a$n.log 2>&1 & A=$!; node render.js video $M $N build/b$n.mp4 > build/b$n.log 2>&1 & B=$!; wait $A; wait $B
   printf "file a$n.mp4\nfile b$n.mp4\n" > build/l$n.txt
-  ffmpeg -y -v error -f concat -i build/l$n.txt -i audio/mix_$n.wav -vf "scale=in_color_matrix=bt601:in_range=tv:out_color_matrix=bt709:out_range=tv,format=yuv420p" -c:v libx264 -preset veryfast -crf 17 -color_primaries bt709 -color_trc bt709 -colorspace bt709 -color_range tv -af loudnorm=I=-14:TP=-1.5,aresample=48000 -c:a aac -b:a 192k -shortest -movflags +faststart $O
+  ffmpeg -y -v error -f concat -i build/l$n.txt -i audio/mix_$n.wav -vf "scale=in_color_matrix=bt601:in_range=tv:out_color_matrix=bt709:out_range=tv,format=yuv420p" -c:v libx264 -preset veryfast -crf 17 -color_primaries bt709 -color_trc bt709 -colorspace bt709 -color_range tv -af loudnorm=I=-14:TP=-2,aresample=48000 -c:a aac -b:a 192k -shortest -movflags +faststart $O
   echo "$O frames wanted $N, got $(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $O)"
 done

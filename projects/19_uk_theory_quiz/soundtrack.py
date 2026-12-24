@@ -14,6 +14,7 @@ def chunks(s, m=26):
                 if max(map(len, p)) <= m: k = sum((len(x) - len(q) / n) ** 2 - 60 * x.endswith(",") for x in p); best = min(best or (1e9,), (k, p))
             if best: out += best[1]; break
     return [re.sub(r"[.,]$", "", c) for c in out]
+SHOW = lambda q: q.replace("D V L A", "DVLA").replace("C P R", "CPR").replace("sorn", "SORN")  # said letter by letter, shown as one word
 t = .25; T = []; V = []; Q = []
 for i, (k, s) in enumerate(lines(n)):
     x, r = sf.read(f"audio/en/{n * 100 + i:02d}.wav"); x = x if x.ndim == 1 else x[:, 0]; assert r == SR
@@ -24,7 +25,7 @@ for i, (k, s) in enumerate(lines(n)):
     c = chunks(s); W = [w[1] for w in words[f"{n}:{k}"]]; tot = sum(len(q) + 2 for q in c); cu = []; wi = 0; ch = 0
     for q in c:
         cu.append(round(t + ((max(0, W[wi] - a / SR) if wi else 0) if len(W) == len(s.split()) else ch / tot * d), 3)); wi += len(q.split()); ch += len(q) + 2
-    T.append(dict(key=k, start=round(t, 3), end=round(t + d, 3), cap=c, cues=cu)); V.append((t, x)); t += d + (.55 if k[0] == "s" else .5)
+    T.append(dict(key=k, start=round(t, 3), end=round(t + d, 3), cap=[SHOW(q) for q in c], cues=cu)); V.append((t, x)); t += d + (.55 if k[0] == "s" else .5)
 dur = round(t + 2.2, 2); json.dump(dict(duration=dur, guess=GUESS, icons={x: "data:image/png;base64," + base64.b64encode(open(f"../17_uk_road_signs/signs/{x}.png", "rb").read()).decode() for x in ("545", "601.1")}, topic=E["topic"], tips=[q.get("tip") for q in E["signs"]], title=E["title"], sub=E["sub"], note="Rules: Highway Code, gov.uk © Crown copyright · Open Government Licence v3.0", lines=T, signs=Q), open(f"timing_{n}.json", "w"))
 N = int(dur * SR) + SR; voice, fx, mus = np.zeros(N), np.zeros(N), np.zeros(N); rng = np.random.default_rng(3)
 def put(b, t, x, g=1.0):
