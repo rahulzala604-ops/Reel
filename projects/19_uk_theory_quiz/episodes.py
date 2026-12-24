@@ -106,10 +106,10 @@ EP = {
   Q("snake", "Rule 98", "Your trailer starts to swing.", ["Brake hard", "Ease off the accelerator", "Speed up"], 1, "Trailer swings: ease off", "Ease off the accelerator, and slow down gently. Never brake hard."),
   Q("heavy", "Rule 98", "Where do heavy items go in a trailer?", ["Over the axle", "At the back", "All on one side"], 0, "Heavy items: over the axle", "Over the axle, with the weight spread evenly. This helps to stop it swinging."),
   Q("under14", "Rule 100", "Seat belts for under 14s. Who must check?", ["The child", "The other passengers", "The driver"], 2, "Under 14: driver checks belts", "The driver. You must make sure they wear a belt, or use a child seat."),
-  Q("childseat", "Rule 100", "Child seat is needed below which height?", ["1 metre", "1.35 metres", "1.6 metres"], 1, "Under 1.35 m: child seat", "One point three five metres. The seat must suit the child's weight."),
+  Q("childseat", "Rule 100", "Child seat is needed below which height?", ["1 metre", "1.35 metres", "1.6 metres"], 1, "Child seat: to 1.35 m or 12", "One point three five metres. Or until they turn twelve, whichever comes first."),
   Q("airbag", "Rule 101", "Baby seat facing back, in the front?", ["Never with an active airbag", "Always safe", "Only on short trips"], 0, "Rear-facing seat: no airbag", "Never with an active airbag. In a crash, it could seriously hurt the baby."),
   Q("dog", "Rule 57", "How should a dog travel in your car?", ["On your lap", "Loose in the back", "Held by a harness or cage"], 2, "Dogs: harness or cage", "In a harness, a carrier or a cage. So it cannot distract or hurt anyone."),
-  Q("loadtyre", "Annex 6", "Heavy load in the car. Check the...", ["Radio", "Tyre pressures", "Sun visors"], 1, "Heavy load: tyre pressures", "Tyre pressures. They must be right for the load, so look in the handbook."),
+  Q("loadtyre", "Annex 6", "Heavy load in the car. Check the...", ["Radio", "Tyre pressures", "Sun visors"], 1, "Heavy load: tyre pressures", "The tyre pressures. They must be right for the load, so look in the handbook."),
   Q("secure", "Rule 98", "Things on your roof rack must be...", ["Tied down securely", "Only a bit loose", "Held by a passenger"], 0, "Loads: tie them down", "Tied down securely. And nothing may stick out dangerously.")]),
 }
 OUTRO = "How many did you get out of eight? Follow for the next topic."

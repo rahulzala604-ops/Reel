@@ -266,7 +266,7 @@ Do you know how to load a car safely? Try these eight questions. How many did yo
 ✅ Trailer swings: ease off
 ✅ Heavy items: over the axle
 ✅ Under 14: driver checks belts
-✅ Under 1.35 m: child seat
+✅ Child seat: to 1.35 m or 12
 ✅ Rear-facing seat: no airbag
 ✅ Dogs: harness or cage
 ✅ Heavy load: tyre pressures

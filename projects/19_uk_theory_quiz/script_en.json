@@ -746,8 +746,8 @@
     {
      "id": 1204,
      "key": "12:s4",
-     "text": "One point three five metres. The seat must suit the child's weight.",
-     "spoken": "One point three five metres. The seat must suit the child's weight."
+     "text": "One point three five metres. Or until they turn twelve, whichever comes first.",
+     "spoken": "One point three five metres. Or until they turn twelve, whichever comes first."
     },
     {
      "id": 1205,
@@ -764,8 +764,8 @@
     {
      "id": 1207,
      "key": "12:s7",
-     "text": "Tyre pressures. They must be right for the load, so look in the handbook.",
-     "spoken": "Tyre pressures. They must be right for the load, so look in the handbook."
+     "text": "The tyre pressures. They must be right for the load, so look in the handbook.",
+     "spoken": "The tyre pressures. They must be right for the load, so look in the handbook."
     },
     {
      "id": 1208,
