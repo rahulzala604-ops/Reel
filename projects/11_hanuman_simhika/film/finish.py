@@ -14,11 +14,15 @@ TA, TG = title(); yy, xx = np.mgrid[0:HH, 0:W].astype('f4'); VIG = 1 - .42 * np.
 GR = np.random.default_rng(0).normal(0, 1, (8, HH, W)).astype('f4'); GR = np.stack([gaussian_filter(g, .8) for g in GR]) * .022
 def raw(s, i): return Image.open(f'{B}/frames/{s}/{i - i % st:04d}.png').convert('RGB')
 def ss(a, b, x): t = np.clip((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t)
+def bloom(hi):
+    """Wide glows are blurred on a quarter-size copy: same look, much faster."""
+    h, w = hi.shape[:2]; q = hi.reshape(h // 4, 4, w // 4, 4, 3).mean((1, 3)); wide = gaussian_filter(q, (4.5, 4.5, 0)) * .5 + gaussian_filter(q, (12.5, 12.5, 0)) * .5
+    up = np.stack([np.asarray(Image.fromarray(wide[..., c]).resize((w, h), Image.BICUBIC)) for c in range(3)], -1); return gaussian_filter(hi, (5, 5, 0)) * .45 + up
 def frame(n, s, i):
     im = raw(s, i); t = i / FPS
     if s == 's9' and i < 10: im = Image.blend(raw('s8', int(LEN['s8'] * FPS) - 1), im, (i + 1) / 11)
     if s == 's10' and i < 10: im = Image.blend(raw('s9', int(LEN['s9'] * FPS) - 1), im, (i + 1) / 11)
-    sm = np.asarray(im, 'f4') / 255; hi = np.clip(sm - .62, 0, 1) * 1.6; bl = sum(gaussian_filter(hi, (r, r, 0)) * w for r, w in ((5, .45), (18, .5), (50, .5)))
+    sm = np.asarray(im, 'f4') / 255; hi = np.clip(sm - .62, 0, 1) * 1.6; bl = bloom(hi)
     up = np.asarray(im.resize((W, HH), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2.2, 60, 2)), 'f4') / 255
     b = np.asarray(Image.fromarray((np.clip(bl, 0, 1) * 255).astype('u1')).resize((W, HH), Image.BICUBIC), 'f4') / 255
     x = 1 - (1 - up) * (1 - b * np.array([1, .86, .66], 'f4')); x = x * VIG; x = x + (x * x * (3 - 2 * x) - x) * .25; k = 1.0
@@ -37,7 +41,7 @@ def star(j): return frame(*j)
 if __name__ == '__main__':
     from multiprocessing import Pool
     J = [(n, *f) for n, f in enumerate(tl())]; out = sys.argv[1]
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{HH}', '-r', str(FPS), '-i', '-', '-i', f'{H}/../audio/score.wav', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=14', '-ar', '48000', '-c:v', 'libx264', '-crf', '18', '-preset', 'fast', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{HH}', '-r', str(FPS), '-i', '-', '-i', f'{H}/../audio/score.wav', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=14', '-ar', '48000', '-c:v', 'libx264', '-crf', '20', '-maxrate', '12M', '-bufsize', '24M', '-preset', 'fast', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     with Pool(4) as q:
         for b in q.imap(star, J, chunksize=4): p.stdin.write(b)
     p.stdin.close(); p.wait()
