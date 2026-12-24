@@ -110,8 +110,26 @@ EP = {
 OUTRO = "Practise it with your instructor. And follow for the next lesson."
 def lines(n):
     e = EP[n]; return [("intro", e["intro"])] + [(f"s{i+1}", s["say"]) for i, s in enumerate(e["steps"])] + [("outro", OUTRO)]
+# ---- the long 16:9 video: part 0 opens it, and every lesson ends with its own line instead of OUTRO ----
+OPEN = dict(topic="THE WHOLE TEST", title="THE DRIVING TEST", sub="Start to finish, in 12 parts", kind="", intro="The UK practical driving test, explained from start to finish.", steps=[
+  S("drive", "In this video", "The safety questions, every manoeuvre, the emergency stop, and the mistakes that make people fail.", [], TEST)])
+RECAP = {0: "Twelve short parts. Jump to the one you need, or watch them all.",
+ 1: "Remember these eight. Now, let's look at the tell me questions.", 2: "Remember these seven. There are seven more.",
+ 3: "That is all fourteen tell me questions. Next, the show me questions.", 4: "Those are the seven show me questions. Now, let's start driving.",
+ 5: "Keep these seven in mind. Next, the parallel park.", 6: "Here are the seven steps again. Next, reversing into a parking bay.",
+ 7: "Take a look at all seven steps. Next, driving forward into a bay.", 8: "That is the forward bay park. Next, pulling up on the right.",
+ 9: "Here is the full list. Next, the emergency stop.", 10: "Remember these seven steps. Next, the mistakes that make people fail.",
+ 11: "Check yourself against this list. Last part, how the examiner marks you.", 12: "That is the whole test. Practise each part with your instructor, and good luck on the day."}
+PARTS = ["How the test works", "Tell me questions 1 to 7", "Tell me questions 8 to 14", "Show me questions", "Moving off and stopping", "Parallel park", "Reverse bay park", "Forward bay park", "Pull up on the right", "Emergency stop", "Top 10 mistakes", "Faults and result"]
+def ep(n): return EP[n] if n else OPEN
+def wide_lines(n):
+    """[(key, text, wav name)] of part n of the long video"""
+    L = lines(n) if n else [("intro", OPEN["intro"]), ("s1", OPEN["steps"][0]["say"]), ("outro", "")]
+    return [(k, t, f"{n * 100 + i:02d}") if k != "outro" else (k, RECAP[n], f"{n * 100 + 50}" if n else "50") for i, (k, t) in enumerate(L)]
 if __name__ == "__main__":
     json.dump({"title": "UK practical test", "takes": [{"take": f"E{n}", "lines": [{"id": n * 100 + i, "key": f"{n}:{k}", "text": t, "spoken": t} for i, (k, t) in enumerate(lines(n))]} for n in EP]}, open("script_en.json", "w"), indent=1)
+    new = {int(w): t for n in RECAP for k, t, w in wide_lines(n) if k == "outro" or not n}
+    json.dump({"title": "UK practical test, long video", "takes": [{"take": "wide", "lines": [{"id": i, "text": t, "spoken": t} for i, t in new.items()]}]}, open("script_wide.json", "w"), indent=1)
     for n, e in EP.items():
         for s in e["steps"]: assert len(s["t"]) <= 32 and len(s["tip"]) <= 34 and all(len(p) <= 30 for p in s["pts"]), s
         L = lines(n); print(n, e["topic"], len(L), "lines, about", round(sum(len(t) / 15.5 + .7 for _, t in L) + e.get("think", 0) * len(e["steps"]) + 2.5), "s")

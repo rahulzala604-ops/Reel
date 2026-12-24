@@ -4,6 +4,7 @@
 
 Files: `lessons.py` steps and spoken lines, `scenes.js` one small 3D scene per step, `moves.js` the five manoeuvres (one continuous scene each), `drive.js` a car that really steers, `icons.js` dashboard symbols, `scene.js` the lesson on top. The world builder comes from `../19_uk_theory_quiz`.
 Build: record with `tools/voicestudio_batch.py`, then `python3 words.py N` and `bash build.sh N`. `node render.js info` prints the smallest gap between the learner car and everything else.
+Long 16:9 video: record `script_wide.json`, `python3 words.py wide`, then `bash build_wide.sh` (all 12 lessons in one file, text panel on the left, chapter times in `POST_LONG.md`).
 
 ## 1. How it works
 
