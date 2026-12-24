@@ -82,7 +82,7 @@ EP = {
   S("e1", "Will you get it?", "The examiner asks for it in about one test in seven.", ["About 1 test in 7"], DT1, "About 1 test in 7"),
   S("e2", "Wait for the signal", "The examiner explains it first. Then drive normally, and wait for the signal.", ["Drive normally", "Wait for the signal"], RES, "Wait for the signal"),
   S("e3", "Brake at once", "Stop! Brake at once, firmly. But try not to lock the wheels.", ["Brake at once", "Do not lock the wheels"], HC + "118", "Brake at once, firmly"),
-  S("e4", "Keep it straight", "Keep both hands on the wheel, and keep the car straight.", ["Both hands on the wheel", "Keep straight"], RES, "Both hands, stay straight"),
+  S("e4", "Keep it straight", "Keep both hands on the wheel, and keep the car straight.", ["Both hands on the wheel", "Keep straight"], HC + "160", "Both hands, stay straight"),
   S("e5", "Make the car safe", "Once you have stopped, put the handbrake on, and select neutral.", ["Handbrake on", "Neutral"], DT1, "Handbrake on, neutral"),
   S("e6", "Look all around", "Before you move, look all around. You are not at the side of the road, so check both blind spots.", ["Both sides", "Both blind spots"], HC + "159", "Check both blind spots"),
   S("e7", "Drive on", "When it is safe, move off again.", ["Only when it is safe"], HC + "159", "Move off when safe")]),
@@ -100,7 +100,7 @@ EP = {
  12: dict(topic="FAULTS AND RESULT", title="PASS OR FAIL?", sub="How the examiner marks you", kind="POINT", intro="How does the examiner decide if you pass or fail?", steps=[
   S("x1", "The driving fault", "There are three kinds of fault. A driving fault is small, and not dangerous.", ["Small, not dangerous"], TEST, "Driving fault: small"),
   S("x2", "How many can you have?", "You can make up to fifteen driving faults, and still pass.", ["Up to 15 is a pass"], TEST, "15 driving faults: still a pass"),
-  S("x3", "The same one again?", "But if you keep making the same one, it can become a serious fault.", ["Do not repeat it"], TEST, "Do not repeat the same one"),
+  S("x3", "The same one again?", "But if you keep making the same one, it can become a serious fault.", ["Do not repeat it"], "dt11", "Do not repeat the same one"),
   S("x4", "The serious fault", "A serious fault is something that could be dangerous. Just one, and you fail.", ["Could be dangerous", "1 is a fail"], TEST, "1 serious fault: fail"),
   S("x5", "The dangerous fault", "A dangerous fault means real danger to people or property. Just one, and you fail.", ["Real danger", "1 is a fail"], TEST, "1 dangerous fault: fail"),
   S("x6", "A wrong turn?", "A wrong turn is not a fault. The examiner helps you back to the route.", ["Not a fault", "Stay calm"], TEST, "Wrong turn: not a fault"),

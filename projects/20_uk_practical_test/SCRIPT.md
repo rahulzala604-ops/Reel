@@ -121,7 +121,7 @@ Build: record with `tools/voicestudio_batch.py`, then `python3 words.py N` and `
 | 1 | Will you get it? | The examiner asks for it in about one test in seven. | [Examiner guidance DT1, car test](https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test) |
 | 2 | Wait for the signal | The examiner explains it first. Then drive normally, and wait for the signal. | [Understanding your result](https://www.gov.uk/guidance/understanding-your-driving-test-result/car-driving-test) |
 | 3 | Brake at once | Stop! Brake at once, firmly. But try not to lock the wheels. | [Highway Code rule 118](https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158) |
-| 4 | Keep it straight | Keep both hands on the wheel, and keep the car straight. | [Understanding your result](https://www.gov.uk/guidance/understanding-your-driving-test-result/car-driving-test) |
+| 4 | Keep it straight | Keep both hands on the wheel, and keep the car straight. | [Highway Code rule 160](https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203) |
 | 5 | Make the car safe | Once you have stopped, put the handbrake on, and select neutral. | [Examiner guidance DT1, car test](https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test) |
 | 6 | Look all around | Before you move, look all around. You are not at the side of the road, so check both blind spots. | [Highway Code rule 159](https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203) |
 | 7 | Drive on | When it is safe, move off again. | [Highway Code rule 159](https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203) |
@@ -147,7 +147,7 @@ Build: record with `tools/voicestudio_batch.py`, then `python3 words.py N` and `
 |---|---|---|---|
 | 1 | The driving fault | There are three kinds of fault. A driving fault is small, and not dangerous. | [What happens during the test](https://www.gov.uk/driving-test/what-happens-during-test) |
 | 2 | How many can you have? | You can make up to fifteen driving faults, and still pass. | [What happens during the test](https://www.gov.uk/driving-test/what-happens-during-test) |
-| 3 | The same one again? | But if you keep making the same one, it can become a serious fault. | [What happens during the test](https://www.gov.uk/driving-test/what-happens-during-test) |
+| 3 | The same one again? | But if you keep making the same one, it can become a serious fault. | [Examiner guidance DT1, marking](https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/11-guide-to-assessment-and-marking) |
 | 4 | The serious fault | A serious fault is something that could be dangerous. Just one, and you fail. | [What happens during the test](https://www.gov.uk/driving-test/what-happens-during-test) |
 | 5 | The dangerous fault | A dangerous fault means real danger to people or property. Just one, and you fail. | [What happens during the test](https://www.gov.uk/driving-test/what-happens-during-test) |
 | 6 | A wrong turn? | A wrong turn is not a fault. The examiner helps you back to the route. | [What happens during the test](https://www.gov.uk/driving-test/what-happens-during-test) |

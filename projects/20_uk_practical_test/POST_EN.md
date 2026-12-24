@@ -245,6 +245,7 @@ https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-
 https://www.gov.uk/guidance/understanding-your-driving-test-result/car-driving-test
 https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158
 https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203
+https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203
 
 #UKDrivingTest #PracticalTest #LearnerDriver #LearnToDrive #DrivingLessons
 
@@ -295,5 +296,6 @@ Practise with your instructor. Follow for the next lesson.
 
 Source: DVSA guidance on gov.uk. Contains public sector information licensed under the Open Government Licence v3.0. Not connected to DVSA.
 https://www.gov.uk/driving-test/what-happens-during-test
+https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/11-guide-to-assessment-and-marking
 
 #UKDrivingTest #PracticalTest #LearnerDriver #LearnToDrive #DrivingLessons
