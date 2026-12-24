@@ -1,0 +1,23 @@
+# NN|Roman caption, / = new caption
+01|Chacha, mera TEST agle hafte hai! / Kuch yaad nahi ho raha!
+02|Ratto mat beta, SAMJHO! / 6 SAWAAL, 6 KAHAANIYAN. / Aap bhi saath mein SCORE gino!
+03|Sawaal 1. / UK mein kitne DESH hain?
+04|TEEN! England, Scotland, Wales!
+05|GALAT! 4 hain. / Ye teen milkar / GREAT BRITAIN bante hain. / Isme NORTHERN IRELAND jodo, / tab banta hai UK.
+06|Sawaal 2. / King Henry the EIGHTH ne / kitni SHAADIYAN ki?
+07|CHHE! Itni himmat!
+08|SAHI! Use BETA chahiye tha. / POPE ne pehli shaadi / khatam karne se mana kiya, / toh Henry ROME se alag hokar, / khud CHURCH OF ENGLAND / ka mukhiya ban gaya!
+09|Sawaal 3. Auraton ko / mardon ke BARABAR vote ka haq / kab mila?
+10|1918?
+11|Yahin sab FASTE hain! / 1918 mein sirf / 30 SAAL se upar ki / KUCH auraton ko vote mila. / BARABARI mili 1928 mein, / jab dono ki umar 21 hui.
+12|Sawaal 4. Parliament ke / kis HOUSE ko JANTA chunti hai?
+13|House of COMMONS!
+14|Shabash! COMMONS yaani aam log. / Aap VOTE dekar / apna MP chunte ho. / House of LORDS ko / janta NAHI chunti.
+15|Sawaal 5. SCOTLAND ke / PATRON SAINT kaun hain?
+16|Saint... PATRICK?
+17|Nahi, Saint ANDREW! / PATRICK Northern Ireland ke hain, / DAVID Wales ke, / aur GEORGE England ke.
+18|AAKHRI sawaal. / NHS kab shuru hua?
+19|1948!
+20|Bilkul! Doosre WORLD WAR ke / 3 SAAL baad. / Soch ye thi ki / ILAAJ sabko mile, / chahe jeb mein PAISE / hon ya nahi.
+21|Ab SAMAJH aaya Chacha!
+22|6 mein se aapke KITNE SAHI? / COMMENT mein likho! / Aur agla part chahiye, / toh FOLLOW kar lo.
