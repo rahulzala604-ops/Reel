@@ -1,8 +1,9 @@
 // node render.js            -> build/video.mp4 (4 browsers at once)
 // node render.js 3.2 7 ...  -> build/still_<t>.jpg
 const { chromium } = require('playwright'), { spawn, execFileSync } = require('child_process'), fs = require('fs'), os = require('os');
-const J = JSON.parse(fs.readFileSync(__dirname + '/timeline.json')), N = Math.floor(J.end * J.fps), B = __dirname + '/build/';
-async function page() { const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1080, height: 1920 } }); p.on('pageerror', e => { console.error(e); process.exit(1) }); await p.goto('file://' + __dirname + '/reel.html'); await p.evaluate(async j => { J = j; await Promise.all(['700 20px M', '900 20px M', '20px A'].map(f => document.fonts.load(f))) }, J); return [b, p] }
+const D = process.env.REEL_DIR ? require('path').resolve(process.env.REEL_DIR) : __dirname;  // another project can reuse this renderer
+const J = JSON.parse(fs.readFileSync(D + '/timeline.json')), N = Math.floor(J.end * J.fps), B = D + '/build/';
+async function page() { const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1080, height: 1920 } }); p.on('pageerror', e => { console.error(e); process.exit(1) }); await p.goto('file://' + D + '/reel.html'); await p.evaluate(async j => { J = j; await Promise.all(['700 20px M', '900 20px M', '20px A'].map(f => document.fonts.load(f))) }, J); return [b, p] }
 const shot = async (p, t) => { await p.evaluate(t => draw(t), t); return p.screenshot({ type: 'jpeg', quality: 93 }) };
 (async () => {
   const st = process.argv.slice(2).map(Number);
@@ -14,5 +15,5 @@ const shot = async (p, t) => { await p.evaluate(t => draw(t), t); return p.scree
     ff.stdin.end(); await new Promise(r => ff.on('close', r)); await b.close();
   }));
   fs.writeFileSync(B + 'l.txt', [...Array(W)].map((_, k) => `file 'p${k}.mp4'\n`).join(''));
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', B + 'l.txt', '-i', __dirname + '/audio/mix.wav', '-c:v', 'libx264', '-preset', 'fast', '-crf', '18', '-pix_fmt', 'yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-shortest', '-movflags', '+faststart', __dirname + '/final/Riya_Ka_Reply_2D.mp4']);
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', B + 'l.txt', '-i', D + '/audio/mix.wav', '-c:v', 'libx264', '-preset', 'fast', '-crf', '18', '-pix_fmt', 'yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-shortest', '-movflags', '+faststart', D + '/final/' + (J.name || 'Riya_Ka_Reply_2D') + '.mp4']);
 })();

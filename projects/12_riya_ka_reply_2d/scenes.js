@@ -59,7 +59,7 @@ function head(o, t) {
   s += g(-74, -82 - br[0] * 24, 1, (o.browA || [0, 0])[0], L('M-44,6 Q-4,-16 42,2', f ? OUT : hair, bw)) + g(74, -82 - br[1] * 24, 1, (o.browA || [0, 0])[1], L('M-42,2 Q4,-16 44,6', f ? OUT : hair, bw));
   if (!f) s += L('M88,-104 l12,28', skin, 9);
   s += L('M4,14 C20,44 26,66 2,68', OUT, 7) + mouth(o.mouth, o.mo ?? t);
-  if (f) s += C(-104, 84, 7, '#2b1520');
+  if (f && o.mole !== 0) s += C(o.mole ? 104 : -104, 84, o.mole ? 9 : 7, '#2b1520');
   if (o.tear != null) { const k = (t * .8 + o.tear) % 1; s += P(`M${-92},${36 + k * 110} q-16,28 0,36 q16,-8 0,-36Z`, '#a9e0ff', 5, OUT, `opacity="${k > .85 ? (1 - k) / .15 : 1}"`) + L('M-112,44 q18,12 38,6', '#a9e0ff', 6) }
   if (o.sweat) { const k = (t * .7) % 1; s += P(`M132,${-120 + k * 80} q-16,28 0,36 q16,-8 0,-36Z`, '#a9e0ff', 5) }
   if (f) {
@@ -102,7 +102,7 @@ const phoneBack = () => R(-62, -108, 124, 216, '#1b2233', 24, 8) + C(-30, -72, 1
 const gift = (x = 0) => R(-70, -46, 140, 100, '#d23b45', 10, 8) + R(-80, -66, 160, 36, '#e5525a', 8, 8) + R(-12, -66, 24, 120, '#ffcf5a', 0, 6) + P('M0,-66 C-50,-120 -70,-80 0,-66 C50,-120 70,-80 0,-66Z', '#ffcf5a', 7);
 function person(o, t) {  // o.x,o.y = head centre
   const br = S(t * 2.1 + (o.seed || 0)) * 5, tl = (o.tilt || 0) + S(t * 1.2 + (o.seed || 0)) * 1.6, sh = o.shake ? S(t * 70) * o.shake : 0;
-  return g(o.x + sh, o.y, o.s, o.lean || 0, (o.who == 'riya' ? g(0, br, 1, tl * .5, hairBack(t)) : '') + g(0, br * .4, 1, 0, body(o, t)) + g(0, br, 1, tl, head(o, t)) + (o.front || ''));
+  return g(o.x + sh, o.y, o.s, o.lean || 0, (o.who == 'riya' ? g(0, br, 1, tl * .5, hairBack(t, o.hair)) : '') + g(0, br * .4, 1, 0, body(o, t)) + g(0, br, 1, tl, head(o, t) + (o.over || '')) + (o.front || ''));
 }
 
 // ---------- sets ----------
