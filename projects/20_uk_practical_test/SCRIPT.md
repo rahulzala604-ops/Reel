@@ -58,7 +58,7 @@ Build: record with `tools/voicestudio_batch.py`, then `python3 words.py N` and `
 
 | # | Step | Spoken line | Source |
 |---|---|---|---|
-| 1 | Get ready | Before you start, the handbrake is on and the gear is in neutral. Then start the engine. | [Examiner guidance DT1, car test](https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test) |
+| 1 | Get ready | First, check the handbrake is on and the gear is in neutral. Then start the engine. | [Examiner guidance DT1, car test](https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test) |
 | 2 | Mirrors and blind spots | Check all your mirrors. Then look round, to see the blind spots. | [Highway Code rule 159](https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203) |
 | 3 | Signal and look again | Signal if you need to. Then look round for a final check. | [Highway Code rule 159](https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203) |
 | 4 | Behind a parked car | Behind a parked car, you pull out at an angle. So watch for traffic coming towards you too. | [Examiner guidance DT1, car test](https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test) |

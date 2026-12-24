@@ -39,7 +39,7 @@ EP = {
   S("s_fdemist", "Demist the front windscreen", "Demist the front windscreen. Look for the curved window with three wavy lines.", ["Curved window, wavy lines"], SMTM, "Front demister: curved window"),
   S("s_window", "Open and close the side window", "Open and close the side window. And if it is not safe yet, wait. Safe driving comes first.", ["Use the window switch", "Wait until it is safe"], SMTM, "Side window: open and close")]),
  5: dict(topic="MOVING OFF AND STOPPING", title="MOVE OFF SAFELY", sub="And stop in the right place", kind="STEP", intro="Moving off and stopping. You will do this many times in your test.", steps=[
-  S("m_ready", "Get ready", "Before you start, the handbrake is on and the gear is in neutral. Then start the engine.", ["Handbrake on", "Gear in neutral"], DT1, "Handbrake on, neutral, start"),
+  S("m_ready", "Get ready", "First, check the handbrake is on and the gear is in neutral. Then start the engine.", ["Handbrake on", "Gear in neutral"], DT1, "Handbrake on, neutral, start"),
   S("m_look", "Mirrors and blind spots", "Check all your mirrors. Then look round, to see the blind spots.", ["All the mirrors", "Look round: blind spots"], HC + "159", "Mirrors, then blind spots"),
   S("m_signal", "Signal and look again", "Signal if you need to. Then look round for a final check.", ["Signal if necessary", "One final look"], HC + "159", "Signal, and look again"),
   S("m_angle", "Behind a parked car", "Behind a parked car, you pull out at an angle. So watch for traffic coming towards you too.", ["Pull out at an angle", "Look ahead and behind"], DT1, "Parked car: look both ways"),
