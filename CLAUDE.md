@@ -49,6 +49,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | User's own talking-head video -> edited reel | **ghost-editor** (Mac Apple-silicon only) |
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
 | Topic -> narrated documentary with real archive photos (history, true crime) | **cinematic-film** (see below) |
+| UK driving test lessons in 3D (theory + practical, English) | Three.js scene like `projects/16_uk_hazard_perception` (tools/drive3d/kit.js, `bash build.sh`), VoiceStudio voice with `VOICE_LANG=en`; check every rule on www.gov.uk first |
 | Topic -> narrated motion-graphics explainer | **anything2explainer** (personal use only) |
 | Script -> full produced video, charts, Piper offline voice | **OpenMontage** (`cd openmontage && claude`) |
 

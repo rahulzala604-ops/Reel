@@ -1,0 +1,82 @@
+{
+ "title": "Hazard perception (English)",
+ "takes": [
+  {
+   "take": "T01",
+   "lines": [
+    {
+     "id": 1,
+     "key": "hook",
+     "text": "Can you spot the hazard in time?",
+     "spoken": "Can you spot the hazard in time?"
+    },
+    {
+     "id": 2,
+     "key": "rule",
+     "text": "In the hazard perception test, you watch fourteen video clips. Click as soon as a hazard starts to develop.",
+     "spoken": "In the hazard perception test, you watch fourteen video clips. Click as soon as a hazard starts to develop."
+    },
+    {
+     "id": 3,
+     "key": "try",
+     "text": "Your turn. Watch the road, and tap when you see it.",
+     "spoken": "Your turn. Watch the road, and tap when you see it."
+    },
+    {
+     "id": 4,
+     "key": "replay",
+     "text": "Did you catch it? Let's watch it again.",
+     "spoken": "Did you catch it? Let's watch it again."
+    },
+    {
+     "id": 5,
+     "key": "parked",
+     "text": "This parked car is doing nothing. So it is not a developing hazard yet.",
+     "spoken": "This parked car is doing nothing. So it is not a developing hazard yet."
+    },
+    {
+     "id": 6,
+     "key": "develop",
+     "text": "But now its right indicator flashes, and it starts to move. You have to slow down. Click!",
+     "spoken": "But now its right indicator flashes, and it starts to move. You have to slow down. Click!"
+    },
+    {
+     "id": 7,
+     "key": "score",
+     "text": "Click early, and you can score up to five points.",
+     "spoken": "Click early, and you can score up to five points."
+    },
+    {
+     "id": 8,
+     "key": "warn",
+     "text": "But never click non-stop, or in a pattern. You will score zero.",
+     "spoken": "But never click non-stop, or in a pattern. You will score zero."
+    },
+    {
+     "id": 9,
+     "key": "two",
+     "text": "Round two. Ready?",
+     "spoken": "Round two. Ready?"
+    },
+    {
+     "id": 10,
+     "key": "ball",
+     "text": "A ball! A child could run out after it. Click, and slow down.",
+     "spoken": "A ball! A child could run out after it. Click, and slow down."
+    },
+    {
+     "id": 11,
+     "key": "pass",
+     "text": "To pass, you need forty-four points out of seventy-five.",
+     "spoken": "To pass, you need forty-four points out of seventy-five."
+    },
+    {
+     "id": 12,
+     "key": "cta",
+     "text": "Did you catch both? Tell us in the comments.",
+     "spoken": "Did you catch both? Tell us in the comments."
+    }
+   ]
+  }
+ ]
+}
