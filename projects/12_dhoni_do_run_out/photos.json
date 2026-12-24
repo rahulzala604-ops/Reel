@@ -1,5 +1,13 @@
-{
- "grade": "natural",
- "photos": [],
- "recreations": []
-}
+{"grade":"natural","photos":[
+{"id":"WPAN","what":"Wankhede during the World Cup final, 2 April 2011","kind":"photo","commons":"File:Wankhede Panoramic ICC WCF cropped.jpg"},
+{"id":"WICC","what":"Wankhede, World Cup final, 2 April 2011","kind":"photo","commons":"File:Wankhede ICC WCF.jpg"},
+{"id":"WSTA","what":"Wankhede Stadium, 2 April 2011","kind":"photo","commons":"File:Wankhede Stadium.jpg"},
+{"id":"D11","what":"Dhoni, May 2011","kind":"photo","commons":"File:MS Dhoni in 2011.jpg"},
+{"id":"D08","what":"Dhoni at Adelaide Oval, January 2008","kind":"photo","commons":"File:MS Dhoni 2.jpg"},
+{"id":"D08B","what":"Dhoni at Adelaide Oval, January 2008","kind":"photo","commons":"File:MS Dhoni 3.jpg"},
+{"id":"KEEP","what":"Dhoni keeping wicket, Test v Australia, October 2010","kind":"photo","commons":"File:Dhoni behind Stumps.jpg"},
+{"id":"BAT","what":"Dhoni batting v South Africa, Champions Trophy, 6 June 2013","kind":"photo","commons":"File:Mahendra Singh Dhoni batting.JPG"},
+{"id":"STMP","what":"Dhoni appeals for a stumping, 2 March 2008","kind":"photo","commons":"File:Hayden and Dhoni.jpg"},
+{"id":"D16","what":"Dhoni, January 2016","kind":"photo","commons":"File:Mahendra Singh Dhoni January 2016.jpg"},
+{"id":"D23","what":"Dhoni, October 2023","kind":"photo","commons":"File:MS Dhoni (Prabhav '23 - RiGI 2023).jpg"}],
+"recreations":["Ticket examiner card, batting card and scorecards: drawn in code from published scores, not real documents."]}

@@ -1,10 +1,1 @@
-{
- "maps": [{
-  "name": "world",
-  "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
-  "object": "countries",
-  "projection": {"type": "equirect", "lon0": 10, "lat0": 0},
-  "drop": ["Antarctica"],
-  "places": {"Addis Ababa": [9.03, 38.74], "Bogota": [4.71, -74.07], "Hanoi": [21.03, 105.85]}
- }]
-}
+{"maps":[{"name":"east","source":"/tmp/claude-0/s/240571261332/scratchpad/atlas/package/countries-10m.json","object":"countries","projection":{"type":"mercator","lon0":88},"keep":["India","Bangladesh"],"frame":[83.2,20.2,93.6,25.6],"places":{"Ranchi":[23.35,85.33],"Kharagpur":[22.34,87.32],"Chittagong":[22.36,91.78]}}]}

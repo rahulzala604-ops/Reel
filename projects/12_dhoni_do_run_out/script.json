@@ -9,21 +9,24 @@
      "text": "2 April 2011. Mumbai. World Cup ka final.",
      "spoken": "दो अप्रैल, दो हज़ार ग्यारह। मुंबई। वर्ल्ड कप का फ़ाइनल।",
      "hero": "Wankhede ki asli photo, final ki raat",
-     "typed": "WANKHEDE STADIUM"
+     "typed": "WANKHEDE STADIUM",
+     "gap_after": 0.65
     },
     {
      "id": 2,
      "text": "India ko 275 chahiye. Sehwag, Sachin aur Kohli, teeno out.",
      "spoken": "इंडिया को दो सौ पचहत्तर चाहिए। सहवाग, सचिन और कोहली, तीनों आउट।",
      "hero": "counter 275 tak; teen wicket ke nishaan",
-     "typed": "TARGET 275"
+     "typed": "TARGET 275",
+     "gap_after": 0.65
     },
     {
      "id": 3,
      "text": "Ab baari Yuvraj ki thi. Par seedhiyon se koi aur utra.",
      "spoken": "अब बारी युवराज की थी। पर सीढ़ियों से कोई और उतरा।",
      "hero": "batting card: No. 5 par naam badalta hai",
-     "typed": "NO. 5"
+     "typed": "NO. 5",
+     "gap_after": 0.65
     },
     {
      "id": 4,
@@ -31,7 +34,7 @@
      "spoken": "महेंद्र सिंह धोनी। कप्तान ने ख़ुद को आगे भेज दिया।",
      "hero": "Dhoni portrait; phir title",
      "typed": "title DO RUN OUT",
-     "gap_after": 1.4
+     "gap_after": 2.0
     }
    ]
   },
@@ -43,35 +46,40 @@
      "text": "Kahani shuru hoti hai Ranchi se.",
      "spoken": "कहानी शुरू होती है राँची से।",
      "hero": "map: Ranchi pin",
-     "typed": "RANCHI"
+     "typed": "RANCHI",
+     "gap_after": 0.65
     },
     {
      "id": 6,
      "text": "School ke coach ne ladke ke reflexes dekhe, aur wicketkeeping ke gloves thama diye.",
      "spoken": "स्कूल के कोच ने लड़के के रिफ़्लेक्स देखे, और विकेटकीपिंग के दस्ताने थमा दिए।",
      "hero": "keeping gloves card / wicketkeeping photo",
-     "typed": ""
+     "typed": "",
+     "gap_after": 0.65
     },
     {
      "id": 7,
      "text": "2001 mein naukri lagi. Kharagpur station, ticket examiner.",
      "spoken": "दो हज़ार एक में नौकरी लगी। खड़गपुर स्टेशन, टिकट एग्ज़ामिनर।",
      "hero": "map route Ranchi se Kharagpur; ticket card (recreation)",
-     "typed": "KHARAGPUR · TTE"
+     "typed": "KHARAGPUR · TTE",
+     "gap_after": 0.65
     },
     {
      "id": 8,
      "text": "Railway ko bhi aisa ticket examiner chahiye tha jo cricket khelta ho.",
      "spoken": "रेलवे को भी ऐसा टिकट एग्ज़ामिनर चाहिए था, जो क्रिकेट खेलता हो।",
      "hero": "route par chalti train ki line",
-     "typed": ""
+     "typed": "",
+     "gap_after": 0.65
     },
     {
      "id": 9,
      "text": "Phir ek din, India ki team mein naam aa gaya.",
      "spoken": "फिर एक दिन, इंडिया की टीम में नाम आ गया।",
      "hero": "string Kharagpur se Chittagong",
-     "typed": ""
+     "typed": "",
+     "gap_after": 1.5
     }
    ]
   },
@@ -83,28 +91,32 @@
      "text": "23 December 2004. Chittagong. Pehla match, pehli hi ball.",
      "spoken": "तेईस दिसंबर, दो हज़ार चार। चटगाँव। पहला मैच, पहली ही गेंद।",
      "hero": "map pin Chittagong; tareekh badi",
-     "typed": "23 DEC 2004 · CHITTAGONG"
+     "typed": "23 DEC 2004 · CHITTAGONG",
+     "gap_after": 0.65
     },
     {
      "id": 11,
      "text": "Run out. Zero.",
      "spoken": "रन आउट। ज़ीरो।",
      "hero": "stamp RUN OUT; bada 0",
-     "typed": "RUN OUT · 0 (1)"
+     "typed": "RUN OUT · 0 (1)",
+     "gap_after": 1.2
     },
     {
      "id": 12,
      "text": "Paanchve match mein, Pakistan ke khilaaf, 123 ball par 148.",
      "spoken": "पाँचवें मैच में, पाकिस्तान के ख़िलाफ़, एक सौ तेईस गेंद पर एक सौ अड़तालीस।",
      "hero": "counter 0 se 148",
-     "typed": "148 · VISAKHAPATNAM"
+     "typed": "148 · VISAKHAPATNAM",
+     "gap_after": 0.65
     },
     {
      "id": 13,
      "text": "Usi saal Jaipur mein, 183 not out.",
      "spoken": "उसी साल जयपुर में, एक सौ तिरासी नॉट आउट।",
      "hero": "counter 183, map Jaipur",
-     "typed": "183* · JAIPUR"
+     "typed": "183* · JAIPUR",
+     "gap_after": 0.65
     },
     {
      "id": 14,
@@ -112,7 +124,7 @@
      "spoken": "तब तक किसी विकेटकीपर ने वनडे में इतने रन नहीं बनाए थे।",
      "hero": "batting photo; purana record 172 kat-ta hai",
      "typed": "172",
-     "gap_after": 1.4
+     "gap_after": 2.0
     }
    ]
   },
@@ -124,49 +136,56 @@
      "text": "Phir aaya 2007. World Cup mein Bangladesh se haar. Dhoni, zero.",
      "spoken": "फिर आया दो हज़ार सात। वर्ल्ड कप में बांग्लादेश से हार। धोनी, ज़ीरो।",
      "hero": "dark board; bada 0 wapas",
-     "typed": "MARCH 2007"
+     "typed": "MARCH 2007",
+     "gap_after": 0.65
     },
     {
      "id": 16,
      "text": "Ranchi mein bheed ne unke bante hue ghar par hamla kar diya.",
      "spoken": "राँची में भीड़ ने उनके बनते हुए घर पर हमला कर दिया।",
      "hero": "ghar ka blueprint card, toot-ti lakeer",
-     "typed": ""
+     "typed": "",
+     "gap_after": 0.65
     },
     {
      "id": 17,
      "text": "Chhe mahine baad, wahi aadmi India ka captain tha.",
      "spoken": "छह महीने बाद, वही आदमी इंडिया का कप्तान था।",
      "hero": "Dhoni portrait, naam patti",
-     "typed": "CAPTAIN"
+     "typed": "CAPTAIN",
+     "gap_after": 0.65
     },
     {
      "id": 18,
      "text": "Johannesburg. Pakistan ko aakhri over mein 13 chahiye.",
      "spoken": "जोहानिसबर्ग। पाकिस्तान को आख़िरी ओवर में तेरह चाहिए।",
      "hero": "chhe ball ke gole; counter 13",
-     "typed": "6 BALLS · 13 RUNS"
+     "typed": "6 BALLS · 13 RUNS",
+     "gap_after": 0.65
     },
     {
      "id": 19,
      "text": "Dhoni ne ball di Joginder Sharma ko. Anubhavi Harbhajan ko nahi.",
      "spoken": "धोनी ने गेंद दी जोगिंदर शर्मा को। अनुभवी हरभजन को नहीं।",
      "hero": "naam card Joginder",
-     "typed": "JOGINDER SHARMA"
+     "typed": "JOGINDER SHARMA",
+     "gap_after": 0.65
     },
     {
      "id": 20,
      "text": "Misbah ka scoop. Hawa mein. Sreesanth ka catch.",
      "spoken": "मिस्बाह का स्कूप। हवा में। श्रीसंत का कैच।",
      "hero": "ball ka arc, catch par freeze",
-     "typed": ""
+     "typed": "",
+     "gap_after": 0.65
     },
     {
      "id": 21,
      "text": "India, paanch run se World Champion.",
      "spoken": "इंडिया, पाँच रन से वर्ल्ड चैंपियन।",
      "hero": "stamp; pehli trophy ka nishaan",
-     "typed": "T20 WORLD CUP 2007"
+     "typed": "T20 WORLD CUP 2007",
+     "gap_after": 1.5
     }
    ]
   },
@@ -178,42 +197,48 @@
      "text": "December 2009 mein uski team Test mein number one bani.",
      "spoken": "दिसंबर दो हज़ार नौ में उसकी टीम टेस्ट में नंबर वन बनी।",
      "hero": "bada 1, Test photo",
-     "typed": "TEST NO. 1"
+     "typed": "TEST NO. 1",
+     "gap_after": 0.65
     },
     {
      "id": 23,
      "text": "Aur phir, wahi raat. Wankhede.",
      "spoken": "और फिर, वही रात। वानखेड़े।",
      "hero": "camera cold open wali photo par lautta hai",
-     "typed": ""
+     "typed": "",
+     "gap_after": 0.65
     },
     {
      "id": 24,
      "text": "Gambhir 97 par gaye. Dhoni khada raha.",
      "spoken": "गंभीर सत्तानवे पर गए। धोनी खड़ा रहा।",
      "hero": "score card 97",
-     "typed": "97"
+     "typed": "97",
+     "gap_after": 0.65
     },
     {
      "id": 25,
      "text": "11 ball par sirf chaar run chahiye the. Usne chhakka maara.",
      "spoken": "ग्यारह गेंद पर सिर्फ़ चार रन चाहिए थे। उसने छक्का मारा।",
      "hero": "ball ka arc poore stadium panorama ke upar",
-     "typed": ""
+     "typed": "",
+     "gap_after": 0.65
     },
     {
      "id": 26,
      "text": "91 not out. 28 saal baad, World Cup ghar aaya.",
      "spoken": "नाबाद इक्यानवे। अट्ठाईस साल बाद, वर्ल्ड कप घर आया।",
      "hero": "91*; line 1983 se 2011",
-     "typed": "91* · 1983 → 2011"
+     "typed": "91* · 1983 → 2011",
+     "gap_after": 0.65
     },
     {
      "id": 27,
      "text": "2013 mein Champions Trophy bhi. Teeno ICC trophy jeetne wala pehla captain.",
      "spoken": "दो हज़ार तेरह में चैंपियंस ट्रॉफ़ी भी। तीनों आई सी सी ट्रॉफ़ी जीतने वाला पहला कप्तान।",
      "hero": "teen trophy card ek line mein",
-     "typed": "2007 · 2011 · 2013"
+     "typed": "2007 · 2011 · 2013",
+     "gap_after": 1.5
     }
    ]
   },
@@ -225,28 +250,32 @@
      "text": "July 2019. Manchester. World Cup ka semifinal.",
      "spoken": "जुलाई दो हज़ार उन्नीस। मैनचेस्टर। वर्ल्ड कप का सेमीफ़ाइनल।",
      "hero": "tareekh; map par England",
-     "typed": "JULY 2019 · MANCHESTER"
+     "typed": "JULY 2019 · MANCHESTER",
+     "gap_after": 0.65
     },
     {
      "id": 29,
      "text": "Dhoni pachaas par. Ek mushkil doosra run.",
      "spoken": "धोनी पचास पर। एक मुश्किल दूसरा रन।",
      "hero": "22 gaj ki pitch, daudta nishaan",
-     "typed": "50"
+     "typed": "50",
+     "gap_after": 0.65
     },
     {
      "id": 30,
      "text": "Guptill ka seedha throw.",
      "spoken": "गप्टिल का सीधा थ्रो।",
      "hero": "ball ki line stumps se takrati hai",
-     "typed": ""
+     "typed": "",
+     "gap_after": 0.65
     },
     {
      "id": 31,
      "text": "Run out. Baal bhar se.",
      "spoken": "रन आउट। बाल भर से।",
      "hero": "wahi stamp RUN OUT, dobara",
-     "typed": "RUN OUT"
+     "typed": "RUN OUT",
+     "gap_after": 1.2
     },
     {
      "id": 32,
@@ -254,7 +283,7 @@
      "spoken": "पहला मैच भी रन आउट। आख़िरी मैच भी रन आउट।",
      "hero": "string 2004 stamp se 2019 stamp tak",
      "typed": "2004 → 2019",
-     "gap_after": 1.4
+     "gap_after": 2.0
     }
    ]
   },
@@ -266,21 +295,24 @@
      "text": "15 August 2020, shaam 7 baj kar 29 minute. Ek Instagram post, aur Dhoni retire.",
      "spoken": "पंद्रह अगस्त दो हज़ार बीस, शाम सात बजकर उनतीस मिनट। एक इंस्टाग्राम पोस्ट, और धोनी रिटायर।",
      "hero": "ghadi 19:29",
-     "typed": "19:29"
+     "typed": "19:29",
+     "gap_after": 0.65
     },
     {
      "id": 34,
      "text": "538 match. 17,266 run. 195 stumping.",
      "spoken": "पाँच सौ अड़तीस मैच। सत्रह हज़ार दो सौ छियासठ रन। एक सौ पचानवे स्टंपिंग।",
      "hero": "teen counter",
-     "typed": "538 · 17,266 · 195"
+     "typed": "538 · 17,266 · 195",
+     "gap_after": 0.65
     },
     {
      "id": 35,
      "text": "Do run out ke beech, ek ticket examiner ne teen trophy uthayi.",
      "spoken": "दो रन आउट के बीच, एक टिकट एग्ज़ामिनर ने तीन ट्रॉफ़ी उठाईं।",
      "hero": "camera peeche: poora board, dono stamp ke beech poori kahani",
-     "typed": ""
+     "typed": "",
+     "gap_after": 1.5
     }
    ]
   }
