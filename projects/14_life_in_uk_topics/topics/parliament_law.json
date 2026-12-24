@@ -1,0 +1,361 @@
+{
+ "id": "parliament_law",
+ "title": "PARLIAMENT & LAW",
+ "sub": "5 questions about power",
+ "icons": [
+  "classical-building",
+  "crown",
+  "ballot-box-with-ballot",
+  "balance-scale"
+ ],
+ "key": 0,
+ "bpm": 112,
+ "intro": [
+  "Uncle, who actually / RUNS this country?",
+  "Good question! / 5 QUESTIONS about / power and LAW. / Keep your own SCORE!"
+ ],
+ "outro": [
+  "Now I know WHO does WHAT!",
+  "How many did you get / out of FIVE? COMMENT below! / Next topic: / festivals and TRADITIONS."
+ ],
+ "q": [
+  {
+   "ask": "{Question 1|Question one}. / Who is the {UK's|U.K.'s} / HEAD OF STATE?",
+   "card": "Who is the UK's head of state?",
+   "o": [
+    "Prime Minister",
+    "The Monarch",
+    "The Speaker",
+    "Mayor of London"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "The PRIME MINISTER!",
+   "why": "No! The MONARCH, / the King or QUEEN, / is head of STATE. / The PRIME MINISTER / is head of the GOVERNMENT, / and does the daily work / of RUNNING the country.",
+   "trick": "Monarch = State  |  PM = Government",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "p": "king",
+     "x": 300,
+     "y": 530,
+     "s": 1.15
+    },
+    {
+     "c": 2,
+     "l": "Head of STATE",
+     "x": 300,
+     "y": 770,
+     "w": 400,
+     "f": "RED"
+    },
+    {
+     "c": 3,
+     "p": "pm",
+     "x": 780,
+     "y": 530,
+     "s": 1.15
+    },
+    {
+     "c": 4,
+     "l": "Head of GOVERNMENT",
+     "x": 770,
+     "y": 770,
+     "w": 480,
+     "f": "BLU",
+     "sz": 42
+    },
+    {
+     "c": 5,
+     "i": "briefcase",
+     "x": 940,
+     "y": 640,
+     "s": 140,
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "ask": "{Question 2|Question two}. / Where does the PRIME MINISTER / live and WORK?",
+   "card": "Where does the Prime Minister live and work?",
+   "o": [
+    "Buckingham Palace",
+    "10 Downing Street",
+    "Windsor Castle",
+    "Big Ben"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "{10|Ten} DOWNING STREET!",
+   "why": "Correct! It's a short WALK / from PARLIAMENT. / It looks like / an ordinary HOUSE, / but inside are OFFICES, / and the room where / the CABINET meets.",
+   "trick": "10 Downing Street = PM's home + office",
+   "bg": [
+    "#cfe3f5",
+    "#a9a9b8"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "p": "no10",
+     "x": 330,
+     "y": 800,
+     "s": 1
+    },
+    {
+     "c": 1,
+     "i": "classical-building",
+     "x": 780,
+     "y": 420,
+     "s": 250,
+     "m": "bob",
+     "o": 4
+    },
+    {
+     "c": 1,
+     "l": "Parliament",
+     "x": 780,
+     "y": 600,
+     "w": 320,
+     "f": "INK",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "i": "office-building",
+     "x": 690,
+     "y": 400,
+     "s": 190,
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "i": "briefcase",
+     "x": 890,
+     "y": 410,
+     "s": 170,
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "p": "cabinet",
+     "x": 780,
+     "y": 700,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "ask": "{Question 3|Question three}. / A general ELECTION must happen / at least every / how many YEARS?",
+   "card": "A general election: at least every...?",
+   "o": [
+    "3 years",
+    "4 years",
+    "5 years",
+    "7 years"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "{4|Four} YEARS?",
+   "why": "Nearly! It's FIVE. / A Parliament can last / FIVE YEARS at most. / But the PRIME MINISTER / can ask for an election EARLIER. / Then YOU choose / your local MP.",
+   "trick": "Parliament = 5 years maximum",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0.0,
+     "p": "yr1",
+     "x": 170,
+     "y": 360,
+     "s": 1
+    },
+    {
+     "c": 0.35,
+     "p": "yr2",
+     "x": 355,
+     "y": 360,
+     "s": 1
+    },
+    {
+     "c": 0.7,
+     "p": "yr3",
+     "x": 540,
+     "y": 360,
+     "s": 1
+    },
+    {
+     "c": 1.0499999999999998,
+     "p": "yr4",
+     "x": 725,
+     "y": 360,
+     "s": 1
+    },
+    {
+     "c": 1.4,
+     "p": "yr5",
+     "x": 910,
+     "y": 360,
+     "s": 1
+    },
+    {
+     "c": 2,
+     "l": "Maximum!",
+     "x": 880,
+     "y": 495,
+     "w": 270,
+     "f": "RED",
+     "sz": 46
+    },
+    {
+     "c": 3,
+     "p": "pm",
+     "x": 240,
+     "y": 650,
+     "s": 0.95
+    },
+    {
+     "c": 4,
+     "l": "Earlier? OK!",
+     "x": 560,
+     "y": 630,
+     "w": 330,
+     "f": "INK",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "i": "ballot-box-with-ballot",
+     "x": 620,
+     "y": 660,
+     "s": 260,
+     "m": "bob"
+    },
+    {
+     "c": 5.5,
+     "p": "ladyO",
+     "x": 870,
+     "y": 670,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "ask": "{Question 4|Question four}. / Where does the / SCOTTISH PARLIAMENT meet?",
+   "card": "Where does the Scottish Parliament meet?",
+   "o": [
+    "Glasgow",
+    "Edinburgh",
+    "London",
+    "Aberdeen"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "It's in EDINBURGH!",
+   "why": "Well done! It's at HOLYROOD, / in EDINBURGH. / WALES has / the {SENEDD|Seneth}, in CARDIFF. / And NORTHERN IRELAND / has its ASSEMBLY / at STORMONT, in Belfast.",
+   "trick": "Edinburgh  •  Cardiff  •  Belfast",
+   "bg": [
+    "#d5d0f5",
+    "#8f86c9"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "p": "row1",
+     "x": 540,
+     "y": 310,
+     "s": 1
+    },
+    {
+     "c": 2,
+     "p": "row2",
+     "x": 540,
+     "y": 520,
+     "s": 1
+    },
+    {
+     "c": 4,
+     "p": "row3",
+     "x": 540,
+     "y": 730,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "ask": "Last question. / How many people / sit on a JURY in ENGLAND?",
+   "card": "How many people on a jury in England?",
+   "o": [
+    "10",
+    "12",
+    "15",
+    "20"
+   ],
+   "c": 1,
+   "p": 2,
+   "say": "Is it {15|fifteen}?",
+   "why": "That's SCOTLAND! / In ENGLAND and WALES, / it's TWELVE. / They are ORDINARY people, / picked at RANDOM / from the ELECTORAL REGISTER. / They decide if someone / is GUILTY or not.",
+   "trick": "England & Wales = 12  |  Scotland = 15",
+   "bg": [
+    "#f3e2c7",
+    "#b98a5c"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "l": "Scotland = 15",
+     "x": 540,
+     "y": 290,
+     "w": 400,
+     "f": "INK",
+     "o": 1
+    },
+    {
+     "c": 0,
+     "p": "flagS",
+     "x": 540,
+     "y": 540,
+     "s": 2.4,
+     "o": 1
+    },
+    {
+     "c": 1,
+     "p": "jury",
+     "x": 540,
+     "y": 500,
+     "s": 1
+    },
+    {
+     "c": 2,
+     "l": "12 jurors",
+     "x": 540,
+     "y": 265,
+     "w": 320,
+     "f": "GRN",
+     "sz": 54
+    },
+    {
+     "c": 4,
+     "l": "Chosen at random",
+     "x": 300,
+     "y": 780,
+     "w": 440,
+     "f": "BLU",
+     "sz": 44
+    },
+    {
+     "c": 6,
+     "i": "balance-scale",
+     "x": 850,
+     "y": 740,
+     "s": 170,
+     "m": "bob"
+    }
+   ]
+  }
+ ]
+}

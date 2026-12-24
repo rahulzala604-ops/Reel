@@ -1,0 +1,539 @@
+{
+ "id": "traditions",
+ "title": "UK TRADITIONS",
+ "sub": "5 festivals, 5 reasons",
+ "icons": [
+  "sparkler",
+  "pancakes",
+  "wrapped-gift",
+  "clinking-glasses"
+ ],
+ "key": 2,
+ "bpm": 118,
+ "intro": [
+  "Uncle, why do people here / light FIRES in NOVEMBER?",
+  "Every TRADITION / has a REASON! / 5 questions. / Keep your own SCORE!"
+ ],
+ "outro": [
+  "Now I want PANCAKES!",
+  "How many did you get / out of FIVE? COMMENT below! / Which TOPIC / should we do NEXT?"
+ ],
+ "q": [
+  {
+   "ask": "{Question 1|Question one}. / What is / BONFIRE NIGHT about?",
+   "card": "What is Bonfire Night about?",
+   "o": [
+    "Halloween",
+    "New Year",
+    "Guy Fawkes",
+    "A royal wedding"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "HALLOWEEN!",
+   "why": "No, GUY FAWKES! / In {1605|sixteen oh five}, he and his group / hid GUNPOWDER under PARLIAMENT, / to blow up the KING. / They were CAUGHT! / So every 5th of NOVEMBER, / we light FIRES and FIREWORKS.",
+   "trick": "5 November 1605 = Gunpowder Plot",
+   "bg": [
+    "#2f3566",
+    "#4a4260"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "p": "fawkes",
+     "x": 230,
+     "y": 520,
+     "s": 1.1,
+     "o": 5
+    },
+    {
+     "c": 0,
+     "l": "Guy Fawkes",
+     "x": 230,
+     "y": 755,
+     "w": 320,
+     "f": "RED",
+     "o": 5
+    },
+    {
+     "c": 1,
+     "i": "classical-building",
+     "x": 720,
+     "y": 420,
+     "s": 330,
+     "o": 5
+    },
+    {
+     "c": 2,
+     "p": "barrel",
+     "x": 600,
+     "y": 690,
+     "s": 1,
+     "o": 5
+    },
+    {
+     "c": 2.2,
+     "p": "barrel",
+     "x": 730,
+     "y": 690,
+     "s": 1,
+     "o": 5
+    },
+    {
+     "c": 2.4,
+     "p": "barrel",
+     "x": 860,
+     "y": 690,
+     "s": 1,
+     "o": 5
+    },
+    {
+     "c": 3,
+     "p": "crown",
+     "x": 720,
+     "y": 300,
+     "s": 0.8,
+     "m": "bob",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "p": "caught",
+     "x": 640,
+     "y": 500,
+     "s": 1,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "i": "fire",
+     "x": 540,
+     "y": 640,
+     "s": 300,
+     "m": "flicker"
+    },
+    {
+     "c": 5,
+     "l": "5 November",
+     "x": 540,
+     "y": 265,
+     "w": 340,
+     "f": "RED"
+    },
+    {
+     "c": 6,
+     "i": "fireworks",
+     "x": 230,
+     "y": 440,
+     "s": 280,
+     "m": "flicker"
+    },
+    {
+     "c": 6.3,
+     "i": "fireworks",
+     "x": 850,
+     "y": 440,
+     "s": 280,
+     "m": "flicker"
+    }
+   ]
+  },
+  {
+   "ask": "{Question 2|Question two}. / Why do people eat PANCAKES / on {Shrove|Shrohv} TUESDAY?",
+   "card": "Why pancakes on Shrove Tuesday?",
+   "o": [
+    "Use up eggs & milk",
+    "King's birthday",
+    "Harvest time",
+    "Cold weather"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "To USE UP / the eggs and milk!",
+   "why": "Perfect! It's the day / before LENT, / when many Christians FASTED. / So people used up / their EGGS, MILK and BUTTER. / The answer? / PANCAKES!",
+   "trick": "Pancake Day = the day before Lent",
+   "bg": [
+    "#fff0c2",
+    "#e8b866"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "l": "Shrove Tuesday",
+     "x": 330,
+     "y": 290,
+     "w": 420,
+     "f": "BLU",
+     "o": 3
+    },
+    {
+     "c": 1,
+     "l": "Lent begins",
+     "x": 790,
+     "y": 290,
+     "w": 340,
+     "f": "INK",
+     "o": 3
+    },
+    {
+     "c": 0,
+     "i": "pancakes",
+     "x": 330,
+     "y": 530,
+     "s": 290,
+     "m": "bob",
+     "o": 3
+    },
+    {
+     "c": 1,
+     "i": "fork-and-knife-with-plate",
+     "x": 790,
+     "y": 530,
+     "s": 270,
+     "o": 3
+    },
+    {
+     "c": 2,
+     "p": "cross",
+     "x": 790,
+     "y": 530,
+     "s": 1.6,
+     "o": 3
+    },
+    {
+     "c": 4,
+     "i": "egg",
+     "x": 250,
+     "y": 480,
+     "s": 210,
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 4.3,
+     "i": "glass-of-milk",
+     "x": 540,
+     "y": 480,
+     "s": 230,
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 4.6,
+     "i": "butter",
+     "x": 830,
+     "y": 480,
+     "s": 220,
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 5,
+     "l": "egg + milk + butter = ?",
+     "x": 540,
+     "y": 730,
+     "w": 640,
+     "f": "INK",
+     "sz": 52,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "i": "pancakes",
+     "x": 540,
+     "y": 520,
+     "s": 480,
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "ask": "{Question 3|Question three}. / What is the DAY AFTER / CHRISTMAS called?",
+   "card": "What is the day after Christmas called?",
+   "o": [
+    "Good Friday",
+    "Easter Monday",
+    "May Day",
+    "Boxing Day"
+   ],
+   "c": 3,
+   "p": 0,
+   "say": "GOOD FRIDAY?",
+   "why": "No, it's BOXING DAY, / the 26th of DECEMBER. / It's a BANK HOLIDAY. / The name probably comes / from CHRISTMAS BOXES, / gifts given to SERVANTS / and WORKERS.",
+   "trick": "26 December = Boxing Day",
+   "bg": [
+    "#cfe9f5",
+    "#f4f8fb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "i": "christmas-tree",
+     "x": 200,
+     "y": 520,
+     "s": 360,
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "p": "cal26",
+     "x": 560,
+     "y": 440,
+     "s": 1.2,
+     "o": 4
+    },
+    {
+     "c": 2,
+     "l": "No work today!",
+     "x": 780,
+     "y": 700,
+     "w": 380,
+     "f": "GRN",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "i": "wrapped-gift",
+     "x": 480,
+     "y": 560,
+     "s": 230,
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "p": "manG",
+     "x": 690,
+     "y": 580,
+     "s": 0.95
+    },
+    {
+     "c": 5.5,
+     "p": "ladyO",
+     "x": 890,
+     "y": 580,
+     "s": 0.95
+    },
+    {
+     "c": 5,
+     "l": "Thank you!",
+     "x": 790,
+     "y": 330,
+     "w": 300,
+     "f": "RED"
+    }
+   ]
+  },
+  {
+   "ask": "{Question 4|Question four}. / Who is celebrated / on BURNS NIGHT?",
+   "card": "Who is celebrated on Burns Night?",
+   "o": [
+    "A king",
+    "A poet",
+    "A saint",
+    "A footballer"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "A POET! / Robert BURNS!",
+   "why": "Brilliant! It's on / the 25th of JANUARY, / in SCOTLAND and beyond. / People eat HAGGIS, / with NEEPS and TATTIES: / turnips and POTATOES. / And they READ his poems ALOUD.",
+   "trick": "25 January = Burns = Scotland's poet",
+   "bg": [
+    "#bcd4f2",
+    "#6f8f6b"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "p": "burns",
+     "x": 230,
+     "y": 520,
+     "s": 1.05
+    },
+    {
+     "c": 0,
+     "l": "Robert Burns",
+     "x": 245,
+     "y": 755,
+     "w": 350,
+     "f": "BLU"
+    },
+    {
+     "c": 1,
+     "p": "cal25",
+     "x": 620,
+     "y": 460,
+     "s": 1.1,
+     "o": 3
+    },
+    {
+     "c": 2,
+     "p": "flagS",
+     "x": 870,
+     "y": 440,
+     "s": 1.1,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "p": "haggis",
+     "x": 690,
+     "y": 430,
+     "s": 1.1,
+     "o": 6
+    },
+    {
+     "c": 4,
+     "p": "turnip",
+     "x": 560,
+     "y": 650,
+     "s": 1,
+     "o": 6
+    },
+    {
+     "c": 5,
+     "i": "potato",
+     "x": 830,
+     "y": 650,
+     "s": 170,
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 4,
+     "l": "neeps",
+     "x": 560,
+     "y": 785,
+     "w": 190,
+     "f": "INK",
+     "sz": 40,
+     "o": 6
+    },
+    {
+     "c": 5,
+     "l": "tatties",
+     "x": 830,
+     "y": 785,
+     "w": 200,
+     "f": "INK",
+     "sz": 40,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "i": "open-book",
+     "x": 700,
+     "y": 560,
+     "s": 330,
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "i": "musical-notes",
+     "x": 890,
+     "y": 350,
+     "s": 130,
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "ask": "Last question. / What is {HOGMANAY|Hogmanay}?",
+   "card": "What is Hogmanay?",
+   "o": [
+    "Scottish New Year",
+    "A Welsh cake",
+    "A dance",
+    "A castle"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "Is it a WELSH CAKE?",
+   "why": "No! It's NEW YEAR'S EVE / in SCOTLAND, / the 31st of DECEMBER. / There are STREET PARTIES / and FIREWORKS. / At MIDNIGHT, people sing / {AULD LANG SYNE|Old Lang Syne}.",
+   "trick": "Hogmanay = 31 December in Scotland",
+   "bg": [
+    "#2a2f5c",
+    "#54477a"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "p": "flagS",
+     "x": 250,
+     "y": 360,
+     "s": 1.4,
+     "o": 6
+    },
+    {
+     "c": 2,
+     "p": "cal31",
+     "x": 540,
+     "y": 400,
+     "s": 1.1,
+     "o": 5
+    },
+    {
+     "c": 3,
+     "p": "manG",
+     "x": 230,
+     "y": 640,
+     "s": 0.95
+    },
+    {
+     "c": 3.2,
+     "p": "ladyO",
+     "x": 430,
+     "y": 640,
+     "s": 0.95
+    },
+    {
+     "c": 3.4,
+     "p": "manB",
+     "x": 650,
+     "y": 640,
+     "s": 0.95
+    },
+    {
+     "c": 3.6,
+     "i": "clinking-glasses",
+     "x": 860,
+     "y": 660,
+     "s": 190,
+     "m": "shake"
+    },
+    {
+     "c": 4,
+     "i": "fireworks",
+     "x": 840,
+     "y": 370,
+     "s": 270,
+     "m": "flicker",
+     "o": 6
+    },
+    {
+     "c": 5,
+     "i": "twelve-oclock",
+     "x": 540,
+     "y": 400,
+     "s": 280,
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "i": "party-popper",
+     "x": 230,
+     "y": 390,
+     "s": 130,
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "i": "party-popper",
+     "x": 850,
+     "y": 390,
+     "s": 130,
+     "m": "bob"
+    }
+   ]
+  }
+ ]
+}

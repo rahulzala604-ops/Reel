@@ -1,0 +1,685 @@
+{
+ "id": "history",
+ "title": "UK HISTORY",
+ "sub": "5 dates, 5 stories",
+ "icons": [
+  "castle",
+  "crossed-swords",
+  "scroll",
+  "fire"
+ ],
+ "key": -3,
+ "bpm": 104,
+ "intro": [
+  "Uncle, history has / TOO MANY DATES!",
+  "Every date is a STORY! / 5 dates, 5 stories. / Keep your own SCORE!"
+ ],
+ "outro": [
+  "Now the dates MAKE SENSE, Uncle!",
+  "How many did you get / out of FIVE? COMMENT below! / Next topic: / PARLIAMENT and LAW."
+ ],
+ "q": [
+  {
+   "ask": "{Question 1|Question one}. / Who won the / Battle of HASTINGS in {1066|ten sixty-six}?",
+   "card": "Who won the Battle of Hastings, 1066?",
+   "o": [
+    "King Harold",
+    "William of Normandy",
+    "Henry VIII",
+    "Julius Caesar"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "King HAROLD?",
+   "why": "No! WILLIAM, Duke of Normandy, / sailed from FRANCE, / defeated KING HAROLD, / and became KING / William the CONQUEROR. / The story is told / in the BAYEUX TAPESTRY.",
+   "trick": "1066 = William conquers England",
+   "bg": [
+    "#9fd4f5",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "l": "Duke William",
+     "x": 250,
+     "y": 265,
+     "w": 340,
+     "f": "BLU"
+    },
+    {
+     "c": 0,
+     "p": "duke",
+     "x": 250,
+     "y": 520,
+     "s": 1,
+     "o": 3
+    },
+    {
+     "c": 1,
+     "i": "sailboat",
+     "x": 560,
+     "y": 560,
+     "s": 260,
+     "m": "fromL",
+     "o": 2
+    },
+    {
+     "c": 1,
+     "l": "France → England",
+     "x": 700,
+     "y": 330,
+     "w": 420,
+     "f": "INK",
+     "o": 2
+    },
+    {
+     "c": 2,
+     "p": "king",
+     "x": 820,
+     "y": 520,
+     "s": 1,
+     "o": 3
+    },
+    {
+     "c": 2,
+     "i": "crossed-swords",
+     "x": 525,
+     "y": 520,
+     "s": 200,
+     "m": "shake",
+     "o": 3
+    },
+    {
+     "c": 2,
+     "l": "King Harold",
+     "x": 820,
+     "y": 265,
+     "w": 320,
+     "f": "RED",
+     "o": 3
+    },
+    {
+     "c": 3,
+     "p": "duke",
+     "x": 540,
+     "y": 560,
+     "s": 1.25,
+     "o": 5
+    },
+    {
+     "c": 3,
+     "p": "crown",
+     "x": 540,
+     "y": 330,
+     "s": 1.3,
+     "m": "drop",
+     "o": 5
+    },
+    {
+     "c": 3,
+     "i": "party-popper",
+     "x": 230,
+     "y": 560,
+     "s": 170,
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 3,
+     "i": "castle",
+     "x": 850,
+     "y": 580,
+     "s": 250,
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "p": "tapestry",
+     "x": 540,
+     "y": 540,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "ask": "{Question 2|Question two}. / What did MAGNA CARTA, / in {1215|twelve fifteen}, tell the KING?",
+   "card": "What did Magna Carta (1215) tell the King?",
+   "o": [
+    "Obey the law",
+    "Build castles",
+    "Start a navy",
+    "Pay the Pope"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "Even the KING / must OBEY THE LAW!",
+   "why": "Exactly! KING JOHN / demanded too much MONEY. / His BARONS rebelled, / and made him SEAL / the Magna Carta. / NOBODY is above the LAW.",
+   "trick": "1215 = even the King obeys the law",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "p": "king",
+     "x": 290,
+     "y": 540,
+     "s": 1.15,
+     "o": 5
+    },
+    {
+     "c": 0,
+     "l": "King John",
+     "x": 290,
+     "y": 265,
+     "w": 300,
+     "f": "RED",
+     "o": 5
+    },
+    {
+     "c": 1,
+     "i": "money-bag",
+     "x": 620,
+     "y": 400,
+     "s": 190,
+     "m": "bob",
+     "o": 2
+    },
+    {
+     "c": 1,
+     "i": "money-bag",
+     "x": 820,
+     "y": 520,
+     "s": 190,
+     "m": "bob",
+     "o": 2
+    },
+    {
+     "c": 1,
+     "i": "coin",
+     "x": 610,
+     "y": 640,
+     "s": 120,
+     "m": "bob",
+     "o": 2
+    },
+    {
+     "c": 2,
+     "p": "manG",
+     "x": 640,
+     "y": 560,
+     "s": 1,
+     "o": 3
+    },
+    {
+     "c": 2,
+     "p": "manB",
+     "x": 850,
+     "y": 560,
+     "s": 1,
+     "o": 3
+    },
+    {
+     "c": 2,
+     "l": "Angry barons",
+     "x": 745,
+     "y": 300,
+     "w": 380,
+     "f": "INK",
+     "o": 3
+    },
+    {
+     "c": 2,
+     "i": "crossed-swords",
+     "x": 745,
+     "y": 700,
+     "s": 130,
+     "m": "shake",
+     "o": 3
+    },
+    {
+     "c": 3,
+     "i": "scroll",
+     "x": 720,
+     "y": 500,
+     "s": 380,
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 4,
+     "l": "Magna Carta",
+     "x": 720,
+     "y": 745,
+     "w": 380,
+     "f": "BLU",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "i": "balance-scale",
+     "x": 540,
+     "y": 480,
+     "s": 380,
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "p": "king",
+     "x": 210,
+     "y": 600,
+     "s": 0.75
+    },
+    {
+     "c": 5,
+     "p": "manB",
+     "x": 880,
+     "y": 620,
+     "s": 0.9
+    },
+    {
+     "c": 5,
+     "l": "Same law for all",
+     "x": 540,
+     "y": 770,
+     "w": 480,
+     "f": "GRN"
+    }
+   ]
+  },
+  {
+   "ask": "{Question 3|Question three}. / What happened in LONDON / in {1666|sixteen sixty-six}?",
+   "card": "What happened in London in 1666?",
+   "o": [
+    "Great Flood",
+    "Great Fire",
+    "First Olympics",
+    "Big Ben built"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "The Great FLOOD?",
+   "why": "No, the GREAT FIRE! / It began in a BAKERY / on PUDDING LANE, / and burned THOUSANDS of houses. / Sir Christopher WREN / then built the new / SAINT PAUL'S Cathedral.",
+   "trick": "1666 = Great Fire, then new St Paul's",
+   "bg": [
+    "#4b4f86",
+    "#6b5a6e"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "i": "fire",
+     "x": 540,
+     "y": 520,
+     "s": 360,
+     "m": "flicker",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "i": "bread",
+     "x": 360,
+     "y": 480,
+     "s": 240,
+     "m": "bob",
+     "o": 3
+    },
+    {
+     "c": 1,
+     "i": "house",
+     "x": 700,
+     "y": 520,
+     "s": 330,
+     "o": 3
+    },
+    {
+     "c": 1.5,
+     "i": "fire",
+     "x": 700,
+     "y": 400,
+     "s": 170,
+     "m": "flicker",
+     "o": 3
+    },
+    {
+     "c": 2,
+     "l": "Pudding Lane",
+     "x": 540,
+     "y": 755,
+     "w": 420,
+     "f": "RED",
+     "o": 3
+    },
+    {
+     "c": 3,
+     "i": "house",
+     "x": 190,
+     "y": 590,
+     "s": 230,
+     "o": 4
+    },
+    {
+     "c": 3,
+     "i": "house",
+     "x": 420,
+     "y": 590,
+     "s": 230,
+     "o": 4
+    },
+    {
+     "c": 3,
+     "i": "house",
+     "x": 650,
+     "y": 590,
+     "s": 230,
+     "o": 4
+    },
+    {
+     "c": 3,
+     "i": "house",
+     "x": 880,
+     "y": 590,
+     "s": 230,
+     "o": 4
+    },
+    {
+     "c": 3.2,
+     "i": "fire",
+     "x": 190,
+     "y": 440,
+     "s": 190,
+     "m": "flicker",
+     "o": 4
+    },
+    {
+     "c": 3.35,
+     "i": "fire",
+     "x": 420,
+     "y": 440,
+     "s": 190,
+     "m": "flicker",
+     "o": 4
+    },
+    {
+     "c": 3.5,
+     "i": "fire",
+     "x": 650,
+     "y": 440,
+     "s": 190,
+     "m": "flicker",
+     "o": 4
+    },
+    {
+     "c": 3.65,
+     "i": "fire",
+     "x": 880,
+     "y": 440,
+     "s": 190,
+     "m": "flicker",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "p": "manB",
+     "x": 250,
+     "y": 560,
+     "s": 1.1
+    },
+    {
+     "c": 4,
+     "l": "Sir C. Wren",
+     "x": 250,
+     "y": 755,
+     "w": 330,
+     "f": "BLU"
+    },
+    {
+     "c": 5,
+     "p": "stpauls",
+     "x": 690,
+     "y": 690,
+     "s": 0.92
+    }
+   ]
+  },
+  {
+   "ask": "{Question 4|Question four}. / Who led BRITAIN to victory / at TRAFALGAR in {1805|eighteen oh five}?",
+   "card": "Who won the Battle of Trafalgar, 1805?",
+   "o": [
+    "Winston Churchill",
+    "Captain Cook",
+    "Admiral Nelson",
+    "Duke of Wellington"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "Admiral NELSON!",
+   "why": "Yes! NELSON beat the FRENCH / and SPANISH fleets at sea, / but he was KILLED / in the battle. / Today he stands on the COLUMN / in TRAFALGAR SQUARE.",
+   "trick": "Trafalgar 1805 = Nelson = the Column",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "p": "nelson",
+     "x": 230,
+     "y": 500,
+     "s": 1,
+     "o": 4
+    },
+    {
+     "c": 0,
+     "l": "Nelson",
+     "x": 230,
+     "y": 265,
+     "w": 240,
+     "f": "BLU",
+     "o": 4
+    },
+    {
+     "c": 0,
+     "i": "sailboat",
+     "x": 560,
+     "y": 600,
+     "s": 250,
+     "m": "bob",
+     "o": 4
+    },
+    {
+     "c": 0.5,
+     "i": "sailboat",
+     "x": 830,
+     "y": 470,
+     "s": 190,
+     "m": "bob",
+     "o": 4
+    },
+    {
+     "c": 1,
+     "i": "sailboat",
+     "x": 870,
+     "y": 670,
+     "s": 190,
+     "m": "bob",
+     "o": 4
+    },
+    {
+     "c": 1,
+     "i": "collision",
+     "x": 720,
+     "y": 530,
+     "s": 170,
+     "m": "flicker",
+     "o": 3
+    },
+    {
+     "c": 2,
+     "i": "dove",
+     "x": 720,
+     "y": 330,
+     "s": 190,
+     "m": "bob",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "p": "column",
+     "x": 540,
+     "y": 800,
+     "s": 1
+    },
+    {
+     "c": 5,
+     "l": "Trafalgar Square",
+     "x": 810,
+     "y": 330,
+     "w": 400,
+     "f": "INK"
+    },
+    {
+     "c": 5,
+     "p": "lion",
+     "x": 250,
+     "y": 690,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "ask": "Last question. / When did the / FIRST World War END?",
+   "card": "When did the First World War end?",
+   "o": [
+    "1914",
+    "1916",
+    "1918",
+    "1945"
+   ],
+   "c": 2,
+   "p": 3,
+   "say": "{1945|Nineteen forty-five}?",
+   "why": "That was the SECOND! / The FIRST ended in {1918|nineteen eighteen}. / The guns stopped / at 11 O'CLOCK, / on the 11th of NOVEMBER. / We remember it / with POPPIES.",
+   "trick": "11th hour, 11th day, 11th month",
+   "bg": [
+    "#c9d6e2",
+    "#7da05c"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "l": "1918",
+     "x": 540,
+     "y": 290,
+     "w": 300,
+     "f": "INK",
+     "sz": 80,
+     "o": 5
+    },
+    {
+     "c": 2,
+     "i": "military-helmet",
+     "x": 230,
+     "y": 560,
+     "s": 230,
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 3,
+     "i": "eleven-oclock",
+     "x": 540,
+     "y": 540,
+     "s": 260,
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 4,
+     "p": "cal11",
+     "x": 850,
+     "y": 550,
+     "s": 1,
+     "o": 5
+    },
+    {
+     "c": 3,
+     "l": "11th hour",
+     "x": 540,
+     "y": 760,
+     "w": 280,
+     "f": "BLU",
+     "o": 5
+    },
+    {
+     "c": 4,
+     "l": "11th day",
+     "x": 850,
+     "y": 760,
+     "w": 280,
+     "f": "RED",
+     "o": 5
+    },
+    {
+     "c": 5.0,
+     "p": "poppy",
+     "x": 150,
+     "y": 600,
+     "s": 1.05
+    },
+    {
+     "c": 5.13,
+     "p": "poppy",
+     "x": 280,
+     "y": 710,
+     "s": 1.05
+    },
+    {
+     "c": 5.26,
+     "p": "poppy",
+     "x": 410,
+     "y": 600,
+     "s": 1.05
+    },
+    {
+     "c": 5.39,
+     "p": "poppy",
+     "x": 540,
+     "y": 710,
+     "s": 1.05
+    },
+    {
+     "c": 5.52,
+     "p": "poppy",
+     "x": 670,
+     "y": 600,
+     "s": 1.05
+    },
+    {
+     "c": 5.65,
+     "p": "poppy",
+     "x": 800,
+     "y": 710,
+     "s": 1.05
+    },
+    {
+     "c": 5.78,
+     "p": "poppy",
+     "x": 930,
+     "y": 600,
+     "s": 1.05
+    },
+    {
+     "c": 5,
+     "i": "dove",
+     "x": 540,
+     "y": 370,
+     "s": 230,
+     "m": "bob"
+    }
+   ]
+  }
+ ]
+}
