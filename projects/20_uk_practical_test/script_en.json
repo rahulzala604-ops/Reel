@@ -1,0 +1,743 @@
+{
+ "title": "UK practical test",
+ "takes": [
+  {
+   "take": "E1",
+   "lines": [
+    {
+     "id": 100,
+     "key": "1:intro",
+     "text": "What happens in the UK practical driving test? Here is every part.",
+     "spoken": "What happens in the UK practical driving test? Here is every part."
+    },
+    {
+     "id": 101,
+     "key": "1:s1",
+     "text": "First, the eyesight check. Read a number plate from twenty metres. If you cannot, the test ends.",
+     "spoken": "First, the eyesight check. Read a number plate from twenty metres. If you cannot, the test ends."
+    },
+    {
+     "id": 102,
+     "key": "1:s2",
+     "text": "Next, one tell me question. You explain a safety check, before you drive.",
+     "spoken": "Next, one tell me question. You explain a safety check, before you drive."
+    },
+    {
+     "id": 103,
+     "key": "1:s3",
+     "text": "Then you drive for around thirty five minutes, but not on motorways.",
+     "spoken": "Then you drive for around thirty five minutes, but not on motorways."
+    },
+    {
+     "id": 104,
+     "key": "1:s4",
+     "text": "On the way, one show me question. You use a control, like the horn, when it is safe.",
+     "spoken": "On the way, one show me question. You use a control, like the horn, when it is safe."
+    },
+    {
+     "id": 105,
+     "key": "1:s5",
+     "text": "For part of the drive, you follow a sat nav or road signs, without step by step help.",
+     "spoken": "For part of the drive, you follow a sat nav or road signs, without step by step help."
+    },
+    {
+     "id": 106,
+     "key": "1:s6",
+     "text": "You also pull over and move off again. Once on a hill, and once from behind a parked car.",
+     "spoken": "You also pull over and move off again. Once on a hill, and once from behind a parked car."
+    },
+    {
+     "id": 107,
+     "key": "1:s7",
+     "text": "And one reversing exercise. A parallel park, a bay park, or pulling up on the right.",
+     "spoken": "And one reversing exercise. A parallel park, a bay park, or pulling up on the right."
+    },
+    {
+     "id": 108,
+     "key": "1:s8",
+     "text": "To pass, make no more than fifteen driving faults, and no serious or dangerous ones.",
+     "spoken": "To pass, make no more than fifteen driving faults, and no serious or dangerous ones."
+    },
+    {
+     "id": 109,
+     "key": "1:outro",
+     "text": "Practise it with your instructor. And follow for the next lesson.",
+     "spoken": "Practise it with your instructor. And follow for the next lesson."
+    }
+   ]
+  },
+  {
+   "take": "E2",
+   "lines": [
+    {
+     "id": 200,
+     "key": "2:intro",
+     "text": "Tell me questions. Your examiner will ask one of these before you drive.",
+     "spoken": "Tell me questions. Your examiner will ask one of these before you drive."
+    },
+    {
+     "id": 201,
+     "key": "2:s1",
+     "text": "The brakes should not feel spongy or slack. Test them as you set off. The car should not pull to one side.",
+     "spoken": "The brakes should not feel spongy or slack. Test them as you set off. The car should not pull to one side."
+    },
+    {
+     "id": 202,
+     "key": "2:s2",
+     "text": "In the car's handbook. Use a reliable gauge, when the tyres are cold. And do not forget the spare.",
+     "spoken": "In the car's handbook. Use a reliable gauge, when the tyres are cold. And do not forget the spare."
+    },
+    {
+     "id": 203,
+     "key": "2:s3",
+     "text": "The rigid part should be at least as high as your eyes, or the top of your ears. And close to your head.",
+     "spoken": "The rigid part should be at least as high as your eyes, or the top of your ears. And close to your head."
+    },
+    {
+     "id": 204,
+     "key": "2:s4",
+     "text": "No cuts and no bulges. And at least one point six millimetres of tread across the middle three quarters.",
+     "spoken": "No cuts and no bulges. And at least one point six millimetres of tread across the middle three quarters."
+    },
+    {
+     "id": 205,
+     "key": "2:s5",
+     "text": "Switch on the headlights, with the ignition if you need it. Then walk round the car and look.",
+     "spoken": "Switch on the headlights, with the ignition if you need it. Then walk round the car and look."
+    },
+    {
+     "id": 206,
+     "key": "2:s6",
+     "text": "A warning light comes on, if there is a fault with the anti lock brakes.",
+     "spoken": "A warning light comes on, if there is a fault with the anti lock brakes."
+    },
+    {
+     "id": 207,
+     "key": "2:s7",
+     "text": "Switch them on, with the ignition if you need it. Then walk round the car and check each one.",
+     "spoken": "Switch them on, with the ignition if you need it. Then walk round the car and check each one."
+    },
+    {
+     "id": 208,
+     "key": "2:outro",
+     "text": "Practise it with your instructor. And follow for the next lesson.",
+     "spoken": "Practise it with your instructor. And follow for the next lesson."
+    }
+   ]
+  },
+  {
+   "take": "E3",
+   "lines": [
+    {
+     "id": 300,
+     "key": "3:intro",
+     "text": "Seven more tell me questions. Do you know all the answers?",
+     "spoken": "Seven more tell me questions. Do you know all the answers?"
+    },
+    {
+     "id": 301,
+     "key": "3:s1",
+     "text": "Press the brake pedal. Look for the light in a window or a door, or ask someone to help.",
+     "spoken": "Press the brake pedal. Look for the light in a window or a door, or ask someone to help."
+    },
+    {
+     "id": 302,
+     "key": "3:s2",
+     "text": "Press gently on the steering wheel as you start the engine. It should move a little.",
+     "spoken": "Press gently on the steering wheel as you start the engine. It should move a little."
+    },
+    {
+     "id": 303,
+     "key": "3:s3",
+     "text": "Turn on the headlights, then the fog light switch. Check the warning light. Use it only when it is hard to see.",
+     "spoken": "Turn on the headlights, then the fog light switch. Check the warning light. Use it only when it is hard to see."
+    },
+    {
+     "id": 304,
+     "key": "3:s4",
+     "text": "Use the light switch, with the ignition on. Then look for the main beam light on the dashboard.",
+     "spoken": "Use the light switch, with the ignition on. Then look for the main beam light on the dashboard."
+    },
+    {
+     "id": 305,
+     "key": "3:s5",
+     "text": "Open the bonnet and find the dipstick. The oil should be between the minimum and maximum marks.",
+     "spoken": "Open the bonnet and find the dipstick. The oil should be between the minimum and maximum marks."
+    },
+    {
+     "id": 306,
+     "key": "3:s6",
+     "text": "Open the bonnet and find the coolant tank. Check the high and low marks, and top it up if it is low.",
+     "spoken": "Open the bonnet and find the coolant tank. Check the high and low marks, and top it up if it is low."
+    },
+    {
+     "id": 307,
+     "key": "3:s7",
+     "text": "Open the bonnet and find the brake fluid tank. Check the level against the high and low marks.",
+     "spoken": "Open the bonnet and find the brake fluid tank. Check the level against the high and low marks."
+    },
+    {
+     "id": 308,
+     "key": "3:outro",
+     "text": "Practise it with your instructor. And follow for the next lesson.",
+     "spoken": "Practise it with your instructor. And follow for the next lesson."
+    }
+   ]
+  },
+  {
+   "take": "E4",
+   "lines": [
+    {
+     "id": 400,
+     "key": "4:intro",
+     "text": "Show me questions. You do one of these while you drive, when it is safe.",
+     "spoken": "Show me questions. You do one of these while you drive, when it is safe."
+    },
+    {
+     "id": 401,
+     "key": "4:s1",
+     "text": "Wash and clean the rear windscreen. Use the rear washer and the rear wiper.",
+     "spoken": "Wash and clean the rear windscreen. Use the rear washer and the rear wiper."
+    },
+    {
+     "id": 402,
+     "key": "4:s2",
+     "text": "Wash and clean the front windscreen. In many cars, you pull the wiper stalk towards you.",
+     "spoken": "Wash and clean the front windscreen. In many cars, you pull the wiper stalk towards you."
+    },
+    {
+     "id": 403,
+     "key": "4:s3",
+     "text": "Switch on your dipped headlights. Know where the switch is, without looking down for long.",
+     "spoken": "Switch on your dipped headlights. Know where the switch is, without looking down for long."
+    },
+    {
+     "id": 404,
+     "key": "4:s4",
+     "text": "Set the rear demister. Look for the rectangle with three wavy lines.",
+     "spoken": "Set the rear demister. Look for the rectangle with three wavy lines."
+    },
+    {
+     "id": 405,
+     "key": "4:s5",
+     "text": "Sound the horn. One short press in the middle of the wheel is enough.",
+     "spoken": "Sound the horn. One short press in the middle of the wheel is enough."
+    },
+    {
+     "id": 406,
+     "key": "4:s6",
+     "text": "Demist the front windscreen. Look for the curved window with three wavy lines.",
+     "spoken": "Demist the front windscreen. Look for the curved window with three wavy lines."
+    },
+    {
+     "id": 407,
+     "key": "4:s7",
+     "text": "Open and close the side window. And if it is not safe yet, wait. Safe driving comes first.",
+     "spoken": "Open and close the side window. And if it is not safe yet, wait. Safe driving comes first."
+    },
+    {
+     "id": 408,
+     "key": "4:outro",
+     "text": "Practise it with your instructor. And follow for the next lesson.",
+     "spoken": "Practise it with your instructor. And follow for the next lesson."
+    }
+   ]
+  },
+  {
+   "take": "E5",
+   "lines": [
+    {
+     "id": 500,
+     "key": "5:intro",
+     "text": "Moving off and stopping. You will do this many times in your test.",
+     "spoken": "Moving off and stopping. You will do this many times in your test."
+    },
+    {
+     "id": 501,
+     "key": "5:s1",
+     "text": "Before you start, the handbrake is on and the gear is in neutral. Then start the engine.",
+     "spoken": "Before you start, the handbrake is on and the gear is in neutral. Then start the engine."
+    },
+    {
+     "id": 502,
+     "key": "5:s2",
+     "text": "Check all your mirrors. Then look round, to see the blind spots.",
+     "spoken": "Check all your mirrors. Then look round, to see the blind spots."
+    },
+    {
+     "id": 503,
+     "key": "5:s3",
+     "text": "Signal if you need to. Then look round for a final check.",
+     "spoken": "Signal if you need to. Then look round for a final check."
+    },
+    {
+     "id": 504,
+     "key": "5:s4",
+     "text": "Behind a parked car, you pull out at an angle. So watch for traffic coming towards you too.",
+     "spoken": "Behind a parked car, you pull out at an angle. So watch for traffic coming towards you too."
+    },
+    {
+     "id": 505,
+     "key": "5:s5",
+     "text": "On a hill, keep control of the car. It must not roll back.",
+     "spoken": "On a hill, keep control of the car. It must not roll back."
+    },
+    {
+     "id": 506,
+     "key": "5:s6",
+     "text": "To pull over, check your mirrors, signal in good time, and stop close to the kerb.",
+     "spoken": "To pull over, check your mirrors, signal in good time, and stop close to the kerb."
+    },
+    {
+     "id": 507,
+     "key": "5:s7",
+     "text": "And choose a safe place. Never block a driveway, and keep off the pavement.",
+     "spoken": "And choose a safe place. Never block a driveway, and keep off the pavement."
+    },
+    {
+     "id": 508,
+     "key": "5:outro",
+     "text": "Practise it with your instructor. And follow for the next lesson.",
+     "spoken": "Practise it with your instructor. And follow for the next lesson."
+    }
+   ]
+  },
+  {
+   "take": "E6",
+   "lines": [
+    {
+     "id": 600,
+     "key": "6:intro",
+     "text": "The parallel park. Here is one simple way to do it.",
+     "spoken": "The parallel park. Here is one simple way to do it."
+    },
+    {
+     "id": 601,
+     "key": "6:s1",
+     "text": "Stop beside the parked car. Leave about one metre between you.",
+     "spoken": "Stop beside the parked car. Leave about one metre between you."
+    },
+    {
+     "id": 602,
+     "key": "6:s2",
+     "text": "Select reverse, and look all around. Check your mirrors and both blind spots.",
+     "spoken": "Select reverse, and look all around. Check your mirrors and both blind spots."
+    },
+    {
+     "id": 603,
+     "key": "6:s3",
+     "text": "Reverse slowly. When the backs of the two cars are level, turn the wheel fully left.",
+     "spoken": "Reverse slowly. When the backs of the two cars are level, turn the wheel fully left."
+    },
+    {
+     "id": 604,
+     "key": "6:s4",
+     "text": "When your car is at about forty five degrees, straighten the wheels.",
+     "spoken": "When your car is at about forty five degrees, straighten the wheels."
+    },
+    {
+     "id": 605,
+     "key": "6:s5",
+     "text": "When your front has passed the back of the parked car, turn the wheel fully right.",
+     "spoken": "When your front has passed the back of the parked car, turn the wheel fully right."
+    },
+    {
+     "id": 606,
+     "key": "6:s6",
+     "text": "When you are parallel with the kerb, straighten the wheels, and stop.",
+     "spoken": "When you are parallel with the kerb, straighten the wheels, and stop."
+    },
+    {
+     "id": 607,
+     "key": "6:s7",
+     "text": "You must finish within two car lengths, and not touch the pavement. Keep looking round the whole time.",
+     "spoken": "You must finish within two car lengths, and not touch the pavement. Keep looking round the whole time."
+    },
+    {
+     "id": 608,
+     "key": "6:outro",
+     "text": "Practise it with your instructor. And follow for the next lesson.",
+     "spoken": "Practise it with your instructor. And follow for the next lesson."
+    }
+   ]
+  },
+  {
+   "take": "E7",
+   "lines": [
+    {
+     "id": 700,
+     "key": "7:intro",
+     "text": "Reverse into a parking bay. Here is one simple way to do it.",
+     "spoken": "Reverse into a parking bay. Here is one simple way to do it."
+    },
+    {
+     "id": 701,
+     "key": "7:s1",
+     "text": "Drive past the bay you want. Then stop, with your wheels straight.",
+     "spoken": "Drive past the bay you want. Then stop, with your wheels straight."
+    },
+    {
+     "id": 702,
+     "key": "7:s2",
+     "text": "Select reverse, and look all around. Check your mirrors and both blind spots.",
+     "spoken": "Select reverse, and look all around. Check your mirrors and both blind spots."
+    },
+    {
+     "id": 703,
+     "key": "7:s3",
+     "text": "Reverse slowly, and turn the wheel fully towards the bay.",
+     "spoken": "Reverse slowly, and turn the wheel fully towards the bay."
+    },
+    {
+     "id": 704,
+     "key": "7:s4",
+     "text": "Somebody is walking behind you. Stop, and let them pass.",
+     "spoken": "Somebody is walking behind you. Stop, and let them pass."
+    },
+    {
+     "id": 705,
+     "key": "7:s5",
+     "text": "Carry on slowly. When your car is in line with the bay, straighten the wheels.",
+     "spoken": "Carry on slowly. When your car is in line with the bay, straighten the wheels."
+    },
+    {
+     "id": 706,
+     "key": "7:s6",
+     "text": "Reverse until the whole car is inside the lines, and stop.",
+     "spoken": "Reverse until the whole car is inside the lines, and stop."
+    },
+    {
+     "id": 707,
+     "key": "7:s7",
+     "text": "Not straight? Pull forward and correct it. But try not to need many corrections.",
+     "spoken": "Not straight? Pull forward and correct it. But try not to need many corrections."
+    },
+    {
+     "id": 708,
+     "key": "7:outro",
+     "text": "Practise it with your instructor. And follow for the next lesson.",
+     "spoken": "Practise it with your instructor. And follow for the next lesson."
+    }
+   ]
+  },
+  {
+   "take": "E8",
+   "lines": [
+    {
+     "id": 800,
+     "key": "8:intro",
+     "text": "Drive forward into a bay, and reverse out. Here is how.",
+     "spoken": "Drive forward into a bay, and reverse out. Here is how."
+    },
+    {
+     "id": 801,
+     "key": "8:s1",
+     "text": "Choose an empty bay, and drive slowly. Keep well away from the parked cars.",
+     "spoken": "Choose an empty bay, and drive slowly. Keep well away from the parked cars."
+    },
+    {
+     "id": 802,
+     "key": "8:s2",
+     "text": "When you reach the bay, turn the wheel fully towards it.",
+     "spoken": "When you reach the bay, turn the wheel fully towards it."
+    },
+    {
+     "id": 803,
+     "key": "8:s3",
+     "text": "When the car is in line with the bay, straighten the wheels. Stop inside the lines.",
+     "spoken": "When the car is in line with the bay, straighten the wheels. Stop inside the lines."
+    },
+    {
+     "id": 804,
+     "key": "8:s4",
+     "text": "Now you reverse out. First look all around, through the rear window and both sides.",
+     "spoken": "Now you reverse out. First look all around, through the rear window and both sides."
+    },
+    {
+     "id": 805,
+     "key": "8:s5",
+     "text": "A car is coming. Wait, and let it pass.",
+     "spoken": "A car is coming. Wait, and let it pass."
+    },
+    {
+     "id": 806,
+     "key": "8:s6",
+     "text": "Reverse out slowly and straight. When your front is almost clear of the cars, turn the wheel.",
+     "spoken": "Reverse out slowly and straight. When your front is almost clear of the cars, turn the wheel."
+    },
+    {
+     "id": 807,
+     "key": "8:s7",
+     "text": "Stop, select first gear, check all around, and drive away.",
+     "spoken": "Stop, select first gear, check all around, and drive away."
+    },
+    {
+     "id": 808,
+     "key": "8:outro",
+     "text": "Practise it with your instructor. And follow for the next lesson.",
+     "spoken": "Practise it with your instructor. And follow for the next lesson."
+    }
+   ]
+  },
+  {
+   "take": "E9",
+   "lines": [
+    {
+     "id": 900,
+     "key": "9:intro",
+     "text": "Pull up on the right, and reverse two car lengths. Here is how.",
+     "spoken": "Pull up on the right, and reverse two car lengths. Here is how."
+    },
+    {
+     "id": 901,
+     "key": "9:s1",
+     "text": "Choose a safe, straight piece of road. Check your mirrors, and signal right.",
+     "spoken": "Choose a safe, straight piece of road. Check your mirrors, and signal right."
+    },
+    {
+     "id": 902,
+     "key": "9:s2",
+     "text": "Let oncoming traffic pass first. Then move across.",
+     "spoken": "Let oncoming traffic pass first. Then move across."
+    },
+    {
+     "id": 903,
+     "key": "9:s3",
+     "text": "Stop close to the right hand kerb, but do not touch it.",
+     "spoken": "Stop close to the right hand kerb, but do not touch it."
+    },
+    {
+     "id": 904,
+     "key": "9:s4",
+     "text": "Select reverse, and look all around. Do not use only the mirrors.",
+     "spoken": "Select reverse, and look all around. Do not use only the mirrors."
+    },
+    {
+     "id": 905,
+     "key": "9:s5",
+     "text": "Reverse slowly, in a straight line, for about two car lengths. Look mainly through the rear window.",
+     "spoken": "Reverse slowly, in a straight line, for about two car lengths. Look mainly through the rear window."
+    },
+    {
+     "id": 906,
+     "key": "9:s6",
+     "text": "Select first gear, signal left, and check all around. Is anything coming, in front or behind?",
+     "spoken": "Select first gear, signal left, and check all around. Is anything coming, in front or behind?"
+    },
+    {
+     "id": 907,
+     "key": "9:s7",
+     "text": "When it is clear, move back to the left side of the road.",
+     "spoken": "When it is clear, move back to the left side of the road."
+    },
+    {
+     "id": 908,
+     "key": "9:outro",
+     "text": "Practise it with your instructor. And follow for the next lesson.",
+     "spoken": "Practise it with your instructor. And follow for the next lesson."
+    }
+   ]
+  },
+  {
+   "take": "E10",
+   "lines": [
+    {
+     "id": 1000,
+     "key": "10:intro",
+     "text": "The emergency stop. Not everyone gets it, but everyone must be ready.",
+     "spoken": "The emergency stop. Not everyone gets it, but everyone must be ready."
+    },
+    {
+     "id": 1001,
+     "key": "10:s1",
+     "text": "The examiner asks for it in about one test in seven.",
+     "spoken": "The examiner asks for it in about one test in seven."
+    },
+    {
+     "id": 1002,
+     "key": "10:s2",
+     "text": "The examiner explains it first. Then drive normally, and wait for the signal.",
+     "spoken": "The examiner explains it first. Then drive normally, and wait for the signal."
+    },
+    {
+     "id": 1003,
+     "key": "10:s3",
+     "text": "Stop! Brake at once, firmly. But try not to lock the wheels.",
+     "spoken": "Stop! Brake at once, firmly. But try not to lock the wheels."
+    },
+    {
+     "id": 1004,
+     "key": "10:s4",
+     "text": "Keep both hands on the wheel, and keep the car straight.",
+     "spoken": "Keep both hands on the wheel, and keep the car straight."
+    },
+    {
+     "id": 1005,
+     "key": "10:s5",
+     "text": "Once you have stopped, put the handbrake on, and select neutral.",
+     "spoken": "Once you have stopped, put the handbrake on, and select neutral."
+    },
+    {
+     "id": 1006,
+     "key": "10:s6",
+     "text": "Before you move, look all around. You are not at the side of the road, so check both blind spots.",
+     "spoken": "Before you move, look all around. You are not at the side of the road, so check both blind spots."
+    },
+    {
+     "id": 1007,
+     "key": "10:s7",
+     "text": "When it is safe, move off again.",
+     "spoken": "When it is safe, move off again."
+    },
+    {
+     "id": 1008,
+     "key": "10:outro",
+     "text": "Practise it with your instructor. And follow for the next lesson.",
+     "spoken": "Practise it with your instructor. And follow for the next lesson."
+    }
+   ]
+  },
+  {
+   "take": "E11",
+   "lines": [
+    {
+     "id": 1100,
+     "key": "11:intro",
+     "text": "These are the top ten reasons people fail the driving test.",
+     "spoken": "These are the top ten reasons people fail the driving test."
+    },
+    {
+     "id": 1101,
+     "key": "11:s1",
+     "text": "Not looking properly at junctions. Make sure it is safe before you go.",
+     "spoken": "Not looking properly at junctions. Make sure it is safe before you go."
+    },
+    {
+     "id": 1102,
+     "key": "11:s2",
+     "text": "Not using the mirrors before changing direction.",
+     "spoken": "Not using the mirrors before changing direction."
+    },
+    {
+     "id": 1103,
+     "key": "11:s3",
+     "text": "Not moving off safely. Check your blind spots.",
+     "spoken": "Not moving off safely. Check your blind spots."
+    },
+    {
+     "id": 1104,
+     "key": "11:s4",
+     "text": "Being in the wrong place to turn right. Keep just left of the centre.",
+     "spoken": "Being in the wrong place to turn right. Keep just left of the centre."
+    },
+    {
+     "id": 1105,
+     "key": "11:s5",
+     "text": "Not reacting to traffic lights. Stop at red.",
+     "spoken": "Not reacting to traffic lights. Stop at red."
+    },
+    {
+     "id": 1106,
+     "key": "11:s6",
+     "text": "Poor control of the steering. Do not swing wide.",
+     "spoken": "Poor control of the steering. Do not swing wide."
+    },
+    {
+     "id": 1107,
+     "key": "11:s7",
+     "text": "Not following road markings, like the arrows in your lane.",
+     "spoken": "Not following road markings, like the arrows in your lane."
+    },
+    {
+     "id": 1108,
+     "key": "11:s8",
+     "text": "Not reacting to traffic signs, like a new speed limit.",
+     "spoken": "Not reacting to traffic signs, like a new speed limit."
+    },
+    {
+     "id": 1109,
+     "key": "11:s9",
+     "text": "Driving too close to the kerb, or to the centre of the road.",
+     "spoken": "Driving too close to the kerb, or to the centre of the road."
+    },
+    {
+     "id": 1110,
+     "key": "11:s10",
+     "text": "Driving at the wrong speed. Too fast, or much too slow.",
+     "spoken": "Driving at the wrong speed. Too fast, or much too slow."
+    },
+    {
+     "id": 1111,
+     "key": "11:outro",
+     "text": "Practise it with your instructor. And follow for the next lesson.",
+     "spoken": "Practise it with your instructor. And follow for the next lesson."
+    }
+   ]
+  },
+  {
+   "take": "E12",
+   "lines": [
+    {
+     "id": 1200,
+     "key": "12:intro",
+     "text": "How does the examiner decide if you pass or fail?",
+     "spoken": "How does the examiner decide if you pass or fail?"
+    },
+    {
+     "id": 1201,
+     "key": "12:s1",
+     "text": "There are three kinds of fault. A driving fault is small, and not dangerous.",
+     "spoken": "There are three kinds of fault. A driving fault is small, and not dangerous."
+    },
+    {
+     "id": 1202,
+     "key": "12:s2",
+     "text": "You can make up to fifteen driving faults, and still pass.",
+     "spoken": "You can make up to fifteen driving faults, and still pass."
+    },
+    {
+     "id": 1203,
+     "key": "12:s3",
+     "text": "But if you keep making the same one, it can become a serious fault.",
+     "spoken": "But if you keep making the same one, it can become a serious fault."
+    },
+    {
+     "id": 1204,
+     "key": "12:s4",
+     "text": "A serious fault is something that could be dangerous. Just one, and you fail.",
+     "spoken": "A serious fault is something that could be dangerous. Just one, and you fail."
+    },
+    {
+     "id": 1205,
+     "key": "12:s5",
+     "text": "A dangerous fault means real danger to people or property. Just one, and you fail.",
+     "spoken": "A dangerous fault means real danger to people or property. Just one, and you fail."
+    },
+    {
+     "id": 1206,
+     "key": "12:s6",
+     "text": "A wrong turn is not a fault. The examiner helps you back to the route.",
+     "spoken": "A wrong turn is not a fault. The examiner helps you back to the route."
+    },
+    {
+     "id": 1207,
+     "key": "12:s7",
+     "text": "If you do not pass, you can book again. Choose a date at least ten working days away.",
+     "spoken": "If you do not pass, you can book again. Choose a date at least ten working days away."
+    },
+    {
+     "id": 1208,
+     "key": "12:s8",
+     "text": "If you pass, you get a pass certificate. And you can start driving straight away.",
+     "spoken": "If you pass, you get a pass certificate. And you can start driving straight away."
+    },
+    {
+     "id": 1209,
+     "key": "12:outro",
+     "text": "Practise it with your instructor. And follow for the next lesson.",
+     "spoken": "Practise it with your instructor. And follow for the next lesson."
+    }
+   ]
+  }
+ ]
+}

@@ -1,14 +1,14 @@
 // A stage = one question's little 3D world. x = metres right of the road centre, f = metres ahead, g = seconds since the question appeared (the answer comes at g = 3.5).
 import { THREE, clamp, ease, pop, rnd, scene, mat, add, box, tex, white, tree, house, pchip, F, leaves } from '../../tools/drive3d/kit.js';
 import { make, TOW, K, cyl, ball, lampGlow } from './actors.js';
-const DT = 1 / 60, G0 = -9, N = Math.round(26 / DT), D = Math.PI / 180;
+const DT = 1 / 60, G0 = -9, D = Math.PI / 180;
 const M = { grass: mat('#86c25a'), tar: mat('#4a4f57', { roughness: .95 }), kerb: mat('#c9c6bd'), hedge: mat('#4f8f3f', { flatShading: true }), hills: ['#79b552', '#8fca60', '#6aa84c', '#b9c95a'].map(c => mat(c)), floor: mat('#bfe0ee'), pod: mat('#f3f7f9'), steel: mat('#b9c0c7', { metalness: .4, roughness: .4 }) };
 const basic = (c, o = {}) => new THREE.MeshBasicMaterial({ color: c, toneMapped: false, fog: false, ...o });
 export const COL = { g: ['#fff', '#12843f'], r: ['#fff', '#d3202b'], b: ['#fff', '#1f6fd1'], w: ['#0b1b33', '#fff'], y: ['#0b1b33', '#ffd92e'] };
 const flatG = (w, l) => new THREE.PlaneGeometry(w, l).rotateX(-Math.PI / 2);
 export const env0 = { bg: '#a9dcf7', near: 120, far: 400, sun: 3.1, hemi: 1.7 }, ENV = { night: { bg: '#0c1730', near: 30, far: 170, sun: .28, hemi: .55 }, ice: { bg: '#d3e4ee', near: 70, far: 260, sun: 2.3, hemi: 1.6 }, studio: { bg: '#cfe9f5', near: 60, far: 200, sun: 2.7, hemi: 1.8 } };
 
-export function newStage() {
+export function newStage(span = 26) { const N = Math.round(span / DT);
   const G = new THREE.Group(); scene.add(G); const st = { G, acts: [], tags: [], fx: [], cams: [], env: env0 };
   const A = (geo, m, x, y, f, sh = false) => add(geo, m, x, y, -f, G, sh), slab = (x, f, w, l, y, m) => A(flatG(w, l), m, x, y, f);
   const line = (x, f, w, l) => slab(x, f, w, l, .085, white), dash = (x, a, b, on = 2, off = 4, w = .15, skip = []) => { for (let f = a; f < b; f += on + off) if (!skip.some(([p, q]) => f + on > p && f < q)) line(x, f + on / 2, w, on); };

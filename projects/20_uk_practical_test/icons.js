@@ -1,0 +1,15 @@
+// Dashboard symbols drawn as simple shapes, centred on 0,0 in a square of the given size.
+export function icon(c, name, size, on = true) {
+  const u = size / 100, col = !on ? '#4a525c' : { dipped: '#2dff7c', main: '#4a9bff', fog: '#ffab1f', abs: '#ffab1f', rear: '#ffab1f', front: '#ffab1f', horn: '#fff', wash: '#fff', rwash: '#fff', window: '#fff' }[name] || '#fff';
+  c.save(); c.scale(u, u); c.strokeStyle = c.fillStyle = col; c.lineWidth = 6; c.lineCap = c.lineJoin = 'round';
+  const wave = (x, y, h) => { c.beginPath(); c.moveTo(x, y); c.bezierCurveTo(x - 7, y - h * .3, x + 7, y - h * .55, x, y - h * .85); c.stroke(); c.beginPath(); c.moveTo(x - 6, y - h * .78); c.lineTo(x, y - h); c.lineTo(x + 6, y - h * .78); c.stroke(); };
+  const lamp = (s, f) => { c.save(); c.scale(s, 1); c.beginPath(); c.moveTo(4, -24); c.quadraticCurveTo(38, -24, 38, 0); c.quadraticCurveTo(38, 24, 4, 24); c.closePath(); c.fill(); f(); c.restore(); }, rays = dy => { for (const y of [-20, -7, 7, 20]) { c.beginPath(); c.moveTo(-6, y); c.lineTo(-36, y + dy); c.stroke(); } };
+  if (name === 'dipped') lamp(1, () => rays(9)); if (name === 'main') lamp(1, () => rays(0));
+  if (name === 'fog') lamp(-1, () => { rays(0); c.beginPath(); c.moveTo(-20, -30); c.bezierCurveTo(-32, -12, -8, 8, -20, 30); c.stroke(); });
+  if (name === 'abs') { c.beginPath(); c.arc(0, 0, 25, 0, 7); c.stroke(); for (const s of [0, Math.PI]) { c.beginPath(); c.arc(0, 0, 37, s - .8, s + .8); c.stroke(); } c.font = '900 20px "Inter Display"'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('ABS', 0, 1); }
+  if (name === 'rear' || name === 'front') { if (name === 'rear') { c.beginPath(); c.roundRect(-34, -20, 68, 40, 5); c.stroke(); } else { c.beginPath(); c.moveTo(-36, -12); c.quadraticCurveTo(0, -34, 36, -12); c.lineTo(24, 22); c.quadraticCurveTo(0, 12, -24, 22); c.closePath(); c.stroke(); } for (const x of [-15, 0, 15]) wave(x, 34, 46); }
+  if (name === 'horn') { c.beginPath(); c.moveTo(-34, -7); c.lineTo(-10, -7); c.lineTo(18, -24); c.lineTo(18, 24); c.lineTo(-10, 7); c.lineTo(-34, 7); c.closePath(); c.fill(); for (const r of [12, 24]) { c.beginPath(); c.arc(18, 0, r, -.6, .6); c.stroke(); } }
+  if (name === 'wash' || name === 'rwash') { c.beginPath(); if (name === 'wash') { c.moveTo(-38, 6); c.quadraticCurveTo(0, -20, 38, 6); c.lineTo(26, 34); c.quadraticCurveTo(0, 24, -26, 34); c.closePath(); } else c.roundRect(-34, -4, 68, 36, 5); c.stroke(); c.beginPath(); c.moveTo(-4, 26); c.lineTo(16, 2); c.stroke(); for (const s of [-1, 1]) { c.setLineDash([2, 10]); c.beginPath(); c.moveTo(0, -12); c.quadraticCurveTo(s * 4, -36, s * 22, -26); c.stroke(); c.setLineDash([]); } }
+  if (name === 'window') { c.beginPath(); c.moveTo(-34, 20); c.lineTo(-20, -24); c.lineTo(32, -24); c.lineTo(32, 20); c.closePath(); c.stroke(); for (const [x, s] of [[-4, -1], [14, 1]]) { c.beginPath(); c.moveTo(x, -12); c.lineTo(x, 12); c.moveTo(x - 6, s * 5); c.lineTo(x, s * 12); c.lineTo(x + 6, s * 5); c.stroke(); } }
+  c.restore();
+}

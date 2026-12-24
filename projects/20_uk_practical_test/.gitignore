@@ -1,0 +1,8 @@
+audio/
+final/
+build/
+node_modules
+bundle.js
+__pycache__/
+package*.json
+timing_*.json
