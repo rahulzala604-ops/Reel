@@ -40,9 +40,9 @@ V = {
  "v6b": ("v6_aarav", 3.60, 6.80, 1.0, 0.30, [(.55, '"Par mere hisse ka DHOKA...'), (.45, 'abhi BAAKI hai"')]),
  "v7a": ("v7", 0.00, 2.18, 1.05, 0.50, [(1, "Achanak kamre ki | light band ho gayi")]),
  "v7b": ("v7", 2.33, 4.62, 1.0, 0.45, [(.42, "Aur sheeshe pe..."), (.58, "kisi ne HAATH rakha")]),
- "v7c": ("v7", 5.02, 5.82, 1.0, 0.70, [(1, "Aage kya hua?")]),
- "v7d": ("v7", 6.20, 9.03, 1.10, 0.20, [(.42, 'Comment mein "RIYA" likho'), (.58, "poora ending DM kar dunga")]),
- "v7e": ("v7", 9.36, 12.95, 1.10, 0.15, [(.62, "Roz raat aisi ek | dark story ke liye"), (.38, "FOLLOW kar lo")]),
+ "v7c": ("v8", 0.00, 2.22, 1.0, 0.70, [(1, "Us raat Riya ke saath | kya hua?")]),
+ "v7d": ("v8", 2.58, 4.88, 1.0, 0.25, [(.55, "Yeh pata chalega..."), (.45, "PART 2 mein")]),
+ "v7e": ("v8", 5.22, 7.42, 1.0, 0.30, [(.50, "Part 2 ke liye..."), (.50, "abhi FOLLOW kar lo")]),
 }
 V = {k: (v[0], v[1], v[2], v[3] * (1.0 if k[:2] == "v6" else 1.08 if k[:2] != "v3" else 1.04), v[4] * .85 if k != "v2a" else v[4], v[5]) for k, v in V.items()}  # overall pace
 T, t = {}, 0.0
@@ -253,10 +253,11 @@ def frame(n):
             if t - hit < .16: fr = glitch(fr, t, .9); gain = 1.7
     else:  # cta
         fr = cam(img("13_handprint"), t, 1.04, 1.16, p, .5, .55, .7); gain = min(1, u / .3) * .95
-        if t >= s("v7d") - .05:
-            pop = min(1, (t - s("v7d") + .05) / .15)
-            fr = text(fr, [(W / 2, 470, "COMMENT KARO", int(54 * pop) + 1, "white", None, None), (W / 2, 595, "RIYA", int(130 * pop) + 1, (15, 12, 20, 255), (255, 210, 0, 255), None)])
-        if t >= s("v7e"): fr = text(fr, [(W / 2, 745, "+ FOLLOW", 56, "white", (200, 25, 40, 235), None)])
+        c0 = s("v7d") + (e("v7d") - s("v7d")) * .55
+        if t >= c0:
+            pop = min(1, (t - c0) / .15)
+            fr = text(fr, [(W / 2, 470, "AAGE KI KAHANI", int(54 * pop) + 1, "white", None, None), (W / 2, 595, "PART 2", int(130 * pop) + 1, (15, 12, 20, 255), (255, 210, 0, 255), None)])
+        if t >= s("v7e") + .9: fr = text(fr, [(W / 2, 745, "+ FOLLOW KARO", 56, "white", (200, 25, 40, 235), None)])
     r = np.random.default_rng(n)
     g = cv2.resize(r.normal(0, grain, (H // 2, W // 2)).astype(np.float32), (W, H))[..., None]
     out = fr.astype(np.float32) * VIG * gain + g

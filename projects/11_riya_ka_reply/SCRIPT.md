@@ -37,9 +37,9 @@ Riya = Tia Mirza (AYVi6Nqm6tERIdzX91I0), Aarav = Bunty (DpJmpWIMZTysjYl4jNtc).
 | 11 | Aarav on the call | **Aarav (whisper):** "Riya... ring toh bahut mehngi hai. Par mere hisse ka dhoka... abhi baaki hai." |
 | 12 | Light flickers and goes out | Achanak kamre ki light band ho gayi... |
 | 13 | Mirror: the reflection moves on its own | Aur sheeshe pe, kisi ne haath rakha. |
-| 14 | Handprint, COMMENT KARO: RIYA, + FOLLOW | Aage kya hua? Comment mein "Riya" likho, poora ending DM kar dunga. Aur roz raat aisi ek dark story ke liye, follow kar lo. |
+| 14 | Handprint, AAGE KI KAHANI: PART 2, + FOLLOW KARO | Us raat Riya ke saath kya hua? Yeh pata chalega Part 2 mein. Part 2 ke liye... abhi follow kar lo. |
 
-## DM text: the full ending (send to everyone who comments RIYA)
+## Part 2 story (not made yet; the reel promises it, so post it soon)
 
 > Light wapas aayi. Sheeshe mein Riya ka reflection wahin khada tha... par Riya apni jagah se hil chuki thi.
 >
@@ -59,6 +59,6 @@ Riya = Tia Mirza (AYVi6Nqm6tERIdzX91I0), Aarav = Bunty (DpJmpWIMZTysjYl4jNtc).
 
 ## Post caption
 Usne "aukat" poochi thi. Jawab 6 mahine baad aaya. 🥀
-Poora ending chahiye? Comment mein RIYA likho 👇
+Us raat Riya ke saath kya hua? Part 2 ke liye follow kar lo 👀
 (Kahani kaalpanik hai. Visuals aur awaaz AI se bane hain.)
 #hindistory #horrorstory #darkromance #hindihorror #dhoka

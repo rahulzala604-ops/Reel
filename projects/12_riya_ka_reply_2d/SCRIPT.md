@@ -1,7 +1,7 @@
 # 12 — Riya Ka Reply, 2D cartoon version (~58 sec)
 
-Same story, voices, sound and timing as project 11 (see its SCRIPT.md for the lines, the DM
-ending and the post caption), redrawn as a 2D cartoon: thick dark outlines, big round heads,
+Same story, voices, sound and timing as project 11 (see its SCRIPT.md for the lines, the
+Part 2 story and the post caption), redrawn as a 2D cartoon: thick dark outlines, big round heads,
 night palette, word-by-word captions. The user's reference reel set the style only; the
 characters, sets and story are our own.
 

@@ -226,10 +226,12 @@ const SH = {
   },
   cta(t, u, p, T) {
     let inn = R(-420, -720, 840, 1440, 'url(#mirror)') + P('M-420,-300 L120,-720 L300,-720 L-420,-100Z', '#fff', 0, OUT, 'opacity=".07"') + g(0, 250, .98, 0, muds(t));
-    const e = t > T.v7e[0] + 1.4 ? clamp((t - T.v7e[0] - 1.4) / .4) : 0;
+    const c0 = lerp(T.v7d[0], T.v7d[1], .55), f0 = T.v7e[0] + .9, tp = f0 + .95, done = t > tp;
     let s = cam(R(-200, -200, 1480, 2400, '#191731') + garland(t, -40, 40, 1160, 60) + mirrorFrame(540, 860, 760, 1180, inn), 1 + .05 * p);
-    if (t >= T.v7d[0] - .05) { const k = pop(t - T.v7d[0] + .05), b = 1 + .03 * S(t * 7); s += g(540, 520, k, 0, TX(0, 0, 62, 'COMMENT KARO', '#fff', 400, 'middle', 'A', OL)) + g(540, 640, k * b, -2, R(-190, -86, 380, 172, '#ffcf3f', 26, 10) + TX(0, 68, 160, 'RIYA', '#1b1420', 400, 'middle', 'A')) }
-    if (t >= T.v7e[0]) s += g(540, 800, pop(t - T.v7e[0]), 0, R(-150, -46, 300, 92, '#d8324a', 46, 8) + TX(0, 20, 52, '+ FOLLOW', '#fff', 400, 'middle', 'A'));
+    if (t >= c0) { const k = pop(t - c0), b = 1 + .03 * S(t * 7); s += g(540, 520, k, 0, TX(0, 0, 62, 'AAGE KI KAHANI', '#fff', 400, 'middle', 'A', OL)) + g(540, 640, k * b, -2, R(-235, -86, 470, 172, '#ffcf3f', 26, 10) + TX(0, 66, 150, 'PART 2', '#1b1420', 400, 'middle', 'A')) }
+    if (t >= f0) { const pr = 1 - .1 * Math.max(0, 1 - Math.abs(t - tp) / .12);  // a fingertip taps FOLLOW and it turns into FOLLOWING
+      s += g(540, 805, pop(t - f0) * pr * (done ? 1 : 1 + .03 * S(t * 9)), 0, R(-205, -52, 410, 104, done ? '#2fae86' : '#d8324a', 52, 8) + TX(0, 21, 56, done ? 'FOLLOWING ✓' : '+ FOLLOW KARO', '#fff', 400, 'middle', 'A'));
+      const h = clamp((t - f0 - .25) / .6), o = done ? clamp(1 - (t - tp - .25) / .3) : clamp(h * 3); if (o > 0) s += `<g opacity="${o}">` + g(lerp(860, 690, ease(h)), lerp(1130, 905, ease(h)) + (Math.abs(t - tp) < .1 ? -14 : 0), 1, -28, L('M0,0 V150', OUT, 62) + R(-62, 80, 124, 130, OUT, 46) + L('M0,0 V150', '#d39a76', 46) + R(-54, 88, 108, 114, '#d39a76', 40) + L('M0,-4 v14', '#7a2a1c', 40)) + '</g>' }
     return s + R(0, 0, 1080, 1920, '#000', 0, 0, OUT, `opacity="${1 - clamp(u / .3)}"`);
   }
 };
