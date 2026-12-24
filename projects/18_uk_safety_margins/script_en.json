@@ -1,0 +1,70 @@
+{
+ "title": "UK safety margins",
+ "takes": [
+  {
+   "take": "E1",
+   "lines": [
+    {
+     "id": 100,
+     "key": "1:intro",
+     "text": "How far does a car travel before it stops? Try these eight questions.",
+     "spoken": "How far does a car travel before it stops? Try these eight questions."
+    },
+    {
+     "id": 101,
+     "key": "1:s1",
+     "text": "Twelve metres. That is about three car lengths.",
+     "spoken": "Twelve metres. That is about three car lengths."
+    },
+    {
+     "id": 102,
+     "key": "1:s2",
+     "text": "Twenty three metres. You travel nine metres before you even start to brake.",
+     "spoken": "Twenty three metres. You travel nine metres before you even start to brake."
+    },
+    {
+     "id": 103,
+     "key": "1:s3",
+     "text": "Fifty three metres. That is more than double the distance at thirty.",
+     "spoken": "Fifty three metres. That is more than double the distance at thirty."
+    },
+    {
+     "id": 104,
+     "key": "1:s4",
+     "text": "Ninety six metres. Braking alone takes about seventy five metres.",
+     "spoken": "Ninety six metres. Braking alone takes about seventy five metres."
+    },
+    {
+     "id": 105,
+     "key": "1:s5",
+     "text": "At least two seconds. Start counting when the car ahead passes a sign.",
+     "spoken": "At least two seconds. Start counting when the car ahead passes a sign."
+    },
+    {
+     "id": 106,
+     "key": "1:s6",
+     "text": "Drop back, until you have a two second gap again.",
+     "spoken": "Drop back, until you have a two second gap again."
+    },
+    {
+     "id": 107,
+     "key": "1:s7",
+     "text": "At least double. Wet tyres have less grip on the road.",
+     "spoken": "At least double. Wet tyres have less grip on the road."
+    },
+    {
+     "id": 108,
+     "key": "1:s8",
+     "text": "Up to ten times greater. Drive slowly, and brake very gently.",
+     "spoken": "Up to ten times greater. Drive slowly, and brake very gently."
+    },
+    {
+     "id": 109,
+     "key": "1:outro",
+     "text": "How many did you get out of eight? Save this chart for your theory test.",
+     "spoken": "How many did you get out of eight? Save this chart for your theory test."
+    }
+   ]
+  }
+ ]
+}
