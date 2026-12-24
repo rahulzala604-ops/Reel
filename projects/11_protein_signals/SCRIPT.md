@@ -28,7 +28,9 @@ Preview: anim.html browser mein kholo. Text/voice badalna: voice_lines.txt, phir
 9. Dibba kholne mein dikkat? Sirf umar nahi, muscles ko protein kam pad sakta hai.
 10. Nashte ke baad jaldi bhookh? Pet kharab nahi, protein kam ho sakta hai.
 
-## Sources (search results se dekhe gaye; post karne se pehle page khud padh lein)
+## Sources
+Page khol kar milaye gaye: AAD, Cleveland Clinic, Newcastle 85+. Sirf search summary se: Harvard (ghaav), PubMed (bhookh), ICMR-NIN (3:1).
+Cleveland Clinic: protein ki asli kami mein aksar ek nahi, kai lakshan saath dikhte hain.
 - Bhookh: https://pubmed.ncbi.nlm.nih.gov/32768415/ (long-term asar abhi pakka nahi)
 - Baal: https://www.aad.org/public/diseases/hair-loss/treatment/tips
   Dhyan: Harvard ke mutabik theek se khaane wale logon mein baal jhadne ki aam wajah protein nahi hoti:
