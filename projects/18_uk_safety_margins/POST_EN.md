@@ -16,3 +16,20 @@ Contains public sector information licensed under the Open Government Licence v3
 These are original practice questions. This page is not connected to the DVSA.
 
 #stoppingdistance #theorytest #ukdrivingtest #learnerdriver #highwaycode
+
+## Part 2: LOSING CONTROL?
+
+**YouTube Shorts title:** Your Car Starts To Skid. What Do You Do? 8 UK Theory Test Questions #shorts
+
+**Instagram / Facebook caption:**
+The rear of your car slides to the right. Do you steer left or right? 8 questions on skids, water, fog and wind.
+
+How many did you get out of 8? Tell us in the comments.
+
+Answers: 1 Harsh braking or steering, 2 Right, 3 Press firmly and hold, 4 Test your brakes, 5 Ease off the accelerator, 6 Less control of the car, 7 If you can't see past 100 m, 8 High-sided vehicles
+
+Source: The Highway Code, rules 119 to 122, 226, 227, 232 and 236, gov.uk/guidance/the-highway-code
+Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
+These are original practice questions. This page is not connected to the DVSA.
+
+#skid #theorytest #ukdrivingtest #learnerdriver #highwaycode

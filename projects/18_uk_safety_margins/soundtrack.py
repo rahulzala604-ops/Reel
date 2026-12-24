@@ -25,7 +25,7 @@ for i, (k, s) in enumerate(lines(n)):
     for q in c:
         cu.append(round(t + ((max(0, W[wi] - a / SR) if wi else 0) if len(W) == len(s.split()) else ch / tot * d), 3)); wi += len(q.split()); ch += len(q) + 2
     T.append(dict(key=k, start=round(t, 3), end=round(t + d, 3), cap=c, cues=cu)); V.append((t, x)); t += d + (.55 if k[0] == "s" else .5)
-dur = round(t + 2.2, 2); json.dump(dict(duration=dur, guess=GUESS, title=E["title"], sub=E["sub"], note="Distances: Highway Code, gov.uk © Crown copyright · Open Government Licence v3.0", lines=T, signs=Q), open(f"timing_{n}.json", "w"))
+dur = round(t + 2.2, 2); json.dump(dict(duration=dur, guess=GUESS, icons=["data:image/png;base64," + base64.b64encode(open(f"signs/{x}.png", "rb").read()).decode() for x in E.get("icons", [])], tips=[q.get("tip") for q in E["signs"]], title=E["title"], sub=E["sub"], note=("Rules: " if E.get("icons") else "Distances: ") + "Highway Code, gov.uk © Crown copyright · Open Government Licence v3.0", lines=T, signs=Q), open(f"timing_{n}.json", "w"))
 N = int(dur * SR) + SR; voice, fx, mus = np.zeros(N), np.zeros(N), np.zeros(N); rng = np.random.default_rng(3)
 def put(b, t, x, g=1.0):
     i = max(0, int(t * SR)); x = x[:max(0, N - i)]; b[i:i + len(x)] += x * g

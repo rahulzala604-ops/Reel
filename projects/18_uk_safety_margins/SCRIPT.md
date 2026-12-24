@@ -11,9 +11,22 @@ Questions are our own, not from the DVSA question bank.
 | 7 | Stopping distance on a wet road | At least double | Rule 227 |
 | 8 | Stopping distance on ice | Up to 10 times greater | Rules 126, 230 |
 
-- Rules 126: https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158
+Part 2, "Losing control?" (the car acts out each answer):
+
+| Q | Question | Answer | Source |
+|---|---|---|---|
+| 1 | What usually causes a skid? | Harsh braking or steering | Rule 119 |
+| 2 | The rear slides to the right | Steer right | Rule 119 |
+| 3 | Emergency stop with ABS | Press firmly and hold | Rule 120 |
+| 4 | After deep water | Test your brakes | Rule 121 |
+| 5 | Heavy rain, light steering | Ease off the accelerator | Rule 227 |
+| 6 | Why is coasting risky? | Less control of the car | Rule 122 |
+| 7 | Fog: when must headlights be on? | If you can't see past 100 m | Rules 226, 236 |
+| 8 | Affected most by strong wind | High-sided vehicles | Rule 232 |
+
+- Rules 119-122, 126: https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158
 - Rule 168: https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203
-- Rules 227-231: https://www.gov.uk/guidance/the-highway-code/driving-in-adverse-weather-conditions-226-to-237
+- Rules 226-236: https://www.gov.uk/guidance/the-highway-code/driving-in-adverse-weather-conditions-226-to-237
 - Highway Code text: © Crown copyright, Open Government Licence v3.0
 
 Long stops (wet, ice) are played a little faster than real time so they fit the answer. The distances stay exact.
