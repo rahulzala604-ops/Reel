@@ -11,7 +11,7 @@ def chunks(s, m=25):
 t = .25; T = []; V = []; Q = []
 for i, (k, s) in enumerate(lines(n)):
     x, r = sf.read(f"audio/en/{n * 100 + i:02d}.wav"); x = x if x.ndim == 1 else x[:, 0]; assert r == SR
-    z = np.where(np.abs(x) > .02)[0]; a = max(0, z[0] - 1500); x = x[a:z[-1] + 5000]; x = x / np.sqrt((x[np.abs(x) > .02] ** 2).mean()) * .11
+    x = x * (.6 / np.abs(x).max()); z = np.where(np.abs(x) > .02)[0]; a = max(0, z[0] - 1500); x = x[a:z[-1] + 5000]; x = x / np.sqrt((x[np.abs(x) > .02] ** 2).mean()) * .11
     m = min(900, len(x)); x[:m] *= np.linspace(0, 1, m); x[-m:] *= np.linspace(1, 0, m); d = len(x) / SR
     if k[0] == "s": num, opts, ok, _ = E["signs"][i - 1]; t += .35; Q.append(dict(a=round(t, 3), opts=opts, ok=ok, img="data:image/png;base64," + base64.b64encode(open(f"signs/{num}.png", "rb").read()).decode())); t += GUESS + .25
     if k == "outro": t += .4
