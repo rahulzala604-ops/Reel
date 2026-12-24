@@ -58,6 +58,24 @@ if [ -n "$ffv" ] && [ "$ffv" -lt 7 ]; then
   echo "         WARNING: lemo-opuscar needs ffmpeg 7 or newer, found $ffv.x"
 fi
 
+# 6. MCP for Blender - Claude builds 3D scenes in Blender (usage tracking switched off)
+if ! command -v claude >/dev/null || ! command -v uvx >/dev/null; then
+  echo "  [skip] mcp-for-blender (needs 'claude' and 'uvx' - get uv from https://docs.astral.sh/uv/, then run this again)"
+else
+  if claude mcp get blender >/dev/null 2>&1; then
+    echo "  [skip] blender MCP server already added"
+  elif claude mcp add --scope user blender -e DISABLE_TELEMETRY=true -- uvx mcp-for-blender >/dev/null; then
+    echo "  [ok]   blender MCP server"
+  else
+    echo "  [fail] blender MCP server was not added; the rest of the setup continues"
+  fi
+  if DISABLE_TELEMETRY=true uvx mcp-for-blender install-addon >/dev/null 2>&1; then
+    echo "  [ok]   Blender addon - if it is off: Blender > Edit > Preferences > Add-ons > tick 'MCP for Blender'"
+  else
+    echo "  [todo] Blender addon - install Blender (https://www.blender.org/download/), open it once, then run this again"
+  fi
+fi
+
 echo "==> OpenMontage"
 OM="$(dirname "$HERE")/OpenMontage"
 clone https://github.com/calesthio/OpenMontage.git "$OM"

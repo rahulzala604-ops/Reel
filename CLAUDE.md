@@ -50,6 +50,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
 | Topic -> narrated motion-graphics explainer | **anything2explainer** (personal use only) |
 | Film in a code-drawn style (crayon, watercolor, paper pop-up, manga...) | **lemo-opuscar** plugin (needs ffmpeg 7+; its voices are English/Chinese, so use ElevenLabs or Piper for Hindi) |
+| 3D scene, character, camera move or animation in Blender | **blender** MCP server (Blender must be open with the "MCP for Blender" addon on; `generate_*` and `render_cloud` cost money, so ask first) |
 | Script -> full produced video, charts, Piper offline voice | **OpenMontage** (`cd openmontage && claude`) |
 
 ## Rules
@@ -64,6 +65,11 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 - Never put API keys in files that get committed; `.env` stays git-ignored.
 - The GitHub repo is public: never commit the user's photos, songs, or
   generated stills of their characters. Commit text files only for those.
+
+## Blender without a screen (cloud session)
+
+`blender -b` does not work with the MCP addon. Install `blender` and `python3-requests` with apt,
+run `setup.sh` again, then start `xvfb-run -a blender` in the background and wait for port 9876.
 
 ## Free voice (Piper, offline)
 

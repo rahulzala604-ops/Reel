@@ -51,3 +51,4 @@ Gaana, apni photos aur bani hui images GitHub pe mat daalo (repo public hai).
 | Claude Shorts | https://github.com/AgriciDaniel/claude-shorts |
 | OpenMontage | https://github.com/calesthio/OpenMontage |
 | Lemo-Opuscar | https://github.com/lemomo-ai/lemo-opuscar |
+| MCP for Blender (Blender app bhi chahiye) | https://github.com/ahujasid/mcp-for-blender |
