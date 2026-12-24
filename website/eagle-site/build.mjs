@@ -24,10 +24,10 @@ else{
  wr("app/config.js",`const CONFIG=${JSON.stringify({url:CONFIG.url,key:CONFIG.key,whatsapp:!CONFIG.url,site:"../"})};\n`);
  wr("app/index.html",one(one(rd(W+"/eagle-app/index.html"),"<title>Eagle Fitness booking app</title>","<title>Find a trainer: Eagle Fitness Ahmedabad</title>").replace(/<meta name="claude:search"[^>]*>/,'<meta name="description" content="Send your training requirement to Eagle Fitness Ahmedabad.">').replace(/<section class="intro">[\s\S]*?<\/section>/,'<div id="mark" hidden></div>'),"<h2>Client app</h2>",""));
  wr("app/store.js",one(rd(W+"/eagle-app/store.js"),LIB,"../exercises/"));
- cp(W+"/eagle-fitness","exercises");cp(W+"/posture-guide","posture");
+ cp(W+"/eagle-fitness","exercises",n=>n==="tools");cp(W+"/posture-guide","posture");
  /* the site is in English: the "explain in Hinglish" box shows only after switching to Hindi */
  const cl=s=>s.replace(/<meta name="claude:search"[^>]*>\n?/,"").replace("</style>","html[lang=en] .hi{display:none}\n</style>");
- wr("exercises/index.html",cl(one(rd(W+"/eagle-fitness/index.html"),POS,"../posture/")).replace(/\$\("#ban"\)\.innerHTML='<p class="banner">Showing(?:[^'\\]|\\.)*';/,""));
+ wr("exercises/index.html",cl(one(rd(W+"/eagle-fitness/index.html"),POS,"../posture/")));
  wr("posture/index.html",cl(one(rd(W+"/posture-guide/index.html"),LIB,"../exercises/")));
  wr("robots.txt","User-agent: *\nAllow: /\nSitemap: https://www.eaglefitness.in/sitemap.xml\n");
  wr("sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+["","app/","exercises/","posture/"].map(u=>`<url><loc>https://www.eaglefitness.in/${u}</loc></url>`).join("")+"</urlset>\n");
