@@ -1,0 +1,23 @@
+# NN|speaker|text (R = Raju, C = Tower Uncle)
+01|R|[panicked] Uncle! My test is next week, and I can't remember anything!
+02|C|[warm] Don't memorise, my boy. Understand! Six questions, six stories. Keep your own score at home!
+03|C|Question one. How many countries are in the UK?
+04|R|[confident] Three! England, Scotland, Wales!
+05|C|Wrong! It's four. Those three make Great Britain. Add Northern Ireland, and you get the United Kingdom.
+06|C|Question two. How many wives did King Henry the Eighth have?
+07|R|[laughs] Six! Brave man!
+08|C|[amused] Correct! He wanted a son. The Pope refused to end his first marriage, so Henry broke away from Rome, and made himself head of the Church of England!
+09|C|Question three. When did women get the same voting rights as men?
+10|R|[unsure] Nineteen eighteen?
+11|C|This one catches everyone! In nineteen eighteen, only some women over thirty got the vote. Equality came in nineteen twenty-eight, when men and women could both vote at twenty-one.
+12|C|Question four. Which House of Parliament do the people elect?
+13|R|[excited] The House of Commons!
+14|C|[proud] Well done! Commons means common people. Your vote chooses your local MP. The House of Lords is not elected by the public.
+15|C|Question five. Who is the patron saint of Scotland?
+16|R|[unsure] Saint... Patrick?
+17|C|No, Saint Andrew! Patrick is for Northern Ireland, David is for Wales, and George is for England.
+18|C|Last question. When did the NHS begin?
+19|R|[confident] Nineteen forty-eight!
+20|C|[proud] Exactly! Three years after the Second World War. The idea was simple. Care for everyone, whether you have money or not.
+21|R|[happy] Now I get it, Uncle!
+22|C|[warm] So, how many did you get out of six? Tell me in the comments! And follow for the next part.

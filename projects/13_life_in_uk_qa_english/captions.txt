@@ -1,0 +1,23 @@
+# NN|caption, / = new caption
+01|Uncle! My TEST is next week, / and I can't remember ANYTHING!
+02|Don't memorise, my boy. / UNDERSTAND! / 6 QUESTIONS, 6 STORIES. / Keep your own SCORE at home!
+03|Question 1. / How many COUNTRIES / are in the UK?
+04|THREE! England, Scotland, Wales!
+05|WRONG! It's FOUR. / Those three make / GREAT BRITAIN. / Add NORTHERN IRELAND, / and you get the UNITED KINGDOM.
+06|Question 2. / How many WIVES did / King HENRY the EIGHTH have?
+07|SIX! Brave man!
+08|CORRECT! He wanted a SON. / The POPE refused / to end his first marriage, / so Henry broke away / from ROME, / and made himself HEAD of / the CHURCH OF ENGLAND!
+09|Question 3. / When did women get the / SAME voting rights as men?
+10|1918?
+11|This one catches EVERYONE! / In 1918, only SOME women / over 30 got the vote. / EQUALITY came in 1928, / when men and women / could BOTH vote at 21.
+12|Question 4. / Which HOUSE of Parliament / do the PEOPLE elect?
+13|The House of COMMONS!
+14|Well done! / COMMONS means common people. / Your VOTE chooses / your local MP. / The House of LORDS / is NOT elected by the public.
+15|Question 5. / Who is the PATRON SAINT / of SCOTLAND?
+16|Saint... PATRICK?
+17|No, Saint ANDREW! / PATRICK is for Northern Ireland, / DAVID is for Wales, / and GEORGE is for England.
+18|LAST question. / When did the NHS begin?
+19|1948!
+20|Exactly! THREE YEARS after / the Second WORLD WAR. / The idea was simple. / Care for EVERYONE, / whether you have MONEY or not.
+21|Now I GET IT, Uncle!
+22|So, how many did YOU get / out of SIX? / Tell me in the COMMENTS! / And FOLLOW for the next part.
