@@ -1,12 +1,18 @@
 """python3 soundtrack.py N -> timing_N.json and audio/mix_N.wav for episode N."""
-import base64, json, re, sys, numpy as np, soundfile as sf
+import base64, itertools, json, re, sys, numpy as np, soundfile as sf
 from episodes import EP, lines
 n = int(sys.argv[1]); SR = 48000; GUESS = 3.0; E = EP[n]; words = json.load(open("audio/en/words.json"))
-def chunks(s, m=25):
-    out = [""]
-    for w in s.split():
-        if out[-1] and (len(out[-1]) + len(w) + 1 > m or re.search(r"[.?!,]$", out[-1]) and len(out[-1]) > 9): out.append("")
-        out[-1] = (out[-1] + " " + w).strip()
+def chunks(s, m=26):
+    """One sentence never shares a caption with the next; long ones split evenly (at commas if possible), no single-word leftovers."""
+    out = []
+    for q in re.findall(r"[^.?!]+[.?!]", s):
+        w = q.split()
+        for n in range(1, len(w) + 1):
+            best = None
+            for c in itertools.combinations(range(1, len(w)), n - 1):
+                p = [" ".join(w[i:j]) for i, j in zip((0,) + c, c + (len(w),))]
+                if max(map(len, p)) <= m: k = sum((len(x) - len(q) / n) ** 2 - 60 * x.endswith(",") for x in p); best = min(best or (1e9,), (k, p))
+            if best: out += best[1]; break
     return [re.sub(r"[.,]$", "", c) for c in out]
 t = .25; T = []; V = []; Q = []
 for i, (k, s) in enumerate(lines(n)):
