@@ -1,0 +1,14 @@
+# UK driving test in 3D: road signs (English, 4 parts)
+
+1080x1920, 8 signs per part, 3 seconds to guess each, 0 credits. Own questions, not the DVSA question bank.
+All questions, options, answers and spoken lines are in `episodes.py`.
+
+## Sources (gov.uk, read 24 Dec 2026)
+- Sign artwork and the meaning of each sign number (image details spreadsheet): https://www.gov.uk/guidance/traffic-sign-images
+  Free to reproduce if accurate and not misleading; must say the images are Crown copyright (on screen and in the post).
+- Know Your Traffic Signs: https://www.gov.uk/government/publications/know-your-traffic-signs
+- `signs/NNN.png` are the official images with only the white background removed.
+
+## Build
+`npm i three esbuild`; `python3 episodes.py` writes `script_en.json`; voice lines with tools/voicestudio_take.py (`VOICE_LANG=en`);
+`python3 words.py large-v3-turbo script_en.json audio/en en`; then `bash build.sh 1 2 3 4`.

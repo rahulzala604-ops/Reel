@@ -1,0 +1,42 @@
+"""python3 soundtrack.py N -> timing_N.json and audio/mix_N.wav for episode N."""
+import base64, json, re, sys, numpy as np, soundfile as sf
+from episodes import EP, lines
+n = int(sys.argv[1]); SR = 48000; GUESS = 3.0; E = EP[n]; words = json.load(open("audio/en/words.json"))
+def chunks(s, m=25):
+    out = [""]
+    for w in s.split():
+        if out[-1] and (len(out[-1]) + len(w) + 1 > m or re.search(r"[.?!,]$", out[-1]) and len(out[-1]) > 9): out.append("")
+        out[-1] = (out[-1] + " " + w).strip()
+    return [re.sub(r"[.,]$", "", c) for c in out]
+t = .25; T = []; V = []; Q = []
+for i, (k, s) in enumerate(lines(n)):
+    x, r = sf.read(f"audio/en/{n * 100 + i:02d}.wav"); x = x if x.ndim == 1 else x[:, 0]; assert r == SR
+    z = np.where(np.abs(x) > .02)[0]; a = max(0, z[0] - 1500); x = x[a:z[-1] + 5000]; x = x / np.sqrt((x[np.abs(x) > .02] ** 2).mean()) * .11
+    m = min(900, len(x)); x[:m] *= np.linspace(0, 1, m); x[-m:] *= np.linspace(1, 0, m); d = len(x) / SR
+    if k[0] == "s": num, opts, ok, _ = E["signs"][i - 1]; t += .35; Q.append(dict(a=round(t, 3), opts=opts, ok=ok, img="data:image/png;base64," + base64.b64encode(open(f"signs/{num}.png", "rb").read()).decode())); t += GUESS + .25
+    if k == "outro": t += .4
+    c = chunks(s); W = [w[1] for w in words[f"{n}:{k}"]]; tot = sum(len(q) + 2 for q in c); cu = []; wi = 0; ch = 0
+    for q in c:
+        cu.append(round(t + ((max(0, W[wi] - a / SR) if wi else 0) if len(W) == len(s.split()) else ch / tot * d), 3)); wi += len(q.split()); ch += len(q) + 2
+    T.append(dict(key=k, start=round(t, 3), end=round(t + d, 3), cap=c, cues=cu)); V.append((t, x)); t += d + (.55 if k[0] == "s" else .5)
+dur = round(t + 1.2, 2); json.dump(dict(duration=dur, guess=GUESS, place=E["place"], title=E["title"], sub=E["sub"], lines=T, signs=Q), open(f"timing_{n}.json", "w"))
+N = int(dur * SR) + SR; voice, fx, mus = np.zeros(N), np.zeros(N), np.zeros(N); rng = np.random.default_rng(3)
+def put(b, t, x, g=1.0):
+    i = max(0, int(t * SR)); x = x[:max(0, N - i)]; b[i:i + len(x)] += x * g
+for s, x in V: put(voice, s, x)
+tt = lambda d: np.arange(int(d * SR)) / SR
+def bell(f, d=.9): q = tt(d); return sum(np.sin(2 * np.pi * f * m * q) * a * np.exp(-q * k) for m, a, k in ((1, 1, 5), (2.76, .35, 9), (5.4, .12, 16)))
+def tick(f): q = tt(.06); return np.sin(2 * np.pi * f * q) * np.exp(-q * 90)
+def whoosh(d=.6): q = tt(d); return np.convolve(rng.normal(0, 1, len(q)), np.ones(24) / 24, "same") * np.sin(np.pi * q / d) ** 2
+for q in Q:
+    put(fx, q["a"] - .75, whoosh(), .3); [put(fx, q["a"] + s, tick(1250 if s % 1 == 0 else 950), .11) for s in np.arange(.5, GUESS, .5)]
+    [put(fx, q["a"] + GUESS + i * .07, bell(f), .075) for i, f in enumerate((784, 1047, 1319))]
+[put(fx, T[-1]["start"] - .2 + i * .07, tick(700 + 90 * i), .08) for i in range(8)]
+bpm = 112; b = 60 / bpm; prog = [(262, 330, 392), (196, 247, 294), (220, 262, 330), (175, 220, 262)]
+for i in range(int(dur / b) + 1):
+    c = prog[(i // 4) % 4]
+    for j, m in enumerate((c[0] * 2, c[2] * 2, c[1] * 2)[: 2 + i % 2]): q = tt(.5); put(mus, i * b + j * b / 2, np.sin(2 * np.pi * m * q) * np.exp(-q * 9) + .25 * np.sin(8 * np.pi * m * q) * np.exp(-q * 30), .5)
+    if i % 2 == 0: q = tt(.8); put(mus, i * b, np.sin(np.pi * c[0] * q) * np.exp(-q * 3.5) * np.minimum(1, q * 200), .7)
+    q = tt(.05); put(mus, i * b + b / 2, np.diff(rng.normal(0, 1, len(q) + 1)) * np.exp(-q * 110), .10)
+env = np.convolve(np.abs(voice), np.ones(9600) / 9600, "same"); duck = 1 - .55 * np.clip(env / .03, 0, 1)
+mix = (voice + fx + mus * .065 * duck)[:int(dur * SR)]; mix[-SR // 2:] *= np.linspace(1, 0, SR // 2); st = np.stack([mix, mix], 1); sf.write(f"audio/mix_{n}.wav", st / max(1, np.abs(st).max() / .95), SR); print(n, dur, [l["cap"] for l in T][:3])
