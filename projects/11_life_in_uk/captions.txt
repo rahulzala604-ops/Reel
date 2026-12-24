@@ -1,0 +1,20 @@
+# NN|Roman caption, / = new caption
+01|Arre Chacha! LIFE IN THE UK TEST... / ye kya nayi musibat hai?
+02|Musibat nahi beta! / Ek minute do, sab samjha dunga.
+03|UK mein SETTLEMENT / ya BRITISH CITIZENSHIP chahiye, / toh aam taur par ye test / PASS karna padta hai.
+04|18 saal se kam ho, / ya 65 aur usse upar? / Toh test nahi dena.
+05|Exam mein hota kya hai?
+06|24 SAWAAL, 45 MINUTE. / Pass hone ke liye 75%, / yaani kam se kam 18 SAHI.
+07|Aur fees kitni hai?
+08|50 POUND. Booking / sirf GOV.UK se, / kam se kam 3 DIN pehle.
+09|Aur padhna kya hai?
+10|Bas ek OFFICIAL kitaab, / GUIDE FOR NEW RESIDENTS. / Saare sawaal isi se aate hain.
+11|Chalo, PRACTICE! / Wales ki capital kya hai?
+12|Umm... CARDIFF!
+13|Shabash! MAGNA CARTA / kis saal?
+14|1215!
+15|Waah! Test ke din WAHI ID laana, / jisse booking ki thi. / PHOTOCOPY nahi chalegi!
+16|Aur FAIL ho gaya toh?
+17|Jitni baar chaho dobara do, / par har baar FEES lagegi.
+18|Samajh gaya Chacha!
+19|Video SAVE kar lo, / aur us dost ko bhejo / jiska test aane wala hai!
