@@ -1,0 +1,479 @@
+{
+ "id": "inventors",
+ "title": "INVENTORS & IDEAS",
+ "sub": "5 ideas that changed the world",
+ "icons": [
+  "light-bulb",
+  "television",
+  "test-tube",
+  "red-apple"
+ ],
+ "key": 1,
+ "bpm": 110,
+ "intro": [
+  "Uncle, did BRITISH people / invent my PHONE?",
+  "The TELEPHONE? / A SCOT did that! / 5 great IDEAS. / Keep your own SCORE!"
+ ],
+ "outro": [
+  "I want to be / an INVENTOR too!",
+  "How many did you get / out of FIVE? COMMENT below! / Next topic: / famous UK PLACES."
+ ],
+ "q": [
+  {
+   "ask": "{Question 1|Question one}. / Who first showed / TELEVISION, in {1926|nineteen twenty-six}?",
+   "card": "Who first showed TV, in 1926?",
+   "o": [
+    "Alexander Graham Bell",
+    "John Logie Baird",
+    "Thomas Edison",
+    "Isaac Newton"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "Alexander Graham BELL?",
+   "why": "No! BELL invented / the TELEPHONE! / Television was / John Logie BAIRD, / from SCOTLAND. / He showed MOVING PICTURES / in a room in LONDON.",
+   "trick": "Bell = telephone  |  Baird = TV",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 270,
+     "y": 520,
+     "s": 1,
+     "o": 3,
+     "p": "bell"
+    },
+    {
+     "c": 1,
+     "x": 720,
+     "y": 520,
+     "s": 290,
+     "o": 3,
+     "i": "telephone"
+    },
+    {
+     "c": 1,
+     "l": "Bell = telephone",
+     "x": 540,
+     "y": 770,
+     "w": 460,
+     "f": "INK",
+     "sz": 50,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 270,
+     "y": 520,
+     "s": 1,
+     "p": "baird"
+    },
+    {
+     "c": 3,
+     "l": "J. L. Baird",
+     "x": 270,
+     "y": 765,
+     "w": 300,
+     "f": "BLU",
+     "sz": 50
+    },
+    {
+     "c": 4,
+     "x": 500,
+     "y": 330,
+     "s": 1,
+     "p": "flagS"
+    },
+    {
+     "c": 5,
+     "x": 740,
+     "y": 540,
+     "s": 400,
+     "i": "television"
+    },
+    {
+     "c": 5.2,
+     "x": 722,
+     "y": 560,
+     "s": 0.9,
+     "p": "raju"
+    }
+   ]
+  },
+  {
+   "ask": "{Question 2|Question two}. / What did / Alexander FLEMING / discover in {1928|nineteen twenty-eight}?",
+   "card": "What did Fleming discover in 1928?",
+   "o": [
+    "Penicillin",
+    "Electricity",
+    "X-rays",
+    "DNA"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "PENICILLIN!",
+   "why": "Yes! He came back / from HOLIDAY, / and found MOULD / on a lab DISH. / Around the mould, / the BACTERIA had gone. / It became a MEDICINE / that SAVES lives.",
+   "trick": "1928 = Fleming finds penicillin",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 250,
+     "y": 520,
+     "s": 1,
+     "o": 6,
+     "p": "doctor"
+    },
+    {
+     "c": 0,
+     "l": "Fleming",
+     "x": 250,
+     "y": 765,
+     "w": 240,
+     "f": "BLU",
+     "sz": 50,
+     "o": 6
+    },
+    {
+     "c": 1,
+     "x": 720,
+     "y": 500,
+     "s": 310,
+     "o": 2,
+     "i": "beach-with-umbrella",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 720,
+     "y": 520,
+     "s": 1.25,
+     "o": 6,
+     "p": "dish"
+    },
+    {
+     "c": 2,
+     "x": 720,
+     "y": 520,
+     "s": 1.25,
+     "o": 6,
+     "p": "mould"
+    },
+    {
+     "c": 2,
+     "l": "mould",
+     "x": 720,
+     "y": 760,
+     "w": 200,
+     "f": "GRN",
+     "sz": 50,
+     "o": 4
+    },
+    {
+     "c": 5,
+     "l": "no bacteria here!",
+     "x": 720,
+     "y": 765,
+     "w": 440,
+     "f": "RED",
+     "sz": 46,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 330,
+     "y": 520,
+     "s": 280,
+     "i": "pill",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 740,
+     "y": 520,
+     "s": 300,
+     "i": "hospital"
+    }
+   ]
+  },
+  {
+   "ask": "{Question 3|Question three}. / Who invented / the WORLD WIDE WEB?",
+   "card": "Who invented the World Wide Web?",
+   "o": [
+    "Bill Gates",
+    "Steve Jobs",
+    "Alan Turing",
+    "Tim Berners-Lee"
+   ],
+   "c": 3,
+   "p": 0,
+   "say": "Bill GATES?",
+   "why": "No! It was / Sir Tim BERNERS-LEE, / born in LONDON. / In {1989|nineteen eighty-nine}, he worked / at {CERN|Sern}, in Switzerland. / SCIENTISTS needed a way / to SHARE information. / And the web was made FREE / for EVERYONE.",
+   "trick": "1989 = Berners-Lee, World Wide Web",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 260,
+     "y": 520,
+     "s": 1,
+     "o": 7,
+     "p": "tim"
+    },
+    {
+     "c": 1,
+     "l": "Tim Berners-Lee",
+     "x": 310,
+     "y": 765,
+     "w": 460,
+     "f": "BLU",
+     "sz": 50,
+     "o": 7
+    },
+    {
+     "c": 3,
+     "x": 730,
+     "y": 540,
+     "s": 300,
+     "o": 5,
+     "i": "laptop",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "1989",
+     "x": 730,
+     "y": 330,
+     "w": 220,
+     "f": "INK",
+     "sz": 64,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 620,
+     "y": 420,
+     "s": 170,
+     "o": 7,
+     "i": "laptop",
+     "m": "bob"
+    },
+    {
+     "c": 5.2,
+     "x": 890,
+     "y": 420,
+     "s": 170,
+     "o": 7,
+     "i": "laptop",
+     "m": "bob"
+    },
+    {
+     "c": 5.4,
+     "x": 755,
+     "y": 650,
+     "s": 170,
+     "o": 7,
+     "i": "laptop",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 755,
+     "y": 510,
+     "s": 120,
+     "o": 7,
+     "i": "link",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 540,
+     "y": 520,
+     "s": 380,
+     "i": "globe-with-meridians",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "FREE!",
+     "x": 540,
+     "y": 770,
+     "w": 240,
+     "f": "GRN",
+     "sz": 64
+    }
+   ]
+  },
+  {
+   "ask": "{Question 4|Question four}. / A falling APPLE / made ISAAC NEWTON / think about WHAT?",
+   "card": "A falling apple made Newton think of...?",
+   "o": [
+    "Gravity",
+    "Electricity",
+    "Steam power",
+    "Medicine"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "GRAVITY!",
+   "why": "Exactly! He was at HOME, / in LINCOLNSHIRE. / He asked himself, / why does an apple always / fall straight DOWN? / The same FORCE / keeps the MOON / going around the EARTH!",
+   "trick": "Newton + apple = gravity",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 690,
+     "y": 470,
+     "s": 480,
+     "o": 5,
+     "i": "deciduous-tree"
+    },
+    {
+     "c": 0,
+     "x": 270,
+     "y": 560,
+     "s": 1.05,
+     "o": 5,
+     "p": "newton"
+    },
+    {
+     "c": 0,
+     "l": "Isaac Newton",
+     "x": 270,
+     "y": 790,
+     "w": 360,
+     "f": "BLU",
+     "sz": 50,
+     "o": 5
+    },
+    {
+     "c": 3,
+     "x": 640,
+     "y": 610,
+     "s": 130,
+     "o": 5,
+     "i": "red-apple",
+     "m": "drop"
+    },
+    {
+     "c": 5,
+     "x": 540,
+     "y": 540,
+     "s": 330,
+     "i": "globe-showing-europe-africa"
+    },
+    {
+     "c": 5,
+     "l": "Gravity",
+     "x": 540,
+     "y": 765,
+     "w": 250,
+     "f": "RED",
+     "sz": 50
+    },
+    {
+     "c": 6,
+     "x": 540,
+     "y": 540,
+     "s": 1,
+     "p": "orbit"
+    }
+   ]
+  },
+  {
+   "ask": "Last question. / What did / Sir Frank WHITTLE / develop?",
+   "card": "What did Frank Whittle develop?",
+   "o": [
+    "Radar",
+    "Submarine",
+    "Jet engine",
+    "Helicopter"
+   ],
+   "c": 2,
+   "p": 3,
+   "say": "The HELICOPTER?",
+   "why": "No, the JET ENGINE! / He was a young / {RAF|R.A.F.} PILOT / when he PATENTED his idea, / in {1930|nineteen thirty}. / Britain's first JET plane / flew in {1941|nineteen forty-one}.",
+   "trick": "Whittle = jet engine",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 680,
+     "y": 500,
+     "s": 1,
+     "o": 3,
+     "p": "jet"
+    },
+    {
+     "c": 1,
+     "x": 250,
+     "y": 520,
+     "s": 1,
+     "o": 5,
+     "p": "pilot"
+    },
+    {
+     "c": 1,
+     "l": "Frank Whittle",
+     "x": 270,
+     "y": 765,
+     "w": 380,
+     "f": "BLU",
+     "sz": 50,
+     "o": 5
+    },
+    {
+     "c": 3,
+     "x": 720,
+     "y": 500,
+     "s": 280,
+     "o": 5,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "1930",
+     "x": 720,
+     "y": 715,
+     "w": 220,
+     "f": "INK",
+     "sz": 64,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 540,
+     "y": 480,
+     "s": 340,
+     "i": "airplane",
+     "m": "fromL"
+    },
+    {
+     "c": 6,
+     "l": "1941",
+     "x": 540,
+     "y": 750,
+     "w": 220,
+     "f": "RED",
+     "sz": 64
+    }
+   ]
+  }
+ ]
+}

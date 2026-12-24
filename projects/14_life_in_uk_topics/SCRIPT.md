@@ -1,6 +1,6 @@
 # Life in the UK: topic-wise Q&A series (English)
 
-Three vertical reels, 5 practice questions each, with Raju and Uncle Clock.
+Seven vertical reels, 5 practice questions each, with Raju and Uncle Clock.
 All words, options, pictures and timings live in `topics/*.json`.
 
 | Topic | File | Questions |
@@ -8,12 +8,18 @@ All words, options, pictures and timings live in `topics/*.json`.
 | UK History | `topics/history.json` | Hastings 1066, Magna Carta 1215, Great Fire 1666, Trafalgar 1805, end of WW1 |
 | Parliament & Law | `topics/parliament_law.json` | head of state, 10 Downing Street, 5-year limit, devolved parliaments, juries |
 | UK Traditions | `topics/traditions.json` | Bonfire Night, Pancake Day, Boxing Day, Burns Night, Hogmanay |
+| Kings & Queens | `topics/kings_queens.json` | Armada 1588, James 1603, Charles I 1649, Cromwell, longest reign |
+| British Sport | `topics/sports.json` | World Cup 1966, the Ashes, Roger Bannister, Wimbledon, London Olympics |
+| Inventors & Ideas | `topics/inventors.json` | Baird, Fleming, Berners-Lee, Newton, Whittle |
+| UK Places | `topics/places.json` | Ben Nevis, Giant's Causeway, Stonehenge, Hadrian's Wall, Tower of London |
 
 ## Build
 
-`sh build.sh history` (or `parliament_law`, `traditions`) -> `final/life_in_uk_<topic>.mp4`
+`sh build.sh history` (or any other topic) -> `final/life_in_uk_<topic>.mp4`
 
 Needs `pip install piper-tts` and both voice models in `~/.piper/models`; `audio/` is made by the build, so it is not in git.
+
+`KEEP_AUDIO=1 sh build.sh history` rebuilds the picture only and keeps the voices already made.
 
 New topic: copy a file in `topics/`, change it, build it. In the text, ` / ` starts a new caption,
 CAPITALS are highlighted, `{shown|spoken}` is for words the voice reads differently.
@@ -45,3 +51,20 @@ In `b` (picture beats): `c` = caption number where it appears, `o` = where it le
 - Boxing Day: https://www.gov.uk/bank-holidays ; name: https://www.nationalgeographic.com/history/article/boxing-day-history-traditions
 - Burns Night: https://www.visitscotland.com/things-to-do/events/burns-night
 - Hogmanay: https://www.visitscotland.com/things-to-do/events/christmas-winter-festivals/hogmanay
+- Armada: https://www.rmg.co.uk/stories/topics/spanish-armada-history-causes-timeline
+- Elizabeth I and James: https://www.hrp.org.uk/blog/the-death-and-succession-of-elizabeth-i/
+- Charles I, Cromwell, Charles II: https://www.hrp.org.uk/banqueting-house/history-and-stories/the-execution-of-charles-i/ , https://www.hrp.org.uk/kings-and-queens-of-england-and-britain/
+- Victoria: https://www.royal.uk/encyclopedia/victoria-r-1837-1901 ; Elizabeth II: https://www.royal.uk/accession-day-2022
+- World Cup 1966: https://www.thefa.com/news/2014/Jul/29/england-west-germany-world-cup-final-1966-4-2
+- The Ashes: https://en.wikipedia.org/wiki/The_Ashes
+- Bannister: https://worldathletics.org/heritage/news/roger-bannister-sub-four-minute-mile-70-years
+- Wimbledon: https://www.historic-uk.com/CultureUK/The-History-of-the-Wimbledon-Tennis-Championships/
+- London Olympics: https://www.guinnessworldrecords.com/world-records/most-modern-summer-olympics-games-hosted
+- Baird and Fleming: https://en.wikipedia.org/wiki/John_Logie_Baird , https://pmc.ncbi.nlm.nih.gov/articles/PMC4520913/
+- World Wide Web: https://home.cern/science/computing/the-birth-of-the-web/short-history-web/
+- Newton: https://www.york.ac.uk/physics/about/newtonsappletree/ ; Whittle: https://www.imeche.org/news/news-article/forward-thinkers-aerospace-pioneer-sir-frank-whittle-inventor-of-the-turbojet-engine
+- Ben Nevis: https://www.visitscotland.com/see-do/iconic-scotland/ben-nevis/
+- Giant's Causeway: https://www.nationaltrust.org.uk/visit/northern-ireland/giants-causeway/history-of-giants-causeway
+- Stonehenge: https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/
+- Hadrian's Wall: https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/history/
+- Tower of London: https://www.hrp.org.uk/tower-of-london/history-and-stories/the-story-of-the-tower-of-london/

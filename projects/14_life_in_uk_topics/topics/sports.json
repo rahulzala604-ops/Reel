@@ -1,0 +1,509 @@
+{
+ "id": "sports",
+ "title": "BRITISH SPORT",
+ "sub": "5 sporting legends",
+ "icons": [
+  "soccer-ball",
+  "cricket-game",
+  "tennis",
+  "trophy"
+ ],
+ "key": 4,
+ "bpm": 122,
+ "intro": [
+  "Uncle, are there questions / about SPORT too?",
+  "Of COURSE! / The British LOVE sport. / 5 QUESTIONS. Ready? / Keep your own SCORE!"
+ ],
+ "outro": [
+  "I'm ready for the OLYMPICS!",
+  "How many did you get / out of FIVE? COMMENT below! / Next topic: / great British IDEAS."
+ ],
+ "q": [
+  {
+   "ask": "{Question 1|Question one}. / When did ENGLAND win / the men's football WORLD CUP?",
+   "card": "England men won the World Cup in...?",
+   "o": [
+    "1950",
+    "1966",
+    "1990",
+    "2012"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "In {1966|nineteen sixty-six}!",
+   "why": "GOAL! The final was / at WEMBLEY, in London. / England beat / WEST GERMANY, {4-2|four two}. / Geoff HURST scored THREE. / And captain BOBBY MOORE / lifted the TROPHY.",
+   "trick": "1966 = England win at Wembley",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 560,
+     "s": 280,
+     "o": 2,
+     "i": "soccer-ball",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 540,
+     "y": 480,
+     "s": 400,
+     "o": 2,
+     "i": "stadium"
+    },
+    {
+     "c": 2,
+     "x": 270,
+     "y": 410,
+     "s": 1.6,
+     "o": 4,
+     "p": "flagE"
+    },
+    {
+     "c": 2,
+     "l": "England 4",
+     "x": 270,
+     "y": 570,
+     "w": 300,
+     "f": "RED",
+     "sz": 50,
+     "o": 4
+    },
+    {
+     "c": 3,
+     "l": "W. Germany 2",
+     "x": 780,
+     "y": 570,
+     "w": 380,
+     "f": "INK",
+     "sz": 50,
+     "o": 4
+    },
+    {
+     "c": 3,
+     "x": 780,
+     "y": 410,
+     "s": 190,
+     "o": 4,
+     "i": "soccer-ball",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 300,
+     "y": 460,
+     "s": 200,
+     "o": 5,
+     "i": "soccer-ball",
+     "m": "bob"
+    },
+    {
+     "c": 4.25,
+     "x": 540,
+     "y": 460,
+     "s": 200,
+     "o": 5,
+     "i": "soccer-ball",
+     "m": "bob"
+    },
+    {
+     "c": 4.5,
+     "x": 780,
+     "y": 460,
+     "s": 200,
+     "o": 5,
+     "i": "soccer-ball",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "Hurst x 3",
+     "x": 540,
+     "y": 690,
+     "w": 300,
+     "f": "BLU",
+     "sz": 50,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 540,
+     "y": 600,
+     "s": 1.05,
+     "p": "footballer"
+    },
+    {
+     "c": 6,
+     "x": 540,
+     "y": 360,
+     "s": 220,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 240,
+     "y": 520,
+     "s": 190,
+     "i": "party-popper",
+     "m": "bob"
+    },
+    {
+     "c": 6.3,
+     "x": 850,
+     "y": 520,
+     "s": 190,
+     "i": "party-popper",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "ask": "{Question 2|Question two}. / The ASHES is / a famous contest / in which SPORT?",
+   "card": "The Ashes: which sport?",
+   "o": [
+    "Rugby",
+    "Cricket",
+    "Golf",
+    "Boxing"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "BOXING?",
+   "why": "No, CRICKET! / It's ENGLAND / against AUSTRALIA. / In {1882|eighteen eighty-two}, England / LOST at home. / A newspaper JOKED / that English cricket had DIED, / and its ASHES / would go to AUSTRALIA!",
+   "trick": "The Ashes = England v Australia",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 540,
+     "s": 330,
+     "o": 1,
+     "i": "cricket-game",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 270,
+     "y": 430,
+     "s": 1.8,
+     "o": 5,
+     "p": "flagE"
+    },
+    {
+     "c": 1,
+     "l": "England",
+     "x": 270,
+     "y": 600,
+     "w": 260,
+     "f": "RED",
+     "sz": 50,
+     "o": 5
+    },
+    {
+     "c": 2,
+     "l": "v",
+     "x": 540,
+     "y": 430,
+     "w": 90,
+     "f": "INK",
+     "sz": 50,
+     "o": 5
+    },
+    {
+     "c": 2,
+     "x": 810,
+     "y": 430,
+     "s": 260,
+     "o": 5,
+     "i": "kangaroo",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Australia",
+     "x": 810,
+     "y": 600,
+     "w": 280,
+     "f": "GRN",
+     "sz": 50,
+     "o": 5
+    },
+    {
+     "c": 3,
+     "l": "1882",
+     "x": 540,
+     "y": 720,
+     "w": 220,
+     "f": "INK",
+     "sz": 60,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 310,
+     "y": 520,
+     "s": 300,
+     "i": "newspaper",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 730,
+     "y": 560,
+     "s": 1.3,
+     "p": "urn"
+    },
+    {
+     "c": 8,
+     "x": 910,
+     "y": 690,
+     "s": 170,
+     "i": "kangaroo",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "ask": "{Question 3|Question three}. / Who was FIRST to run / a MILE in under / FOUR minutes?",
+   "card": "First to run a mile under 4 minutes?",
+   "o": [
+    "Mo Farah",
+    "Roger Bannister",
+    "Usain Bolt",
+    "Andy Murray"
+   ],
+   "c": 1,
+   "p": 2,
+   "say": "Was it Usain BOLT?",
+   "why": "No, ROGER BANNISTER! / It was {1954|nineteen fifty-four}, / in OXFORD. / His time was 3 minutes, / {59.4|fifty-nine point four} SECONDS. / And he was not / a full-time ATHLETE. / He was a MEDICAL STUDENT!",
+   "trick": "1954 = Bannister, mile under 4 min",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 540,
+     "s": 330,
+     "o": 7,
+     "i": "person-running-facing-right",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "Roger Bannister",
+     "x": 370,
+     "y": 290,
+     "w": 480,
+     "f": "BLU",
+     "sz": 50,
+     "o": 7
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 480,
+     "s": 280,
+     "o": 7,
+     "i": "stopwatch",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "3:59.4",
+     "x": 770,
+     "y": 710,
+     "w": 300,
+     "f": "RED",
+     "sz": 70,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 540,
+     "y": 550,
+     "s": 1.2,
+     "p": "doctor"
+    },
+    {
+     "c": 7,
+     "x": 850,
+     "y": 590,
+     "s": 230,
+     "i": "open-book",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "ask": "{Question 4|Question four}. / WIMBLEDON tennis / is played on / which SURFACE?",
+   "card": "Wimbledon is played on...?",
+   "o": [
+    "Clay",
+    "Concrete",
+    "Grass",
+    "Carpet"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "It's played on GRASS!",
+   "why": "Perfect! It began / in {1877|eighteen seventy-seven}. / It's the OLDEST tennis tournament / in the WORLD, / and the only GRAND SLAM / still played on GRASS. / Fans love STRAWBERRIES / and CREAM!",
+   "trick": "Wimbledon = 1877, tennis on grass",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 600,
+     "s": 1,
+     "p": "court"
+    },
+    {
+     "c": 0,
+     "x": 540,
+     "y": 430,
+     "s": 230,
+     "i": "tennis",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Since 1877",
+     "x": 280,
+     "y": 290,
+     "w": 330,
+     "f": "INK",
+     "sz": 50
+    },
+    {
+     "c": 2,
+     "x": 840,
+     "y": 420,
+     "s": 190,
+     "o": 6,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 250,
+     "y": 520,
+     "s": 210,
+     "i": "strawberry",
+     "m": "bob"
+    },
+    {
+     "c": 6.2,
+     "x": 830,
+     "y": 520,
+     "s": 210,
+     "i": "strawberry",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 830,
+     "y": 330,
+     "s": 150,
+     "i": "glass-of-milk",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "ask": "Last question. / How many times / has LONDON hosted / the summer OLYMPICS?",
+   "card": "London hosted the Olympics...?",
+   "o": [
+    "Once",
+    "Twice",
+    "Three times",
+    "Four times"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "TWICE?",
+   "why": "One MORE! / {1908|Nineteen oh eight}, / {1948|nineteen forty-eight}, / and {2012|twenty twelve}. / In {2012|twenty twelve}, the main PARK / was in STRATFORD, / in EAST London.",
+   "trick": "London = 1908, 1948, 2012",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 230,
+     "y": 470,
+     "s": 210,
+     "i": "1st-place-medal",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "1908",
+     "x": 230,
+     "y": 650,
+     "w": 230,
+     "f": "BLU",
+     "sz": 66
+    },
+    {
+     "c": 2,
+     "x": 540,
+     "y": 470,
+     "s": 210,
+     "i": "1st-place-medal",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "1948",
+     "x": 540,
+     "y": 650,
+     "w": 230,
+     "f": "INK",
+     "sz": 66
+    },
+    {
+     "c": 3,
+     "x": 850,
+     "y": 470,
+     "s": 210,
+     "i": "1st-place-medal",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "2012",
+     "x": 850,
+     "y": 650,
+     "w": 230,
+     "f": "RED",
+     "sz": 66
+    },
+    {
+     "c": 5,
+     "l": "Stratford, East London",
+     "x": 540,
+     "y": 775,
+     "w": 580,
+     "f": "GRN",
+     "sz": 50
+    }
+   ]
+  }
+ ]
+}

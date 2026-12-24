@@ -1,0 +1,530 @@
+{
+ "id": "kings_queens",
+ "title": "KINGS & QUEENS",
+ "sub": "5 rulers, 5 big stories",
+ "icons": [
+  "crown",
+  "castle",
+  "scroll",
+  "axe"
+ ],
+ "key": -1,
+ "bpm": 104,
+ "intro": [
+  "Uncle, so many KINGS, / and they all have / the SAME NAMES!",
+  "Don't worry! / Remember the STORY, / not just the NAME. / Keep your own SCORE!"
+ ],
+ "outro": [
+  "Now they're not all THE SAME!",
+  "How many did you get / out of FIVE? COMMENT below! / Next topic: / British SPORT."
+ ],
+ "q": [
+  {
+   "ask": "{Question 1|Question one}. / Which QUEEN faced / the Spanish ARMADA / in {1588|fifteen eighty-eight}?",
+   "card": "Which queen faced the Armada, 1588?",
+   "o": [
+    "Queen Victoria",
+    "Elizabeth I",
+    "Queen Anne",
+    "Mary I"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "{Elizabeth I|Elizabeth the First}!",
+   "why": "Yes! SPAIN sent about / {130|a hundred and thirty} SHIPS to invade. / England sent / burning FIRESHIPS at them. / The Spanish PANICKED, / and STORMS wrecked many / on the way HOME.",
+   "trick": "1588 = Elizabeth I beats the Armada",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 230,
+     "y": 500,
+     "s": 1,
+     "p": "liz1"
+    },
+    {
+     "c": 0,
+     "l": "Elizabeth I",
+     "x": 230,
+     "y": 755,
+     "w": 310,
+     "f": "RED",
+     "sz": 50
+    },
+    {
+     "c": 1.0,
+     "x": 560,
+     "y": 620,
+     "s": 0.8,
+     "o": 5,
+     "p": "galleon"
+    },
+    {
+     "c": 1.2,
+     "x": 740,
+     "y": 470,
+     "s": 0.65,
+     "o": 5,
+     "p": "galleon"
+    },
+    {
+     "c": 1.4,
+     "x": 900,
+     "y": 640,
+     "s": 0.75,
+     "o": 5,
+     "p": "galleon"
+    },
+    {
+     "c": 3,
+     "x": 560,
+     "y": 440,
+     "s": 170,
+     "o": 5,
+     "i": "fire",
+     "m": "flicker"
+    },
+    {
+     "c": 3.3,
+     "x": 900,
+     "y": 460,
+     "s": 170,
+     "o": 5,
+     "i": "fire",
+     "m": "flicker"
+    },
+    {
+     "c": 5,
+     "x": 680,
+     "y": 350,
+     "s": 230,
+     "i": "cloud-with-lightning-and-rain",
+     "m": "bob"
+    },
+    {
+     "c": 5.3,
+     "x": 890,
+     "y": 380,
+     "s": 190,
+     "i": "cloud-with-lightning-and-rain",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 620,
+     "s": 0.95,
+     "p": "galleon",
+     "m": "shake"
+    }
+   ]
+  },
+  {
+   "ask": "{Question 2|Question two}. / In {1603|sixteen oh three}, which KING / got BOTH crowns: / SCOTLAND and ENGLAND?",
+   "card": "Who became king of both, in 1603?",
+   "o": [
+    "Henry VIII",
+    "Charles I",
+    "James",
+    "William I"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "Was it {Henry VIII|Henry the Eighth}?",
+   "why": "No, it was JAMES! / ELIZABETH had / no CHILDREN. / So King James the SIXTH / of SCOTLAND / became James the FIRST / of ENGLAND. / One king, TWO crowns!",
+   "trick": "1603 = one king, two crowns",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 560,
+     "s": 1.15,
+     "o": 1,
+     "p": "james"
+    },
+    {
+     "c": 1,
+     "x": 300,
+     "y": 540,
+     "s": 1,
+     "o": 3,
+     "p": "liz1"
+    },
+    {
+     "c": 2,
+     "x": 720,
+     "y": 530,
+     "s": 230,
+     "o": 3,
+     "i": "baby"
+    },
+    {
+     "c": 2.4,
+     "x": 720,
+     "y": 530,
+     "s": 1.5,
+     "o": 3,
+     "p": "cross"
+    },
+    {
+     "c": 3,
+     "x": 540,
+     "y": 560,
+     "s": 1.15,
+     "p": "james"
+    },
+    {
+     "c": 3,
+     "l": "King James",
+     "x": 540,
+     "y": 785,
+     "w": 330,
+     "f": "BLU",
+     "sz": 50
+    },
+    {
+     "c": 4,
+     "x": 210,
+     "y": 540,
+     "s": 1.3,
+     "p": "flagS"
+    },
+    {
+     "c": 4,
+     "l": "James VI",
+     "x": 210,
+     "y": 690,
+     "w": 270,
+     "f": "INK",
+     "sz": 50
+    },
+    {
+     "c": 6,
+     "x": 870,
+     "y": 540,
+     "s": 1.3,
+     "p": "flagE"
+    },
+    {
+     "c": 6,
+     "l": "James I",
+     "x": 870,
+     "y": 690,
+     "w": 250,
+     "f": "INK",
+     "sz": 50
+    },
+    {
+     "c": 7,
+     "x": 210,
+     "y": 390,
+     "s": 0.95,
+     "p": "crown",
+     "m": "bob"
+    },
+    {
+     "c": 7.3,
+     "x": 870,
+     "y": 390,
+     "s": 0.95,
+     "p": "crown",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "ask": "{Question 3|Question three}. / Which KING was / EXECUTED in {1649|sixteen forty-nine}?",
+   "card": "Which king was executed in 1649?",
+   "o": [
+    "Charles I",
+    "George III",
+    "Henry V",
+    "James II"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "{George III|George the Third}?",
+   "why": "No, CHARLES the FIRST. / He believed GOD / gave him his POWER, / and he ignored PARLIAMENT. / They fought a CIVIL WAR. / The King LOST, / and he was EXECUTED / in LONDON.",
+   "trick": "1649 = Charles I loses his head",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 260,
+     "y": 530,
+     "s": 1.1,
+     "o": 6,
+     "p": "charles"
+    },
+    {
+     "c": 0,
+     "l": "Charles I",
+     "x": 260,
+     "y": 775,
+     "w": 280,
+     "f": "RED",
+     "sz": 50,
+     "o": 6
+    },
+    {
+     "c": 1,
+     "x": 560,
+     "y": 370,
+     "s": 190,
+     "o": 4,
+     "i": "sun",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 800,
+     "y": 520,
+     "s": 300,
+     "o": 6,
+     "i": "classical-building",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Parliament",
+     "x": 800,
+     "y": 730,
+     "w": 320,
+     "f": "BLU",
+     "sz": 50,
+     "o": 6
+    },
+    {
+     "c": 4,
+     "x": 530,
+     "y": 530,
+     "s": 210,
+     "o": 6,
+     "i": "crossed-swords",
+     "m": "shake"
+    },
+    {
+     "c": 6,
+     "x": 540,
+     "y": 520,
+     "s": 330,
+     "i": "axe",
+     "m": "shake"
+    },
+    {
+     "c": 6,
+     "l": "30 January 1649",
+     "x": 540,
+     "y": 760,
+     "w": 470,
+     "f": "INK",
+     "sz": 50
+    }
+   ]
+  },
+  {
+   "ask": "{Question 4|Question four}. / Who RULED England / when there was / NO KING?",
+   "card": "Who ruled when there was no king?",
+   "o": [
+    "Guy Fawkes",
+    "Duke of Wellington",
+    "Oliver Cromwell",
+    "Isaac Newton"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "Oliver CROMWELL!",
+   "why": "Correct! After the EXECUTION, / England was a REPUBLIC. / Cromwell became / LORD PROTECTOR. / When he DIED, / his SON couldn't keep control. / So Parliament invited / CHARLES the SECOND home / in {1660|sixteen sixty}.",
+   "trick": "No king: 1649 to 1660",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 260,
+     "y": 530,
+     "s": 1.1,
+     "o": 6,
+     "p": "cromwell"
+    },
+    {
+     "c": 0,
+     "l": "Cromwell",
+     "x": 260,
+     "y": 775,
+     "w": 280,
+     "f": "INK",
+     "sz": 50,
+     "o": 6
+    },
+    {
+     "c": 1,
+     "x": 720,
+     "y": 480,
+     "s": 1.6,
+     "o": 2,
+     "p": "crown"
+    },
+    {
+     "c": 1.4,
+     "x": 720,
+     "y": 480,
+     "s": 2.2,
+     "o": 2,
+     "p": "cross"
+    },
+    {
+     "c": 2,
+     "x": 720,
+     "y": 510,
+     "s": 300,
+     "o": 6,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Lord Protector",
+     "x": 720,
+     "y": 715,
+     "w": 400,
+     "f": "BLU",
+     "sz": 50,
+     "o": 6
+    },
+    {
+     "c": 7,
+     "x": 540,
+     "y": 555,
+     "s": 1.15,
+     "p": "charles2"
+    },
+    {
+     "c": 7,
+     "x": 540,
+     "y": 345,
+     "s": 1.2,
+     "p": "crown",
+     "m": "drop"
+    },
+    {
+     "c": 7,
+     "l": "Charles II",
+     "x": 540,
+     "y": 785,
+     "w": 300,
+     "f": "RED",
+     "sz": 50
+    },
+    {
+     "c": 8,
+     "x": 230,
+     "y": 560,
+     "s": 190,
+     "i": "party-popper",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "1660",
+     "x": 850,
+     "y": 560,
+     "w": 230,
+     "f": "GRN",
+     "sz": 70
+    }
+   ]
+  },
+  {
+   "ask": "Last question. / Who REIGNED / the LONGEST?",
+   "card": "Who reigned the longest?",
+   "o": [
+    "Queen Victoria",
+    "Elizabeth II",
+    "George III",
+    "Henry VIII"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "Queen VICTORIA?",
+   "why": "So CLOSE! / VICTORIA reigned / for almost {64|sixty-four} YEARS. / But Queen ELIZABETH the SECOND / reigned for {70|seventy}! / She became Queen in {1952|nineteen fifty-two}, / and had her PLATINUM Jubilee / in {2022|twenty twenty-two}.",
+   "trick": "Elizabeth II = 70 years, the record",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 500,
+     "s": 1,
+     "p": "vic"
+    },
+    {
+     "c": 0,
+     "l": "Victoria",
+     "x": 280,
+     "y": 720,
+     "w": 250,
+     "f": "INK",
+     "sz": 50
+    },
+    {
+     "c": 2,
+     "l": "63 years",
+     "x": 280,
+     "y": 790,
+     "w": 250,
+     "f": "INK",
+     "sz": 44
+    },
+    {
+     "c": 3,
+     "x": 780,
+     "y": 500,
+     "s": 1.15,
+     "p": "liz2"
+    },
+    {
+     "c": 3,
+     "l": "Elizabeth II",
+     "x": 780,
+     "y": 735,
+     "w": 340,
+     "f": "RED",
+     "sz": 50
+    },
+    {
+     "c": 4,
+     "l": "70 years!",
+     "x": 540,
+     "y": 300,
+     "w": 300,
+     "f": "GRN",
+     "sz": 56
+    },
+    {
+     "c": 6,
+     "x": 540,
+     "y": 470,
+     "s": 200,
+     "i": "party-popper",
+     "m": "bob"
+    }
+   ]
+  }
+ ]
+}

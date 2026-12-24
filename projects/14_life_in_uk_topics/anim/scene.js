@@ -32,7 +32,7 @@ function quiz(t,q,t0){
 const scoreBar=t=>Q.map((q,i)=>{const same=q.c==q.p,done=t>(same?at(q.a,.9):at(q.a,1)),now=t>=TL.scenes[i+1]&&t<TL.scenes[i+2];
   return G(540+(i-(NQ-1)/2)*104,118,now?1.12:1,C(0,0,38,done?(same?GRN:RED):now?YEL:'#ffffffaa',`stroke="${INK}" stroke-width="7"`)+(done?(same?P('M-16 2L-4 14L18 -13','none','#fff',10):P('M-13 -13L13 13M13 -13L-13 13','none','#fff',10)):T(0,15,42,i+1)))}).join('');
 function info(t,si){
-  if(si==0)return G(540,470,back(t/.35+.3)*(1+.012*Math.sin(t*5)),card(960,440,BLU)+T(0,-108,62,'LIFE IN THE UK TEST','#fff')+T(0,24,TOPIC.title.length>13?98:128,TOPIC.title,YEL)+T(0,110,58,TOPIC.sub,'#fff'),Math.sin(t*3)*1.1)
+  if(si==0)return G(540,470,back(t/.35+.3)*(1+.012*Math.sin(t*5)),card(960,440,BLU)+T(0,-108,62,'LIFE IN THE UK TEST','#fff')+T(0,24,Math.min(128,TOPIC.title.length>13?Math.min(98,1590/TOPIC.title.length):128),TOPIC.title,YEL)+T(0,110,58,TOPIC.sub,'#fff'),Math.sin(t*3)*1.1)
     +TOPIC.icons.map((n,i)=>G(180+i*240,i%2?240:205,1,G(0,Math.sin(t*3+i)*12,back((t+.25-i*.06)/.4),icon(n,165),Math.sin(t*2.5+i)*8))).join('')+(t<at(2)?'':TOPIC.icons.map((n,i)=>'').join(''));
   if(si==NQ+1){const o=TL.scenes[si];let s=G(540,540,back((t-o)/.4),card(980,650)+T(0,-226,76,'Take a screenshot!')+Q.map((q,i)=>pop(t,o+.3+i*.15,0,-138+i*92,G(-432,0,.62,tick())+Lt(-384,16,q.trick.length>36?41:47,q.trick.replace(/  /g,' ')))).join(''));
     s+=pop(t,at(END+1,.05),540,922,label(0,0,820,`Your score?   __ / ${NQ}   Comment below!`,RED,'#fff',46));

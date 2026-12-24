@@ -1,0 +1,380 @@
+{
+ "id": "places",
+ "title": "UK PLACES",
+ "sub": "5 places you must know",
+ "icons": [
+  "snow-capped-mountain",
+  "castle",
+  "rock",
+  "gem-stone"
+ ],
+ "key": -2,
+ "bpm": 108,
+ "intro": [
+  "Uncle, I want to / TRAVEL around the UK!",
+  "Then learn these / FIVE PLACES first! / They have great STORIES. / Keep your own SCORE!"
+ ],
+ "outro": [
+  "I'm packing / my BAG, Uncle!",
+  "How many did you get / out of FIVE? COMMENT below! / Which TOPIC / should we do NEXT?"
+ ],
+ "q": [
+  {
+   "ask": "{Question 1|Question one}. / What is the / HIGHEST MOUNTAIN / in the UK?",
+   "card": "What is the UK's highest mountain?",
+   "o": [
+    "Big Ben",
+    "Ben Nevis",
+    "Snowdon",
+    "Scafell Pike"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "BIG BEN!",
+   "why": "Hey, that's a CLOCK! / BEN NEVIS / is in the Scottish HIGHLANDS, / near the town / of FORT WILLIAM. / It is {1,345|one thousand, three hundred and forty-five} / METRES high.",
+   "trick": "Ben Nevis = highest, in Scotland",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 810,
+     "s": 0.52,
+     "o": 1,
+     "p": "uncle"
+    },
+    {
+     "c": 1,
+     "x": 540,
+     "y": 800,
+     "s": 1,
+     "p": "bennevis"
+    },
+    {
+     "c": 2,
+     "x": 210,
+     "y": 320,
+     "s": 1.2,
+     "p": "flagS"
+    },
+    {
+     "c": 4,
+     "l": "Fort William",
+     "x": 280,
+     "y": 765,
+     "w": 340,
+     "f": "INK",
+     "sz": 50
+    },
+    {
+     "c": 5,
+     "l": "1,345 m",
+     "x": 800,
+     "y": 320,
+     "w": 300,
+     "f": "RED",
+     "sz": 64
+    }
+   ]
+  },
+  {
+   "ask": "{Question 2|Question two}. / Where is the / GIANT'S CAUSEWAY?",
+   "card": "Where is the Giant's Causeway?",
+   "o": [
+    "Wales",
+    "Cornwall",
+    "Northern Ireland",
+    "Scotland"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "Northern IRELAND!",
+   "why": "Brilliant! It has about / {40,000|forty thousand} stone COLUMNS. / They were made / by a VOLCANO, / long, long AGO. / But LEGEND says / a GIANT built it / to walk to SCOTLAND!",
+   "trick": "Giant's Causeway = Northern Ireland",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 820,
+     "s": 1,
+     "p": "causeway"
+    },
+    {
+     "c": 1,
+     "l": "40,000 columns",
+     "x": 540,
+     "y": 300,
+     "w": 420,
+     "f": "INK",
+     "sz": 50,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 800,
+     "y": 400,
+     "s": 270,
+     "o": 5,
+     "i": "volcano",
+     "m": "flicker"
+    },
+    {
+     "c": 6,
+     "x": 330,
+     "y": 470,
+     "s": 1.15,
+     "p": "giant"
+    },
+    {
+     "c": 7,
+     "x": 880,
+     "y": 340,
+     "s": 1.1,
+     "p": "flagS"
+    },
+    {
+     "c": 7,
+     "x": 640,
+     "y": 440,
+     "s": 150,
+     "i": "footprints",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "ask": "{Question 3|Question three}. / How OLD are / the big stones / of STONEHENGE?",
+   "card": "How old are Stonehenge's big stones?",
+   "o": [
+    "500 years",
+    "1,000 years",
+    "4,500 years",
+    "1 million years"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "About a THOUSAND years?",
+   "why": "Much OLDER! / They went up around / {2500 BC|two thousand five hundred B.C.}. / That's about {4,500|four thousand five hundred} years AGO! / SMALLER stones came / all the way from WALES. / At MIDSUMMER, / the SUN rises / in line with the STONES.",
+   "trick": "Stonehenge = about 4,500 years old",
+   "bg": [
+    "#ffe0b8",
+    "#8fae62"
+   ],
+   "b": [
+    {
+     "c": 7,
+     "x": 540,
+     "y": 470,
+     "s": 300,
+     "i": "sun",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "x": 540,
+     "y": 770,
+     "s": 1,
+     "p": "henge"
+    },
+    {
+     "c": 2,
+     "l": "2500 BC",
+     "x": 540,
+     "y": 300,
+     "w": 290,
+     "f": "INK",
+     "sz": 60,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 240,
+     "y": 330,
+     "s": 1.2,
+     "o": 6,
+     "p": "flagW"
+    },
+    {
+     "c": 5,
+     "l": "stones from Wales",
+     "x": 640,
+     "y": 330,
+     "w": 460,
+     "f": "BLU",
+     "sz": 50,
+     "o": 6
+    }
+   ]
+  },
+  {
+   "ask": "{Question 4|Question four}. / Who built / HADRIAN'S WALL?",
+   "card": "Who built Hadrian's Wall?",
+   "o": [
+    "The Vikings",
+    "The Normans",
+    "The Scots",
+    "The Romans"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "The ROMANS!",
+   "why": "Correct! Emperor HADRIAN / ordered it in / {AD 122|the year one hundred and twenty-two}. / It ran COAST to COAST, / across northern ENGLAND, / with FORTS and SOLDIERS. / It was the EDGE / of the Roman EMPIRE.",
+   "trick": "AD 122 = Romans build Hadrian's Wall",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 770,
+     "s": 1,
+     "p": "wall"
+    },
+    {
+     "c": 0,
+     "x": 270,
+     "y": 520,
+     "s": 0.9,
+     "p": "roman"
+    },
+    {
+     "c": 0,
+     "l": "Emperor Hadrian",
+     "x": 300,
+     "y": 290,
+     "w": 460,
+     "f": "RED",
+     "sz": 50,
+     "o": 3
+    },
+    {
+     "c": 2,
+     "l": "AD 122",
+     "x": 790,
+     "y": 330,
+     "w": 260,
+     "f": "INK",
+     "sz": 60
+    },
+    {
+     "c": 5,
+     "x": 740,
+     "y": 530,
+     "s": 0.75,
+     "p": "roman"
+    },
+    {
+     "c": 5.2,
+     "x": 920,
+     "y": 530,
+     "s": 0.75,
+     "p": "roman"
+    }
+   ]
+  },
+  {
+   "ask": "Last question. / Where are / the CROWN JEWELS kept?",
+   "card": "Where are the Crown Jewels kept?",
+   "o": [
+    "Buckingham Palace",
+    "Windsor Castle",
+    "Tower of London",
+    "British Museum"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "BUCKINGHAM Palace?",
+   "why": "No, the TOWER of LONDON! / WILLIAM the CONQUEROR / began it as a FORTRESS. / It was also a PRISON. / Today it guards / the CROWN JEWELS. / And RAVENS live there. / LEGEND says / they must never LEAVE!",
+   "trick": "Tower of London = Crown Jewels",
+   "bg": [
+    "#2f3566",
+    "#4a4260"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 330,
+     "y": 810,
+     "s": 1,
+     "p": "tower"
+    },
+    {
+     "c": 1,
+     "x": 790,
+     "y": 530,
+     "s": 1,
+     "o": 3,
+     "p": "duke"
+    },
+    {
+     "c": 1,
+     "l": "William",
+     "x": 790,
+     "y": 755,
+     "w": 240,
+     "f": "BLU",
+     "sz": 50,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 790,
+     "y": 500,
+     "s": 240,
+     "o": 4,
+     "i": "locked",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 780,
+     "y": 430,
+     "s": 1.9,
+     "p": "crown",
+     "m": "bob"
+    },
+    {
+     "c": 5.3,
+     "x": 680,
+     "y": 640,
+     "s": 150,
+     "i": "gem-stone",
+     "m": "bob"
+    },
+    {
+     "c": 5.5,
+     "x": 890,
+     "y": 640,
+     "s": 150,
+     "i": "gem-stone",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 190,
+     "y": 330,
+     "s": 150,
+     "i": "black-bird",
+     "m": "bob"
+    },
+    {
+     "c": 6.3,
+     "x": 480,
+     "y": 330,
+     "s": 150,
+     "i": "black-bird",
+     "m": "bob"
+    }
+   ]
+  }
+ ]
+}
