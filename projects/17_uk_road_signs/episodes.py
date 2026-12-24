@@ -38,8 +38,19 @@ EP = {
   ("550.1", ["No horse riding", "Racecourse", "Horses may be in the road"], 2, "Horses and riders may be in the road. Pass at under ten miles an hour, and leave two metres."),
   ("770", ["Level crossing with barrier", "Farm gate ahead", "Road closed"], 0, "Level crossing with a gate or barrier ahead. You must stop when the red lights flash."),
   ("771", ["Railway station", "Level crossing, no barrier", "Steam museum"], 1, "Level crossing with no gate or barrier. Look both ways, listen, and make sure no train is coming.")]),
+ # Part 5: "@name" is a 3D prop in scene.js instead of a sign image; the 5th item is the on-screen hint.
+ 5: dict(title="LIGHTS & POLICE", sub="What does the signal mean?", intro="Red means stop. But do you know what these eight signals mean?", place="town", word="SIGNAL",
+  note="Rules: Highway Code, gov.uk © Crown copyright · Open Government Licence v3.0", signs=[
+  ("@redamber", ["Get ready and go", "Stop, wait for green", "The lights are broken"], 1, "Red and amber together still means stop. Do not start until green shows.", "Red and amber together"),
+  ("@amber", ["Stop at the line", "Speed up", "Keep going"], 0, "Amber means stop at the line, unless you are so close that stopping might cause a crash.", "Amber on its own"),
+  ("@arrow", ["Wait for full green", "Go in any direction", "Go left if it is clear"], 2, "If the way is clear, you can go, but only in the direction of the arrow.", "Red light, green arrow"),
+  ("@pelican", ["Wait for green", "Give way to people crossing", "The signal is faulty"], 1, "Give way to anyone on the crossing. If it is clear, carry on with caution.", "Flashing amber, pelican crossing"),
+  ("@flashred", ["You must stop", "Slow down and look", "Go if no train is near"], 0, "You must stop. If the lights keep flashing after a train goes by, another one is coming.", "Flashing red, level crossing"),
+  ("@stopfront", ["Come forward", "Turn right", "Stop"], 2, "A raised arm facing you means stop. You must obey signals from police officers.", "Officer facing you"),
+  ("@stopback", ["Drive past", "Stop behind the officer", "Turn left"], 1, "Stop. This signal is for traffic coming from behind the officer.", "Officer facing away from you"),
+  ("@beckon", ["Come forward", "Slow down", "Stop here"], 0, "The officer is waving you on. Move forward when it is safe.", "Officer facing you, waving")]),
 }
-OUTRO = {1: "How many did you get out of eight? Follow for part two.", 2: "What was your score out of eight? Tell us in the comments.", 3: "How many did you know? Follow for part four.", 4: "What was your score out of eight? Send this to a learner driver."}
+OUTRO = {1: "How many did you get out of eight? Follow for part two.", 2: "What was your score out of eight? Tell us in the comments.", 3: "How many did you know? Follow for part four.", 4: "What was your score out of eight? Send this to a learner driver.", 5: "How many did you get out of eight? Follow for more signs and signals."}
 def lines(n):
     e = EP[n]; return [("intro", e["intro"])] + [(f"s{i+1}", s[3]) for i, s in enumerate(e["signs"])] + [("outro", OUTRO[n])]
 if __name__ == "__main__":

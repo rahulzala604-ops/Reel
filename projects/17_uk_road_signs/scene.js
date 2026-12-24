@@ -1,8 +1,9 @@
 // UK road signs quiz. One scene for every episode: timing_N.json carries the signs, options, captions and place.
+import { prop } from './props.js';
 import { THREE, W, H, T, S, clamp, ease, pop, rnd, gl, g, renderer, scene, sun, cam, mat, add, flat, box, white, leaves, tree, house, vehicle, F, rr, label, caption, lerp, mix } from '../../tools/drive3d/kit.js';
 const Q = T.signs, GAP = 30, SX = -6.7, SY = 2.75, zs = i => -40 - i * GAP, town = T.place === 'town', GUESS = T.guess;
 scene.fog.near = 60; scene.fog.far = town ? 200 : 260;
-const imgs = Q.map(q => { const im = new Image(); im.src = q.img; return im; });
+const imgs = Q.map(q => { if (q.prop) { const c = document.createElement('canvas'); c.width = c.height = 540; return c; } const im = new Image(); im.src = q.img; return im; }); // props get their picture from the 3D scene, see ready
 
 // ---------- place ----------
 const strip = (w, x, y, m) => { const o = flat(new THREE.PlaneGeometry(w, 620), m, y); o.position.set(x, y, -150); return o; };
@@ -19,7 +20,7 @@ const cloudM = new THREE.MeshBasicMaterial({ color: '#fff', fog: false }), cloud
 for (let i = 0; i < 9; i++) for (let j = 0; j < 4; j++) { const o = add(new THREE.SphereGeometry(8 + rnd() * 6, 14, 10), cloudM, (i - 4) * 48 + j * 10, 66 + (i % 3) * 20 + rnd() * 5, -260, clouds, false); o.scale.y = .55; o.receiveShadow = false; }
 
 // ---------- signs ----------
-const post = mat('#8b9198', { metalness: .3, roughness: .5 }), signs = Q.map((q, i) => { const gr = new THREE.Group(); gr.position.set(SX, SY, zs(i)); scene.add(gr);
+const post = mat('#8b9198', { metalness: .3, roughness: .5 }), signs = Q.map((q, i) => { const gr = new THREE.Group(); gr.position.set(SX, SY, zs(i)); scene.add(gr); if (q.prop) { gr.userData.prop = prop(q.prop, gr, SY); return gr; }
   add(new THREE.CylinderGeometry(.09, .09, SY + .9, 14), post, SX, (SY + .9) / 2 - .3, zs(i) - .12);
   const t = new THREE.Texture(imgs[i]); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; const pl = new THREE.PlaneGeometry(2.5, 2.5), raw = (map, z) => add(pl, new THREE.MeshBasicMaterial({ map, transparent: true, alphaTest: .4, toneMapped: false, fog: false }), 0, 0, z, gr); // unlit: official colours stay exact
   raw(t, .03); const bc = document.createElement('canvas'); bc.width = bc.height = 540; const bt = new THREE.CanvasTexture(bc); bt.colorSpace = THREE.SRGBColorSpace; raw(bt, -.03).rotation.y = Math.PI; gr.userData.back = () => { const x = bc.getContext('2d'); x.drawImage(imgs[i], 0, 0); x.globalCompositeOperation = 'source-in'; x.fillStyle = '#9aa1a8'; x.fillRect(0, 0, 540, 540); bt.needsUpdate = true; };
@@ -28,7 +29,7 @@ const me = vehicle('#ffc31f', { clear: true }), others = [['#2f7de0', 1.9, 1], [
 const lampsOff = v => { for (const s of ['l', 'r']) for (const [m, sp] of v.blink[s]) { m.emissiveIntensity = 0; sp.visible = false; } }; [me, ...others].forEach(lampsOff);
 
 // ---------- camera ----------
-const near = i => ({ p: [SX + 1.5, 2.15, zs(i) + 9.3], l: [SX, SY - 1.0, zs(i)], f: 44 });
+const near = i => signs[i].userData.prop?.person ? { p: [SX + .9, 1.7, zs(i) + 6.3], l: [SX, 1.02, zs(i)], f: 44 } : ({ p: [SX + 1.5, 2.15, zs(i) + 9.3], l: [SX, SY - 1.0, zs(i)], f: 44 });
 const chase = (z, u) => ({ p: [lerp(4.2, 2.6, u), lerp(5.4, 4.3, u), z + lerp(12, 10, u)], l: [-2.2, 1.3, z - 6], f: 52 });
 function state(t) { // camera and car
   if (t < Q[0].a - .9) { const z = 30 - t * 6.5; return [chase(z, ease(t / 5)), z]; }
@@ -39,29 +40,31 @@ function state(t) { // camera and car
   const d = clamp((t - Q[i].a) / 7); c.p[2] -= d * .9; return [c, zs(i) - 4 - (t - Q[i].a) * 5];
 }
 window.signals = { a: Q.map(q => q.a), r: Q.map(q => q.a + GUESS), outro: S.outro.start };
-window.checkCollisions = () => ({ n: imgs.filter(i => !i.naturalWidth).length + (Q.length === 8 ? 0 : 1) });
+window.checkCollisions = () => ({ n: imgs.filter(i => !(i.naturalWidth || i.width)).length + (Q.length === 8 ? 0 : 1) });
 
 // ---------- overlay ----------
 const CAP = Object.fromEntries(T.lines.map(l => [l.key, l.cap]));
 const conf = Array.from({ length: 34 }, () => [rnd() * 6.283, 300 + rnd() * 460, ['#ffd92e', '#2dff9a', '#ff5d73', '#5cc8ff'][Math.floor(rnd() * 4)], rnd() * 6]);
 function fit(txt, max, size, w = 800) { g.font = F(size, w); while (g.measureText(txt).width > max && size > 18) { size -= 1; g.font = F(size, w); } return size; }
-function note(y = 1545) { g.font = F(25, 700); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.strokeStyle = 'rgba(8,16,30,.9)'; g.lineWidth = 8; const n = 'Sign images: gov.uk © Crown copyright · Open Government Licence v3.0'; g.strokeText(n, W / 2, y); g.fillStyle = '#fff'; g.fillText(n, W / 2, y); }
+function note(y = 1545) { g.font = F(25, 700); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.strokeStyle = 'rgba(8,16,30,.9)'; g.lineWidth = 8; const n = T.note; g.strokeText(n, W / 2, y); g.fillStyle = '#fff'; g.fillText(n, W / 2, y); }
 window.draw = t => {
   const [C, z] = state(t); cam.position.set(...C.p); cam.lookAt(...C.l); cam.fov = C.f; cam.updateProjectionMatrix(); clouds.position.z = C.p[2];
   me.position.set(-1.9, .08, z); for (const [w, r] of me.wheels) w.rotation.x = z / r; others.forEach((v, i) => { v.position.set(1.9, .08, ((t * 9 + i * 130) % 300) - 330); for (const [w, r] of v.wheels) w.rotation.x = -t * 9 / r; });
   for (const [q, qz] of cull) q.visible = qz < C.p[2] + 20 && qz > C.p[2] - 170;
-  Q.forEach((q, i) => { const o = signs[i], d = t - q.a - GUESS; o.visible = true; o.rotation.y = d > 0 && d < .7 ? ease(d / .7) * Math.PI * 2 : Math.sin(t * 1.6) * .05; const k = d > 0 ? 1 + .1 * Math.sin(clamp(d / .7) * Math.PI) : 1; o.scale.setScalar(k); });
+  Q.forEach((q, i) => { const o = signs[i], d = t - q.a - GUESS; o.visible = true; const pr = o.userData.prop; if (pr) { pr.update(t); if (!pr.person) o.scale.setScalar(.87 * (d > 0 ? 1 + .08 * Math.sin(clamp(d / .7) * Math.PI) : 1)); return; } o.rotation.y = d > 0 && d < .7 ? ease(d / .7) * Math.PI * 2 : Math.sin(t * 1.6) * .05; const k = d > 0 ? 1 + .1 * Math.sin(clamp(d / .7) * Math.PI) : 1; o.scale.setScalar(k); });
   const e = 24, sc = sun.shadow.camera, fz = C.p[2] - 12; sc.left = sc.bottom = -e; sc.right = sc.top = e; sc.near = 1; sc.far = 200; sc.updateProjectionMatrix(); sun.position.set(30, 70, fz + 44); sun.target.position.set(-3, 0, fz); sun.target.updateMatrixWorld();
   renderer.render(scene, cam); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.drawImage(gl, 0, 0);
-  if (t < Q[0].a - .55) { const a = pop((t + .25) / .35), o = 1 - ease((t - Q[0].a + .85) / .3); g.save(); g.globalAlpha = o; label('UK THEORY TEST · ROAD SIGNS', W / 2, 262, 42, '#fff', '#d3202b', a);
+  if (t < Q[0].a - .55) { const a = pop((t + .25) / .35), o = 1 - ease((t - Q[0].a + .85) / .3); g.save(); g.globalAlpha = o; label(`UK THEORY TEST · ROAD ${T.word}S`, W / 2, 262, 42, '#fff', '#d3202b', a);
     g.save(); g.translate(W / 2, 395); g.scale(a, a); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; const s1 = fit(T.title, 960, 150, 900); g.lineWidth = 28; g.strokeStyle = 'rgba(8,16,30,.95)'; g.strokeText(T.title, 0, 0); g.fillStyle = '#ffd92e'; g.fillText(T.title, 0, 0); const s2 = fit(T.sub, 900, 62, 900); g.lineWidth = 18; g.strokeText(T.sub, 0, 118); g.fillStyle = '#fff'; g.fillText(T.sub, 0, 118); g.restore();
     [0, 3, 5].forEach((k, i) => { const p = pop((t - .5 - i * .18) / .35); if (p > 0) g.drawImage(imgs[k], 240 + i * 300 - 130 * p, 740 - 130 * p, 260 * p, 260 * p); }); g.restore(); note(); }
   Q.forEach((q, i) => { const on = t > q.a - .1 && t < (i < 7 ? Q[i + 1].a - .6 : S.outro.start - .4); if (!on) return; const d = t - q.a, r = d - GUESS, known = r > 0;
-    label(`SIGN ${i + 1} / 8`, W / 2, 262, 50, '#fff', '#2563eb', pop((d + .1) / .3)); rr(W / 2 - 190, 314, 380, 48, 24, 'rgba(8,16,30,.72)'); for (let k = 0; k < 8; k++) { g.beginPath(); g.arc(W / 2 + (k - 3.5) * 44, 338, 13, 0, 7); g.fillStyle = k < i || (k === i && known) ? '#2dff9a' : k === i ? '#ffd92e' : 'rgba(255,255,255,.35)'; g.fill(); }
+    label(`${T.word} ${i + 1} / 8`, W / 2, 262, 50, '#fff', '#2563eb', pop((d + .1) / .3)); rr(W / 2 - 190, 314, 380, 48, 24, 'rgba(8,16,30,.72)'); for (let k = 0; k < 8; k++) { g.beginPath(); g.arc(W / 2 + (k - 3.5) * 44, 338, 13, 0, 7); g.fillStyle = k < i || (k === i && known) ? '#2dff9a' : k === i ? '#ffd92e' : 'rgba(255,255,255,.35)'; g.fill(); }
     if (d > .2 && !known) { const u = clamp(d / GUESS), x = 930, y = 440; g.fillStyle = 'rgba(8,16,30,.85)'; g.beginPath(); g.arc(x, y, 70, 0, 7); g.fill(); g.strokeStyle = '#ffd92e'; g.lineWidth = 14; g.lineCap = 'round'; g.beginPath(); g.arc(x, y, 54, -Math.PI / 2, -Math.PI / 2 + 6.283 * (1 - u)); g.stroke(); g.font = F(66, 900); g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(Math.max(1, Math.ceil(GUESS - d))), x, y + 4); }
+    if (q.hint && !known) label(q.hint, W / 2, 1448, 44, '#0b1b33', '#ffd92e', pop((d - .1) / .3));
     if (known && r < 1) for (const [a, v, c, sp] of conf) { const u = r / 1; g.save(); g.globalAlpha = 1 - u; g.translate(W / 2 + Math.cos(a) * v * ease(u * 1.3), 660 + Math.sin(a) * v * ease(u * 1.3) + 220 * u * u); g.rotate(sp + u * 6); g.fillStyle = c; g.fillRect(-13, -8, 26, 16); g.restore(); }
     q.opts.forEach((x, k) => { const a = pop((d - .3 - k * .13) / .28); if (a <= 0) return; const ok = k === q.ok; g.save(); g.translate(W / 2, 1040 + k * 122); const sc = a * (known && ok ? 1.05 : 1); g.scale(sc, sc); g.globalAlpha = known && !ok ? .42 : 1; g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 20; rr(-440, -52, 880, 104, 26, known && ok ? '#12a150' : '#fff'); g.shadowColor = 'transparent'; rr(-424, -37, 74, 74, 18, known && ok ? '#fff' : '#2563eb'); g.font = F(46, 900); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = known && ok ? '#12a150' : '#fff'; g.fillText('ABC'[k], -387, 2); g.textAlign = 'left'; g.fillStyle = known && ok ? '#fff' : '#0b1b33'; fit(x, known && ok ? 640 : 730, 48); g.fillText(x, -324, 2); if (known && ok) { g.strokeStyle = '#fff'; g.lineWidth = 12; g.lineCap = g.lineJoin = 'round'; g.beginPath(); g.moveTo(346, 2); g.lineTo(368, 24); g.lineTo(408, -24); g.stroke(); } g.restore(); }); });
-  if (t > S.outro.start - .35) { const d = t - S.outro.start + .35; label('ALL 8 SIGNS', W / 2, 262, 54, '#0b1b33', '#ffd92e', pop(d / .3)); Q.forEach((q, i) => { const a = pop((d - .15 - i * .07) / .3); if (a <= 0) return; const x = 300 + (i % 2) * 480, y = 440 + Math.floor(i / 2) * 252; g.save(); g.translate(x, y); g.scale(a, a); g.shadowColor = 'rgba(0,0,0,.3)'; g.shadowBlur = 18; rr(-228, -112, 456, 236, 28, 'rgba(255,255,255,.95)'); g.shadowColor = 'transparent'; g.drawImage(imgs[i], -78, -104, 156, 156); fit(q.opts[q.ok], 420, 34); g.fillStyle = '#0b1b33'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(q.opts[q.ok], 0, 88); g.restore(); }); note(); }
+  if (t > S.outro.start - .35) { const d = t - S.outro.start + .35; label(`ALL 8 ${T.word}S`, W / 2, 262, 54, '#0b1b33', '#ffd92e', pop(d / .3)); Q.forEach((q, i) => { const a = pop((d - .15 - i * .07) / .3); if (a <= 0) return; const x = 300 + (i % 2) * 480, y = 440 + Math.floor(i / 2) * 252; g.save(); g.translate(x, y); g.scale(a, a); g.shadowColor = 'rgba(0,0,0,.3)'; g.shadowBlur = 18; rr(-228, -112, 456, 236, 28, 'rgba(255,255,255,.95)'); g.shadowColor = 'transparent'; g.drawImage(imgs[i], -78, -104, 156, 156); fit(q.opts[q.ok], 420, 34); g.fillStyle = '#0b1b33'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(q.opts[q.ok], 0, 88); g.restore(); }); note(); }
   caption(t, CAP); return true;
 };
-window.ready = Promise.all([document.fonts.ready, ...imgs.map(i => i.decode())]).then(() => { signs.forEach(s => { s.userData.t.needsUpdate = true; s.userData.back(); }); window.draw(0); return true; });
+window.ready = Promise.all([document.fonts.ready, ...imgs.map(i => i.decode?.())]).then(() => { signs.forEach((s, i) => { if (!s.userData.prop) { s.userData.t.needsUpdate = true; s.userData.back(); return; }
+  window.draw(Q[i].a + 2.2 + (Q[i].prop === 'pelican' ? .1 : 0)); const per = s.userData.prop.person; if (Q[i].prop === 'pelican') s.userData.prop.update(0); renderer.render(scene, cam); const x = imgs[i].getContext('2d'); x.beginPath(); x.roundRect(0, 0, 540, 540, 60); x.clip(); x.drawImage(gl, W / 2 - 330, per ? 400 : 365, 660, 660, 0, 0, 540, 540); }); window.draw(0); return true; });

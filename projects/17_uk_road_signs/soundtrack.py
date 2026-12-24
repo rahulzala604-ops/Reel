@@ -19,13 +19,13 @@ for i, (k, s) in enumerate(lines(n)):
     x, r = sf.read(f"audio/en/{n * 100 + i:02d}.wav"); x = x if x.ndim == 1 else x[:, 0]; assert r == SR
     x = x * (.6 / np.abs(x).max()); z = np.where(np.abs(x) > .02)[0]; a = max(0, z[0] - 1500); x = x[a:z[-1] + 5000]; x = x / np.sqrt((x[np.abs(x) > .02] ** 2).mean()) * .11
     m = min(900, len(x)); x[:m] *= np.linspace(0, 1, m); x[-m:] *= np.linspace(1, 0, m); d = len(x) / SR
-    if k[0] == "s": num, opts, ok, _ = E["signs"][i - 1]; t += .35; Q.append(dict(a=round(t, 3), opts=opts, ok=ok, img="data:image/png;base64," + base64.b64encode(open(f"signs/{num}.png", "rb").read()).decode())); t += GUESS + .25
+    if k[0] == "s": num, opts, ok = E["signs"][i - 1][:3]; t += .35; Q.append(dict(a=round(t, 3), opts=opts, ok=ok, prop=num[1:], hint=E["signs"][i - 1][4]) if num[0] == "@" else dict(a=round(t, 3), opts=opts, ok=ok, img="data:image/png;base64," + base64.b64encode(open(f"signs/{num}.png", "rb").read()).decode())); t += GUESS + .25
     if k == "outro": t += .4
     c = chunks(s); W = [w[1] for w in words[f"{n}:{k}"]]; tot = sum(len(q) + 2 for q in c); cu = []; wi = 0; ch = 0
     for q in c:
         cu.append(round(t + ((max(0, W[wi] - a / SR) if wi else 0) if len(W) == len(s.split()) else ch / tot * d), 3)); wi += len(q.split()); ch += len(q) + 2
     T.append(dict(key=k, start=round(t, 3), end=round(t + d, 3), cap=c, cues=cu)); V.append((t, x)); t += d + (.55 if k[0] == "s" else .5)
-dur = round(t + 1.2, 2); json.dump(dict(duration=dur, guess=GUESS, place=E["place"], title=E["title"], sub=E["sub"], lines=T, signs=Q), open(f"timing_{n}.json", "w"))
+dur = round(t + 1.2, 2); json.dump(dict(duration=dur, guess=GUESS, place=E["place"], title=E["title"], sub=E["sub"], word=E.get("word", "SIGN"), note=E.get("note", "Sign images: gov.uk © Crown copyright · Open Government Licence v3.0"), lines=T, signs=Q), open(f"timing_{n}.json", "w"))
 N = int(dur * SR) + SR; voice, fx, mus = np.zeros(N), np.zeros(N), np.zeros(N); rng = np.random.default_rng(3)
 def put(b, t, x, g=1.0):
     i = max(0, int(t * SR)); x = x[:max(0, N - i)]; b[i:i + len(x)] += x * g

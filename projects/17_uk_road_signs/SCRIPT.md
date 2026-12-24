@@ -1,4 +1,4 @@
-# UK driving test in 3D: road signs (English, 4 parts)
+# UK driving test in 3D: road signs and signals (English, 5 parts)
 
 1080x1920, 8 signs per part, 3 seconds to guess each, 0 credits. Own questions, not the DVSA question bank.
 All questions, options, answers and spoken lines are in `episodes.py`.
@@ -12,7 +12,10 @@ All questions, options, answers and spoken lines are in `episodes.py`.
   188, 195, 207, 214, 215, 293-299: https://www.gov.uk/guidance/the-highway-code
 - Voice: "C" (woman, news presenter), designed with VoiceStudio: `design` prompt "A British woman in her forties, news presenter,
   professional, crisp articulate voice, neutral British accent, informative tone, medium pace, studio recording", seed 13, STEPS=16.
+- Part 5 (lights and police): https://www.gov.uk/guidance/the-highway-code/light-signals-controlling-traffic and
+  https://www.gov.uk/guidance/the-highway-code/signals-by-authorised-persons, rules 105, 175, 176, 196, 293.
+  The lights and the officer are our own 3D models (`props.js`), posed like the pictures there.
 
 ## Build
 `npm i three esbuild`; `python3 episodes.py` writes `script_en.json`; voice lines with tools/voicestudio_take.py (`VOICE_LANG=en`);
-`python3 words.py large-v3-turbo script_en.json audio/en en`; then `bash build.sh 1 2 3 4`.
+`python3 words.py large-v3-turbo script_en.json audio/en en`; then `bash build.sh 1 2 3 4 5`.

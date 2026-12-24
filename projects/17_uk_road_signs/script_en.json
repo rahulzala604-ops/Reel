@@ -260,6 +260,71 @@
      "spoken": "What was your score out of eight? Send this to a learner driver."
     }
    ]
+  },
+  {
+   "take": "E5",
+   "lines": [
+    {
+     "id": 500,
+     "key": "5:intro",
+     "text": "Red means stop. But do you know what these eight signals mean?",
+     "spoken": "Red means stop. But do you know what these eight signals mean?"
+    },
+    {
+     "id": 501,
+     "key": "5:s1",
+     "text": "Red and amber together still means stop. Do not start until green shows.",
+     "spoken": "Red and amber together still means stop. Do not start until green shows."
+    },
+    {
+     "id": 502,
+     "key": "5:s2",
+     "text": "Amber means stop at the line, unless you are so close that stopping might cause a crash.",
+     "spoken": "Amber means stop at the line, unless you are so close that stopping might cause a crash."
+    },
+    {
+     "id": 503,
+     "key": "5:s3",
+     "text": "If the way is clear, you can go, but only in the direction of the arrow.",
+     "spoken": "If the way is clear, you can go, but only in the direction of the arrow."
+    },
+    {
+     "id": 504,
+     "key": "5:s4",
+     "text": "Give way to anyone on the crossing. If it is clear, carry on with caution.",
+     "spoken": "Give way to anyone on the crossing. If it is clear, carry on with caution."
+    },
+    {
+     "id": 505,
+     "key": "5:s5",
+     "text": "You must stop. If the lights keep flashing after a train goes by, another one is coming.",
+     "spoken": "You must stop. If the lights keep flashing after a train goes by, another one is coming."
+    },
+    {
+     "id": 506,
+     "key": "5:s6",
+     "text": "A raised arm facing you means stop. You must obey signals from police officers.",
+     "spoken": "A raised arm facing you means stop. You must obey signals from police officers."
+    },
+    {
+     "id": 507,
+     "key": "5:s7",
+     "text": "Stop. This signal is for traffic coming from behind the officer.",
+     "spoken": "Stop. This signal is for traffic coming from behind the officer."
+    },
+    {
+     "id": 508,
+     "key": "5:s8",
+     "text": "The officer is waving you on. Move forward when it is safe.",
+     "spoken": "The officer is waving you on. Move forward when it is safe."
+    },
+    {
+     "id": 509,
+     "key": "5:outro",
+     "text": "How many did you get out of eight? Follow for more signs and signals.",
+     "spoken": "How many did you get out of eight? Follow for more signs and signals."
+    }
+   ]
   }
  ]
 }

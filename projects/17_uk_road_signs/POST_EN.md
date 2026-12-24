@@ -1,4 +1,4 @@
-# Post text (English): UK road signs, 4 parts
+# Post text (English): UK road signs and signals, 5 parts
 
 ## Part 1: RED CIRCLES
 
@@ -67,3 +67,20 @@ Sign images © Crown copyright. Contains public sector information licensed unde
 These are original practice questions. This page is not connected to the DVSA.
 
 #roadsigns #theorytest #ukdrivingtest #learnerdriver #learntodrive
+
+## Part 5: LIGHTS & POLICE
+
+**YouTube Shorts title:** Amber, Green Arrow, Police Stop: Do You Know These 8 Signals? UK Theory Test #shorts
+
+**Instagram / Facebook caption:**
+Traffic lights and police signals. 3 seconds each. Can you read all 8?
+
+How many did you get out of 8? Tell us in the comments.
+
+Answers: 1 Stop, wait for green, 2 Stop at the line, 3 Go left if it is clear, 4 Give way to people crossing, 5 You must stop, 6 Stop, 7 Stop behind the officer, 8 Come forward
+
+Source: The Highway Code, gov.uk/guidance/the-highway-code
+Contains public sector information licensed under the Open Government Licence v3.0.
+These are original practice questions. This page is not connected to the DVSA.
+
+#trafficlights #theorytest #ukdrivingtest #learnerdriver #learntodrive
