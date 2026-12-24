@@ -19,6 +19,7 @@ All words, options, pictures and timings live in `topics/*.json`.
 
 Needs `pip install piper-tts` and both voice models in `~/.piper/models`; `audio/` is made by the build, so it is not in git.
 
+To redo one voice line: delete `audio/TOPIC/NN.wav`, then `REUSE=1 sh build.sh TOPIC`.
 `KEEP_AUDIO=1 sh build.sh history` rebuilds the picture only and keeps the voices already made.
 
 New topic: copy a file in `topics/`, change it, build it. In the text, ` / ` starts a new caption,

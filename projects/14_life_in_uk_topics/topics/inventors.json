@@ -404,7 +404,7 @@
    "c": 2,
    "p": 3,
    "say": "The HELICOPTER?",
-   "why": "No, the JET ENGINE! / He was a young / {RAF|R.A.F.} PILOT / when he PATENTED his idea, / in {1930|nineteen thirty}. / Britain's first JET plane / flew in {1941|nineteen forty-one}.",
+   "why": "No! It was the JET ENGINE! / He was a young / {RAF|R.A.F.} PILOT / when he PATENTED his idea, / in {1930|nineteen thirty}. / Britain's first JET plane / flew in {1941|nineteen forty-one}.",
    "trick": "Whittle = jet engine",
    "bg": [
     "#a8dcf7",
