@@ -1,0 +1,65 @@
+{
+  "output": "final/hanuman_simhika.mp4",
+  "size": [
+    1080,
+    1920
+  ],
+  "music": "audio/music.mp3",
+  "music_volume": -14,
+  "shots": [
+    {
+      "image": "images/01.png",
+      "duration": 5.0,
+      "zoom": "in",
+      "zoom_amount": 1.2
+    },
+    {
+      "image": "images/02.png",
+      "duration": 5.0,
+      "zoom": "in",
+      "zoom_amount": 1.2
+    },
+    {
+      "image": "images/03.png",
+      "duration": 5.0,
+      "zoom": "out",
+      "zoom_amount": 1.2
+    },
+    {
+      "image": "images/04.png",
+      "duration": 5.0,
+      "zoom": "in",
+      "zoom_amount": 1.2
+    },
+    {
+      "image": "images/05.png",
+      "duration": 5.0,
+      "zoom": "out",
+      "zoom_amount": 1.2
+    },
+    {
+      "image": "images/06.png",
+      "duration": 5.0,
+      "zoom": "in",
+      "zoom_amount": 1.2
+    },
+    {
+      "image": "images/07.png",
+      "duration": 5.0,
+      "zoom": "in",
+      "zoom_amount": 1.2
+    },
+    {
+      "image": "images/08.png",
+      "duration": 5.0,
+      "zoom": "out",
+      "zoom_amount": 1.2
+    },
+    {
+      "image": "images/09.png",
+      "duration": 5.0,
+      "zoom": "out",
+      "zoom_amount": 1.2
+    }
+  ]
+}
