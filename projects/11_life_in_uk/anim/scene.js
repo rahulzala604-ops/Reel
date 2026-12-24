@@ -119,7 +119,7 @@ t=>{let s='';const f=at(8),sp=Math.cos(Math.max(0,1-(t-f)/.9)*9);
   s+=G(225,480,back((t-f)/.35),`<g transform="scale(${Math.max(.08,Math.abs(sp))} 1)">`+C(0,0,150,YEL,OUT)+C(0,0,122,'#ffdc7a',`stroke="${INK}" stroke-width="6"`)+T(0,52,144,'£50')+'</g>');
   s+=pop(t,at(8,.68),225,790,R(-140,-120,280,250,26,'#fff',OUT)+P('M-140 -50L-140 -94Q-140 -120 -114 -120L114 -120Q140 -120 140 -94L140 -50Z',RED,INK,8)+T(0,-66,44,'kam se kam','#fff')+T(0,46,100,'3 din')+T(0,102,48,'pehle'));
   s+=pop(t,at(8,.3),715,640,card(640,560,'#fff')+P('M-320 -200L-320 -244Q-320 -280 -284 -280L284 -280Q320 -280 320 -244L320 -200Z','#d8def0',INK,8)+C(-276,-240,13,RED)+C(-236,-240,13,YEL)+C(-196,-240,13,GRN)+R(-286,-176,572,80,40,'#eef1fa',`stroke="${INK}" stroke-width="6"`)+T(0,-123,40,'gov.uk/life-in-the-uk-test',BLU)+T(0,-30,50,'Life in the UK Test')+T(0,28,40,'Official booking yahin','#666a88')+G(0,120,1+.05*Math.sin(t*7),R(-170,-50,340,100,24,GRN,OUT)+T(0,20,60,'Book now','#fff'))+G(110+Math.sin(t*2)*10,165+Math.sin(t*7)*6,1,P('M0 0L0 70L18 54L32 84L48 76L34 48L58 46Z','#fff',INK,6)));
-  s+=pop(t,at(8,.8),715,960,R(-310,-38,620,76,38,INK)+T(0,16,40,'eVisa hai? Share code se book karo','#fff'));
+  s+=pop(t,at(8,.8),715,960,R(-310,-38,620,76,38,INK)+T(0,13,35,'eVisa hai? Share code se book karo','#fff'));
   return s},
 t=>{const o=ease((t-at(10,.12))/.6);let s=G(540,610,back((t-TL.scenes[5])/.4),
   R(-290*o-150*(1-o)+12,-216,(580*o+300*(1-o)),464,20,'#23233f33')
