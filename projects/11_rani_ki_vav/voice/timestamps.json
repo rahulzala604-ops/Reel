@@ -1,0 +1,1913 @@
+{
+ "duration": 181.4671875,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.6,
+   "end": 4.794,
+   "text": "Saal atharah sau nabbe ke aas-paas, Patan, Gujarat.",
+   "words": [
+    {
+     "w": "Saal",
+     "s": 0.6
+    },
+    {
+     "w": "atharah",
+     "s": 0.934
+    },
+    {
+     "w": "sau",
+     "s": 1.417
+    },
+    {
+     "w": "nabbe",
+     "s": 1.677
+    },
+    {
+     "w": "ke",
+     "s": 2.16
+    },
+    {
+     "w": "aas-paas,",
+     "s": 2.42
+    },
+    {
+     "w": "Patan,",
+     "s": 3.0
+    },
+    {
+     "w": "Gujarat.",
+     "s": 3.9
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 5.294,
+   "end": 9.639,
+   "text": "Do British archaeologists zameen par ek ajeeb nishaan dekhte hain.",
+   "words": [
+    {
+     "w": "Do",
+     "s": 5.294
+    },
+    {
+     "w": "British",
+     "s": 5.594
+    },
+    {
+     "w": "archaeologists",
+     "s": 6.17
+    },
+    {
+     "w": "zameen",
+     "s": 7.221
+    },
+    {
+     "w": "par",
+     "s": 7.594
+    },
+    {
+     "w": "ek",
+     "s": 7.954
+    },
+    {
+     "w": "ajeeb",
+     "s": 8.234
+    },
+    {
+     "w": "nishaan",
+     "s": 8.694
+    },
+    {
+     "w": "dekhte",
+     "s": 9.134
+    },
+    {
+     "w": "hain.",
+     "s": 9.474
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 10.139,
+   "end": 14.598,
+   "text": "Ek gehra kuan, kuch akele khambe, aur charon taraf sirf mitti.",
+   "words": [
+    {
+     "w": "Ek",
+     "s": 10.139
+    },
+    {
+     "w": "gehra",
+     "s": 10.379
+    },
+    {
+     "w": "kuan,",
+     "s": 10.759
+    },
+    {
+     "w": "kuch",
+     "s": 11.479
+    },
+    {
+     "w": "akele",
+     "s": 11.699
+    },
+    {
+     "w": "khambe,",
+     "s": 12.239
+    },
+    {
+     "w": "aur",
+     "s": 12.919
+    },
+    {
+     "w": "charon",
+     "s": 13.099
+    },
+    {
+     "w": "taraf",
+     "s": 13.559
+    },
+    {
+     "w": "sirf",
+     "s": 13.819
+    },
+    {
+     "w": "mitti.",
+     "s": 14.119
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 15.098,
+   "end": 18.309,
+   "text": "Lekin us mitti ke neeche ek raaz dafan tha.",
+   "words": [
+    {
+     "w": "Lekin",
+     "s": 15.098
+    },
+    {
+     "w": "us",
+     "s": 15.598
+    },
+    {
+     "w": "mitti",
+     "s": 15.758
+    },
+    {
+     "w": "ke",
+     "s": 16.24
+    },
+    {
+     "w": "neeche",
+     "s": 16.465
+    },
+    {
+     "w": "ek",
+     "s": 16.818
+    },
+    {
+     "w": "raaz",
+     "s": 17.258
+    },
+    {
+     "w": "dafan",
+     "s": 17.598
+    },
+    {
+     "w": "tha.",
+     "s": 17.954
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 18.809,
+   "end": 22.444,
+   "text": "Saat manzil gehra, patthar ka ek ulta mandir.",
+   "words": [
+    {
+     "w": "Saat",
+     "s": 18.809
+    },
+    {
+     "w": "manzil",
+     "s": 19.249
+    },
+    {
+     "w": "gehra,",
+     "s": 19.749
+    },
+    {
+     "w": "patthar",
+     "s": 20.369
+    },
+    {
+     "w": "ka",
+     "s": 20.989
+    },
+    {
+     "w": "ek",
+     "s": 21.249
+    },
+    {
+     "w": "ulta",
+     "s": 21.589
+    },
+    {
+     "w": "mandir.",
+     "s": 21.986
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 22.944,
+   "end": 26.226,
+   "text": "Ise kisne banaya, aur yeh zameen mein kaise sama gaya?",
+   "words": [
+    {
+     "w": "Ise",
+     "s": 22.944
+    },
+    {
+     "w": "kisne",
+     "s": 23.164
+    },
+    {
+     "w": "banaya,",
+     "s": 23.564
+    },
+    {
+     "w": "aur",
+     "s": 24.104
+    },
+    {
+     "w": "yeh",
+     "s": 24.624
+    },
+    {
+     "w": "zameen",
+     "s": 24.784
+    },
+    {
+     "w": "mein",
+     "s": 25.244
+    },
+    {
+     "w": "kaise",
+     "s": 25.444
+    },
+    {
+     "w": "sama",
+     "s": 25.744
+    },
+    {
+     "w": "gaya?",
+     "s": 25.985
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 27.926,
+   "end": 30.094,
+   "text": "Yeh kahani hai Rani ki Vav ki.",
+   "words": [
+    {
+     "w": "Yeh",
+     "s": 27.926
+    },
+    {
+     "w": "kahani",
+     "s": 28.246
+    },
+    {
+     "w": "hai",
+     "s": 28.746
+    },
+    {
+     "w": "Rani",
+     "s": 28.986
+    },
+    {
+     "w": "ki",
+     "s": 29.266
+    },
+    {
+     "w": "Vav",
+     "s": 29.446
+    },
+    {
+     "w": "ki.",
+     "s": 29.746
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 30.594,
+   "end": 35.449,
+   "text": "Aaj ke Ahmedabad se kareeb ek sau pachees kilometre door, Patan mein.",
+   "words": [
+    {
+     "w": "Aaj",
+     "s": 30.594
+    },
+    {
+     "w": "ke",
+     "s": 30.874
+    },
+    {
+     "w": "Ahmedabad",
+     "s": 31.154
+    },
+    {
+     "w": "se",
+     "s": 31.834
+    },
+    {
+     "w": "kareeb",
+     "s": 32.074
+    },
+    {
+     "w": "ek",
+     "s": 32.534
+    },
+    {
+     "w": "sau",
+     "s": 32.654
+    },
+    {
+     "w": "pachees",
+     "s": 32.774
+    },
+    {
+     "w": "kilometre",
+     "s": 33.414
+    },
+    {
+     "w": "door,",
+     "s": 34.074
+    },
+    {
+     "w": "Patan",
+     "s": 34.494
+    },
+    {
+     "w": "mein.",
+     "s": 35.194
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 35.949,
+   "end": 39.925,
+   "text": "Gyaarahvin sadi mein Patan Solanki raajaon ki rajdhani tha.",
+   "words": [
+    {
+     "w": "Gyaarahvin",
+     "s": 35.949
+    },
+    {
+     "w": "sadi",
+     "s": 36.629
+    },
+    {
+     "w": "mein",
+     "s": 37.029
+    },
+    {
+     "w": "Patan",
+     "s": 37.249
+    },
+    {
+     "w": "Solanki",
+     "s": 37.681
+    },
+    {
+     "w": "raajaon",
+     "s": 38.269
+    },
+    {
+     "w": "ki",
+     "s": 38.729
+    },
+    {
+     "w": "rajdhani",
+     "s": 38.929
+    },
+    {
+     "w": "tha.",
+     "s": 39.581
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 40.425,
+   "end": 44.352,
+   "text": "Ahmedabad shehar toh iske kareeb saadhe teen sau saal baad basa.",
+   "words": [
+    {
+     "w": "Ahmedabad",
+     "s": 40.425
+    },
+    {
+     "w": "shehar",
+     "s": 41.165
+    },
+    {
+     "w": "toh",
+     "s": 41.605
+    },
+    {
+     "w": "iske",
+     "s": 41.785
+    },
+    {
+     "w": "kareeb",
+     "s": 42.025
+    },
+    {
+     "w": "saadhe",
+     "s": 42.365
+    },
+    {
+     "w": "teen",
+     "s": 42.748
+    },
+    {
+     "w": "sau",
+     "s": 43.062
+    },
+    {
+     "w": "saal",
+     "s": 43.305
+    },
+    {
+     "w": "baad",
+     "s": 43.665
+    },
+    {
+     "w": "basa.",
+     "s": 44.005
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 44.852,
+   "end": 47.326,
+   "text": "Yahan Raja Bhimdev pratham ka raaj tha.",
+   "words": [
+    {
+     "w": "Yahan",
+     "s": 44.852
+    },
+    {
+     "w": "Raja",
+     "s": 45.192
+    },
+    {
+     "w": "Bhimdev",
+     "s": 45.512
+    },
+    {
+     "w": "pratham",
+     "s": 46.192
+    },
+    {
+     "w": "ka",
+     "s": 46.552
+    },
+    {
+     "w": "raaj",
+     "s": 46.727
+    },
+    {
+     "w": "tha.",
+     "s": 46.952
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "start": 47.826,
+   "end": 50.926,
+   "text": "Kareeb ek hazaar chaunsath mein raja ki maut ho gayi.",
+   "words": [
+    {
+     "w": "Kareeb",
+     "s": 47.826
+    },
+    {
+     "w": "ek",
+     "s": 48.246
+    },
+    {
+     "w": "hazaar",
+     "s": 48.646
+    },
+    {
+     "w": "chaunsath",
+     "s": 49.05
+    },
+    {
+     "w": "mein",
+     "s": 49.526
+    },
+    {
+     "w": "raja",
+     "s": 49.786
+    },
+    {
+     "w": "ki",
+     "s": 50.046
+    },
+    {
+     "w": "maut",
+     "s": 50.248
+    },
+    {
+     "w": "ho",
+     "s": 50.506
+    },
+    {
+     "w": "gayi.",
+     "s": 50.69
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 51.426,
+   "end": 55.802,
+   "text": "Aur unki rani, Udayamati, ne ek anokha faisla liya.",
+   "words": [
+    {
+     "w": "Aur",
+     "s": 51.426
+    },
+    {
+     "w": "unki",
+     "s": 51.566
+    },
+    {
+     "w": "rani,",
+     "s": 51.826
+    },
+    {
+     "w": "Udayamati,",
+     "s": 52.266
+    },
+    {
+     "w": "ne",
+     "s": 53.446
+    },
+    {
+     "w": "ek",
+     "s": 54.226
+    },
+    {
+     "w": "anokha",
+     "s": 54.546
+    },
+    {
+     "w": "faisla",
+     "s": 55.026
+    },
+    {
+     "w": "liya.",
+     "s": 55.486
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "start": 57.502,
+   "end": 60.873,
+   "text": "Aam taur par yaadgaar aasmaan ki taraf banti hai.",
+   "words": [
+    {
+     "w": "Aam",
+     "s": 57.502
+    },
+    {
+     "w": "taur",
+     "s": 57.742
+    },
+    {
+     "w": "par",
+     "s": 58.162
+    },
+    {
+     "w": "yaadgaar",
+     "s": 58.422
+    },
+    {
+     "w": "aasmaan",
+     "s": 59.062
+    },
+    {
+     "w": "ki",
+     "s": 59.722
+    },
+    {
+     "w": "taraf",
+     "s": 59.942
+    },
+    {
+     "w": "banti",
+     "s": 60.222
+    },
+    {
+     "w": "hai.",
+     "s": 60.662
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "start": 61.373,
+   "end": 63.944,
+   "text": "Rani ki yaadgaar zameen ke andar utri.",
+   "words": [
+    {
+     "w": "Rani",
+     "s": 61.373
+    },
+    {
+     "w": "ki",
+     "s": 61.853
+    },
+    {
+     "w": "yaadgaar",
+     "s": 62.073
+    },
+    {
+     "w": "zameen",
+     "s": 62.693
+    },
+    {
+     "w": "ke",
+     "s": 63.153
+    },
+    {
+     "w": "andar",
+     "s": 63.293
+    },
+    {
+     "w": "utri.",
+     "s": 63.591
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "start": 64.444,
+   "end": 69.343,
+   "text": "Jain granth Prabandha Chintamani is vav ka shrey Udayamati ko deta hai.",
+   "words": [
+    {
+     "w": "Jain",
+     "s": 64.444
+    },
+    {
+     "w": "granth",
+     "s": 64.845
+    },
+    {
+     "w": "Prabandha",
+     "s": 65.424
+    },
+    {
+     "w": "Chintamani",
+     "s": 66.006
+    },
+    {
+     "w": "is",
+     "s": 66.744
+    },
+    {
+     "w": "vav",
+     "s": 67.064
+    },
+    {
+     "w": "ka",
+     "s": 67.404
+    },
+    {
+     "w": "shrey",
+     "s": 67.607
+    },
+    {
+     "w": "Udayamati",
+     "s": 67.984
+    },
+    {
+     "w": "ko",
+     "s": 68.434
+    },
+    {
+     "w": "deta",
+     "s": 68.644
+    },
+    {
+     "w": "hai.",
+     "s": 69.144
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "start": 69.843,
+   "end": 74.7,
+   "text": "Kareeb painsath metre lambi, bees metre chaudi, saat star neeche.",
+   "words": [
+    {
+     "w": "Kareeb",
+     "s": 69.843
+    },
+    {
+     "w": "painsath",
+     "s": 70.123
+    },
+    {
+     "w": "metre",
+     "s": 70.683
+    },
+    {
+     "w": "lambi,",
+     "s": 71.103
+    },
+    {
+     "w": "bees",
+     "s": 71.843
+    },
+    {
+     "w": "metre",
+     "s": 72.183
+    },
+    {
+     "w": "chaudi,",
+     "s": 72.643
+    },
+    {
+     "w": "saat",
+     "s": 73.103
+    },
+    {
+     "w": "star",
+     "s": 73.598
+    },
+    {
+     "w": "neeche.",
+     "s": 74.203
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "start": 75.2,
+   "end": 78.049,
+   "text": "Aur ant mein, tees metre gehra kuan.",
+   "words": [
+    {
+     "w": "Aur",
+     "s": 75.2
+    },
+    {
+     "w": "ant",
+     "s": 75.393
+    },
+    {
+     "w": "mein,",
+     "s": 75.64
+    },
+    {
+     "w": "tees",
+     "s": 76.24
+    },
+    {
+     "w": "metre",
+     "s": 76.64
+    },
+    {
+     "w": "gehra",
+     "s": 77.1
+    },
+    {
+     "w": "kuan.",
+     "s": 77.535
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "start": 78.549,
+   "end": 81.012,
+   "text": "Lekin asli hairani deewaron par thi.",
+   "words": [
+    {
+     "w": "Lekin",
+     "s": 78.549
+    },
+    {
+     "w": "asli",
+     "s": 79.129
+    },
+    {
+     "w": "hairani",
+     "s": 79.509
+    },
+    {
+     "w": "deewaron",
+     "s": 80.009
+    },
+    {
+     "w": "par",
+     "s": 80.489
+    },
+    {
+     "w": "thi.",
+     "s": 80.729
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "start": 81.512,
+   "end": 85.595,
+   "text": "Paanch sau se zyada badi murtiyan, aur hazaar se zyada chhoti.",
+   "words": [
+    {
+     "w": "Paanch",
+     "s": 81.512
+    },
+    {
+     "w": "sau",
+     "s": 81.769
+    },
+    {
+     "w": "se",
+     "s": 81.932
+    },
+    {
+     "w": "zyada",
+     "s": 82.212
+    },
+    {
+     "w": "badi",
+     "s": 82.692
+    },
+    {
+     "w": "murtiyan,",
+     "s": 82.892
+    },
+    {
+     "w": "aur",
+     "s": 83.552
+    },
+    {
+     "w": "hazaar",
+     "s": 84.192
+    },
+    {
+     "w": "se",
+     "s": 84.632
+    },
+    {
+     "w": "zyada",
+     "s": 84.832
+    },
+    {
+     "w": "chhoti.",
+     "s": 85.241
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "start": 86.095,
+   "end": 90.442,
+   "text": "Bhagwan Vishnu ke avatar, devi-devta, aur apsarayein.",
+   "words": [
+    {
+     "w": "Bhagwan",
+     "s": 86.095
+    },
+    {
+     "w": "Vishnu",
+     "s": 86.606
+    },
+    {
+     "w": "ke",
+     "s": 87.195
+    },
+    {
+     "w": "avatar,",
+     "s": 87.355
+    },
+    {
+     "w": "devi-devta,",
+     "s": 88.215
+    },
+    {
+     "w": "aur",
+     "s": 89.275
+    },
+    {
+     "w": "apsarayein.",
+     "s": 89.835
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "start": 90.942,
+   "end": 94.675,
+   "text": "Yahan paani tak pahunchna, ek mandir mein utarne jaisa tha.",
+   "words": [
+    {
+     "w": "Yahan",
+     "s": 90.942
+    },
+    {
+     "w": "paani",
+     "s": 91.282
+    },
+    {
+     "w": "tak",
+     "s": 91.682
+    },
+    {
+     "w": "pahunchna,",
+     "s": 91.862
+    },
+    {
+     "w": "ek",
+     "s": 92.522
+    },
+    {
+     "w": "mandir",
+     "s": 93.002
+    },
+    {
+     "w": "mein",
+     "s": 93.422
+    },
+    {
+     "w": "utarne",
+     "s": 93.622
+    },
+    {
+     "w": "jaisa",
+     "s": 94.022
+    },
+    {
+     "w": "tha.",
+     "s": 94.382
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "start": 95.175,
+   "end": 99.198,
+   "text": "Magar jis paani ke liye yeh bani, wahi iska dushman ban gaya.",
+   "words": [
+    {
+     "w": "Magar",
+     "s": 95.175
+    },
+    {
+     "w": "jis",
+     "s": 95.467
+    },
+    {
+     "w": "paani",
+     "s": 95.759
+    },
+    {
+     "w": "ke",
+     "s": 96.115
+    },
+    {
+     "w": "liye",
+     "s": 96.295
+    },
+    {
+     "w": "yeh",
+     "s": 96.535
+    },
+    {
+     "w": "bani,",
+     "s": 96.775
+    },
+    {
+     "w": "wahi",
+     "s": 97.175
+    },
+    {
+     "w": "iska",
+     "s": 97.815
+    },
+    {
+     "w": "dushman",
+     "s": 98.215
+    },
+    {
+     "w": "ban",
+     "s": 98.655
+    },
+    {
+     "w": "gaya.",
+     "s": 98.875
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "start": 100.898,
+   "end": 102.976,
+   "text": "Paas mein behti thi Saraswati nadi.",
+   "words": [
+    {
+     "w": "Paas",
+     "s": 100.898
+    },
+    {
+     "w": "mein",
+     "s": 101.158
+    },
+    {
+     "w": "behti",
+     "s": 101.378
+    },
+    {
+     "w": "thi",
+     "s": 101.684
+    },
+    {
+     "w": "Saraswati",
+     "s": 101.878
+    },
+    {
+     "w": "nadi.",
+     "s": 102.618
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "start": 103.476,
+   "end": 107.726,
+   "text": "Maana jaata hai ki terahvin sadi ke aas-paas nadi ka raasta badla.",
+   "words": [
+    {
+     "w": "Maana",
+     "s": 103.476
+    },
+    {
+     "w": "jaata",
+     "s": 103.856
+    },
+    {
+     "w": "hai",
+     "s": 104.216
+    },
+    {
+     "w": "ki",
+     "s": 104.636
+    },
+    {
+     "w": "terahvin",
+     "s": 104.896
+    },
+    {
+     "w": "sadi",
+     "s": 105.356
+    },
+    {
+     "w": "ke",
+     "s": 105.656
+    },
+    {
+     "w": "aas-paas",
+     "s": 105.876
+    },
+    {
+     "w": "nadi",
+     "s": 106.456
+    },
+    {
+     "w": "ka",
+     "s": 106.756
+    },
+    {
+     "w": "raasta",
+     "s": 106.936
+    },
+    {
+     "w": "badla.",
+     "s": 107.316
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "start": 108.226,
+   "end": 110.919,
+   "text": "Baadh aayi, aur apne saath laayi gaad.",
+   "words": [
+    {
+     "w": "Baadh",
+     "s": 108.226
+    },
+    {
+     "w": "aayi,",
+     "s": 108.631
+    },
+    {
+     "w": "aur",
+     "s": 108.946
+    },
+    {
+     "w": "apne",
+     "s": 109.546
+    },
+    {
+     "w": "saath",
+     "s": 109.866
+    },
+    {
+     "w": "laayi",
+     "s": 110.146
+    },
+    {
+     "w": "gaad.",
+     "s": 110.494
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "start": 111.419,
+   "end": 116.444,
+   "text": "Seedhi dar seedhi, murti dar murti, sab kuch mitti mein doob gaya.",
+   "words": [
+    {
+     "w": "Seedhi",
+     "s": 111.419
+    },
+    {
+     "w": "dar",
+     "s": 111.899
+    },
+    {
+     "w": "seedhi,",
+     "s": 112.179
+    },
+    {
+     "w": "murti",
+     "s": 113.039
+    },
+    {
+     "w": "dar",
+     "s": 113.459
+    },
+    {
+     "w": "murti,",
+     "s": 113.739
+    },
+    {
+     "w": "sab",
+     "s": 114.759
+    },
+    {
+     "w": "kuch",
+     "s": 115.019
+    },
+    {
+     "w": "mitti",
+     "s": 115.259
+    },
+    {
+     "w": "mein",
+     "s": 115.719
+    },
+    {
+     "w": "doob",
+     "s": 115.929
+    },
+    {
+     "w": "gaya.",
+     "s": 116.139
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "start": 116.944,
+   "end": 119.796,
+   "text": "Sadiyon tak log iske upar se guzarte rahe.",
+   "words": [
+    {
+     "w": "Sadiyon",
+     "s": 116.944
+    },
+    {
+     "w": "tak",
+     "s": 117.312
+    },
+    {
+     "w": "log",
+     "s": 117.484
+    },
+    {
+     "w": "iske",
+     "s": 118.024
+    },
+    {
+     "w": "upar",
+     "s": 118.484
+    },
+    {
+     "w": "se",
+     "s": 118.804
+    },
+    {
+     "w": "guzarte",
+     "s": 119.024
+    },
+    {
+     "w": "rahe.",
+     "s": 119.544
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "start": 120.296,
+   "end": 122.339,
+   "text": "Par yahin kahani palat jaati hai.",
+   "words": [
+    {
+     "w": "Par",
+     "s": 120.296
+    },
+    {
+     "w": "yahin",
+     "s": 120.416
+    },
+    {
+     "w": "kahani",
+     "s": 120.796
+    },
+    {
+     "w": "palat",
+     "s": 121.296
+    },
+    {
+     "w": "jaati",
+     "s": 121.716
+    },
+    {
+     "w": "hai.",
+     "s": 122.056
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "start": 122.839,
+   "end": 126.946,
+   "text": "Jis mitti ne ise chhupaya, shayad usi ne ise bachaya bhi.",
+   "words": [
+    {
+     "w": "Jis",
+     "s": 122.839
+    },
+    {
+     "w": "mitti",
+     "s": 123.159
+    },
+    {
+     "w": "ne",
+     "s": 123.568
+    },
+    {
+     "w": "ise",
+     "s": 123.759
+    },
+    {
+     "w": "chhupaya,",
+     "s": 124.158
+    },
+    {
+     "w": "shayad",
+     "s": 124.823
+    },
+    {
+     "w": "usi",
+     "s": 125.31
+    },
+    {
+     "w": "ne",
+     "s": 125.709
+    },
+    {
+     "w": "ise",
+     "s": 126.019
+    },
+    {
+     "w": "bachaya",
+     "s": 126.219
+    },
+    {
+     "w": "bhi.",
+     "s": 126.699
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "start": 128.646,
+   "end": 133.168,
+   "text": "Unnees sau chaalis ke dashak mein khudai hui, aur vav phir saamne aayi.",
+   "words": [
+    {
+     "w": "Unnees",
+     "s": 128.646
+    },
+    {
+     "w": "sau",
+     "s": 128.891
+    },
+    {
+     "w": "chaalis",
+     "s": 129.006
+    },
+    {
+     "w": "ke",
+     "s": 129.826
+    },
+    {
+     "w": "dashak",
+     "s": 130.006
+    },
+    {
+     "w": "mein",
+     "s": 130.366
+    },
+    {
+     "w": "khudai",
+     "s": 130.546
+    },
+    {
+     "w": "hui,",
+     "s": 130.846
+    },
+    {
+     "w": "aur",
+     "s": 131.166
+    },
+    {
+     "w": "vav",
+     "s": 131.926
+    },
+    {
+     "w": "phir",
+     "s": 132.266
+    },
+    {
+     "w": "saamne",
+     "s": 132.566
+    },
+    {
+     "w": "aayi.",
+     "s": 133.006
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "start": 133.668,
+   "end": 138.49,
+   "text": "Phir unnees sau assi ke dashak mein Archaeological Survey of India ne ise sanwara.",
+   "words": [
+    {
+     "w": "Phir",
+     "s": 133.668
+    },
+    {
+     "w": "unnees",
+     "s": 133.807
+    },
+    {
+     "w": "sau",
+     "s": 134.039
+    },
+    {
+     "w": "assi",
+     "s": 134.147
+    },
+    {
+     "w": "ke",
+     "s": 134.348
+    },
+    {
+     "w": "dashak",
+     "s": 135.008
+    },
+    {
+     "w": "mein",
+     "s": 135.328
+    },
+    {
+     "w": "Archaeological",
+     "s": 135.568
+    },
+    {
+     "w": "Survey",
+     "s": 136.408
+    },
+    {
+     "w": "of",
+     "s": 136.792
+    },
+    {
+     "w": "India",
+     "s": 136.999
+    },
+    {
+     "w": "ne",
+     "s": 137.442
+    },
+    {
+     "w": "ise",
+     "s": 137.648
+    },
+    {
+     "w": "sanwara.",
+     "s": 137.908
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "start": 138.99,
+   "end": 142.184,
+   "text": "Mitti hati, toh patthar ke chehre phir muskura uthe.",
+   "words": [
+    {
+     "w": "Mitti",
+     "s": 138.99
+    },
+    {
+     "w": "hati,",
+     "s": 139.41
+    },
+    {
+     "w": "toh",
+     "s": 139.97
+    },
+    {
+     "w": "patthar",
+     "s": 140.27
+    },
+    {
+     "w": "ke",
+     "s": 140.63
+    },
+    {
+     "w": "chehre",
+     "s": 140.85
+    },
+    {
+     "w": "phir",
+     "s": 141.19
+    },
+    {
+     "w": "muskura",
+     "s": 141.37
+    },
+    {
+     "w": "uthe.",
+     "s": 141.885
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "start": 142.684,
+   "end": 144.896,
+   "text": "Lekin ek sawaal aaj bhi baaki hai.",
+   "words": [
+    {
+     "w": "Lekin",
+     "s": 142.684
+    },
+    {
+     "w": "ek",
+     "s": 143.064
+    },
+    {
+     "w": "sawaal",
+     "s": 143.204
+    },
+    {
+     "w": "aaj",
+     "s": 143.704
+    },
+    {
+     "w": "bhi",
+     "s": 144.104
+    },
+    {
+     "w": "baaki",
+     "s": 144.304
+    },
+    {
+     "w": "hai.",
+     "s": 144.704
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "start": 145.396,
+   "end": 151.102,
+   "text": "Log kehte hain, sabse neeche ek gupt surang hai, jo Sidhpur tak jaati thi.",
+   "words": [
+    {
+     "w": "Log",
+     "s": 145.396
+    },
+    {
+     "w": "kehte",
+     "s": 145.796
+    },
+    {
+     "w": "hain,",
+     "s": 146.216
+    },
+    {
+     "w": "sabse",
+     "s": 146.836
+    },
+    {
+     "w": "neeche",
+     "s": 147.316
+    },
+    {
+     "w": "ek",
+     "s": 147.696
+    },
+    {
+     "w": "gupt",
+     "s": 148.036
+    },
+    {
+     "w": "surang",
+     "s": 148.356
+    },
+    {
+     "w": "hai,",
+     "s": 148.736
+    },
+    {
+     "w": "jo",
+     "s": 149.416
+    },
+    {
+     "w": "Sidhpur",
+     "s": 149.599
+    },
+    {
+     "w": "tak",
+     "s": 150.094
+    },
+    {
+     "w": "jaati",
+     "s": 150.276
+    },
+    {
+     "w": "thi.",
+     "s": 150.836
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "start": 151.602,
+   "end": 155.515,
+   "text": "Kahani mashhoor hai, par iska pakka saboot humein nahi mila.",
+   "words": [
+    {
+     "w": "Kahani",
+     "s": 151.602
+    },
+    {
+     "w": "mashhoor",
+     "s": 152.042
+    },
+    {
+     "w": "hai,",
+     "s": 152.542
+    },
+    {
+     "w": "par",
+     "s": 153.262
+    },
+    {
+     "w": "iska",
+     "s": 153.522
+    },
+    {
+     "w": "pakka",
+     "s": 153.802
+    },
+    {
+     "w": "saboot",
+     "s": 154.162
+    },
+    {
+     "w": "humein",
+     "s": 154.622
+    },
+    {
+     "w": "nahi",
+     "s": 154.962
+    },
+    {
+     "w": "mila.",
+     "s": 155.282
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "start": 157.215,
+   "end": 161.292,
+   "text": "Do hazaar chaudah mein UNESCO ne ise World Heritage Site banaya.",
+   "words": [
+    {
+     "w": "Do",
+     "s": 157.215
+    },
+    {
+     "w": "hazaar",
+     "s": 157.345
+    },
+    {
+     "w": "chaudah",
+     "s": 157.55
+    },
+    {
+     "w": "mein",
+     "s": 157.755
+    },
+    {
+     "w": "UNESCO",
+     "s": 158.515
+    },
+    {
+     "w": "ne",
+     "s": 159.123
+    },
+    {
+     "w": "ise",
+     "s": 159.347
+    },
+    {
+     "w": "World",
+     "s": 159.635
+    },
+    {
+     "w": "Heritage",
+     "s": 159.995
+    },
+    {
+     "w": "Site",
+     "s": 160.505
+    },
+    {
+     "w": "banaya.",
+     "s": 160.835
+    }
+   ]
+  },
+  {
+   "i": 37,
+   "start": 161.792,
+   "end": 165.577,
+   "text": "Aur do hazaar atharah mein yeh aapki jeb tak pahunch gayi.",
+   "words": [
+    {
+     "w": "Aur",
+     "s": 161.792
+    },
+    {
+     "w": "do",
+     "s": 161.991
+    },
+    {
+     "w": "hazaar",
+     "s": 162.19
+    },
+    {
+     "w": "atharah",
+     "s": 162.502
+    },
+    {
+     "w": "mein",
+     "s": 162.872
+    },
+    {
+     "w": "yeh",
+     "s": 163.632
+    },
+    {
+     "w": "aapki",
+     "s": 163.932
+    },
+    {
+     "w": "jeb",
+     "s": 164.405
+    },
+    {
+     "w": "tak",
+     "s": 164.792
+    },
+    {
+     "w": "pahunch",
+     "s": 164.981
+    },
+    {
+     "w": "gayi.",
+     "s": 165.334
+    }
+   ]
+  },
+  {
+   "i": 38,
+   "start": 166.077,
+   "end": 169.994,
+   "text": "Sau rupaye ka baingani note palatiye, wahan Rani ki Vav hai.",
+   "words": [
+    {
+     "w": "Sau",
+     "s": 166.077
+    },
+    {
+     "w": "rupaye",
+     "s": 166.338
+    },
+    {
+     "w": "ka",
+     "s": 166.821
+    },
+    {
+     "w": "baingani",
+     "s": 167.082
+    },
+    {
+     "w": "note",
+     "s": 167.64
+    },
+    {
+     "w": "palatiye,",
+     "s": 167.975
+    },
+    {
+     "w": "wahan",
+     "s": 168.458
+    },
+    {
+     "w": "Rani",
+     "s": 168.868
+    },
+    {
+     "w": "ki",
+     "s": 169.277
+    },
+    {
+     "w": "Vav",
+     "s": 169.537
+    },
+    {
+     "w": "hai.",
+     "s": 169.817
+    }
+   ]
+  },
+  {
+   "i": 39,
+   "start": 170.494,
+   "end": 173.809,
+   "text": "Raja ka raaj mit gaya, nadi ka raasta badal gaya.",
+   "words": [
+    {
+     "w": "Raja",
+     "s": 170.494
+    },
+    {
+     "w": "ka",
+     "s": 170.934
+    },
+    {
+     "w": "raaj",
+     "s": 171.127
+    },
+    {
+     "w": "mit",
+     "s": 171.374
+    },
+    {
+     "w": "gaya,",
+     "s": 171.594
+    },
+    {
+     "w": "nadi",
+     "s": 172.234
+    },
+    {
+     "w": "ka",
+     "s": 172.448
+    },
+    {
+     "w": "raasta",
+     "s": 172.614
+    },
+    {
+     "w": "badal",
+     "s": 173.194
+    },
+    {
+     "w": "gaya.",
+     "s": 173.514
+    }
+   ]
+  },
+  {
+   "i": 40,
+   "start": 174.309,
+   "end": 177.467,
+   "text": "Par ek rani ki yaad, mitti ke neeche bhi zinda rahi.",
+   "words": [
+    {
+     "w": "Par",
+     "s": 174.309
+    },
+    {
+     "w": "ek",
+     "s": 174.469
+    },
+    {
+     "w": "rani",
+     "s": 174.629
+    },
+    {
+     "w": "ki",
+     "s": 174.929
+    },
+    {
+     "w": "yaad,",
+     "s": 175.129
+    },
+    {
+     "w": "mitti",
+     "s": 175.449
+    },
+    {
+     "w": "ke",
+     "s": 176.209
+    },
+    {
+     "w": "neeche",
+     "s": 176.369
+    },
+    {
+     "w": "bhi",
+     "s": 176.669
+    },
+    {
+     "w": "zinda",
+     "s": 176.829
+    },
+    {
+     "w": "rahi.",
+     "s": 177.169
+    }
+   ]
+  }
+ ]
+}

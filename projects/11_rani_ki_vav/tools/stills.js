@@ -1,0 +1,5 @@
+// stills.js outdir [frac] [i,j,k] : one still per beat, for the storyboard and contact sheet
+const{chromium}=require('playwright'),fs=require('fs');(async()=>{const[,,out,fr='.72',only]=process.argv;fs.mkdirSync(out,{recursive:true});
+const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']}),p=await b.newPage({viewport:{width:1920,height:1080}});p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto('http://localhost:8123/scenes/player.html');await p.waitForFunction('window.ready',null,{timeout:40000});fs.writeFileSync(out+'/meta.json',JSON.stringify(await p.evaluate(()=>({st:ST,meta:META,T}))));
+const n=await p.evaluate(()=>ST.length),L=only?only.split(',').map(Number):[...Array(n).keys()];for(const i of L){try{const u=await p.evaluate(([i,f])=>{const e=T.lines[i].end;F(ST[i]+(e-ST[i])*f,{noFade:1});return document.getElementById('c').toDataURL('image/jpeg',.9)},[i,+fr]);fs.writeFileSync(`${out}/${String(i).padStart(2,0)}.jpg`,Buffer.from(u.split(',')[1],'base64'))}catch(e){console.log(i,e.message.split('\n')[0])}}await b.close()})()

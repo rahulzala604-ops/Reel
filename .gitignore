@@ -10,3 +10,9 @@ projects/*/final/
 .env.*
 .DS_Store
 __pycache__/
+
+# documentary build output
+projects/11_rani_ki_vav/voice/*.wav
+projects/11_rani_ki_vav/voice/*.mp3
+projects/11_rani_ki_vav/previews/
+projects/11_rani_ki_vav/output/
