@@ -13,6 +13,16 @@ spoken=lambda s:re.sub(r"\b[A-Z][A-Z']+\b",lambda m:m[0] if m[0] in KEEP else m[
 shown=lambda s:re.sub(r'\{([^|]*)\|[^}]*\}',r'\1',s)
 rows=[('R',D0['intro'][0]),('C',D0['intro'][1])]
 for q in D0['q']: rows+=[('C',q['ask']),('R',q['say']),('C',q['why'])]
+half=D0.get('half'); rapid=D0.get('rapid',[]); nq=len(D0['q']); HALF=RAP=0; Q=[]
+if half:   # long videos: half-time break after question nq/2 and a fast round before the end
+    rows=rows[:2]
+    for i,q in enumerate(D0['q']):
+        if i==nq//2: HALF=len(rows)+1; rows+=[('R',half[0]),('C',half[1])]
+        Q.append((len(rows)+1,len(rows)+2,len(rows)+3)); rows+=[('C',q['ask']),('R',q['say']),('C',q['why'])]
+    RAP=len(rows)+1; rows.append(('C',D0['rapid_intro']))
+    for y,e,_ in rapid: rows+=[('C',y),('R',e)]
+else: Q=[(3+3*i,4+3*i,5+3*i) for i in range(nq)]
+END=len(rows)+1
 rows+=[('R',D0['outro'][0]),('C',D0['outro'][1])]
 def synth(a):
     i,(s,t)=a; m,p,pit=VO[s]; raw=f'build/{T}/r{i:02d}.wav'; out=f'audio/{T}/{i:02d}.wav'
@@ -21,8 +31,8 @@ def synth(a):
     subprocess.run(['ffmpeg','-v','error','-y','-i',raw,'-af',f'asetrate={int(22050*pit)},aresample={SR},atempo={1/pit:.4f},highpass=f=70,equalizer=f=180:t=q:w=1:g=2,equalizer=f=4000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=3:attack=10:release=150:makeup=2,silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-16:TP=-2:LRA=9','-ar',str(SR),'-ac','1',out],check=True)
     w=wave.open(out); return np.frombuffer(w.readframes(w.getnframes()),np.int16)/32768
 A=list(ThreadPoolExecutor(4).map(synth,enumerate(rows,1)))
-nq=len(D0['q']); Q=[(3+3*i,4+3*i,5+3*i) for i in range(nq)]; END=3+3*nq; THINK=2.4
-GAP={q:.55 for q,_,_ in Q}|{a:THINK for _,a,_ in Q}|{e:.3 for _,_,e in Q}|{END:.5,END+1:.3}
+THINK=D0.get('think',2.4)
+GAP={q:.55 for q,_,_ in Q}|{a:THINK for _,a,_ in Q}|{e:.3 for _,_,e in Q}|{END:.5,END+1:.3}|({HALF:.5,RAP:.5}|{RAP+1+2*i:1.0 for i in range(len(rapid))}|{RAP+2+2*i:1.3 for i in range(len(rapid))} if half else {})
 t=.25; tl=[]; V=[]
 for i,((s,txt),a) in enumerate(zip(rows,A),1):
     t+=GAP.get(i,.15); h=SR//FPS
@@ -52,7 +62,9 @@ def ding(s): [put(fx,s+i*.09,pluck(m(f),.8,.35)) for i,f in enumerate((76,79,84)
 def buzz(s): x=np.arange(int(.4*SR))/SR; put(fx,s,.16*np.sign(np.sin(2*np.pi*130*x))*np.exp(-4*x))
 def pop(s): x=np.arange(int(.12*SR))/SR; put(fx,s,.35*np.sin(2*np.pi*(300*x+2600*x*x))*np.exp(-22*x))
 def whoosh(s): n=int(.4*SR); z=np.convolve(rng.standard_normal(n),np.ones(24)/24,'same'); put(fx,s,z*np.sin(np.pi*np.arange(n)/n)**2*.55)
-scenes=[0]+[round(L[q]['t0']-.35,3) for q,_,_ in Q]+[round(L[END]['t0']-.3,3)]
+ev=[(0,'intro',0)]+[(L[q]['t0']-.35,'q',i) for i,(q,_,_) in enumerate(Q)]+([(L[HALF]['t0']-.3,'half',0),(L[RAP]['t0']-.3,'rapid',0)] if half else [])+[(L[END]['t0']-.3,'end',0)]
+ev.sort(); scenes=[round(e[0],3) for e in ev]
+for i in range(len(rapid)): put(fx,L[RAP+1+2*i]['t0']-.1,pluck(1200,.1,.25)); ding(L[RAP+2+2*i]['t0'])
 for s in scenes[1:]: whoosh(s-.1)
 for (q,a,e),d in zip(Q,D0['q']):
     ok=d['c']==d['p']
@@ -65,4 +77,4 @@ ding(L[END]['t0'])
 env=np.convolve(np.abs(voice),np.ones(SR//5)/(SR//5),'same'); duck=1-.55*np.minimum(1,env/.05); fade=np.minimum(1,(D-np.arange(N)/SR)/1.5)
 mix=voice*.95+mus[:N]*.2*duck*fade+fx[:N]*.5; mix/=max(1,np.abs(mix).max()/.95)
 w=wave.open(f'build/{T}/mix.wav','wb'); w.setparams((1,2,SR,0,'NONE','')); w.writeframes((mix*32767).astype(np.int16).tobytes())
-open(f'build/{T}/timeline.js','w').write('const TL='+json.dumps(dict(D=round(D,3),scenes=scenes,lines=tl))+';\nconst TOPIC='+json.dumps(D0)+';\n'); print(T,'duration',round(D,1))
+open(f'build/{T}/timeline.js','w').write('const TL='+json.dumps(dict(D=round(D,3),scenes=scenes,kinds=[e[1:] for e in ev],qn=Q,half=HALF,rap=RAP,end=END,lines=tl))+';\nconst TOPIC='+json.dumps(D0)+';\n'); print(T,'duration',round(D,1))

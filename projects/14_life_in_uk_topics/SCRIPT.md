@@ -13,6 +13,9 @@ All words, options, pictures and timings live in `topics/*.json`.
 | Inventors & Ideas | `topics/inventors.json` | Baird, Fleming, Berners-Lee, Newton, Whittle |
 | UK Places | `topics/places.json` | Ben Nevis, Giant's Causeway, Stonehenge, Hadrian's Wall, Tower of London |
 
+Long landscape version (1920x1080, about 5 minutes, 12 questions, half time, fast round): `topics/history_long.json`.
+Upload text and chapters: `UPLOAD_history_long.md`. `"wide": true` in a topic turns this layout on (`anim/wide.js`).
+
 ## Build
 
 `sh build.sh history` (or any other topic) -> `final/life_in_uk_<topic>.mp4`
@@ -26,6 +29,8 @@ New topic: copy a file in `topics/`, change it, build it. In the text, ` / ` sta
 CAPITALS are highlighted, `{shown|spoken}` is for words the voice reads differently.
 In `b` (picture beats): `c` = caption number where it appears, `o` = where it leaves,
 `i` = icon in `anim/icons.js`, `p` = drawing in `anim/props.js`, `l` = label.
+
+`node anim/render.js history_long thumb` -> `final/life_in_uk_history_long_thumbnail.jpg`.
 
 ## Credits
 
@@ -69,3 +74,4 @@ In `b` (picture beats): `c` = caption number where it appears, `o` = where it le
 - Stonehenge: https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/
 - Hadrian's Wall: https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/history/
 - Tower of London: https://www.hrp.org.uk/tower-of-london/history-and-stories/the-story-of-the-tower-of-london/
+- Extra facts in history_long: see `UPLOAD_history_long.md`

@@ -1,5 +1,5 @@
 // Deterministic 2D animation: draw(t) paints the whole frame for time t (seconds).
-const W=1080,H=1920,INK='#23233f',CREAM='#fff8e7',RED='#e8453c',GRN='#27a561',YEL='#ffc83d',BLU='#2f6fde';
+const WIDE=!!TOPIC.wide,W=WIDE?1920:1080,H=WIDE?1080:1920,INK='#23233f',CREAM='#fff8e7',RED='#e8453c',GRN='#27a561',YEL='#ffc83d',BLU='#2f6fde';
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ease=x=>{x=cl(x);return x*x*(3-2*x)},mix=(a,b,k)=>a+(b-a)*k;
 const back=x=>{x=cl(x);const c=1.9;return x<=0?0:1+(c+1)*(x-1)**3+c*(x-1)**2};
 const L={};TL.lines.forEach(l=>L[l.n]=l);

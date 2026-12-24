@@ -1,5 +1,5 @@
 // Data-driven Q&A reel: everything topic-specific comes from topics/*.json (as TOPIC) and the timeline (TL).
-const Q=TOPIC.q.map((d,i)=>({...d,q:3+3*i,a:4+3*i,e:5+3*i})),NQ=Q.length,END=3+3*NQ,COL={RED,GRN,BLU,INK,YEL};
+const Q=TOPIC.q.map((d,i)=>({...d,q:TL.qn[i][0],a:TL.qn[i][1],e:TL.qn[i][2]})),NQ=Q.length,END=TL.end,COL={RED,GRN,BLU,INK,YEL};
 const icon=(n,s)=>`<svg x="${-s/2}" y="${-s/2}" width="${s}" height="${s}" viewBox="0 0 128 128" overflow="hidden">${ICON[n]}</svg>`;
 const chunkT=(ln,c)=>{const i=Math.floor(c),k=ln.caps,a=k[i][0][1],b=i+1<k.length?k[i+1][0][1]:ln.t1;return mix(a,b,c-i)};
 const wrap=(s,max)=>{const w=s.split(' ');if(s.length<=max||w.length<2)return[s];let best=null;for(let i=1;i<w.length;i++){const a=w.slice(0,i).join(' '),b=w.slice(i).join(' '),m=Math.max(a.length,b.length);if(!best||m<best[0])best=[m,a,b]}return best.slice(1)};
