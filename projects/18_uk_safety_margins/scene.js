@@ -27,6 +27,7 @@ const act = (i, t) => { const d = Q[i].do, s = t - R(i), g = t - Q[i].a, p = { x
   if (d.kind === 'water') p.brake = s > .2 && s < 3 && (s * 1.3) % 1 < .6;
   if (d.kind === 'aqua') { const k = ease(g / 1) * (1 - ease((s - .8) / 2.6)); p.yaw = .075 * Math.sin(g * 4.3) * k; p.x += .3 * Math.sin(g * 2.1) * k; p.steer = .35 * Math.sin(g * 6) * k; }
   if (d.kind === 'wind') { p.x += .14 * Math.sin(g * 2.7) * ease(g / 1); p.yaw = -.02 * Math.cos(g * 2.7); }
+  if (i && Q[i - 1].do.v && g < .2) { const o = act(i - 1, Q[i].a - .75), u = ease((g + .75) / .95); p.x = lerp(o.x, p.x, u); p.yaw = lerp(o.yaw, p.yaw, u); } // straighten up from the last question
   return p; };
 
 // ---------- endless road: every piece is moved to the camera, one period at a time ----------
@@ -106,7 +107,7 @@ window.draw = t => {
   { const p = d.v ? act(qi, t) : null, a = qi >= 0 ? Q[qi].a : 0, r0 = qi >= 0 ? R(qi) : 0, k = d.kind; if (p) { me.position.x = p.x; me.rotation.y = p.yaw; brakeLights(me, p.brake); } me.wheels.forEach(([w], j) => { w.rotation.y = p && j % 2 === 0 ? p.steer : 0; });
     skids(k === 'spin' || k === 'skid' ? qi : -1, t, k === 'spin' ? r0 + .3 : a + .5, k === 'spin' ? r0 + 2.6 : r0 + 2); spray(k === 'water' || k === 'aqua' ? qi : -1, t, k === 'water' ? a + .75 : a - .3, k === 'water' ? a + 2.3 : r0 + 2.6, k === 'water' ? 1 : .8);
     if (k === 'abs') { crate.visible = t < nz(qi); crate.position.set(X, .08, d.zr - 24.5); } if (k === 'water') { flood.visible = true; flood.position.z = (Z(a + .75) + Z(a + 2.3)) / 2; }
-    if (k === 'aqua') { film.visible = true; film.position.set(p.x, .1, z + .3); film.rotation.y = p.yaw; film.material.opacity = .75 * (1 - ease((s - 1.5) / 2)); } if (k === 'coast') { hill.visible = true; hill.position.set(-6.8, 0, Z(a + 2.4)); }
+    if (k === 'aqua') { film.visible = true; film.position.set(p.x, .1, z + .3); film.rotation.y = p.yaw; film.material.opacity = .75 * ease((t - a + .3) / .6) * (1 - ease((s - 1.5) / 2)); } if (k === 'coast') { hill.visible = true; hill.position.set(-6.8, 0, Z(a + 2.4)); }
     if (k === 'fog') { lead.visible = true; lead.position.set(X, .08, z - 34 - 60 * (1 - ease((t - a + .75) / 1.2))); spin(lead, z); beams.forEach((o, j) => { o.visible = s > 0; o.position.set(X + (j ? .6 : -.6), .13, z - NOSE - 8.4); }); beamM.opacity = .55 * ease(s / .4); } brakeLights(lead, k === 'fog');
     if (k === 'wind') { const w = Math.sin(t * 1.9) * .5 + .5; lorry.visible = true; lorry.position.set(X + .1 + .5 * w, .08, z - 25 - 60 * (1 - ease((t - a + .75) / 1.2))); lorry.rotation.z = -.035 - .075 * w; lorry.rotation.y = -.03 * Math.cos(t * 1.9); }
     const lean = k === 'wind' ? -.1 - .05 * Math.sin(t * 2.6) : 0; for (const [o] of roll) if (!o.isMesh) o.rotation.z = lean * ease((t - a + .5) / 1); }
