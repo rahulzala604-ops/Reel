@@ -115,7 +115,7 @@ OPEN = dict(topic="THE WHOLE TEST", title="THE DRIVING TEST", sub="Start to fini
   S("drive", "In this video", "The safety questions, every manoeuvre, the emergency stop, and the mistakes that make people fail.", [], TEST)])
 RECAP = {0: "Twelve short parts. Jump to the one you need, or watch them all.",
  1: "Remember these eight. Now, let's look at the tell me questions.", 2: "Remember these seven. There are seven more.",
- 3: "That is all fourteen tell me questions. Next, the show me questions.", 4: "Those are the seven show me questions. Now, let's start driving.",
+ 3: "Now you know every tell me question. Next, the show me questions.", 4: "Those are the seven show me questions. Now, let's start driving.",
  5: "Keep these seven in mind. Next, the parallel park.", 6: "Here are the seven steps again. Next, reversing into a parking bay.",
  7: "Take a look at all seven steps. Next, driving forward into a bay.", 8: "That is the forward bay park. Next, pulling up on the right.",
  9: "Here is the full list. Next, the emergency stop.", 10: "Remember these seven steps. Next, the mistakes that make people fail.",
