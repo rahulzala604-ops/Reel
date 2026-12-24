@@ -210,8 +210,8 @@
     },
     {
      "id": 24,
-     "text": "Gambhir 97 par gaye. Dhoni khada raha.",
-     "spoken": "गंभीर सत्तानवे पर गए। धोनी खड़ा रहा।",
+     "text": "Gambhir 97 par out. Dhoni khada raha.",
+     "spoken": "गंभीर, सत्तानवे पर आउट। धोनी खड़ा रहा।",
      "hero": "score card 97",
      "typed": "97",
      "gap_after": 0.65

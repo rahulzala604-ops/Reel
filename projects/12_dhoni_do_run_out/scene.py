@@ -150,7 +150,7 @@ def build_film(doc):
 
     # ===================================================== 148, 183 (12-14)
     dx, dy = cell(1, -1); t148, t183 = W(12, "एक सौ अड़तालीस") - .2, W(13, "एक सौ तिरासी") - .2
-    big("PAANCHVA MATCH", dx, dy - 3000, 360, L(12), rgb=SOFT); add(Counter(dx, dy - 1750, 1500, 148, t148, dur=1.0)); big("PAKISTAN · 123 BALL", dx, dy - 1300, 330, t148 + .5, rgb=SOFT)
+    big("PAANCHVA MATCH", dx, dy - 3000, 360, L(12), rgb=SOFT); t123 = W(12, "एक सौ"); add(Counter(dx, dy - 1750, 1500, 148, t123, dur=max(1.0, t148 + .5 - t123))); big("PAKISTAN · 123 BALL", dx, dy - 1300, 330, W(12, "पाकिस्तान"), rgb=SOFT)
     add(Counter(dx, dy + 500, 1650, 183, t183, dur=1.1, suffix="*", rgb=HILITE)); big("SRI LANKA · JAIPUR", dx, dy + 980, 330, t183 + .5, rgb=SOFT)
     t172 = L(14) + .3; big("172", dx, dy + 2300, 900, t172); big("PURANA RECORD · GILCHRIST", dx, dy + 2680, 250, t172 + .15, rgb=SOFT); add(PenMark("strike", dx, dy + 1990, 1700, 60, t_in=W(14, "इतने"), dur=.35, width=60, rgb=(255, 58, 44)))
     sh(L(12) + .6, dx, dy - 2300, .95, .4, .45); sh(E(12), dx, dy - 2000, 1.08, .2); sh(t183 + .3, dx, dy + 200, 1.0, 0); sh(E(13), dx, dy + 200, 1.08, -.2); sh(L(14) + 1.0, dx, dy + 1500, .98, -.3); sh(E(14) + .2, dx, dy + 1700, 1.04, -.3)
@@ -198,7 +198,9 @@ def build_film(doc):
 
     # ===================================================== Test No. 1 (22), then the final again (23-26)
     jx, jy = cell(1, 1)
-    add(Print("KEEP", jx, jy - 1950, 3300, rot=1.0, t_in=L(22) + .2, label="TEST CRICKET, 2010", label_t=L(22) + .7)); big("TEST NO. 1", jx, jy + 560, 640, W(22, "नंबर") - .1, rgb=HILITE, hit=.4)
+    big("TEST NO. 1", jx, jy + 420, 640, W(22, "नंबर") - .1, rgb=HILITE, hit=.4)
+    if "KEEP" in doc.meta: add(Print("KEEP", jx, jy - 1500, 3300, rot=1.0, t_in=L(22) + .2, label="TEST CRICKET, 2010", label_t=L(22) + .7))
+    else: big("DEC 2009", jx, jy - 2900, 640, L(22) + .1, type_on=.4); add(Counter(jx, jy - 700, 2300, 1, W(22, "टीम"), dur=.4, start=1)); big("INDIA · TEST RANKING", jx, jy - 280, 330, W(22, "टेस्ट"), rgb=SOFT)
     sh(L(22) + .7, jx, jy - 1700, 1.0, .5); sh(E(22), jx, jy - 700, .98, .2)
     cue("riser", L(23) - .8, .5, dur=1.2)
     sh(L(23) + .9, ax, ay - 1500, .95, 0, .4); sh(E(23), ax, ay - 1500, 1.1, -.4); sh(W(24, "सत्तानवे"), ax, ay + 1700, 1.05, 0); sh(E(24), ax, ay + 2100, 1.12, .3)
@@ -218,7 +220,9 @@ def build_film(doc):
     sh(t91 + .5, ax, ay + 1400, .95, 0, .4); sh(E(26) + .2, ax, ay + 1900, 1.02, .3, .4)
 
     # ===================================================== three trophies (27)
-    gx, gy = cell(-1, 0); add(Print("BAT", gx, gy + 1500, 3800, rot=-1.0, t_in=L(27) + .2, label="CHAMPIONS TROPHY, 2013", label_t=W(27, "चैंपियंस")))
+    gx, gy = cell(-1, 0); 
+    if "BAT" in doc.meta: add(Print("BAT", gx, gy + 1500, 3800, rot=-1.0, t_in=L(27) + .2, label="CHAMPIONS TROPHY, 2013", label_t=W(27, "चैंपियंस")))
+    else: big("2013", gx, gy + 1700, 1700, L(27) + .1, hit=.4); big("CHAMPIONS TROPHY", gx, gy + 2250, 420, W(27, "चैंपियंस"), rgb=HILITE)
     tc3 = [W(27, "तीनों") + .28 * k for k in range(3)]
     def cups(c, res, t, a):
         for k, (yr, nm) in enumerate([("2007", "T20 WC"), ("2011", "WORLD CUP"), ("2013", "CHAMPIONS T.")]):
@@ -233,7 +237,7 @@ def build_film(doc):
     add(Draw(*S2, 2500, L(28) - .5, pitch(W(29, "दूसरा") - .1, hit2, -2300), cues=[("whoosh", hit2 - .5, .7, {}), ("impact", hit2, 1., {})])); add(Counter(hx, hy + 2750, 2100, 50, W(29, "पचास") - .1, dur=.7)); big("RUN · 72 BALL", hx, hy + 3150, 300, W(29, "पचास") + .4, rgb=SOFT)
     add(Stamp("RUN OUT", hx, S2[1] + 450, size=760, rot=-9, t_in=max(W(31, "रन"), hit2 + .25), rgb=(255, 58, 44))); film.room_tone = [[0, L(29)], [L(33), film.duration]]
     for k in range(3): cue("heartbeat", W(29, "एक") + k * .8, .7)
-    sh(L(28) + .7, hx, hy - 1900, 1.0, .4, .4); sh(W(29, "पचास") + .3, hx, hy + 1500, .98, 0); sh(W(29, "दूसरा"), hx, hy - 500, 1.0, 0); sh(hit2, hx, hy - 800, 1.15, -.5, .6); sh(E(31), hx, hy - 700, 1.2, -.7, .6); sh(E(31) + .5, hx, hy - 600, 1.1, -.4)
+    sh(L(28) + .7, hx, hy - 1900, 1.0, .4, .4); sh(E(28) + .1, hx, hy - 1700, 1.04, .2, .4); sh(W(29, "पचास") + .5, hx, hy + 1500, .98, 0); sh(W(29, "दूसरा"), hx, hy - 500, 1.0, 0); sh(hit2, hx, hy - 800, 1.15, -.5, .6); sh(E(31), hx, hy - 700, 1.2, -.7, .6); sh(E(31) + .5, hx, hy - 600, 1.1, -.4)
     add(StringLine((S1[0], S1[1] + 1200), (S2[0], S2[1] - 1250), W(32, "पहला") + .3, dur=2.2, sag=.02, width=60, persist=True))
     sh(L(32) + .9, cx - 300, cy - 200, .62, 0, .25); sh(E(32) - .9, hx + 500, hy - 1300, .62, 0, .25); sh(E(32) + .6, (cx + hx) / 2, (cy + hy) / 2, .345, 0, .1)
 
@@ -242,9 +246,10 @@ def build_film(doc):
     def phone(c, res, t, a):
         c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-1500, -700, 3000, 1400), 120, 120), paint((12, 12, 14), a)); c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-1500, -700, 3000, 1400), 120, 120), paint((90, 90, 96), a, stroke=24))
         k = ramp(t, tq, .5); mn = int(29 * ease_out_cubic(ramp(t, tq, 1.3))); draw_text(c, res, f"19:{mn:02d}", 0, 270, 980, "cond", HILITE, a * k, .04, "center")
-    add(Draw(ix, iy + 1700, 2200, L(33) + .2, phone, cues=[("clock", tq, .6, {"dur": 1.4})])); big("15 AUG 2020", ix, iy - 2950, 640, L(33), type_on=.5); add(Print("D16", ix, iy - 1050, 2150, rot=1.2, t_in=W(33, "इंस्टाग्राम") - .2, label="DHONI, 2016", label_t=W(33, "धोनी")))
+    add(Draw(ix, iy + 1700, 2200, tq - .4, phone, cues=[("clock", tq, .6, {"dur": 1.4})])); big("15 AUG 2020", ix, iy - 2950, 640, L(33), type_on=.5); P3 = ("D16", "DHONI, 2016") if "D16" in doc.meta else ("D11", "DHONI, 2011")
+    add(Print(P3[0], ix, iy - 1050, 2150, rot=1.2, t_in=W(33, "इंस्टाग्राम") - .2, label=P3[1], label_t=W(33, "धोनी")))
     big("RETIRED", ix, iy + 3150, 760, W(33, "रिटायर"), hit=.5)
-    sh(L(33) + .9, ix, iy - 2000, 1.0, 0, .4); sh(tq + .5, ix, iy + 1500, 1.0, -.2); sh(W(33, "इंस्टाग्राम") + .5, ix, iy - 900, 1.0, .3); sh(W(33, "रिटायर") + .3, ix, iy + 1900, .95, 0)
+    sh(L(33) + .9, ix, iy - 2000, 1.0, 0, .4); sh(tq - .7, ix, iy - 2050, 1.04, .1, .4); sh(tq + .4, ix, iy + 1500, 1.0, -.2); sh(W(33, "इंस्टाग्राम") + .5, ix, iy - 900, 1.0, .3); sh(W(33, "रिटायर") + .3, ix, iy + 1900, .95, 0)
     for k, (v, nm, w) in enumerate([(538, "MATCH", "पाँच सौ"), (17266, "RUN", "सत्रह"), (195, "STUMPING", "एक सौ")]): add(Counter(jx, jy + 1520 + 800 * k, 540, v, W(34, w) - .1, dur=.9, suffix=" " + nm))
     sh(L(34) + .7, jx, jy + 1500, 1.0, 0, .45); sh(E(34), jx, jy + 2300, 1.02, .3, .45)
     sh(W(35, "टिकट"), jx - 2600, jy - 3600, .42, 0, .15); sh(E(35), 0, 200, .30, 0, .04); sh(E(35) + 4.6, 0, 0, .272, 0, .02); sh(film.duration, 0, 0, .27, 0, 0)
