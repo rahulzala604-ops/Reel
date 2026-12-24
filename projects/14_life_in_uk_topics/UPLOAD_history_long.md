@@ -17,7 +17,6 @@ How many did you get out of 12? Tell us in the comments!
 1:08 1348 Black Death
 1:26 1485 Wars of the Roses
 1:50 1666 Great Fire
-2:07 Half time
 2:14 1707 Great Britain
 2:34 1805 Trafalgar
 2:51 1833 Slavery ended
