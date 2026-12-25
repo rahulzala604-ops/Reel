@@ -49,7 +49,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | User's own talking-head video -> edited reel | **ghost-editor** (Mac Apple-silicon only) |
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
 | Topic -> narrated documentary with real archive photos (history, true crime) | **cinematic-film** (see below) |
-| UK driving test lessons in 3D (theory + practical, English) | Practical test lessons: `projects/20_uk_practical_test` (12 lessons, a car that really steers; `bash build_wide.sh` = one long 16:9 video); long 16:9 theory video: `projects/21_uk_theory_long` (`bash build.sh`, 168 questions, layout in tools/drive3d/wide.js); Theory quizzes: `projects/19_uk_theory_quiz` (12 topics from data files, every question acted out), `projects/18_uk_safety_margins`, `projects/17_uk_road_signs`; hazard clips: `projects/16_uk_hazard_perception` (tools/drive3d/kit.js, `bash build.sh`), VoiceStudio voice with `VOICE_LANG=en` (many lines: tools/voicestudio_batch.py); check every rule on www.gov.uk first |
+| UK driving test lessons in 3D (theory + practical, English) | Practical test lessons: `projects/20_uk_practical_test` (12 lessons, a car that really steers; `bash build_wide.sh` = one long 16:9 video); long 16:9 theory video: `projects/21_uk_theory_long` (`bash build.sh`, 168 questions, layout in tools/drive3d/wide.js); Theory quizzes: `projects/19_uk_theory_quiz` (12 topics from data files, every question acted out), `projects/18_uk_safety_margins`, `projects/17_uk_road_signs` (7 videos) and `projects/22_uk_road_signs_2` (26 videos, 208 signs from the *Know Your Traffic Signs* book: signs in `signs/`, texts in episodes.py, `bash build.sh 1 2 3` can be stopped and continued); hazard clips: `projects/16_uk_hazard_perception` (tools/drive3d/kit.js, `bash build.sh`), VoiceStudio voice with `VOICE_LANG=en` (many lines: tools/voicestudio_batch.py); check every rule on www.gov.uk first |
 | Topic -> narrated motion-graphics explainer | **anything2explainer** (personal use only) |
 | Script -> full produced video, charts, Piper offline voice | **OpenMontage** (`cd openmontage && claude`) |
 
@@ -77,6 +77,7 @@ edge-tts (anything2explainer) is blocked by this environment's network.
 - Better than Piper: 48 kHz, voice designed from a text description. Script: `tools/voicestudio_take.py` (usage in its docstring; setup.sh installs VoiceStudio).
 - Use the VoxCPM2 engine (Apache-2.0, Hindi). The default OmniVoice weights are CC-BY-NC, so not for earning reels.
 - Slow without a GPU: about 4-13 s per second of voice, depending on the machine, ~5 GB download, ~11 GB RAM. Run it in the background.
+- Let it run alone: with a render or Whisper at the same time it was up to 40 times slower (`kill -STOP` / `-CONT` pauses it).
 - One designed voice as reference keeps every line the same speaker. Check pitch: a deep male voice is 90-120 Hz.
 - For cinematic-film, copy the lines to `audio/lines/segNN.wav` and run `build_narration.py`; skip `split_takes.py`.
 
