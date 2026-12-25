@@ -104,4 +104,4 @@ function caption(t){
   return G(540,1572,k,s);
 }
 function talkOf(t,who){for(const l of TL.lines)if(l.s==who&&t>=l.t0&&t<l.t1){const f=(t-l.t0)*30,i=Math.floor(f);return cl(mix(l.env[i]||0,l.env[i+1]||0,f-i)*.95)}return 0}
-const label=(x,y,w,txt,f=INK,c='#fff',s=46)=>R(x-w/2,y-38,w,72,36,f)+T(x,y+15,s,txt,c);
+const label=(x,y,w,txt,f=INK,c='#fff',s=46)=>{const h=s>64?s*1.2:72;return R(x-w/2,y-h/2-2,w,h,h/2,f)+T(x,y+(s>64?s*.31:15),s,txt,c)};

@@ -114,7 +114,7 @@
    ],
    "c": 2,
    "p": 1,
-   "say": "Eighteen?",
+   "say": "Is it {18|eighteen}?",
    "why": "More! MUCH more! / It has {58|fifty-eight} letters! / Look at the SIGN! / Don't ask me / to SAY it! / People still speak WELSH, / in WALES, / and children / learn it at SCHOOL. / In parts of SCOTLAND, / some people speak GAELIC.",
    "trick": "Wales = Welsh | Scotland = Gaelic",
    "bg": [
@@ -362,14 +362,16 @@
      "x": 540,
      "y": 500,
      "s": 230,
+     "o": 9,
      "i": "mosque",
      "m": "bob"
     },
     {
      "c": 7,
-     "x": 540,
-     "y": 700,
-     "s": 130,
+     "x": 800,
+     "y": 500,
+     "s": 230,
+     "o": 9,
      "i": "pot-of-food",
      "m": "bob"
     },
@@ -613,12 +615,11 @@
     },
     {
      "c": 3,
-     "x": 790,
-     "y": 500,
-     "s": 220,
+     "x": 800,
+     "y": 530,
+     "s": 0.95,
      "o": 6,
-     "i": "fried-shrimp",
-     "m": "bob"
+     "p": "people3"
     },
     {
      "c": 7,
@@ -641,7 +642,7 @@
      "x": 540,
      "y": 500,
      "s": 200,
-     "i": "cookie",
+     "i": "pancakes",
      "m": "bob"
     },
     {
@@ -685,7 +686,7 @@
    ],
    "c": 0,
    "p": 3,
-   "say": "A big SOFA!",
+   "say": "You need a big SOFA!",
    "why": "And SNACKS! / But the LAW says / a {TV|T.V.} LICENCE. / You need it / for LIVE {TV|T.V.} / on ANY channel, / and for / {BBC|B.B.C.} iPLAYER. / The money pays / for the {BBC|B.B.C.}. / No licence? / You can get a big FINE!",
    "trick": "Live TV or iPlayer = TV licence",
    "bg": [
@@ -1013,7 +1014,7 @@
    "Ramadan ends"
   ],
   [
-   "The THISTLE!",
+   "The flower is a THISTLE!",
    "SCOTLAND'S flower!",
    "blossom",
    "Thistle"

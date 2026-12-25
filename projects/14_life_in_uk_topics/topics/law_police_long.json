@@ -961,9 +961,9 @@
     },
     {
      "c": 7,
-     "x": 770,
+     "x": 955,
      "y": 590,
-     "s": 1.5,
+     "s": 0.9,
      "o": 8,
      "p": "cross"
     },
@@ -1019,13 +1019,13 @@
    "No pay"
   ],
   [
-   "The WIG!",
+   "This lawyer wears a WIG!",
    "It's a BARRISTER!",
    "balance-scale",
    "The wig"
   ],
   [
-   "Up to ten THOUSAND pounds!",
+   "A claim up to ten THOUSAND pounds!",
    "The SMALL CLAIMS court!",
    "money-bag",
    "£10,000"
