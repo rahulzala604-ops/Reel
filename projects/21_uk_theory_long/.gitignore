@@ -1,0 +1,5 @@
+audio/
+build/
+final/
+node_modules
+__pycache__/

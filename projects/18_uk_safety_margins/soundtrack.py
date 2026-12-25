@@ -1,7 +1,8 @@
-"""python3 soundtrack.py N -> timing_N.json and audio/mix_N.wav for episode N."""
+"""python3 soundtrack.py N -> timing_N.json and audio/mix_N.wav for episode N; with --wide timing_wN.json and audio/mix_wN.wav for the long 16:9 video (../21_uk_theory_long)."""
 import base64, itertools, json, re, sys, numpy as np, soundfile as sf
 from episodes import EP, lines
-n = int(sys.argv[1]); SR = 48000; GUESS = 3.5; E = EP[n]; words = json.load(open("audio/en/words.json"))
+n = int(sys.argv[1]); SR = 48000; GUESS = 3.5; E = EP.get(n); words = json.load(open("audio/en/words.json"))
+L21 = "../21_uk_theory_long/"; LONG = json.load(open(L21 + "build/parts.json")).get(f"18:{n}", {}) if "--wide" in sys.argv else None; TAG = str(n) if LONG is None else f"w{n}"; WL = json.load(open(L21 + "audio/en/words.json")) if LONG is not None else {}
 def chunks(s, m=26):
     """One sentence never shares a caption with the next; long ones split evenly (at commas if possible), no single-word leftovers."""
     out = []
@@ -14,18 +15,23 @@ def chunks(s, m=26):
                 if max(map(len, p)) <= m: k = sum((len(x) - len(q) / n) ** 2 - 60 * x.endswith(",") for x in p); best = min(best or (1e9,), (k, p))
             if best: out += best[1]; break
     return [re.sub(r"[.,]$", "", c) for c in out]
+TIPS = ["20 mph: 12 metres", "30 mph: 23 metres", "50 mph: 53 metres", "70 mph: 96 metres", "Dry road: 2 second gap", "Someone cuts in: drop back", "Wet road: at least double", "Ice: up to 10 times"]  # episode 1 shows the chart instead, the long video both
 t = .25; T = []; V = []; Q = []
-for i, (k, s) in enumerate(lines(n)):
-    x, r = sf.read(f"audio/en/{n * 100 + i:02d}.wav"); x = x if x.ndim == 1 else x[:, 0]; assert r == SR
+SRC = [(k, s, f"audio/en/{n * 100 + i:02d}.wav") for i, (k, s) in enumerate(lines(n))]
+if LONG: SRC[-1] = ("outro", LONG["outro"], LONG["wav"])
+for i, (k, s, wav) in enumerate(SRC):
+    x, r = sf.read(wav); x = x if x.ndim == 1 else x[:, 0]; assert r == SR
     x = x * (.6 / np.abs(x).max()); z = np.where(np.abs(x) > .02)[0]; a = max(0, z[0] - 1500); x = x[a:z[-1] + 5000]; x = x / np.sqrt((x[np.abs(x) > .02] ** 2).mean()) * .11
     m = min(900, len(x)); x[:m] *= np.linspace(0, 1, m); x[-m:] *= np.linspace(1, 0, m); d = len(x) / SR
     if k[0] == "s": q = E["signs"][i - 1]; t += .35; Q.append(dict(a=round(t, 3), **{k: q[k] for k in ("q", "opts", "ok", "do")})); t += GUESS + .25
     if k == "outro": t += .4
-    c = chunks(s); W = [w[1] for w in words[f"{n}:{k}"]]; tot = sum(len(q) + 2 for q in c); cu = []; wi = 0; ch = 0
+    c = chunks(s); W = [w[1] for w in (WL[str(int(wav[-7:-4].lstrip("/")))] if wav.startswith("..") else words[f"{n}:{k}"])]; tot = sum(len(q) + 2 for q in c); cu = []; wi = 0; ch = 0
     for q in c:
         cu.append(round(t + ((max(0, W[wi] - a / SR) if wi else 0) if len(W) == len(s.split()) else ch / tot * d), 3)); wi += len(q.split()); ch += len(q) + 2
     T.append(dict(key=k, start=round(t, 3), end=round(t + d, 3), cap=c, cues=cu)); V.append((t, x)); t += d + (.55 if k[0] == "s" else .5)
-dur = round(t + 2.2, 2); json.dump(dict(duration=dur, guess=GUESS, icons=["data:image/png;base64," + base64.b64encode(open(f"signs/{x}.png", "rb").read()).decode() for x in E.get("icons", [])], tips=[q.get("tip") for q in E["signs"]], title=E["title"], sub=E["sub"], note=("Rules: " if E.get("icons") else "Distances: ") + "Highway Code, gov.uk © Crown copyright · Open Government Licence v3.0", lines=T, signs=Q), open(f"timing_{n}.json", "w"))
+dur = round(t + 2.2, 2)
+if LONG and LONG["part"] == len(LONG["parts"]): dur = round(dur + 6.5, 2)
+json.dump({**dict(duration=dur, guess=GUESS, icons=["data:image/png;base64," + base64.b64encode(open(f"signs/{x}.png", "rb").read()).decode() for x in E.get("icons", [])], tips=[q.get("tip") or (LONG and x) for q, x in zip(E["signs"], TIPS)], title=E["title"], sub=E["sub"], note=("Rules: " if E.get("icons") else "Distances: ") + "Highway Code, gov.uk © Crown copyright · Open Government Licence v3.0", lines=T, signs=Q), **(dict(wide=1, **{x: v for x, v in LONG.items() if x not in ("outro", "wav")}) if LONG else {})}, open(f"timing_{TAG}.json", "w"))
 N = int(dur * SR) + SR; voice, fx, mus = np.zeros(N), np.zeros(N), np.zeros(N); rng = np.random.default_rng(3)
 def put(b, t, x, g=1.0):
     i = max(0, int(t * SR)); x = x[:max(0, N - i)]; b[i:i + len(x)] += x * g
@@ -45,4 +51,4 @@ for i in range(int(dur / b) + 1):
     if i % 2 == 0: q = tt(.8); put(mus, i * b, np.sin(np.pi * c[0] * q) * np.exp(-q * 3.5) * np.minimum(1, q * 200), .7)
     q = tt(.05); put(mus, i * b + b / 2, np.diff(rng.normal(0, 1, len(q) + 1)) * np.exp(-q * 110), .10)
 env = np.convolve(np.abs(voice), np.ones(9600) / 9600, "same"); duck = 1 - .55 * np.clip(env / .03, 0, 1)
-mix = (voice + fx + mus * .065 * duck)[:int(dur * SR)]; mix[-SR // 2:] *= np.linspace(1, 0, SR // 2); st = np.stack([mix, mix], 1); sf.write(f"audio/mix_{n}.wav", st / max(1, np.abs(st).max() / .95), SR); print(n, dur, [l["cap"] for l in T][:3])
+mix = (voice + fx + mus * .065 * duck)[:int(dur * SR)]; mix[-SR // 2:] *= np.linspace(1, 0, SR // 2); st = np.stack([mix, mix], 1); sf.write(f"audio/mix_{TAG}.wav", st / max(1, np.abs(st).max() / .95), SR); print(n, dur, [l["cap"] for l in T][:3])

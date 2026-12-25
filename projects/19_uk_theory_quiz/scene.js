@@ -1,23 +1,24 @@
 // UK theory quiz: one 8-question episode per theory topic. The worlds are in stage.js, actors.js, sets1.js and sets2.js; this file switches between them and draws the quiz on top.
-import { THREE, W, H, T, S, clamp, ease, pop, rnd, gl, g, renderer, scene, sun, cam, F, rr, label, proj, caption } from '../../tools/drive3d/kit.js';
+import { THREE, W, H, T, S, clamp, ease, pop, rnd, gl, g, renderer, scene, sun, cam, F, rr, label, caption } from '../../tools/drive3d/kit.js';
+import { WIDE, SX, SW, proj, picture, stretch, viewOffset, panel } from '../../tools/drive3d/wide.js';
 import { newStage, COL, signsReady } from './stage.js';
 import { SETS } from './sets1.js';
 import { SETS2 } from './sets2.js';
-const Q = T.signs, N = Q.length, G = T.guess, ALL = { ...SETS, ...SETS2 }, CUT = Q.map(q => q.a - .6), OUT = S.outro.start;
+const Q = T.signs, N = Q.length, G = T.guess, ALL = { ...SETS, ...SETS2 }, CUT = Q.map(q => q.a - .6), OUT = S.outro.start, TT = T.open ? S.s1.start + .4 : Q[0].a; // TT: the title goes
 const hemi = scene.children.find(o => o.isHemisphereLight), KEEP = new Set(scene.children), ST_ = [], ST = Q.map(q => { const [st, api] = newStage(); ALL[q.key](api); for (const o of [...scene.children]) if (!KEEP.has(o) && o !== st.G) { if (o.isGroup && !Q.some((_, i) => ST_[i]?.G === o)) st.G.add(o); } ST_.push(st); return st; });
 const seg = t => { let i = 0; while (i < N - 1 && t >= CUT[i + 1]) i++; return i; };
 
 // ---------- overlay ----------
 const CAP = Object.fromEntries(T.lines.map(l => [l.key, l.cap])), conf = Array.from({ length: 34 }, () => [rnd() * 6.283, 300 + rnd() * 460, ['#ffd92e', '#2dff9a', '#ff5d73', '#5cc8ff'][Math.floor(rnd() * 4)], rnd() * 6]), drops = Array.from({ length: 90 }, () => [rnd(), rnd(), .6 + rnd() * .8]);
 function fit(txt, max, size, w = 800) { g.font = F(size, w); while (g.measureText(txt).width > max && size > 18) { size -= 1; g.font = F(size, w); } return size; }
-function note(y = 1545) { g.font = F(25, 700); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.strokeStyle = 'rgba(8,16,30,.9)'; g.lineWidth = 8; g.strokeText(T.note, W / 2, y); g.fillStyle = '#fff'; g.fillText(T.note, W / 2, y); }
+function note(y = 1545) { if (WIDE) return; g.font = F(25, 700); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.strokeStyle = 'rgba(8,16,30,.9)'; g.lineWidth = 8; g.strokeText(T.note, W / 2, y); g.fillStyle = '#fff'; g.fillText(T.note, W / 2, y); }
 const draw2 = { // things a stage can draw over the picture
   big(txt, x, y, size, col) { g.save(); g.translate(x, y); g.font = F(size, 900); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.lineWidth = size * .2; if (!/❤/.test(txt)) { g.strokeStyle = 'rgba(8,16,30,.95)'; g.strokeText(txt, 0, 0); } else g.font = `${size}px "Noto Color Emoji"`; g.fillStyle = col; g.fillText(txt, 0, 0); g.restore(); },
   lab(txt, x, y, size, c, k) { label(txt, x, y, size, ...COL[c], k); },
   disc(n, x, y, r) { g.fillStyle = '#d3131f'; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); g.fillStyle = '#fff'; g.beginPath(); g.arc(x, y, r * .77, 0, 7); g.fill(); g.fillStyle = '#111'; g.font = F(r * .92, 900); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(n, x, y + r * .05); },
-  sun(x, y, k, a) { const q = g.createRadialGradient(x, y, 10, x, y, 620); q.addColorStop(0, `rgba(255,255,245,${a})`); q.addColorStop(.16, `rgba(255,246,205,${.92 * k * a})`); q.addColorStop(.5, `rgba(255,214,130,${.5 * k * a})`); q.addColorStop(1, 'rgba(255,200,110,0)'); g.fillStyle = q; g.fillRect(0, 0, W, 1250); },
+  sun(x, y, k, a) { const q = g.createRadialGradient(x, y, 10, x, y, 620); q.addColorStop(0, `rgba(255,255,245,${a})`); q.addColorStop(.16, `rgba(255,246,205,${.92 * k * a})`); q.addColorStop(.5, `rgba(255,214,130,${.5 * k * a})`); q.addColorStop(1, 'rgba(255,200,110,0)'); g.fillStyle = q; g.fillRect(WIDE ? SX : 0, 0, WIDE ? SW : W, 1250); },
   wind(t) { g.strokeStyle = 'rgba(255,255,255,.6)'; g.lineWidth = 5; g.lineCap = 'round'; for (const [x, y, q] of drops.slice(0, 16)) { const u = (x + (t + 20) * .75 * q) % 1, X = u * (W + 500) - 300, Y = 380 + y * 500; g.globalAlpha = Math.sin(u * Math.PI); g.beginPath(); g.moveTo(X, Y); g.bezierCurveTo(X + 70, Y - 22, X + 130, Y + 22, X + 210, Y); g.stroke(); } g.globalAlpha = 1; },
-  snow(t) { g.fillStyle = 'rgba(255,255,255,.85)'; for (const [x, y, s] of drops) { g.beginPath(); g.arc(x * W + Math.sin(t * s + x * 40) * 40, ((y + (t + 20) * .13 * s) % 1) * (H + 40) - 20, 4 + 6 * s, 0, 7); g.fill(); } },
+  snow(t) { stretch(() => { g.fillStyle = 'rgba(255,255,255,.85)'; for (const [x, y, s] of drops) { g.beginPath(); g.arc(x * W + Math.sin(t * s + x * 40) * 40, ((y + (t + 20) * .13 * s) % 1) * (H + 40) - 20, 4 + 6 * s, 0, 7); g.fill(); } }); },
   bar(x, y, k, txt) { rr(x - 45, y - 190, 90, 380, 24, 'rgba(8,16,30,.85)'); rr(x - 30, y + 172 - 344 * k, 60, 344 * k, 14, k > .55 ? '#ff5d3a' : '#ffd92e'); label(txt, x + 10, y - 225, 34, '#fff', '#0b1b33', 1); },
 };
 function tag(q, st, d) { const k = Math.min(pop((d - q.g0) / .3), 1 - ease((d - q.g1) / .2)); if (k <= .01) return; let p; if (Array.isArray(q.on)) p = [q.on[0], q.on[1], -q.on[2]]; else { const a = q.on.at(d); p = [a.x, q.on.h + .1, -a.f]; } const v = new THREE.Vector3(...p).applyMatrix4(st.G.matrixWorld), s = proj(v.x, v.y, v.z); if (!s[2]) return; g.font = F(q.size, 900); const hw = g.measureText(q.txt).width / 2 + q.size * .55; const y = clamp(s[1] + q.dy, 425, 862), x = clamp(s[0] + q.dx, hw + 24, W - hw - (d < G && y < 550 ? 245 : 24)); if (s[0] < -500 || s[0] > W + 500) return; label(q.txt, x, y, q.size, ...COL[q.c], k); }
@@ -27,14 +28,15 @@ function wipe(t) { for (const b of CUT.slice(1)) { const u = (t - b) / .3; if (M
 cam.fov = 54;
 window.draw = t => {
   const qi = seg(t), st = ST[qi], d = t - Q[qi].a, e = st.env; ST.forEach((s, i) => { s.G.visible = i === qi; });
-  st.update(d, t); st.G.updateMatrixWorld(true); const C = st.view(d), v = q => new THREE.Vector3(q[0], q[1], -q[2]); cam.position.copy(v(C.p)); cam.lookAt(v(C.l)); const k = t < Q[0].a - .75 ? 0 : ease((t - Q[0].a + .9) / .9); cam.setViewOffset(W, H, 0, 90 + 230 * k, W, H); cam.updateProjectionMatrix(); cam.updateMatrixWorld();
+  st.update(d, t); st.G.updateMatrixWorld(true); const C = st.view(d), v = q => new THREE.Vector3(q[0], q[1], -q[2]); cam.position.copy(v(C.p)); cam.lookAt(v(C.l)); const k = t < Q[0].a - .75 ? 0 : ease((t - Q[0].a + .9) / .9); viewOffset(90 + 230 * k); cam.updateProjectionMatrix(); cam.updateMatrixWorld();
   if (st.clouds) for (const c of st.clouds) c.userData.z = 0;
   scene.background.set(e.bg); scene.fog.color.set(e.bg); scene.fog.near = e.near; scene.fog.far = e.far; sun.intensity = e.sun; hemi.intensity = e.hemi;
   const dist = Math.hypot(C.p[0] - C.l[0], C.p[1] - C.l[1], C.p[2] - C.l[2]), b = clamp(dist * 1.15, 9, 60), sc = sun.shadow.camera, fz = -C.l[2] - b * .25; sc.left = sc.bottom = -b; sc.right = sc.top = b; sc.near = 1; sc.far = 300; sc.updateProjectionMatrix(); sun.position.set(C.l[0] + 30, 90, fz + 44); sun.target.position.set(C.l[0], 0, fz); sun.target.updateMatrixWorld();
-  renderer.render(scene, cam); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.drawImage(gl, 0, 0);
-  const live = t > Q[0].a - .1 && t < OUT - .4; if (live) { st.over?.(d, draw2); for (const q of st.tags) if (t < (qi < N - 1 ? CUT[qi + 1] : OUT)) tag(q, st, d); }
-  if (t < Q[0].a - .4) { const a = pop((t + .25) / .35), o = 1 - ease((t - Q[0].a + .75) / .3); g.save(); g.globalAlpha = o; label('UK THEORY TEST · ' + T.topic, W / 2, 262, 42, '#fff', '#d3202b', a);
+  renderer.render(scene, cam); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; picture();
+  const live = t > Q[0].a - .1 && t < OUT - .4; if (live && !T.open) { st.over?.(d, draw2); for (const q of st.tags) if (t < (qi < N - 1 ? CUT[qi + 1] : OUT)) tag(q, st, d); }
+  if (t < TT - .4) { const a = pop((t + .25) / .35), o = 1 - ease((t - TT + .75) / .3); g.save(); g.globalAlpha = o; label('UK THEORY TEST · ' + T.topic, W / 2, 262, 42, '#fff', '#d3202b', a);
     g.save(); g.translate(W / 2, 395); g.scale(a, a); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; fit(T.title, 960, 150, 900); g.lineWidth = 28; g.strokeStyle = 'rgba(8,16,30,.95)'; g.strokeText(T.title, 0, 0); g.fillStyle = '#ffd92e'; g.fillText(T.title, 0, 0); fit(T.sub, 900, 62, 900); g.lineWidth = 18; g.strokeText(T.sub, 0, 118); g.fillStyle = '#fff'; g.fillText(T.sub, 0, 118); g.restore(); g.restore(); note(); }
+  if (WIDE) { stretch(() => wipe(t)); return panel(t, { Q, G, CAP, end: Q.map((q, i) => [T.tips[i]]), head: 'REMEMBER THESE 8' }); }
   Q.forEach((q, i) => { const on = t > q.a - .1 && t < (i < N - 1 ? Q[i + 1].a - .6 : S.outro.start - .4); if (!on) return; const d = t - q.a, r = d - G, known = r > 0;
     label(`QUESTION ${i + 1} / ${N}`, W / 2, 262, 50, '#fff', '#2563eb', pop((d + .1) / .3)); rr(W / 2 - 190, 314, 380, 48, 24, 'rgba(8,16,30,.72)'); for (let k = 0; k < N; k++) { g.beginPath(); g.arc(W / 2 + (k - 3.5) * 44, 338, 13, 0, 7); g.fillStyle = k < i || (k === i && known) ? '#2dff9a' : k === i ? '#ffd92e' : 'rgba(255,255,255,.35)'; g.fill(); }
     const dial = (x, y) => { g.fillStyle = 'rgba(8,16,30,.85)'; g.beginPath(); g.arc(x, y, 74, 0, 7); g.fill(); }; if (d > .2 && !known) { const x = 930, y = 440; dial(x, y); g.strokeStyle = '#ffd92e'; g.lineWidth = 14; g.lineCap = 'round'; g.beginPath(); g.arc(x, y, 56, -Math.PI / 2, -Math.PI / 2 + 6.283 * (1 - clamp(d / G))); g.stroke(); g.font = F(66, 900); g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(Math.max(1, Math.ceil(G - d))), x, y + 4); }
