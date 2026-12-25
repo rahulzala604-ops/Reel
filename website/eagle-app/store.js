@@ -53,7 +53,12 @@ const DemoStore=()=>{
  addEventListener("storage",e=>{if(e.key===KEY){const had=state().leads.length;mem=null;const n=state().leads;subs.forEach(f=>f(n.length>had?{added:n[0]}:{}))}});
  return{
   on(f){subs.add(f);return()=>subs.delete(f)},
-  leads:()=>state().leads,lead:id=>state().leads.find(l=>l.id===id),trainers:()=>state().trainers,trainer:id=>state().trainers.find(t=>t.id===id),
+  leads:()=>state().leads,down:()=>false,
+  counts:()=>state().leads.reduce((c,l)=>(c[l.status]=(c[l.status]||0)+1,c),{}),
+  trials:()=>state().leads.filter(l=>l.status==="trial"&&l.trial).sort((x,y)=>x.trial-y.trial).slice(0,3),recent:()=>state().leads.slice(0,4),
+  load:t=>state().leads.filter(l=>l.trainer===t.id&&["trial","confirmed","active"].includes(l.status)).length,
+  page(st,q,before,size=30){q=(q||"").trim().toLowerCase();const f=state().leads.filter(l=>(st==="all"||l.status===st)&&(!q||[l.name,l.area,l.id,l.phone,l.goals.join(" ")].join(" ").toLowerCase().includes(q))),i=before?f.findIndex(l=>l.id===before)+1:0;return{rows:f.slice(i,i+size),more:f.length>i+size,total:before?null:f.length}},
+  lead:id=>state().leads.find(l=>l.id===id)||null,trainers:()=>state().trainers,trainer:id=>state().trainers.find(t=>t.id===id),
   live:false,ready:true,mine:()=>CONFIG.whatsapp?[]:state().leads.filter(l=>l.mine),req(id){return this.lead(id)},trName(l){return this.trainer(l.trainer)?.name},
   isIn:()=>Local.get("in",false),isOwner:()=>true,
   async login(u,p){if(u.toLowerCase()!=="admin"||p!=="eagle123")throw Error("Wrong username or password");Local.put("in",true)},

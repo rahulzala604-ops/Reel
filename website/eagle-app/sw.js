@@ -1,5 +1,5 @@
 /* Opens the app without internet. Change V whenever you upload new files. */
-const V="eagle-2",F=["./","index.html","app.css","icons.js","config.js","store.js","live.js","app.js","hero.webp","icons/icon-192.png"];
+const V="eagle-3",F=["./","index.html","app.css","icons.js","config.js","store.js","live.js","app.js","hero.webp","icons/icon-192.png"];
 addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(F)));skipWaiting()});
 addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("eagle-")&&x!==V).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 addEventListener("fetch",e=>{const u=new URL(e.request.url);if(e.request.method!=="GET"||u.origin!==location.origin)return;

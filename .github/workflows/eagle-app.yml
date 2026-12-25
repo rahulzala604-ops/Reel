@@ -1,0 +1,19 @@
+name: Eagle Fitness tests
+on:
+  push:
+    paths: ["website/**", ".github/workflows/eagle-app.yml"]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install && npx playwright install --with-deps chromium
+        working-directory: website/eagle-app/tests
+      - run: ./run.sh
+        working-directory: website/eagle-app/tests
+      - run: node website/eagle-site/build.mjs

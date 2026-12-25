@@ -916,7 +916,7 @@ document.addEventListener("click",async ev=>{const b=ev.target.closest("[data-se
   if(d.rmmed!=null){const l=[...(media[open]||[])];const[x]=l.splice(+d.rmmed,1);await saveMedia(open,l);if(assets&&x)try{await assets.delete(x.id)}catch(e){}return}
   if(d.delc){if(!b.dataset.sure){b.dataset.sure=1;b.textContent="Tap again to delete";return}try{await db.doc("custom/"+d.delc).delete()}catch(e){toast("Could not delete")}closeDr();return}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&open)closeDr();if((e.key==="Enter"||e.key===" ")&&e.target.matches("[data-m],.ex")){e.preventDefault();e.target.dispatchEvent(new MouseEvent("click",{bubbles:true}))}});
-$("#q").addEventListener("input",e=>{q=e.target.value.trim();drawList();const t=$("#list").getBoundingClientRect().top;if(q&&(t>innerHeight*.6||t<-200))scrollTo(0,t+scrollY-(innerWidth<900?130:80))});
+let qt=0;$("#q").addEventListener("input",e=>{clearTimeout(qt);qt=setTimeout(()=>{q=e.target.value.trim();drawList();const t=$("#list").getBoundingClientRect().top;if(q&&(t>innerHeight*.6||t<-200))scrollTo(0,t+scrollY-(innerWidth<900?130:80))},140)});
 document.addEventListener("input",e=>{if(e.target.id==="rs"){reel.play=false;reel.p=e.target.value/100;reel.paint&&reel.paint();reelBtn()}});
 const hh=()=>document.documentElement.style.setProperty("--hh",$("header.top").offsetHeight+"px");hh();addEventListener("resize",hh);
 document.addEventListener("change",async e=>{const t=e.target;if(!t.dataset.up||!t.files[0])return;const file=t.files[0],id=t.dataset.up;

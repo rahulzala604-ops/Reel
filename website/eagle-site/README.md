@@ -9,6 +9,9 @@
 ## Online karna
 
 `dist/` ke **andar ki** sab files hosting par daaliye (Hostinger/GoDaddy jaisi hosting mein `public_html`, ya https://app.netlify.com/drop par poora `dist` folder), phir domain jodiye aur SSL (https) chalu kijiye.
+Chhupi files `.htaccess` (Hostinger/GoDaddy) aur `_headers` (Netlify) bhi saath mein daaliye: inse site compress hoti hai aur suraksha headers lagte hain.
+Har page mein un scripts ki list hai jo chal sakti hain, isliye `dist` ki files haath se mat badaliye, `src` badalkar dobara build kijiye.
+Naya version bigad jaye to purana wapas: Netlify mein **Deploys > purana deploy > Publish deploy**; doosri hosting par pichhli zip sambhal kar rakhiye.
 Domain par pehle se koi website ho to upload se pehle uska backup lijiye.
 
 Photos AI se bani hain. Apni asli training photos `img/` mein usi naam se rakhkar badal sakte hain.

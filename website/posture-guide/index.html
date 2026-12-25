@@ -134,6 +134,8 @@ footer a{display:inline-block;margin-top:8px}
  <canvas id="cv" width="1280" height="720" aria-hidden="true"></canvas>
  <div class="say" id="say"></div><p class="beat" id="b1"></p><p class="beat" id="b2"></p>
 </div></section>
+<!-- home page: show the film before the first paint, so nothing below it jumps -->
+<script>if(location.hash.length<2)document.getElementById("film").hidden=false</script>
 <main class="wrap" id="app"><p class="note" style="padding:40px 0">Loading the posture guide…</p></main>
 <footer class="wrap" id="foot">Eagle Fitness · Ahmedabad</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -1696,7 +1698,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-go],[data-
  if(d.clearq!=null){q="";$("#q").value="";route();return}
  if(d.go){hitName=d.hit||"";q="";$("#q").value="";if(location.hash==="#"+d.go)route();else location.hash=d.go}});
 addEventListener("hashchange",()=>{if(!FORM[location.hash.slice(1)])hitName="";route()});
-$("#q").addEventListener("input",e=>{q=e.target.value.trim();route()});
+let qt=0;$("#q").addEventListener("input",e=>{clearTimeout(qt);qt=setTimeout(()=>{q=e.target.value.trim();route()},160)});
 addEventListener("claude:export",e=>e.detail.setRows("#app",KEYS.map(k=>({Pattern:FORM[k].t,"Pattern (Hindi)":HI_FORM[k].t,Exercises:exOf(k).map(x=>x.name).join(", "),"Correct posture":FORM[k].r.join("; "),"Mistakes and damage":FORM[k].w.map((x,j)=>x.replace("|"," → ")+" (why: "+DETAIL[k].why[j]+"; fix: "+DETAIL[k].dr[j]+")").join("; "),"Sahi posture (Hindi)":HI_FORM[k].r.join("; "),Hinglish:DETAIL[k].cl,Sources:FORM[k].s.map(s=>SRC[s][1]).join(" ")}))));
 chrome();route();
 const flat=()=>document.documentElement.classList.add("no3d");

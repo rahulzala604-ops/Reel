@@ -11,4 +11,7 @@ Plain HTML, CSS and JavaScript. No build step: open `index.html` through any web
 
 Demo login: `admin` / `eagle123`. It works only in demo mode and protects nothing.
 
+`tests/` checks it on a real throwaway Postgres: who may do what, limits, paging, backup and restore, and the whole app in a browser.
+Run `npm install` once in `tests/`, then `tests/run.sh`. GitHub runs the same tests after every push (`.github/workflows/eagle-app.yml`).
+
 To run it for real clients, follow `server/SETUP.md`.

@@ -116,7 +116,14 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;ba
 
 .hint2{font-size:14px;color:var(--mut)}.hint2 button{min-height:32px;color:var(--green);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 [aria-busy=true]{opacity:.6;pointer-events:none}
-.wait{height:100%;display:grid;place-content:center;justify-items:center;gap:14px;background:var(--deep);color:#dfe9e4}.wait .eagle{width:96px}
+/* loading shapes, page change, no-connection strip */
+.wait{display:contents}.sk{display:grid;gap:10px;margin-bottom:22px}.sk i{display:block;height:14px;border-radius:7px;background:linear-gradient(90deg,#e3ebe7 30%,#f1f6f3 50%,#e3ebe7 70%) 0/300% 100%;animation:sk 1.3s linear infinite}@keyframes sk{from{background-position:100%}to{background-position:0}}
+.sk.four{grid-template-columns:1fr 1fr}.sk.four i{height:68px;border-radius:14px}.sk.rowz i{height:78px;border-radius:14px}.sk.thin i:nth-child(even){width:70%}.rows .sk{padding:10px 12px}
+.scr.fw>:is(.body,.home,.login,.tools){animation:fw .24s cubic-bezier(.2,.7,.3,1)}.scr.bk>:is(.body,.home,.login,.tools){animation:bk .24s cubic-bezier(.2,.7,.3,1)}@keyframes fw{from{transform:translateX(26px);opacity:0}}@keyframes bk{from{transform:translateX(-26px);opacity:0}}
+.more{margin:14px 12px 0;width:calc(100% - 24px)}.spd .n b{white-space:nowrap}.care.bad{background:#ffe9e7;color:#7d1616}
+.phone.off{display:flex;flex-direction:column}.phone.off>.scr{flex:1;min-height:0}.phone.off::before{content:"No connection. Showing what was loaded last.";flex:none;padding:9px 14px;background:#8a4b00;color:#fff;font-size:14px;font-weight:600;text-align:center}
+.s-health .btn{width:100%;margin-top:10px}.s-health h2{margin-top:26px}.s-health .body>h2:first-child{margin-top:0}.s-health .care+.sub{margin-top:14px}.spd li>span:first-child{flex:1}.spd .n{min-width:64px;text-align:end}
+@view-transition{navigation:auto}
 
 /* ---- big screen: both phones ---- */
 .stage{min-height:100svh;display:grid;grid-template-columns:minmax(0,400px) auto auto;gap:clamp(24px,3.4vw,64px);justify-content:center;align-items:center;padding:24px;background:var(--deep);color:#fff}
