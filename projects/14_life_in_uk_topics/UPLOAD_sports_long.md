@@ -40,7 +40,7 @@ https://www.teamgb.com/article/team-gb-trailblazers-dame-kelly-holmes/Wjkr9dym27
 https://www.guinnessworldrecords.com/world-records/fastest-circumnavigation-sailing-solo-(female)
 https://www.guinnessworldrecords.com/world-records/most-modern-summer-olympics-games-hosted
 https://www.lta.org.uk/fan-zone/wimbledon-championships/news/andy-murray-a-decade-on-from-his-historic-wimbledon-win
-https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2022_final
+https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2022_Final
 
 Voice: Piper TTS, trained on OpenSLR 83 (openslr.org/83), CC BY-SA 4.0
 Icons: Noto Emoji by Google, Apache 2.0
