@@ -18,7 +18,7 @@
  "lw": 200,
  "intro": [
   "Uncle, I want to / TRAVEL around the {UK|U.K.}!",
-  "Then take my MAP! / Four NATIONS, / {12|twelve} famous PLACES, / and a STORY for each. / Keep your own SCORE!"
+  "Lovely! Then take my MAP! / There are four NATIONS, / {12|twelve} famous PLACES, / and a STORY for each. / Keep your own SCORE!"
  ],
  "half": [
   "Uncle, are we THERE yet?",
@@ -494,7 +494,7 @@
    ],
    "c": 1,
    "p": 0,
-   "say": "LOCH NESS?",
+   "say": "Is it LOCH NESS?",
    "why": "That's in SCOTLAND, / with the MONSTER! / In England, / it's WINDERMERE, / in the LAKE DISTRICT. / It's over / {10|ten} MILES long. / The Lake District / is England's BIGGEST / national PARK.",
    "trick": "Windermere = England's largest lake",
    "bg": [

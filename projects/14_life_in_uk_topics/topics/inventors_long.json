@@ -32,13 +32,13 @@
  "rapid_intro": "Now, the FAST round! / I say the NAME. / You shout the IDEA, / before RAJU does!",
  "rapid": [
   [
-   "Isaac NEWTON!",
+   "Sir Isaac NEWTON!",
    "He explained GRAVITY!",
    "red-apple",
    "Newton"
   ],
   [
-   "Edward JENNER!",
+   "Doctor Edward JENNER!",
    "The first VACCINE!",
    "syringe",
    "Jenner"
@@ -1080,7 +1080,7 @@
    ],
    "c": 1,
    "p": 1,
-   "say": "The SHEEP! / The cloned SHEEP!",
+   "say": "She was the cloned SHEEP!",
    "why": "BRILLIANT! She was / the first MAMMAL / CLONED from an adult cell. / A clone is a COPY. / Scientists made her / near EDINBURGH. / They named her after / the singer DOLLY PARTON! / You can still SEE her, / in a Scottish MUSEUM.",
    "trick": "1996 = Dolly, the cloned sheep",
    "bg": [

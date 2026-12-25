@@ -28,7 +28,7 @@ function captionWide(t){
 const KD=i=>TL.kinds[i],RQ=TOPIC.rapid||[],LW=TOPIC.lw||120,RC=TOPIC.rapid_card||['I say the year.','You shout the event!','8 dates. Ready?'];
 const board=c=>G(960,474,.96,G(-540,-522,1,c));      // the portrait picture card, placed in the middle
 const timeline=t=>P('M150 58L1770 58','none','#ffffff',10)+Q.map((q,i)=>{const same=q.c==q.p,done=t>(same?at(q.a,.9):at(q.e)+.05),now=t>=L[q.q].t0-.35&&t<L[q.e].t1,x=150+i*(1620/(NQ-1));
-  return G(x,58,now?1.2:1,C(0,0,30,done?GRN:now?YEL:'#fff',`stroke="${INK}" stroke-width="6"`)+(done?P('M-13 2L-3 12L15 -11','none','#fff',8):T(0,12,34,i+1)))+(done?`<text x="${x}" y="126" font-size="${fit(q.yr,36,160)}" fill="#fff" stroke="${INK}" stroke-width="9" paint-order="stroke" stroke-linejoin="round" text-anchor="middle">${q.yr}</text>`:'')}).join('');
+  return G(x,58,now?1.2:1,C(0,0,30,done?GRN:now?YEL:'#fff',`stroke="${INK}" stroke-width="6"`)+(done?P('M-13 2L-3 12L15 -11','none','#fff',8):T(0,12,34,i+1)))+(done?`<text x="${x}" y="126" font-size="${fit(q.yr,36,138)}" fill="#fff" stroke="${INK}" stroke-width="9" paint-order="stroke" stroke-linejoin="round" text-anchor="middle">${q.yr}</text>`:'')}).join('');
 const confetti=(t,o)=>{let s='';for(let i=0;i<60;i++){const u=t-o-(i%5)*.12;if(u>0){const y=-60+u*(330+i*37%240);if(y<1150){const x=(i*157)%W+Math.sin(u*3+i)*40;s+=R(x,y,20,32,4,[RED,YEL,GRN,BLU,'#fff'][i%5],`transform="rotate(${u*200+i*40} ${x} ${y})"`)}}}return s};
 const fit=(s,z,w)=>Math.min(z,w/(s.length*.56));
 function panel(t,si){

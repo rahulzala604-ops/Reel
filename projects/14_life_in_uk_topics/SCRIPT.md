@@ -13,8 +13,9 @@ All words, options, pictures and timings live in `topics/*.json`.
 | Inventors & Ideas | `topics/inventors.json` | Baird, Fleming, Berners-Lee, Newton, Whittle |
 | UK Places | `topics/places.json` | Ben Nevis, Giant's Causeway, Stonehenge, Hadrian's Wall, Tower of London |
 
-Long landscape version (1920x1080, about 5 minutes, 12 questions, half time, fast round): `topics/history_long.json`.
-Upload text and chapters: `UPLOAD_history_long.md`. `"wide": true` in a topic turns this layout on (`anim/wide.js`).
+Long landscape versions of all seven topics (1920x1080, about 5 minutes, 12 questions, half time, fast round): `topics/*_long.json`.
+Upload text, chapters and sources: `UPLOAD_*_long.md`. Upload order: history, parliament_law, traditions, kings_queens, sports, inventors, places
+(each one announces the next). `"wide": true` in a topic turns this layout on (`anim/wide.js`).
 
 ## Build
 
@@ -24,6 +25,9 @@ Needs `pip install piper-tts` and both voice models in `~/.piper/models`; `audio
 
 To redo one voice line: delete `audio/TOPIC/NN.wav`, then `REUSE=1 sh build.sh TOPIC`.
 `KEEP_AUDIO=1 sh build.sh history` rebuilds the picture only and keeps the voices already made.
+
+`python3 anim/takes.py TOPIC` checks every voice line with Whisper, makes new takes of the unclear ones and keeps the best.
+Then `REUSE=1 python3 anim/audio.py TOPIC` and `KEEP_AUDIO=1 sh build.sh TOPIC`.
 
 New topic: copy a file in `topics/`, change it, build it. In the text, ` / ` starts a new caption,
 CAPITALS are highlighted, `{shown|spoken}` is for words the voice reads differently.
@@ -74,4 +78,4 @@ In `b` (picture beats): `c` = caption number where it appears, `o` = where it le
 - Stonehenge: https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/
 - Hadrian's Wall: https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/history/
 - Tower of London: https://www.hrp.org.uk/tower-of-london/history-and-stories/the-story-of-the-tower-of-london/
-- Extra facts in history_long: see `UPLOAD_history_long.md`
+- Extra facts in history_long: see `UPLOAD_*_long.md`
