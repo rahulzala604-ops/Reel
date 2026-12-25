@@ -26,9 +26,10 @@ function tips(d) { label('REMEMBER THESE 8', W / 2, 262, 54, '#0b1b33', '#ffd92e
 function wipe(t) { for (const b of CUT.slice(1)) { const u = (t - b) / .3; if (Math.abs(u) >= 1) continue; const a = u < 0 ? -.35 : u * 1.35 - .35 + 0, e = u < 0 ? (u + 1) * 1.35 : 1.35; g.save(); g.beginPath(); g.moveTo(a * W + 300 - 150, 0); g.lineTo(e * W + 150, 0); g.lineTo(e * W - 150, H); g.lineTo(a * W, H); g.closePath(); g.fillStyle = '#2563eb'; g.fill(); g.lineWidth = 40; g.strokeStyle = '#ffd92e'; g.stroke(); g.restore(); } }
 
 cam.fov = 54;
+const LOOK = WIDE ? { mirrors: [.88, 0], bend: [.85, 0], abreast: [.8, 60], lorryturn: [.85, 80], scooter: [.8, 150] } : {}; // 16:9 only: [zoom, pixels down], so that the learner car at the bottom is not cut
 window.draw = t => {
   const qi = seg(t), st = ST[qi], d = t - Q[qi].a, e = st.env; ST.forEach((s, i) => { s.G.visible = i === qi; });
-  st.update(d, t); st.G.updateMatrixWorld(true); const C = st.view(d), v = q => new THREE.Vector3(q[0], q[1], -q[2]); cam.position.copy(v(C.p)); cam.lookAt(v(C.l)); const k = t < Q[0].a - .75 ? 0 : ease((t - Q[0].a + .9) / .9); viewOffset(90 + 230 * k); cam.updateProjectionMatrix(); cam.updateMatrixWorld();
+  st.update(d, t); st.G.updateMatrixWorld(true); const C = st.view(d), v = q => new THREE.Vector3(q[0], q[1], -q[2]); cam.position.copy(v(C.p)); cam.lookAt(v(C.l)); const k = t < Q[0].a - .75 ? 0 : ease((t - Q[0].a + .9) / .9); const [zoom, down] = LOOK[Q[qi].key] || [1, 0]; cam.zoom = zoom; viewOffset(90 + 230 * k + down); cam.updateProjectionMatrix(); cam.updateMatrixWorld();
   if (st.clouds) for (const c of st.clouds) c.userData.z = 0;
   scene.background.set(e.bg); scene.fog.color.set(e.bg); scene.fog.near = e.near; scene.fog.far = e.far; sun.intensity = e.sun; hemi.intensity = e.hemi;
   const dist = Math.hypot(C.p[0] - C.l[0], C.p[1] - C.l[1], C.p[2] - C.l[2]), b = clamp(dist * 1.15, 9, 60), sc = sun.shadow.camera, fz = -C.l[2] - b * .25; sc.left = sc.bottom = -b; sc.right = sc.top = b; sc.near = 1; sc.far = 300; sc.updateProjectionMatrix(); sun.position.set(C.l[0] + 30, 90, fz + 44); sun.target.position.set(C.l[0], 0, fz); sun.target.updateMatrixWorld();

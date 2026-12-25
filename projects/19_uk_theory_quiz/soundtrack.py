@@ -23,6 +23,7 @@ SHOW = lambda q: q.replace("D V L A", "DVLA").replace("C P R", "CPR").replace("s
 t = .25; T = []; V = []; Q = []
 SRC = [(k, s, f"audio/en/{n * 100 + i:02d}.wav") for i, (k, s) in enumerate(lines(n))] if n else OPENING
 if LONG: SRC[-1] = ("outro", LONG["outro"], LONG["wav"])
+if LONG: SRC = [(k, s.replace("One hundred and sixty eight", "168").replace("forty three out of fifty", "43 out of 50"), w) for k, s, w in SRC]  # captions show figures
 for i, (k, s, wav) in enumerate(SRC):
     x, r = sf.read(wav); x = x if x.ndim == 1 else x[:, 0]; assert r == SR
     x = x * (.6 / np.abs(x).max()); z = np.where(np.abs(x) > .02)[0]; a = max(0, z[0] - 1500); x = x[a:z[-1] + 5000]; x = x / np.sqrt((x[np.abs(x) > .02] ** 2).mean()) * .11
