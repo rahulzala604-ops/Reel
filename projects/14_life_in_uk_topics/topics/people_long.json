@@ -1,0 +1,1040 @@
+{
+ "id": "people_long",
+ "wide": true,
+ "title": "PEOPLE & LIFE",
+ "thumb": "DAILY LIFE",
+ "sub": "12 questions about real life",
+ "icons": [
+  "coin",
+  "dog-face",
+  "french-fries",
+  "television",
+  "bouquet",
+  "beer-mug"
+ ],
+ "key": 0,
+ "bpm": 110,
+ "think": 3.0,
+ "lw": 200,
+ "intro": [
+  "Uncle, how do / BRITISH people live?",
+  "They say SORRY a lot, / and they LOVE queues! / Money, food, / PETS and families. / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "Uncle, FISH and CHIPS, / please!",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / First TEA, then chips!"
+ ],
+ "outro": [
+  "SORRY! I mean, THANK YOU!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / LAW and POLICE. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "England",
+   "rc": "most people",
+   "ask": "{Question 1|Question one}. / Which of the four nations / has the MOST people?",
+   "card": "Which nation has the most people?",
+   "o": [
+    "Wales",
+    "Scotland",
+    "England",
+    "N. Ireland"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "It's ENGLAND!",
+   "why": "Yes, by a very long WAY! / Out of every / {100|hundred} people / in the {UK|U.K.}, / about {84|eighty-four} / live in ENGLAND. / SCOTLAND is second, / then WALES, / then Northern IRELAND. / No wonder / the TRAINS are full!",
+   "trick": "England = about 84% of the people",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 440,
+     "s": 1.6,
+     "p": "flagE"
+    },
+    {
+     "c": 4,
+     "l": "84%",
+     "x": 290,
+     "y": 630,
+     "w": 210,
+     "f": "RED",
+     "sz": 90
+    },
+    {
+     "c": 6,
+     "x": 640,
+     "y": 440,
+     "s": 1,
+     "o": 9,
+     "p": "flagS"
+    },
+    {
+     "c": 7,
+     "x": 870,
+     "y": 440,
+     "s": 1,
+     "o": 9,
+     "p": "flagWal"
+    },
+    {
+     "c": 8,
+     "x": 755,
+     "y": 620,
+     "s": 150,
+     "o": 9,
+     "i": "shamrock",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "i": "metro",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "58 letters",
+   "rc": "Welsh language",
+   "ask": "{Question 2|Question two}. / One WELSH village / has a very LONG name. / How many LETTERS?",
+   "card": "How many letters in its name?",
+   "o": [
+    "8",
+    "18",
+    "58",
+    "100"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "Eighteen?",
+   "why": "More! MUCH more! / It has {58|fifty-eight} letters! / Look at the SIGN! / Don't ask me / to SAY it! / People still speak WELSH, / in WALES, / and children / learn it at SCHOOL. / In parts of SCOTLAND, / some people speak GAELIC.",
+   "trick": "Wales = Welsh | Scotland = Gaelic",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 540,
+     "y": 520,
+     "s": 1.4,
+     "o": 5,
+     "p": "signVill"
+    },
+    {
+     "c": 5,
+     "x": 290,
+     "y": 470,
+     "s": 1.6,
+     "p": "flagWal"
+    },
+    {
+     "c": 5,
+     "l": "Welsh",
+     "x": 290,
+     "y": 750,
+     "w": 194,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 8,
+     "x": 540,
+     "y": 560,
+     "s": 160,
+     "i": "school",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 790,
+     "y": 470,
+     "s": 1.6,
+     "p": "flagS"
+    },
+    {
+     "c": 10,
+     "l": "Gaelic",
+     "x": 790,
+     "y": 750,
+     "w": 220,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1971",
+   "rc": "100 pence = £1",
+   "ask": "{Question 3|Question three}. / Before {1971|nineteen seventy-one}, / how many PENCE / were in a POUND?",
+   "card": "Pence in a pound before 1971?",
+   "o": [
+    "10",
+    "100",
+    "240",
+    "1,000"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "A hundred, of COURSE!",
+   "why": "That is TODAY! / Before, it was / {240|two hundred and forty}! / {12|Twelve} pence made / a SHILLING. / {20|Twenty} shillings made / a POUND. / Poor SHOPKEEPERS! / In {1971|nineteen seventy-one}, / Britain changed / to {100|one hundred} pence. / So much EASIER!",
+   "trick": "Since 1971: 100 pence = 1 pound",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 530,
+     "s": 1,
+     "p": "coins"
+    },
+    {
+     "c": 2,
+     "l": "240 old pence",
+     "x": 300,
+     "y": 750,
+     "w": 373,
+     "f": "RED",
+     "sz": 44
+    },
+    {
+     "c": 3,
+     "l": "12d = 1 shilling",
+     "x": 760,
+     "y": 420,
+     "w": 427,
+     "f": "INK",
+     "sz": 42,
+     "o": 7
+    },
+    {
+     "c": 5,
+     "l": "20 shillings = £1",
+     "x": 760,
+     "y": 520,
+     "w": 450,
+     "f": "INK",
+     "sz": 42,
+     "o": 7
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "pound-banknote",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "1971: 100p = £1",
+     "x": 760,
+     "y": 750,
+     "w": 404,
+     "f": "GRN",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "Church",
+   "rc": "the King is head",
+   "ask": "{Question 4|Question four}. / Who is the HEAD / of the Church of ENGLAND?",
+   "card": "Who is head of the Church of England?",
+   "o": [
+    "The Pope",
+    "The King",
+    "The PM",
+    "The Mayor"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "The KING!",
+   "why": "Correct! HENRY the Eighth / started that. / But the SPIRITUAL leader / is the ARCHBISHOP / of CANTERBURY. / In {2026|twenty twenty-six}, / for the first time EVER, / she is a WOMAN: / SARAH MULLALLY. / Before that, / she was a NURSE!",
+   "trick": "King = head | Archbishop = leader",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles3"
+    },
+    {
+     "c": 0,
+     "l": "Head: the King",
+     "x": 300,
+     "y": 750,
+     "w": 382,
+     "f": "BLU",
+     "sz": 42
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "archb"
+    },
+    {
+     "c": 3,
+     "l": "Archbishop",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 7,
+     "x": 560,
+     "y": 380,
+     "s": 170,
+     "i": "sparkles",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "x": 560,
+     "y": 560,
+     "s": 150,
+     "i": "syringe",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Eid",
+   "rc": "end of Ramadan",
+   "ask": "{Question 5|Question five}. / {EID AL-FITR|Eed al Fitter} is a MUSLIM festival. / What does it celebrate?",
+   "card": "What does Eid al-Fitr celebrate?",
+   "o": [
+    "New Year",
+    "The end of Ramadan",
+    "Summer",
+    "A battle"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "The end of RAMADAN!",
+   "why": "{Eid MUBARAK|Eed Mubarak}, Raju! / During RAMADAN, / Muslims FAST for a month, / from dawn to SUNSET. / Then comes {EID|Eed}, / with PRAYERS, / new CLOTHES, / and lots of FOOD! / Also remember / {VAISAKHI|Vie-sah-kee}, in April, / a big SIKH festival.",
+   "trick": "Eid = end of Ramadan | Vaisakhi = Sikh",
+   "bg": [
+    "#2f3566",
+    "#4a4260"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 250,
+     "i": "crescent-moon",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "Eid",
+     "x": 300,
+     "y": 750,
+     "w": 168,
+     "f": "GRN",
+     "sz": 64
+    },
+    {
+     "c": 5,
+     "x": 540,
+     "y": 500,
+     "s": 230,
+     "i": "mosque",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 540,
+     "y": 700,
+     "s": 130,
+     "i": "pot-of-food",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 800,
+     "y": 530,
+     "s": 1.1,
+     "p": "sikh"
+    },
+    {
+     "c": 9,
+     "l": "Vaisakhi",
+     "x": 800,
+     "y": 750,
+     "w": 271,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1948",
+   "rc": "Windrush",
+   "ask": "{Question 6|Question six}. / In {1948|nineteen forty-eight}, / the ship EMPIRE WINDRUSH / brought people / from WHERE?",
+   "card": "The Windrush brought people from...?",
+   "o": [
+    "The Caribbean",
+    "The Moon",
+    "France",
+    "Canada"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "From FRANCE?",
+   "why": "Much further AWAY! / From the CARIBBEAN, / places like JAMAICA. / After the war, / Britain needed WORKERS. / They drove BUSES, / worked in HOSPITALS, / and built NEW lives. / We call them / the WINDRUSH generation.",
+   "trick": "1948 = Empire Windrush, Caribbean",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 330,
+     "i": "ship",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Windrush, 1948",
+     "x": 310,
+     "y": 750,
+     "w": 397,
+     "f": "RED",
+     "sz": 44
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 500,
+     "s": 290,
+     "o": 5,
+     "i": "desert-island",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Caribbean",
+     "x": 770,
+     "y": 750,
+     "w": 297,
+     "f": "GRN",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 670,
+     "y": 500,
+     "s": 200,
+     "i": "bus",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 880,
+     "y": 500,
+     "s": 200,
+     "i": "hospital",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "New lives",
+     "x": 770,
+     "y": 750,
+     "w": 297,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Thistle",
+   "rc": "Scotland",
+   "ask": "{Question 7|Question seven}. / Which FLOWER / is the symbol of SCOTLAND?",
+   "card": "What is Scotland's flower?",
+   "o": [
+    "The rose",
+    "The thistle",
+    "The daffodil",
+    "The cactus"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "The CACTUS?",
+   "why": "Close! It has SPIKES too! / It's the THISTLE. / LEGEND says VIKINGS came / at NIGHT, with bare FEET. / One stepped on a THISTLE. / OUCH! / The Scots woke UP, / and were SAVED! / ENGLAND has the rose, / WALES the daffodil, / Northern IRELAND / the shamrock.",
+   "trick": "Rose, thistle, daffodil, shamrock",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "cactus",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 500,
+     "s": 1,
+     "p": "thistle"
+    },
+    {
+     "c": 1,
+     "l": "Scotland",
+     "x": 300,
+     "y": 750,
+     "w": 271,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "o": 8,
+     "p": "viking"
+    },
+    {
+     "c": 4,
+     "x": 560,
+     "y": 600,
+     "s": 160,
+     "o": 8,
+     "i": "foot",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 560,
+     "y": 480,
+     "s": 0.75,
+     "p": "roseR"
+    },
+    {
+     "c": 9,
+     "x": 740,
+     "y": 490,
+     "s": 0.7,
+     "p": "daffodil"
+    },
+    {
+     "c": 10,
+     "x": 910,
+     "y": 490,
+     "s": 170,
+     "i": "shamrock",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Food",
+   "rc": "fish and chips",
+   "ask": "{Question 8|Question eight}. / FISH and CHIPS / was special in / WORLD WAR TWO. / Why?",
+   "card": "Why was fish and chips special in WW2?",
+   "o": [
+    "It was not rationed",
+    "It was banned",
+    "It was blue",
+    "It was gold"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "It was not RATIONED!",
+   "why": "Tasty answer! / Many foods were LIMITED, / but not fish and CHIPS. / JEWISH families helped / to bring FRIED FISH / to Britain. / More food for your TEST: / HAGGIS in Scotland, / Welsh CAKES in Wales, / and the big ULSTER FRY / in Northern IRELAND.",
+   "trick": "Haggis, Welsh cakes, Ulster fry",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 220,
+     "y": 500,
+     "s": 230,
+     "o": 6,
+     "i": "fish",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "x": 470,
+     "y": 500,
+     "s": 240,
+     "o": 6,
+     "i": "french-fries",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Never rationed!",
+     "x": 350,
+     "y": 750,
+     "w": 420,
+     "f": "GRN",
+     "sz": 44,
+     "o": 6
+    },
+    {
+     "c": 3,
+     "x": 790,
+     "y": 500,
+     "s": 220,
+     "o": 6,
+     "i": "fried-shrimp",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 250,
+     "y": 530,
+     "s": 0.8,
+     "p": "haggis"
+    },
+    {
+     "c": 7,
+     "l": "Scotland",
+     "x": 250,
+     "y": 750,
+     "w": 237,
+     "f": "BLU",
+     "sz": 40
+    },
+    {
+     "c": 8,
+     "x": 540,
+     "y": 500,
+     "s": 200,
+     "i": "cookie",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Wales",
+     "x": 540,
+     "y": 750,
+     "w": 172,
+     "f": "GRN",
+     "sz": 40
+    },
+    {
+     "c": 9,
+     "x": 830,
+     "y": 500,
+     "s": 230,
+     "i": "cooking",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "N. Ireland",
+     "x": 830,
+     "y": 750,
+     "w": 280,
+     "f": "RED",
+     "sz": 40
+    }
+   ]
+  },
+  {
+   "yr": "TV licence",
+   "rc": "pays for the BBC",
+   "ask": "{Question 9|Question nine}. / You want to watch / LIVE {TV|T.V.}. / What do you NEED?",
+   "card": "What do you need for live TV?",
+   "o": [
+    "A TV licence",
+    "A passport",
+    "A ticket",
+    "A big sofa"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "A big SOFA!",
+   "why": "And SNACKS! / But the LAW says / a {TV|T.V.} LICENCE. / You need it / for LIVE {TV|T.V.} / on ANY channel, / and for / {BBC|B.B.C.} iPLAYER. / The money pays / for the {BBC|B.B.C.}. / No licence? / You can get a big FINE!",
+   "trick": "Live TV or iPlayer = TV licence",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "couch-and-lamp",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 300,
+     "y": 500,
+     "s": 310,
+     "i": "television",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "Live TV",
+     "x": 300,
+     "y": 750,
+     "w": 245,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 500,
+     "s": 260,
+     "o": 10,
+     "i": "page-with-curl",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "TV licence",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 500,
+     "s": 260,
+     "i": "money-with-wings",
+     "m": "bob"
+    },
+    {
+     "c": 11,
+     "l": "Fine!",
+     "x": 770,
+     "y": 750,
+     "w": 194,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Dogs",
+   "rc": "name on collar",
+   "ask": "{Question 10|Question ten}. / What must a DOG wear / in a PUBLIC place?",
+   "card": "What must a dog wear in public?",
+   "o": [
+    "Shoes",
+    "A collar with address",
+    "A tie",
+    "Sunglasses"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "SUNGLASSES!",
+   "why": "Very COOL, but no! / A COLLAR, / with the OWNER'S / name and ADDRESS. / It's the LAW. / And you must CLEAN UP / after your dog. / If your pet is SICK, / go to a VET. / The {PDSA|P.D.S.A.} charity / can help / if you have little MONEY.",
+   "trick": "Dog collar = owner's name + address",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "sunglasses",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 300,
+     "y": 500,
+     "s": 320,
+     "i": "dog",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Name + address",
+     "x": 310,
+     "y": 750,
+     "w": 397,
+     "f": "RED",
+     "sz": 44
+    },
+    {
+     "c": 5,
+     "x": 740,
+     "y": 500,
+     "s": 250,
+     "o": 7,
+     "i": "broom",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 500,
+     "s": 270,
+     "i": "hospital",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "l": "Vet / PDSA",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Alcohol",
+   "rc": "18 to buy",
+   "ask": "{Question 11|Question eleven}. / How OLD must you be / to BUY alcohol?",
+   "card": "How old to buy alcohol?",
+   "o": [
+    "14",
+    "16",
+    "18",
+    "21"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "{18|Eighteen}!",
+   "why": "Correct! / But here is a STRANGE rule. / In Great Britain, / at {16|sixteen} or {17|seventeen}, / you can DRINK / wine or BEER, / with a MEAL, / if an ADULT is with you. / But you can NOT buy it. / Not even / ONE little drop!",
+   "trick": "18 = buy | 16 with a meal + adult",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 280,
+     "i": "beer-mug",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "18 to buy",
+     "x": 300,
+     "y": 750,
+     "w": 336,
+     "f": "RED",
+     "sz": 56
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 500,
+     "s": 290,
+     "i": "fork-and-knife-with-plate",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "16-17: with a meal",
+     "x": 750,
+     "y": 750,
+     "w": 453,
+     "f": "BLU",
+     "sz": 40
+    },
+    {
+     "c": 7,
+     "l": "+ an adult",
+     "x": 770,
+     "y": 340,
+     "w": 302,
+     "f": "GRN",
+     "sz": 44
+    }
+   ]
+  },
+  {
+   "yr": "Mothers",
+   "rc": "before Easter",
+   "ask": "Last question. / When is MOTHERING SUNDAY?",
+   "card": "When is Mothering Sunday?",
+   "o": [
+    "Before Easter",
+    "In December",
+    "On Halloween",
+    "Every Sunday"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "EVERY Sunday, says my MUM!",
+   "why": "Your mum is RIGHT! / But the special day / is three weeks / before EASTER. / Long ago, SERVANTS / got the day OFF, / to go HOME / and see their MOTHERS. / Today we give / cards and FLOWERS. / Did you CALL your mum?",
+   "trick": "3 weeks before Easter",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "ladyR"
+    },
+    {
+     "c": 0,
+     "l": "Mum",
+     "x": 300,
+     "y": 750,
+     "w": 142,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "3 weeks before Easter",
+     "x": 720,
+     "y": 420,
+     "w": 495,
+     "f": "BLU",
+     "sz": 38,
+     "o": 4
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 570,
+     "s": 220,
+     "o": 4,
+     "i": "hatching-chick",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "o": 8,
+     "p": "servant"
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 500,
+     "s": 280,
+     "i": "bouquet",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "x": 540,
+     "y": 430,
+     "s": 150,
+     "i": "telephone-receiver",
+     "m": "bob"
+    }
+   ]
+  }
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "The BIGGEST population!",
+   "It's ENGLAND!",
+   "busts-in-silhouette",
+   "Biggest"
+  ],
+  [
+   "The year {1971|nineteen seventy-one}!",
+   "A hundred PENCE in a pound!",
+   "coin",
+   "1971"
+  ],
+  [
+   "The ship WINDRUSH!",
+   "People from the CARIBBEAN!",
+   "ship",
+   "Windrush"
+  ],
+  [
+   "The end of RAMADAN!",
+   "It's EID!",
+   "crescent-moon",
+   "Ramadan ends"
+  ],
+  [
+   "The THISTLE!",
+   "SCOTLAND'S flower!",
+   "blossom",
+   "Thistle"
+  ],
+  [
+   "Haggis is SCOTTISH. Welsh CAKES?",
+   "They're from WALES!",
+   "cookie",
+   "Welsh cakes"
+  ],
+  [
+   "A dog's name and ADDRESS!",
+   "On the dog's COLLAR!",
+   "dog-face",
+   "Dog rule"
+  ],
+  [
+   "{18|Eighteen} years OLD!",
+   "You can buy ALCOHOL!",
+   "beer-mug",
+   "18"
+  ]
+ ]
+}

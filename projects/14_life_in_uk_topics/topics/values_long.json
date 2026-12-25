@@ -1,0 +1,997 @@
+{
+ "id": "values_long",
+ "wide": true,
+ "title": "BRITISH VALUES",
+ "thumb": "VALUES",
+ "sub": "12 questions about being a citizen",
+ "icons": [
+  "handshake",
+  "ballot-box-with-ballot",
+  "balance-scale",
+  "crown",
+  "speaking-head",
+  "scroll"
+ ],
+ "key": 0,
+ "bpm": 106,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, what are / BRITISH VALUES? / Drinking TEA?",
+  "Ha! Tea HELPS! / But there is MORE. / Freedom, fairness / and RESPECT. / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "Uncle, I PROMISE / to drink more TEA!",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / Good CITIZENS take a BREAK!"
+ ],
+ "outro": [
+  "I feel like a good CITIZEN!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / ARTS, BOOKS and MUSIC. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "Democracy",
+   "rc": "people choose",
+   "ask": "{Question 1|Question one}. / What does DEMOCRACY mean?",
+   "card": "What does democracy mean?",
+   "o": [
+    "The King decides",
+    "People choose leaders",
+    "The army rules",
+    "Nobody decides"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "The PEOPLE choose!",
+   "why": "Perfect! In a DEMOCRACY, / people VOTE / to choose their LEADERS. / It is one of the / FUNDAMENTAL principles / of British life. / You don't like / the GOVERNMENT? / You can VOTE them out!",
+   "trick": "Democracy = people choose leaders",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 290,
+     "i": "ballot-box-with-ballot",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 530,
+     "s": 0.8,
+     "p": "row1"
+    },
+    {
+     "c": 2,
+     "l": "We choose!",
+     "x": 760,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "A key principle",
+     "x": 300,
+     "y": 750,
+     "w": 453,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Rule of law",
+   "rc": "same for everyone",
+   "ask": "{Question 2|Question two}. / Who must OBEY the law?",
+   "card": "Who must obey the law?",
+   "o": [
+    "Everyone",
+    "Only visitors",
+    "Only drivers",
+    "Not the PM"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "Everyone, except / the PRIME MINISTER?",
+   "why": "No, no! EVERYONE must! / This is called / the RULE of LAW. / In {2023|twenty twenty-three}, / the police FINED / the PRIME MINISTER! / He did not wear / a SEAT BELT. / The law is the SAME / for ALL of us.",
+   "trick": "Rule of law = same law for everyone",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 340,
+     "o": 3,
+     "i": "balance-scale",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "pm"
+    },
+    {
+     "c": 3,
+     "l": "A Prime Minister",
+     "x": 300,
+     "y": 750,
+     "w": 479,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "police"
+    },
+    {
+     "c": 5,
+     "l": "FINED! 2023",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Liberty",
+   "rc": "Speakers' Corner",
+   "ask": "{Question 3|Question three}. / In London's HYDE PARK, / where can ANYONE / make a SPEECH?",
+   "card": "Where can anyone make a speech?",
+   "o": [
+    "Speakers' Corner",
+    "The duck pond",
+    "Big Ben",
+    "The bus stop"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "At the DUCK POND?",
+   "why": "The ducks would LOVE it! / But it's SPEAKERS' CORNER. / Since {1872|eighteen seventy-two}, / people stand there / and say what they THINK. / FREE SPEECH is part of / individual LIBERTY. / But you must stay / inside the LAW, / and never spread HATE.",
+   "trick": "Speakers' Corner = free speech, 1872",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "duck",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "manT"
+    },
+    {
+     "c": 3,
+     "x": 560,
+     "y": 430,
+     "s": 170,
+     "i": "speaking-head",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Since 1872",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 800,
+     "y": 530,
+     "s": 0.75,
+     "p": "row2"
+    },
+    {
+     "c": 5,
+     "l": "Free speech",
+     "x": 790,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Tolerance",
+   "rc": "respect all faiths",
+   "ask": "{Question 4|Question four}. / Who chooses / your RELIGION in the {UK|U.K.}?",
+   "card": "Who chooses your religion?",
+   "o": [
+    "The King",
+    "You do",
+    "Your boss",
+    "Your neighbour"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "I do! It's MY choice!",
+   "why": "Exactly right! / You can follow / ANY religion, / or NO religion at all. / And you must RESPECT / what other people believe. / This is called TOLERANCE. / Different FAITHS, / living side by SIDE.",
+   "trick": "Tolerance = respect all beliefs",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 2,
+     "x": 200,
+     "y": 500,
+     "s": 190,
+     "i": "church",
+     "m": "bob"
+    },
+    {
+     "c": 2.2,
+     "x": 425,
+     "y": 500,
+     "s": 190,
+     "i": "mosque",
+     "m": "bob"
+    },
+    {
+     "c": 2.4,
+     "x": 650,
+     "y": 500,
+     "s": 190,
+     "i": "hindu-temple",
+     "m": "bob"
+    },
+    {
+     "c": 2.6,
+     "x": 875,
+     "y": 500,
+     "s": 190,
+     "i": "synagogue",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Your choice!",
+     "x": 540,
+     "y": 750,
+     "w": 375,
+     "f": "GRN",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "Tolerance",
+     "x": 540,
+     "y": 750,
+     "w": 297,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Neighbour",
+   "rc": "join the community",
+   "ask": "{Question 5|Question five}. / A good NEIGHBOUR / puts the BINS out. / WHEN?",
+   "card": "When should you put the bins out?",
+   "o": [
+    "On the right day",
+    "Every night",
+    "Once a year",
+    "Never"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "Once a YEAR?",
+   "why": "Oh no, the SMELL! / Put them out only / on the day they are COLLECTED. / It sounds SMALL, / but your BOOK talks about / being a good NEIGHBOUR. / Say HELLO, / keep your street CLEAN, / and join in with / COMMUNITY life.",
+   "trick": "Good neighbour = join in, keep it clean",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 280,
+     "i": "wastebasket",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "x": 520,
+     "y": 500,
+     "s": 150,
+     "o": 1,
+     "i": "nose",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 250,
+     "o": 4,
+     "i": "calendar",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Right day!",
+     "x": 760,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 6,
+     "x": 680,
+     "y": 500,
+     "s": 190,
+     "i": "waving-hand",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 880,
+     "y": 500,
+     "s": 200,
+     "i": "broom",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Oath",
+   "rc": "loyal to the King",
+   "ask": "{Question 6|Question six}. / At a CITIZENSHIP ceremony, / you promise to be LOYAL. / To WHOM?",
+   "card": "At the ceremony, you are loyal to...?",
+   "o": [
+    "The Mayor",
+    "The King",
+    "Your teacher",
+    "The bus driver"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "To the KING!",
+   "why": "Yes! ADULTS make / an OATH to the King. / If you don't want / to swear by GOD, / you can AFFIRM instead. / Then you PLEDGE / to respect the {UK's|U.K.'s} / rights, freedoms and LAWS. / And then you get / your CERTIFICATE!",
+   "trick": "Oath to the King + pledge to the UK",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles3"
+    },
+    {
+     "c": 1,
+     "l": "The King",
+     "x": 300,
+     "y": 750,
+     "w": 271,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 260,
+     "o": 5,
+     "i": "raising-hands",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 1.7,
+     "o": 8,
+     "p": "flagGB"
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "l": "Citizen!",
+     "x": 760,
+     "y": 750,
+     "w": 271,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "18 to 64",
+   "rc": "who takes the test",
+   "ask": "{Question 7|Question seven}. / WHO must take / the Life in the {UK|U.K.} test?",
+   "card": "Who must take the test?",
+   "o": [
+    "Ages 18 to 64",
+    "Everyone",
+    "Only children",
+    "Ages 5 to 99"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "EVERYONE?",
+   "why": "Not your GRANDMA! / If you want to SETTLE here, / or become a CITIZEN, / you usually need it / from {18|eighteen} to {64|sixty-four}. / Children do NOT, / and people / over {65|sixty-five} do NOT. / Some long ILLNESSES / can also excuse you.",
+   "trick": "Ages 18 to 64 take the test",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "old-woman",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 300,
+     "y": 500,
+     "s": 270,
+     "i": "memo",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "18 to 64",
+     "x": 300,
+     "y": 750,
+     "w": 340,
+     "f": "GRN",
+     "sz": 64
+    },
+    {
+     "c": 5,
+     "x": 660,
+     "y": 500,
+     "s": 190,
+     "i": "child",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 870,
+     "y": 500,
+     "s": 190,
+     "i": "old-man",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "No test",
+     "x": 770,
+     "y": 750,
+     "w": 245,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Pass mark",
+   "rc": "18 out of 24",
+   "ask": "{Question 8|Question eight}. / The real test has / {24|twenty-four} questions. / How many must be RIGHT?",
+   "card": "How many must be right to pass?",
+   "o": [
+    "12",
+    "15",
+    "18",
+    "24"
+   ],
+   "c": 2,
+   "p": 3,
+   "say": "ALL of them?",
+   "why": "Breathe, Raju, BREATHE! / You need / {75%|seventy-five per cent}. / That is {18|eighteen} / out of {24|twenty-four}. / You have / {45|forty-five} MINUTES. / So you can get / SIX wrong, / and still PASS!",
+   "trick": "18 / 24 = pass, in 45 minutes",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 2,
+     "i": "dizzy-face",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "75%",
+     "x": 290,
+     "y": 500,
+     "w": 242,
+     "f": "BLU",
+     "sz": 110
+    },
+    {
+     "c": 3,
+     "l": "18 / 24",
+     "x": 290,
+     "y": 650,
+     "w": 366,
+     "f": "GRN",
+     "sz": 80
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 500,
+     "s": 280,
+     "o": 8,
+     "i": "stopwatch",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "45 minutes",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "INK",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 500,
+     "s": 290,
+     "i": "trophy",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1745",
+   "rc": "God Save the King",
+   "ask": "{Question 9|Question nine}. / What is the {UK's|U.K.'s} / NATIONAL ANTHEM?",
+   "card": "What is the national anthem?",
+   "o": [
+    "God Save the King",
+    "Rule, Britannia!",
+    "Happy Birthday",
+    "Auld Lang Syne"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "HAPPY BIRTHDAY?",
+   "why": "Only on the King's BIRTHDAY! / It's GOD SAVE THE KING. / People sang it / in London in {1745|seventeen forty-five}. / When a QUEEN rules, / we sing, / God save the QUEEN. / The WORD changes, / the TUNE stays the same.",
+   "trick": "1745 = God Save the King in London",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "birthday-cake",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles3"
+    },
+    {
+     "c": 1,
+     "l": "King",
+     "x": 300,
+     "y": 750,
+     "w": 168,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 540,
+     "y": 430,
+     "s": 170,
+     "i": "musical-notes",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "1745",
+     "x": 540,
+     "y": 620,
+     "w": 185,
+     "f": "RED",
+     "sz": 56
+    },
+    {
+     "c": 4,
+     "x": 790,
+     "y": 530,
+     "s": 1.1,
+     "p": "liz2"
+    },
+    {
+     "c": 4,
+     "l": "Queen",
+     "x": 790,
+     "y": 750,
+     "w": 194,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "2010",
+   "rc": "Equality Act",
+   "ask": "{Question 10|Question ten}. / Can a BOSS say no to you / because of your RELIGION?",
+   "card": "Can a boss reject you for your religion?",
+   "o": [
+    "Yes, always",
+    "No, it's illegal",
+    "Only in winter",
+    "Only in London"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "No! That's ILLEGAL!",
+   "why": "Well said! / The EQUALITY ACT / of {2010|twenty ten} protects you. / It covers RACE, / RELIGION and AGE, / DISABILITY and SEX. / MEN and WOMEN / have EQUAL rights, / at home and at WORK.",
+   "trick": "2010 = the Equality Act",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 540,
+     "y": 500,
+     "s": 320,
+     "o": 3,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Equality Act 2010",
+     "x": 540,
+     "y": 750,
+     "w": 505,
+     "f": "BLU",
+     "sz": 48,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 300,
+     "y": 530,
+     "s": 1.1,
+     "p": "ladyR"
+    },
+    {
+     "c": 3.3,
+     "x": 780,
+     "y": 530,
+     "s": 1.1,
+     "p": "manT"
+    },
+    {
+     "c": 6,
+     "x": 540,
+     "y": 430,
+     "s": 200,
+     "i": "balance-scale",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Equal rights",
+     "x": 540,
+     "y": 750,
+     "w": 375,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1606",
+   "rc": "flag without Wales",
+   "ask": "{Question 11|Question eleven}. / Which country is NOT / on the UNION FLAG?",
+   "card": "Which country is not on the Union Flag?",
+   "o": [
+    "England",
+    "Scotland",
+    "Wales",
+    "N. Ireland"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "Where is the WELSH dragon?",
+   "why": "Good EYES! It's not there! / The first UNION FLAG / was made in {1606|sixteen oh six}. / WALES was already / joined with ENGLAND. / So the flag shows / the crosses of Saint GEORGE, / Saint ANDREW, / and Saint PATRICK. / The poor DRAGON / had to wait OUTSIDE!",
+   "trick": "Union Flag = no Welsh dragon",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 300,
+     "y": 480,
+     "s": 2.1,
+     "p": "flagGB"
+    },
+    {
+     "c": 2,
+     "l": "1606",
+     "x": 300,
+     "y": 680,
+     "w": 194,
+     "f": "RED",
+     "sz": 60
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 480,
+     "s": 1.7,
+     "o": 6,
+     "p": "flagWal"
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 400,
+     "s": 1.2,
+     "o": 9,
+     "p": "flagE"
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 580,
+     "s": 1.2,
+     "o": 9,
+     "p": "flagS"
+    },
+    {
+     "c": 9,
+     "x": 780,
+     "y": 500,
+     "s": 280,
+     "i": "dragon",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "Outside!",
+     "x": 780,
+     "y": 750,
+     "w": 271,
+     "f": "INK",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "UK or GB",
+   "rc": "add N. Ireland",
+   "ask": "Last question. / Great Britain, plus WHAT, / makes the {UK|U.K.}?",
+   "card": "Great Britain + ? = the UK",
+   "o": [
+    "France",
+    "Northern Ireland",
+    "Isle of Man",
+    "Jersey"
+   ],
+   "c": 1,
+   "p": 2,
+   "say": "The ISLE OF MAN?",
+   "why": "So many people say that! / GREAT BRITAIN is / ENGLAND, SCOTLAND / and WALES. / Add Northern IRELAND, / and you get / the UNITED KINGDOM. / The Isle of Man / is very CLOSE, / but it is NOT / in the {UK|U.K.}.",
+   "trick": "GB + Northern Ireland = UK",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 2,
+     "x": 190,
+     "y": 400,
+     "s": 1,
+     "o": 7,
+     "p": "flagE"
+    },
+    {
+     "c": 2.4,
+     "x": 420,
+     "y": 400,
+     "s": 1,
+     "o": 7,
+     "p": "flagS"
+    },
+    {
+     "c": 3,
+     "x": 305,
+     "y": 540,
+     "s": 1,
+     "o": 7,
+     "p": "flagWal"
+    },
+    {
+     "c": 1,
+     "l": "Great Britain",
+     "x": 305,
+     "y": 680,
+     "w": 373,
+     "f": "BLU",
+     "sz": 44,
+     "o": 7
+    },
+    {
+     "c": 4,
+     "x": 650,
+     "y": 460,
+     "s": 170,
+     "o": 7,
+     "i": "shamrock",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "+ N. Ireland",
+     "x": 640,
+     "y": 600,
+     "w": 310,
+     "f": "GRN",
+     "sz": 38,
+     "o": 7
+    },
+    {
+     "c": 6,
+     "x": 890,
+     "y": 470,
+     "s": 1.1,
+     "p": "flagGB"
+    },
+    {
+     "c": 6,
+     "l": "= UK",
+     "x": 900,
+     "y": 600,
+     "w": 185,
+     "f": "RED",
+     "sz": 56
+    },
+    {
+     "c": 7,
+     "x": 350,
+     "y": 500,
+     "s": 280,
+     "i": "desert-island",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Isle of Man",
+     "x": 350,
+     "y": 750,
+     "w": 349,
+     "f": "INK",
+     "sz": 48
+    }
+   ]
+  }
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "We VOTE for our leaders!",
+   "It's DEMOCRACY!",
+   "ballot-box-with-ballot",
+   "We vote"
+  ],
+  [
+   "The law is the SAME for all!",
+   "The RULE of LAW!",
+   "balance-scale",
+   "Same law"
+  ],
+  [
+   "The year {1872|eighteen seventy-two}!",
+   "SPEAKERS' CORNER!",
+   "speaking-head",
+   "1872"
+  ],
+  [
+   "{18|Eighteen} out of {24|twenty-four}!",
+   "That's a PASS!",
+   "trophy",
+   "18 / 24"
+  ],
+  [
+   "{45|Forty-five} MINUTES!",
+   "The time for the TEST!",
+   "stopwatch",
+   "45 min"
+  ],
+  [
+   "The year {1745|seventeen forty-five}!",
+   "GOD Save the King!",
+   "musical-notes",
+   "1745"
+  ],
+  [
+   "No DRAGON on the flag!",
+   "It's WALES!",
+   "dragon",
+   "No dragon"
+  ],
+  [
+   "Great Britain, plus Northern IRELAND!",
+   "The UNITED KINGDOM!",
+   "handshake",
+   "GB + NI"
+  ]
+ ]
+}

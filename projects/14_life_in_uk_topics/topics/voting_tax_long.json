@@ -1,0 +1,1130 @@
+{
+ "id": "voting_tax_long",
+ "wide": true,
+ "title": "VOTING & TAX",
+ "thumb": "VOTE & TAX",
+ "sub": "12 questions for daily life",
+ "icons": [
+  "ballot-box-with-ballot",
+  "pound-banknote",
+  "automobile",
+  "dog-face",
+  "memo",
+  "drop-of-blood"
+ ],
+ "key": 2,
+ "bpm": 110,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, a letter from / the TAX office! / HELP!",
+  "Don't PANIC, Raju! / VOTING, tax, / DRIVING and helping others. / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "Uncle, is there TAX / on my TEA?",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / Drink it before they ASK!"
+ ],
+ "outro": [
+  "I will VOTE, pay and HELP!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / the {UK|U.K.} and the WORLD. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "Age 18",
+   "rc": "general election",
+   "ask": "{Question 1|Question one}. / How OLD must you be / to VOTE in a / GENERAL election?",
+   "card": "How old to vote in a general election?",
+   "o": [
+    "16",
+    "17",
+    "18",
+    "21"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "{17|Seventeen}?",
+   "why": "Not YET! It's {18|eighteen}. / But in SCOTLAND / and WALES, / you can vote at {16|sixteen} / for their OWN parliaments. / And WATCH OUT! / A new LAW may make it / {16|sixteen} for EVERYONE. / So check the NEWS / before your test.",
+   "trick": "General election = 18 (check news)",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 500,
+     "s": 280,
+     "i": "ballot-box-with-ballot",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "UK: 18",
+     "x": 300,
+     "y": 750,
+     "w": 245,
+     "f": "RED",
+     "sz": 56
+    },
+    {
+     "c": 1,
+     "x": 650,
+     "y": 460,
+     "s": 1.1,
+     "o": 6,
+     "p": "flagS"
+    },
+    {
+     "c": 2,
+     "x": 880,
+     "y": 460,
+     "s": 1.1,
+     "o": 6,
+     "p": "flagWal"
+    },
+    {
+     "c": 3,
+     "l": "16 for their own",
+     "x": 765,
+     "y": 630,
+     "w": 410,
+     "f": "BLU",
+     "sz": 40,
+     "o": 6
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 500,
+     "s": 280,
+     "i": "newspaper",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Check the news!",
+     "x": 770,
+     "y": 750,
+     "w": 404,
+     "f": "GRN",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "Register",
+   "rc": "then you can vote",
+   "ask": "{Question 2|Question two}. / What must you do BEFORE / you can VOTE?",
+   "card": "What must you do before you can vote?",
+   "o": [
+    "Register",
+    "Pay £10",
+    "Win a race",
+    "Shave"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "SHAVE my beard?",
+   "why": "The beard can STAY! / You must REGISTER. / Your name goes / on the {ELECTORAL|electoral} register. / It's FREE. / You can do it ONLINE, / in five MINUTES. / In Northern IRELAND, / there is a / separate SYSTEM.",
+   "trick": "Register first, then vote",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 260,
+     "o": 1,
+     "i": "razor",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 500,
+     "s": 280,
+     "i": "memo",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Electoral register",
+     "x": 315,
+     "y": 750,
+     "w": 433,
+     "f": "BLU",
+     "sz": 38
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 500,
+     "s": 280,
+     "i": "laptop",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "Free, 5 minutes",
+     "x": 760,
+     "y": 750,
+     "w": 404,
+     "f": "GRN",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "Photo ID",
+   "rc": "to vote in person",
+   "ask": "{Question 3|Question three}. / What must you SHOW / at a POLLING station / in ENGLAND?",
+   "card": "What to show at a polling station?",
+   "o": [
+    "Photo ID",
+    "A bank card",
+    "Your muscles",
+    "A love letter"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "My MUSCLES!",
+   "why": "Very STRONG, but no! / You need / PHOTO {ID|I.D.}. / Your PASSPORT, for example, / or your DRIVING licence. / You don't HAVE one? / Ask for a FREE / Voter Authority CERTIFICATE. / Then make your X / on the PAPER.",
+   "trick": "Voting in person = photo ID",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "flexed-biceps",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 290,
+     "y": 530,
+     "s": 1.35,
+     "p": "idcard"
+    },
+    {
+     "c": 2,
+     "l": "Photo ID",
+     "x": 300,
+     "y": 750,
+     "w": 271,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 500,
+     "s": 250,
+     "o": 6,
+     "i": "passport-control",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 500,
+     "s": 260,
+     "o": 8,
+     "i": "page-with-curl",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Free certificate",
+     "x": 765,
+     "y": 750,
+     "w": 427,
+     "f": "GRN",
+     "sz": 42,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 500,
+     "s": 290,
+     "i": "ballot-box-with-ballot",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1872",
+   "rc": "secret ballot",
+   "ask": "{Question 4|Question four}. / Can your BOSS ask / to SEE your vote?",
+   "card": "Can your boss ask to see your vote?",
+   "o": [
+    "No, it's secret",
+    "Yes, always",
+    "Only on Friday",
+    "If he pays"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "He is the BOSS, so YES?",
+   "why": "NO! Your vote is SECRET! / Before {1872|eighteen seventy-two}, / people voted ALOUD! / Your boss could HEAR you. / Then came / the SECRET ballot. / In the town of PONTEFRACT, / they closed the BOX / with a SWEET-factory stamp! / It showed a CASTLE.",
+   "trick": "1872 = the secret ballot",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 500,
+     "s": 280,
+     "i": "shushing-face",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "Secret!",
+     "x": 300,
+     "y": 750,
+     "w": 245,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 500,
+     "s": 260,
+     "o": 4,
+     "i": "speaking-head",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 500,
+     "s": 280,
+     "o": 8,
+     "i": "ballot-box-with-ballot",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "1872",
+     "x": 770,
+     "y": 750,
+     "w": 202,
+     "f": "BLU",
+     "sz": 64,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 1.15,
+     "p": "seal"
+    },
+    {
+     "c": 9,
+     "l": "Pontefract",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Income tax",
+   "rc": "collected by HMRC",
+   "ask": "{Question 5|Question five}. / INCOME TAX began / in {1799|seventeen ninety-nine}. / WHY?",
+   "card": "Why did income tax begin in 1799?",
+   "o": [
+    "To pay for a war",
+    "To buy a castle",
+    "For free tea",
+    "As a joke"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "As a JOKE!",
+   "why": "Nobody LAUGHED! / It was to pay / for a WAR with FRANCE. / They said / it was only TEMPORARY! / Today it pays for SCHOOLS, / roads and the POLICE. / If you have a JOB, / it's usually taken / from your PAY. / {HMRC|H.M.R.C.} collects it.",
+   "trick": "Income tax: HMRC collects it",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "rolling-on-the-floor-laughing",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 500,
+     "s": 250,
+     "i": "crossed-swords",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "1799: war",
+     "x": 300,
+     "y": 750,
+     "w": 297,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 500,
+     "s": 240,
+     "o": 5,
+     "i": "hourglass-not-done",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 650,
+     "y": 500,
+     "s": 190,
+     "o": 7,
+     "i": "school",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 880,
+     "y": 500,
+     "s": 190,
+     "o": 7,
+     "i": "police-car",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 500,
+     "s": 280,
+     "i": "money-with-wings",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "HMRC",
+     "x": 770,
+     "y": 750,
+     "w": 194,
+     "f": "BLU",
+     "sz": 60
+    }
+   ]
+  },
+  {
+   "yr": "NI number",
+   "rc": "for work and pension",
+   "ask": "{Question 6|Question six}. / Which NUMBER do you need / to WORK in the {UK|U.K.}?",
+   "card": "Which number do you need for work?",
+   "o": [
+    "National Insurance",
+    "Lucky number",
+    "Shoe size",
+    "Bus number"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "My LUCKY number, SEVEN!",
+   "why": "You'll need MORE digits! / It's your / National INSURANCE number. / The money helps to pay for / the State PENSION, / some BENEFITS, / and the {NHS|N.H.S.}. / It's YOURS for life. / Never let ANYONE / use your number!",
+   "trick": "NI number = work, pension, benefits",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "slot-machine",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 540,
+     "y": 470,
+     "s": 1.7,
+     "o": 4,
+     "p": "nicard"
+    },
+    {
+     "c": 2,
+     "l": "National Insurance number",
+     "x": 540,
+     "y": 750,
+     "w": 712,
+     "f": "BLU",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 250,
+     "y": 500,
+     "s": 200,
+     "i": "old-woman",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "Pension",
+     "x": 250,
+     "y": 750,
+     "w": 223,
+     "f": "RED",
+     "sz": 42
+    },
+    {
+     "c": 5,
+     "x": 540,
+     "y": 500,
+     "s": 200,
+     "i": "money-bag",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "Benefits",
+     "x": 540,
+     "y": 750,
+     "w": 245,
+     "f": "BLU",
+     "sz": 42
+    },
+    {
+     "c": 6,
+     "x": 830,
+     "y": 500,
+     "s": 200,
+     "i": "hospital",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "NHS",
+     "x": 830,
+     "y": 750,
+     "w": 132,
+     "f": "GRN",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "Council",
+   "rc": "local services",
+   "ask": "{Question 7|Question seven}. / WHO collects / your BINS?",
+   "card": "Who collects your bins?",
+   "o": [
+    "The King",
+    "The local council",
+    "The Army",
+    "The foxes"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "The FOXES!",
+   "why": "They certainly TRY! / It's your local COUNCIL. / It also looks after / LIBRARIES, / local ROADS, / and SOCIAL care. / You help to pay, / with COUNCIL tax. / You also VOTE / for your COUNCILLORS.",
+   "trick": "Council tax = local services",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "fox",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 220,
+     "y": 500,
+     "s": 200,
+     "i": "wastebasket",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Your council",
+     "x": 540,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 3,
+     "x": 540,
+     "y": 500,
+     "s": 200,
+     "i": "books",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 860,
+     "y": 500,
+     "s": 200,
+     "i": "motorway",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Council tax",
+     "x": 540,
+     "y": 750,
+     "w": 361,
+     "f": "RED",
+     "sz": 50
+    }
+   ]
+  },
+  {
+   "yr": "Age 17",
+   "rc": "to drive a car",
+   "ask": "{Question 8|Question eight}. / How OLD must you be / to drive a CAR?",
+   "card": "How old to drive a car?",
+   "o": [
+    "15",
+    "16",
+    "17",
+    "21"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "It's {17|seventeen}!",
+   "why": "Correct! First, / get a PROVISIONAL licence. / Put red {L|ell} PLATES / on the car. / Pass a THEORY test, / and then / a DRIVING test. / The car needs TAX, / and INSURANCE, / and everyone needs / a SEAT belt!",
+   "trick": "Drive a car = 17",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 500,
+     "s": 310,
+     "i": "automobile",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "17",
+     "x": 300,
+     "y": 750,
+     "w": 142,
+     "f": "RED",
+     "sz": 72
+    },
+    {
+     "c": 2,
+     "l": "L",
+     "x": 480,
+     "y": 330,
+     "w": 103,
+     "f": "RED",
+     "sz": 72
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 500,
+     "s": 250,
+     "o": 4,
+     "i": "page-with-curl",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 500,
+     "s": 250,
+     "o": 7,
+     "i": "laptop",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "2 tests",
+     "x": 770,
+     "y": 750,
+     "w": 245,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 500,
+     "s": 250,
+     "i": "shield",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Tax + insurance",
+     "x": 765,
+     "y": 750,
+     "w": 404,
+     "f": "GRN",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "MOT",
+   "rc": "car test, every year",
+   "ask": "{Question 9|Question nine}. / In Great BRITAIN, / your car needs an {MOT|M.O.T.} test / after how many YEARS?",
+   "card": "First MOT test after how many years?",
+   "o": [
+    "1 year",
+    "3 years",
+    "10 years",
+    "Never"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "NEVER! It's a GOOD car!",
+   "why": "Your car has no DOORS, Raju! / After THREE years, / a car needs an {MOT|M.O.T.}. / Then EVERY year. / In Northern IRELAND, / it starts after FOUR. / They check / the BRAKES, / the LIGHTS / and the TYRES.",
+   "trick": "MOT = after 3 years, then yearly",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 320,
+     "i": "automobile",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 500,
+     "s": 250,
+     "o": 4,
+     "i": "wrench",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "After 3 years",
+     "x": 310,
+     "y": 750,
+     "w": 401,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Then every year",
+     "x": 765,
+     "y": 750,
+     "w": 404,
+     "f": "BLU",
+     "sz": 42,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "l": "N. Ireland: 4",
+     "x": 765,
+     "y": 750,
+     "w": 401,
+     "f": "GRN",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 500,
+     "s": 220,
+     "i": "wheel",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 640,
+     "y": 350,
+     "s": 150,
+     "i": "light-bulb",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 880,
+     "y": 350,
+     "s": 150,
+     "i": "check-mark-button",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Give blood",
+   "rc": "from age 17",
+   "ask": "{Question 10|Question ten}. / How can one HOUR / of your time / save THREE lives?",
+   "card": "How can 1 hour save up to 3 lives?",
+   "o": [
+    "Give blood",
+    "Sing loudly",
+    "Sleep more",
+    "Eat cake"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "Sing very LOUDLY!",
+   "why": "That could HURT people! / GIVE BLOOD! / You can start / at {17|seventeen}. / One DONATION / can save up to / THREE lives. / You can also join / the ORGAN donor register, / or VOLUNTEER / for a CHARITY.",
+   "trick": "Give blood from 17, save 3 lives",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 500,
+     "s": 280,
+     "i": "drop-of-blood",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "From 17",
+     "x": 300,
+     "y": 750,
+     "w": 245,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 530,
+     "s": 0.85,
+     "o": 7,
+     "p": "row1"
+    },
+    {
+     "c": 6,
+     "l": "3 lives",
+     "x": 770,
+     "y": 750,
+     "w": 245,
+     "f": "GRN",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 500,
+     "s": 250,
+     "o": 9,
+     "i": "red-heart",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Organ donor",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 500,
+     "s": 270,
+     "i": "handshake",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "l": "Volunteer",
+     "x": 770,
+     "y": 750,
+     "w": 297,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1824",
+   "rc": "RSPCA for animals",
+   "ask": "{Question 11|Question eleven}. / The {RSPCA|R.S.P.C.A.} is a CHARITY. / WHO does it help?",
+   "card": "Who does the RSPCA help?",
+   "o": [
+    "Animals",
+    "Pilots",
+    "Bakers",
+    "Robots"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "It helps ANIMALS!",
+   "why": "Right! It began in {1824|eighteen twenty-four}, / in a COFFEE shop! / It's the OLDEST / animal charity / in the WORLD. / Other charities to KNOW: / AGE UK for older people, / CRISIS and SHELTER / for homeless PEOPLE.",
+   "trick": "1824 = the RSPCA, for animals",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 500,
+     "s": 290,
+     "i": "dog",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "RSPCA, 1824",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 500,
+     "s": 250,
+     "o": 3,
+     "i": "hot-beverage",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 500,
+     "s": 250,
+     "o": 5,
+     "i": "cat",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 650,
+     "y": 500,
+     "s": 190,
+     "i": "old-woman",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "Age UK",
+     "x": 650,
+     "y": 750,
+     "w": 194,
+     "f": "BLU",
+     "sz": 40
+    },
+    {
+     "c": 7,
+     "x": 890,
+     "y": 500,
+     "s": 190,
+     "i": "house",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Shelter",
+     "x": 890,
+     "y": 750,
+     "w": 215,
+     "f": "GRN",
+     "sz": 40
+    }
+   ]
+  },
+  {
+   "yr": "MP surgery",
+   "rc": "meet your MP",
+   "ask": "Last question. / Your {MP|M.P.} has a SURGERY / on Friday. / What HAPPENS there?",
+   "card": "What happens at an MP's surgery?",
+   "o": [
+    "An operation",
+    "You meet your MP",
+    "A haircut",
+    "A concert"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "An OPERATION! Oh no!",
+   "why": "Put your clothes back ON! / It's only a MEETING. / You tell your {MP|M.P.} / about your PROBLEM. / They can write a LETTER, / or ask questions / in PARLIAMENT. / You can also / WRITE or email. / It is FREE!",
+   "trick": "MP's surgery = a meeting",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 260,
+     "o": 1,
+     "i": "syringe",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "manT"
+    },
+    {
+     "c": 2,
+     "l": "Your MP",
+     "x": 300,
+     "y": 750,
+     "w": 245,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1.3,
+     "x": 770,
+     "y": 530,
+     "s": 0.85,
+     "o": 4,
+     "p": "row1"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 500,
+     "s": 250,
+     "o": 6,
+     "i": "envelope",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 500,
+     "s": 290,
+     "i": "classical-building",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "l": "Free!",
+     "x": 770,
+     "y": 750,
+     "w": 194,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  }
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "To vote, your NAME must be on it!",
+   "The ELECTORAL register!",
+   "memo",
+   "The list"
+  ],
+  [
+   "The year {1872|eighteen seventy-two}!",
+   "The SECRET ballot!",
+   "ballot-box-with-ballot",
+   "1872"
+  ],
+  [
+   "It collects your TAX!",
+   "It's {HMRC|H.M.R.C.}!",
+   "money-bag",
+   "Tax office"
+  ],
+  [
+   "One number for your whole WORKING life!",
+   "National INSURANCE!",
+   "identification-card",
+   "Your number"
+  ],
+  [
+   "It pays for your BINS and roads!",
+   "It's COUNCIL tax!",
+   "wastebasket",
+   "Bins"
+  ],
+  [
+   "{17|Seventeen} years OLD!",
+   "You can learn to DRIVE!",
+   "automobile",
+   "17"
+  ],
+  [
+   "A car's yearly TEST!",
+   "It's the {MOT|M.O.T.}!",
+   "wrench",
+   "Every year"
+  ],
+  [
+   "The year {1824|eighteen twenty-four}!",
+   "The {RSPCA|R.S.P.C.A.} for animals!",
+   "dog-face",
+   "1824"
+  ]
+ ]
+}

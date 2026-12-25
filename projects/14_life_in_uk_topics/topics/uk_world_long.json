@@ -1,0 +1,1037 @@
+{
+ "id": "uk_world_long",
+ "wide": true,
+ "title": "UK & THE WORLD",
+ "thumb": "THE WORLD",
+ "sub": "12 questions about friends abroad",
+ "icons": [
+  "globe-showing-europe-africa",
+  "handshake",
+  "penguin",
+  "airplane",
+  "crown",
+  "ship"
+ ],
+ "key": 4,
+ "bpm": 112,
+ "think": 3.0,
+ "lw": 235,
+ "intro": [
+  "Uncle, does the {UK|U.K.} / have any FRIENDS?",
+  "Ha! LOTS of them! / Today we travel / around the WORLD, / with {12|twelve} questions. / Got your PASSPORT? / Keep your own SCORE!"
+ ],
+ "half": [
+  "Uncle, are we THERE yet?",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / Our PLANE stops for tea!"
+ ],
+ "outro": [
+  "What a WONDERFUL trip!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / HISTORY, Part TWO. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "Commonwealth",
+   "rc": "56 countries",
+   "ask": "{Question 1|Question one}. / How many COUNTRIES are / in the COMMONWEALTH?",
+   "card": "How many countries in the Commonwealth?",
+   "o": [
+    "6",
+    "27",
+    "56",
+    "195"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "Twenty-SEVEN?",
+   "why": "Many, many MORE! / {56|Fifty-six} countries! / Like INDIA, CANADA, / and AUSTRALIA. / Most were once / in the British EMPIRE. / They JOIN by CHOICE. / KING CHARLES is the head, / but he has NO power / over them.",
+   "trick": "Commonwealth = 56 countries, by choice",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 320,
+     "o": 2,
+     "i": "globe-showing-asia-australia",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "56",
+     "x": 850,
+     "y": 520,
+     "w": 194,
+     "f": "RED",
+     "sz": 120,
+     "o": 2
+    },
+    {
+     "c": 2,
+     "x": 250,
+     "y": 460,
+     "s": 1.2,
+     "o": 6,
+     "p": "flagIN"
+    },
+    {
+     "c": 2.4,
+     "x": 540,
+     "y": 460,
+     "s": 1.3,
+     "o": 6,
+     "p": "flagCA"
+    },
+    {
+     "c": 3,
+     "x": 830,
+     "y": 460,
+     "s": 1.3,
+     "o": 6,
+     "p": "flagAU"
+    },
+    {
+     "c": 6,
+     "l": "Join by choice",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 500,
+     "s": 260,
+     "i": "handshake",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles3"
+    },
+    {
+     "c": 7,
+     "l": "Head",
+     "x": 300,
+     "y": 750,
+     "w": 168,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "The Games",
+   "rc": "every 4 years",
+   "ask": "{Question 2|Question two}. / How OFTEN are / the COMMONWEALTH GAMES?",
+   "card": "How often are the Commonwealth Games?",
+   "o": [
+    "Every year",
+    "Every 2 years",
+    "Every 4 years",
+    "Every 10 years"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "Every FOUR years!",
+   "why": "Like the OLYMPICS! / The first Games / were in CANADA, / in {1930|nineteen thirty}. / In {2026|twenty twenty-six}, / they were in GLASGOW, / in SCOTLAND. / It was the / {4th|fourth} time SCOTLAND / was the host!",
+   "trick": "Commonwealth Games = every 4 years",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 290,
+     "o": 1,
+     "i": "sports-medal",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 460,
+     "s": 1.3,
+     "p": "flagCA"
+    },
+    {
+     "c": 3,
+     "l": "1930",
+     "x": 300,
+     "y": 750,
+     "w": 202,
+     "f": "RED",
+     "sz": 64
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 460,
+     "s": 1.7,
+     "p": "flagS"
+    },
+    {
+     "c": 5,
+     "l": "Glasgow 2026",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 7,
+     "x": 540,
+     "y": 610,
+     "s": 170,
+     "i": "running-shoe",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "The UN",
+   "rc": "Security Council",
+   "ask": "{Question 3|Question three}. / WHERE did the UNITED NATIONS / hold its very first / big MEETING?",
+   "card": "Where was the UN's first big meeting?",
+   "o": [
+    "New York",
+    "Paris",
+    "London",
+    "The Moon"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "New YORK!",
+   "why": "That is its home NOW. / But in January {1946|nineteen forty-six}, / they met in LONDON! / The {UN|U.N.} wants PEACE, / after two WORLD WARS. / The {UK|U.K.} is one / of only FIVE / PERMANENT members / of the SECURITY Council.",
+   "trick": "UK = 1 of 5 permanent members",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 470,
+     "s": 1.7,
+     "p": "flagUN"
+    },
+    {
+     "c": 2,
+     "l": "London, 1946",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 500,
+     "s": 280,
+     "o": 5,
+     "i": "dove",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Peace",
+     "x": 770,
+     "y": 750,
+     "w": 194,
+     "f": "GRN",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 470,
+     "s": 1.7,
+     "p": "flagGB"
+    },
+    {
+     "c": 6,
+     "l": "1 of 5",
+     "x": 770,
+     "y": 750,
+     "w": 271,
+     "f": "BLU",
+     "sz": 64
+    }
+   ]
+  },
+  {
+   "yr": "NATO",
+   "rc": "attack on one",
+   "ask": "{Question 4|Question four}. / What is the PROMISE / of NATO countries?",
+   "card": "What do NATO countries promise?",
+   "o": [
+    "Free holidays",
+    "Defend each other",
+    "Same food",
+    "No borders"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "Free HOLIDAYS?",
+   "why": "I WISH! / They promise / to DEFEND each other. / An attack on ONE / is an attack on ALL. / NATO began in {1949|nineteen forty-nine}. / The {UK|U.K.} was there / from the START. / It's like having / {31|thirty-one} big BROTHERS!",
+   "trick": "NATO, 1949 = attack on one = on all",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "beach-with-umbrella",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 470,
+     "s": 1.7,
+     "p": "flagNATO"
+    },
+    {
+     "c": 5,
+     "l": "Since 1949",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 500,
+     "s": 290,
+     "o": 8,
+     "i": "shield",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "One = all",
+     "x": 770,
+     "y": 750,
+     "w": 297,
+     "f": "BLU",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 530,
+     "s": 0.8,
+     "p": "row3"
+    },
+    {
+     "c": 9,
+     "l": "Big brothers!",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "46 countries",
+   "rc": "Council of Europe",
+   "ask": "{Question 5|Question five}. / The COUNCIL of EUROPE. / Is the {UK|U.K.} a MEMBER?",
+   "card": "Is the UK in the Council of Europe?",
+   "o": [
+    "Yes",
+    "No, it left in 2020",
+    "Never",
+    "Only in summer"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "No! We left in {2020|twenty twenty}!",
+   "why": "That was the {EU|E.U.}! / CAREFUL, this is a TRAP! / The Council of Europe / is something ELSE. / It has / {46|forty-six} countries. / It protects / HUMAN RIGHTS. / The {UK|U.K.} helped / START it, in {1949|nineteen forty-nine}.",
+   "trick": "Council of Europe is NOT the EU",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 460,
+     "s": 1.6,
+     "p": "flagEU"
+    },
+    {
+     "c": 0,
+     "l": "The EU: left",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 500,
+     "s": 220,
+     "o": 2,
+     "i": "mouse-trap",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 500,
+     "s": 280,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "46 countries",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 7,
+     "l": "Human rights",
+     "x": 770,
+     "y": 330,
+     "w": 349,
+     "f": "GRN",
+     "sz": 44
+    }
+   ]
+  },
+  {
+   "yr": "2020",
+   "rc": "UK left the EU",
+   "ask": "{Question 6|Question six}. / In which year / did the {UK|U.K.} LEAVE / the European UNION?",
+   "card": "When did the UK leave the EU?",
+   "o": [
+    "1973",
+    "2016",
+    "2020",
+    "It never left"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "In {2016|twenty sixteen}!",
+   "why": "That was the VOTE! / In JUNE {2016|twenty sixteen}, / {52%|fifty-two per cent} / voted to LEAVE. / But LEAVING took / a long TIME. / The {UK|U.K.} left / on the {31st|thirty-first} of JANUARY, / {2020|twenty twenty}.",
+   "trick": "Vote 2016 | Left 31 January 2020",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 500,
+     "s": 280,
+     "i": "ballot-box-with-ballot",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Vote: June 2016",
+     "x": 310,
+     "y": 750,
+     "w": 404,
+     "f": "BLU",
+     "sz": 42
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 500,
+     "s": 260,
+     "o": 6,
+     "i": "hourglass-not-done",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 430,
+     "s": 1.6,
+     "p": "flagEU"
+    },
+    {
+     "c": 6.4,
+     "x": 770,
+     "y": 610,
+     "s": 150,
+     "i": "waving-hand",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Left: 31 Jan 2020",
+     "x": 740,
+     "y": 750,
+     "w": 450,
+     "f": "RED",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "Isle of Man",
+   "rc": "not in the UK",
+   "ask": "{Question 7|Question seven}. / Which of these is / NOT part of the {UK|U.K.}?",
+   "card": "Which is not part of the UK?",
+   "o": [
+    "Wales",
+    "Isle of Man",
+    "Cornwall",
+    "N. Ireland"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "The ISLE of MAN!",
+   "why": "You REMEMBERED! / The Isle of Man, / and the CHANNEL ISLANDS, / like JERSEY and GUERNSEY, / are CROWN dependencies. / The KING is head of state. / But they make / their own LAWS, / and have their own MONEY!",
+   "trick": "Crown dependencies = not in the UK",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 250,
+     "y": 500,
+     "s": 260,
+     "i": "desert-island",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Isle of Man",
+     "x": 240,
+     "y": 750,
+     "w": 302,
+     "f": "BLU",
+     "sz": 40
+    },
+    {
+     "c": 2,
+     "x": 560,
+     "y": 500,
+     "s": 260,
+     "i": "desert-island",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Channel Islands",
+     "x": 620,
+     "y": 750,
+     "w": 388,
+     "f": "GRN",
+     "sz": 40
+    },
+    {
+     "c": 5,
+     "x": 860,
+     "y": 500,
+     "s": 220,
+     "o": 7,
+     "i": "crown",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 860,
+     "y": 500,
+     "s": 230,
+     "o": 8,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 860,
+     "y": 500,
+     "s": 210,
+     "i": "coin",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Falklands",
+   "rc": "overseas territory",
+   "ask": "{Question 8|Question eight}. / Which British territory / has more PENGUINS / than PEOPLE?",
+   "card": "More penguins than people. Where?",
+   "o": [
+    "London Zoo",
+    "Falkland Islands",
+    "Jersey",
+    "Isle of Wight"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "London ZOO!",
+   "why": "Good guess! But it's / the FALKLAND ISLANDS, / near South AMERICA. / They are a British / OVERSEAS TERRITORY. / Another one is / Saint HELENA. / They are linked to the {UK|U.K.}, / but they are / NOT part of it.",
+   "trick": "Falklands = overseas territory",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 230,
+     "y": 500,
+     "s": 210,
+     "i": "penguin",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 440,
+     "y": 500,
+     "s": 250,
+     "i": "penguin",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 650,
+     "y": 500,
+     "s": 210,
+     "i": "penguin",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Falkland Islands",
+     "x": 440,
+     "y": 750,
+     "w": 479,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "x": 860,
+     "y": 500,
+     "s": 220,
+     "i": "desert-island",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "St Helena",
+     "x": 860,
+     "y": 750,
+     "w": 268,
+     "f": "GRN",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "1914-18",
+   "rc": "Indian soldiers",
+   "ask": "{Question 9|Question nine}. / Over a MILLION soldiers / came to help / in WORLD WAR ONE. / From WHICH country?",
+   "card": "Over a million soldiers came from...?",
+   "o": [
+    "India",
+    "Iceland",
+    "Spain",
+    "Brazil"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "From INDIA!",
+   "why": "Yes. BRAVE people. / They came from INDIA, / which then included / PAKISTAN and BANGLADESH. / They fought in FRANCE, / in AFRICA, / and in many other PLACES. / Soldiers came from / CANADA, AUSTRALIA / and the CARIBBEAN too. / We must never FORGET.",
+   "trick": "WW1 = over 1 million from India",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 260,
+     "y": 530,
+     "s": 1.1,
+     "p": "sepoy"
+    },
+    {
+     "c": 0.4,
+     "x": 540,
+     "y": 530,
+     "s": 1.1,
+     "p": "sepoy"
+    },
+    {
+     "c": 0.8,
+     "x": 820,
+     "y": 530,
+     "s": 1.1,
+     "p": "sepoy"
+    },
+    {
+     "c": 1,
+     "l": "Over 1,000,000",
+     "x": 540,
+     "y": 750,
+     "w": 487,
+     "f": "RED",
+     "sz": 56,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Canada, Australia, Caribbean",
+     "x": 540,
+     "y": 750,
+     "w": 729,
+     "f": "BLU",
+     "sz": 44,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 680,
+     "y": 400,
+     "s": 0.6,
+     "p": "poppy"
+    },
+    {
+     "c": 10,
+     "x": 400,
+     "y": 400,
+     "s": 0.6,
+     "p": "poppy"
+    }
+   ]
+  },
+  {
+   "yr": "Land border",
+   "rc": "with Ireland",
+   "ask": "{Question 10|Question ten}. / Which country / has a LAND BORDER / with the {UK|U.K.}?",
+   "card": "Which country has a land border with the UK?",
+   "o": [
+    "France",
+    "Republic of Ireland",
+    "Norway",
+    "Belgium"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "FRANCE?",
+   "why": "There's a lot of WATER there! / It's the Republic of IRELAND. / Its border is / with Northern IRELAND. / Once, ALL of Ireland / was in the {UK|U.K.}. / In {1922|nineteen twenty-two}, / most of it LEFT. / Northern Ireland STAYED.",
+   "trick": "1922 = Irish Free State leaves",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "water-wave",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 470,
+     "s": 1.7,
+     "p": "flagIE"
+    },
+    {
+     "c": 1,
+     "l": "Republic of Ireland",
+     "x": 300,
+     "y": 750,
+     "w": 454,
+     "f": "GRN",
+     "sz": 38
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 470,
+     "s": 1.7,
+     "p": "flagGB"
+    },
+    {
+     "c": 8,
+     "l": "N. Ireland: stayed",
+     "x": 775,
+     "y": 750,
+     "w": 453,
+     "f": "BLU",
+     "sz": 40
+    },
+    {
+     "c": 6,
+     "l": "1922",
+     "x": 540,
+     "y": 330,
+     "w": 194,
+     "f": "RED",
+     "sz": 60
+    }
+   ]
+  },
+  {
+   "yr": "1994",
+   "rc": "Channel Tunnel",
+   "ask": "{Question 11|Question eleven}. / How can you go / from ENGLAND to FRANCE / with DRY feet?",
+   "card": "How to reach France with dry feet?",
+   "o": [
+    "The Channel Tunnel",
+    "A long bridge",
+    "A big jump",
+    "Hadrian's Wall"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "One very big JUMP!",
+   "why": "And one very big SPLASH! / Take the CHANNEL TUNNEL. / It goes UNDER the sea! / They dug / from BOTH sides. / In December {1990|nineteen ninety}, / the workers MET, / in the MIDDLE, / and SHOOK hands! / Trains began / in {1994|nineteen ninety-four}.",
+   "trick": "1994 = the Channel Tunnel opened",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "sweat-droplets",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 540,
+     "y": 500,
+     "s": 1.05,
+     "p": "tunnel"
+    },
+    {
+     "c": 3,
+     "x": 170,
+     "y": 290,
+     "s": 0.8,
+     "p": "flagGB"
+    },
+    {
+     "c": 3.4,
+     "x": 900,
+     "y": 290,
+     "s": 0.9,
+     "p": "flagFR"
+    },
+    {
+     "c": 6,
+     "x": 540,
+     "y": 600,
+     "s": 170,
+     "o": 9,
+     "i": "handshake",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 540,
+     "y": 592,
+     "s": 170,
+     "i": "high-speed-train",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "1990: they met",
+     "x": 540,
+     "y": 400,
+     "w": 412,
+     "f": "BLU",
+     "sz": 46,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "1994: trains",
+     "x": 540,
+     "y": 400,
+     "w": 362,
+     "f": "RED",
+     "sz": 46
+    }
+   ]
+  },
+  {
+   "yr": "Longitude 0",
+   "rc": "Greenwich",
+   "ask": "Last question. / The line between / EAST and WEST / passes through WHERE?",
+   "card": "Where is the line between East and West?",
+   "o": [
+    "Greenwich",
+    "Oxford",
+    "Glasgow",
+    "My kitchen"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "Through my KITCHEN!",
+   "why": "Is that why it's so MESSY? / No, it's GREENWICH, / in LONDON. / In {1884|eighteen eighty-four}, / {25|twenty-five} nations met, / and most of them / chose this line. / Longitude ZERO. / Stand on it: / one foot in the EAST, / one foot in the WEST!",
+   "trick": "1884 = Greenwich, longitude 0",
+   "bg": [
+    "#2f3566",
+    "#4a4260"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "cooking",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 540,
+     "y": 520,
+     "s": 1,
+     "p": "meridian"
+    },
+    {
+     "c": 8,
+     "l": "West",
+     "x": 200,
+     "y": 520,
+     "w": 202,
+     "f": "BLU",
+     "sz": 64
+    },
+    {
+     "c": 8.4,
+     "l": "East",
+     "x": 890,
+     "y": 520,
+     "w": 202,
+     "f": "RED",
+     "sz": 64
+    },
+    {
+     "c": 3,
+     "l": "1884",
+     "x": 250,
+     "y": 330,
+     "w": 202,
+     "f": "YEL",
+     "sz": 64,
+     "o": 8
+    },
+    {
+     "c": 7,
+     "l": "Longitude 0",
+     "x": 810,
+     "y": 330,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48,
+     "o": 8
+    }
+   ]
+  }
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "{56|Fifty-six} COUNTRIES!",
+   "It's the COMMONWEALTH!",
+   "globe-showing-europe-africa",
+   "56"
+  ],
+  [
+   "Five PERMANENT members!",
+   "The {UN|U.N.} SECURITY Council!",
+   "handshake",
+   "5 members"
+  ],
+  [
+   "An attack on ONE is an attack on ALL!",
+   "It's NATO!",
+   "shield",
+   "All for one"
+  ],
+  [
+   "{46|Forty-six} countries, and HUMAN RIGHTS!",
+   "The COUNCIL of EUROPE!",
+   "scroll",
+   "46"
+  ],
+  [
+   "The year {2020|twenty twenty}!",
+   "The {UK|U.K.} left the {EU|E.U.}!",
+   "waving-hand",
+   "2020"
+  ],
+  [
+   "The ISLE of MAN!",
+   "A Crown DEPENDENCY!",
+   "crown",
+   "Isle of Man"
+  ],
+  [
+   "PENGUINS!",
+   "The FALKLAND Islands!",
+   "penguin",
+   "Penguins"
+  ],
+  [
+   "The year {1994|nineteen ninety-four}!",
+   "The CHANNEL TUNNEL opened!",
+   "high-speed-train",
+   "1994"
+  ]
+ ]
+}

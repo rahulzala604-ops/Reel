@@ -1,0 +1,1037 @@
+{
+ "id": "arts_long",
+ "wide": true,
+ "title": "ARTS & BOOKS",
+ "thumb": "ARTS",
+ "sub": "12 great artists and writers",
+ "icons": [
+  "open-book",
+  "performing-arts",
+  "artist-palette",
+  "musical-notes",
+  "guitar",
+  "clapper-board"
+ ],
+ "key": 2,
+ "bpm": 112,
+ "think": 3.0,
+ "lw": 165,
+ "intro": [
+  "Uncle, I only read / the MENU!",
+  "Then today is / your LUCKY day! / Books, plays, / PAINTINGS and MUSIC. / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "To be, or not to be... / HUNGRY!",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / Drink your TEA, Shakespeare!"
+ ],
+ "outro": [
+  "Now I read BOOKS, / not only menus!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / PEOPLE and DAILY LIFE. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "1564",
+   "rc": "Shakespeare",
+   "ask": "{Question 1|Question one}. / Where was / WILLIAM SHAKESPEARE born?",
+   "card": "Where was Shakespeare born?",
+   "o": [
+    "London",
+    "Stratford-upon-Avon",
+    "Edinburgh",
+    "Bath"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "In LONDON!",
+   "why": "He WORKED in London. / But he was BORN / in STRATFORD-upon-AVON, / in {1564|fifteen sixty-four}. / He wrote / about {37|thirty-seven} PLAYS, / like HAMLET, / and ROMEO and JULIET. / Many people say / he is the GREATEST / playwright of ALL time.",
+   "trick": "Shakespeare = Stratford, 1564",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "shakes"
+    },
+    {
+     "c": 1,
+     "l": "Shakespeare",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Stratford 1564",
+     "x": 760,
+     "y": 400,
+     "w": 397,
+     "f": "RED",
+     "sz": 44,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 500,
+     "s": 260,
+     "o": 6,
+     "i": "performing-arts",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 680,
+     "y": 500,
+     "s": 180,
+     "i": "skull",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 880,
+     "y": 500,
+     "s": 190,
+     "i": "red-heart",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1476",
+   "rc": "Canterbury Tales",
+   "ask": "{Question 2|Question two}. / The poet CHAUCER / wrote the CANTERBURY TALES. / Who tells the stories?",
+   "card": "Who tells the Canterbury Tales?",
+   "o": [
+    "Pilgrims",
+    "Pirates",
+    "Policemen",
+    "Penguins"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "PENGUINS!",
+   "why": "I would READ that book! / But they are PILGRIMS, / going to CANTERBURY. / The road is LONG, / so they tell STORIES. / Around {1476|fourteen seventy-six}, / WILLIAM CAXTON / PRINTED this book / on his new PRESS. / It was the first big book / printed in ENGLAND!",
+   "trick": "Chaucer = tales | Caxton = printing",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "penguin",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "chaucer"
+    },
+    {
+     "c": 1,
+     "l": "Chaucer",
+     "x": 300,
+     "y": 750,
+     "w": 245,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 530,
+     "s": 0.8,
+     "o": 6,
+     "p": "row1"
+    },
+    {
+     "c": 2,
+     "l": "Pilgrims",
+     "x": 760,
+     "y": 750,
+     "w": 271,
+     "f": "GRN",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 500,
+     "s": 300,
+     "i": "open-book",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Printed by Caxton",
+     "x": 740,
+     "y": 750,
+     "w": 450,
+     "f": "RED",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "1843",
+   "rc": "Dickens: Scrooge",
+   "ask": "{Question 3|Question three}. / SCROOGE is a very MEAN man. / Which book is he in?",
+   "card": "Scrooge is in which book?",
+   "o": [
+    "A Christmas Carol",
+    "Oliver Twist",
+    "Harry Potter",
+    "Hamlet"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "A CHRISTMAS Carol!",
+   "why": "Correct! CHARLES DICKENS / wrote it in {1843|eighteen forty-three}, / in about SIX weeks! / When he was a BOY, / his family had NO money. / He had to work / in a FACTORY. / So he wrote / about POOR people. / Today we still call / a mean person SCROOGE!",
+   "trick": "1843 = Dickens, A Christmas Carol",
+   "bg": [
+    "#2f3566",
+    "#4a4260"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "dickens"
+    },
+    {
+     "c": 0,
+     "l": "Dickens",
+     "x": 300,
+     "y": 750,
+     "w": 245,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 3,
+     "i": "christmas-tree",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "1843",
+     "x": 760,
+     "y": 750,
+     "w": 194,
+     "f": "RED",
+     "sz": 60,
+     "o": 3
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "o": 9,
+     "i": "factory",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "money-bag",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "Scrooge!",
+     "x": 760,
+     "y": 750,
+     "w": 271,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1813",
+   "rc": "Jane Austen",
+   "ask": "{Question 4|Question four}. / Who wrote / PRIDE and PREJUDICE?",
+   "card": "Who wrote Pride and Prejudice?",
+   "o": [
+    "Agatha Christie",
+    "Jane Austen",
+    "Queen Victoria",
+    "J.K. Rowling"
+   ],
+   "c": 1,
+   "p": 2,
+   "say": "QUEEN VICTORIA?",
+   "why": "She was too BUSY! / It was JANE AUSTEN, / in {1813|eighteen thirteen}. / But her NAME / was not on her FIRST book. / It only said, / by a LADY. / Today / EVERYONE knows her. / Look at a / {£10|ten-pound} NOTE!",
+   "trick": "1813 = Austen, Pride and Prejudice",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 530,
+     "s": 1.1,
+     "o": 1,
+     "p": "vic"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "austen"
+    },
+    {
+     "c": 1,
+     "l": "Jane Austen",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 500,
+     "s": 280,
+     "o": 7,
+     "i": "blue-book",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "By a Lady",
+     "x": 770,
+     "y": 750,
+     "w": 297,
+     "f": "RED",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 500,
+     "s": 300,
+     "i": "pound-banknote",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "l": "On the £10 note",
+     "x": 770,
+     "y": 750,
+     "w": 404,
+     "f": "GRN",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "1893",
+   "rc": "Sherlock Holmes",
+   "ask": "{Question 5|Question five}. / Who created the detective / SHERLOCK HOLMES?",
+   "card": "Who created Sherlock Holmes?",
+   "o": [
+    "Dr Watson",
+    "Arthur Conan Doyle",
+    "The police",
+    "Dickens"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "ARTHUR Conan Doyle!",
+   "why": "Brilliant, detective! / DOYLE was a doctor, / from EDINBURGH. / He got TIRED of Sherlock. / So in {1893|eighteen ninety-three}, / he KILLED him in a story! / Readers were FURIOUS. / Thousands stopped buying / the MAGAZINE. / So Doyle / brought Sherlock BACK!",
+   "trick": "Conan Doyle = Sherlock Holmes",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "o": 6,
+     "p": "holmes"
+    },
+    {
+     "c": 0,
+     "l": "Sherlock",
+     "x": 300,
+     "y": 750,
+     "w": 271,
+     "f": "BLU",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "o": 6,
+     "p": "doctor"
+    },
+    {
+     "c": 1,
+     "l": "Conan Doyle",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 9,
+     "i": "enraged-face",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "x": 540,
+     "y": 530,
+     "s": 1.1,
+     "p": "holmes"
+    },
+    {
+     "c": 10,
+     "l": "I'm back!",
+     "x": 540,
+     "y": 750,
+     "w": 297,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1952",
+   "rc": "The Mousetrap",
+   "ask": "{Question 6|Question six}. / The MOUSETRAP / is a very famous PLAY. / Why?",
+   "card": "Why is The Mousetrap famous?",
+   "o": [
+    "It has real mice",
+    "Longest-running show",
+    "It's very short",
+    "It's free"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "It has REAL MICE!",
+   "why": "Run, Raju, RUN! / No, it's a MURDER story, / by AGATHA CHRISTIE. / It opened in London / in {1952|nineteen fifty-two}, / and it is STILL running! / No show in London / has run LONGER. / Who is the KILLER? / They ask you / to keep it SECRET!",
+   "trick": "Mousetrap = London, since 1952",
+   "bg": [
+    "#2f3566",
+    "#4a4260"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "mouse-face",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 500,
+     "s": 280,
+     "i": "mouse-trap",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Agatha Christie",
+     "x": 300,
+     "y": 750,
+     "w": 404,
+     "f": "BLU",
+     "sz": 42
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 500,
+     "s": 270,
+     "o": 8,
+     "i": "performing-arts",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "Since 1952",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 500,
+     "s": 280,
+     "i": "shushing-face",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1727",
+   "rc": "Handel",
+   "ask": "{Question 7|Question seven}. / HANDEL wrote music / for a CORONATION / in {1727|seventeen twenty-seven}. / Where was he BORN?",
+   "card": "Where was Handel born?",
+   "o": [
+    "Germany",
+    "Wales",
+    "India",
+    "Scotland"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "In WALES?",
+   "why": "Not this time! / Handel was born / in GERMANY. / But he loved LONDON, / and became BRITISH / in {1727|seventeen twenty-seven}. / That same year, / he wrote music / for the KING. / Since then, we hear it / at EVERY coronation!",
+   "trick": "Handel = German-born, British 1727",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "handel"
+    },
+    {
+     "c": 1,
+     "l": "Handel",
+     "x": 300,
+     "y": 750,
+     "w": 220,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 530,
+     "s": 1.4,
+     "o": 4,
+     "p": "flagDE"
+    },
+    {
+     "c": 4,
+     "x": 760,
+     "y": 500,
+     "s": 1.8,
+     "o": 7,
+     "p": "flagGB"
+    },
+    {
+     "c": 5,
+     "l": "British, 1727",
+     "x": 760,
+     "y": 750,
+     "w": 401,
+     "f": "GRN",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 660,
+     "y": 500,
+     "s": 190,
+     "i": "musical-notes",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 870,
+     "y": 500,
+     "s": 230,
+     "i": "crown",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1960",
+   "rc": "The Beatles",
+   "ask": "{Question 8|Question eight}. / Which city do / the BEATLES come from?",
+   "card": "Where are the Beatles from?",
+   "o": [
+    "London",
+    "Liverpool",
+    "Cardiff",
+    "Manchester"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "LIVERPOOL!",
+   "why": "Yeah, yeah, YEAH! / JOHN, PAUL, GEORGE and RINGO. / The band began / in {1960|nineteen sixty}. / They played / in a small club, / the CAVERN, / almost {300|three hundred} times! / Soon, / the whole WORLD / was singing with them.",
+   "trick": "The Beatles = Liverpool, 1960s",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 560,
+     "s": 1.25,
+     "p": "beatles"
+    },
+    {
+     "c": 1,
+     "l": "The Beatles",
+     "x": 540,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 240,
+     "y": 330,
+     "s": 150,
+     "i": "guitar",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 540,
+     "y": 310,
+     "s": 140,
+     "i": "drum",
+     "m": "bob"
+    },
+    {
+     "c": 4.4,
+     "x": 840,
+     "y": 330,
+     "s": 150,
+     "i": "microphone",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1984",
+   "rc": "Turner Prize",
+   "ask": "{Question 9|Question nine}. / The TURNER PRIZE / is for WHAT?",
+   "card": "What is the Turner Prize for?",
+   "o": [
+    "Modern art",
+    "Fast cars",
+    "Big cakes",
+    "Good spelling"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "Is it for BIG CAKES?",
+   "why": "I would WIN that one! / No, it's for modern ART. / It began / in {1984|nineteen eighty-four}. / TURNER was a great PAINTER / of the SEA and storms. / He said / he was TIED to a ship / in a STORM, / just to SEE it! / Is it true? / Nobody KNOWS!",
+   "trick": "Turner Prize = modern art, 1984",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "birthday-cake",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 4,
+     "i": "artist-palette",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Since 1984",
+     "x": 540,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "turner"
+    },
+    {
+     "c": 4,
+     "l": "Turner",
+     "x": 300,
+     "y": 750,
+     "w": 220,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "galleon"
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 320,
+     "s": 190,
+     "i": "cloud-with-lightning-and-rain",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1804",
+   "rc": "Wordsworth",
+   "ask": "{Question 10|Question ten}. / Which FLOWERS / did WORDSWORTH see / by a lake?",
+   "card": "Which flowers did Wordsworth see?",
+   "o": [
+    "Roses",
+    "Daffodils",
+    "Plastic ones",
+    "Tulips"
+   ],
+   "c": 1,
+   "p": 2,
+   "say": "PLASTIC ones?",
+   "why": "Oh, Raju! / They were DAFFODILS! / He walked by a LAKE / with his sister DOROTHY. / She wrote about it / in her DIARY. / Two years LATER, / he used the memory / for his famous POEM. / It starts, / I wandered LONELY / as a CLOUD.",
+   "trick": "Wordsworth = Daffodils, Lake District",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 260,
+     "y": 530,
+     "s": 1.1,
+     "p": "wordsworth"
+    },
+    {
+     "c": 1,
+     "l": "Wordsworth",
+     "x": 290,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 650,
+     "y": 530,
+     "s": 0.95,
+     "p": "daffodil"
+    },
+    {
+     "c": 1.3,
+     "x": 860,
+     "y": 530,
+     "s": 0.95,
+     "o": 3,
+     "p": "daffodil"
+    },
+    {
+     "c": 3,
+     "x": 850,
+     "y": 530,
+     "s": 0.85,
+     "o": 8,
+     "p": "austen"
+    },
+    {
+     "c": 3,
+     "l": "Dorothy",
+     "x": 850,
+     "y": 750,
+     "w": 245,
+     "f": "RED",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 850,
+     "y": 500,
+     "s": 250,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 11,
+     "x": 560,
+     "y": 330,
+     "s": 190,
+     "i": "cloud",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Chaplin",
+   "rc": "silent films",
+   "ask": "{Question 11|Question eleven}. / Which film star, / born in LONDON, / never spoke / in his early FILMS?",
+   "card": "Who was the star of silent films?",
+   "o": [
+    "Charlie Chaplin",
+    "James Bond",
+    "Mr Bean",
+    "Batman"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "MR BEAN!",
+   "why": "Good guess! But this was / {100|a hundred} years ago. / It's CHARLIE CHAPLIN! / He was born / in {1889|eighteen eighty-nine}, / in a very POOR family. / He played the TRAMP, / with a small MOUSTACHE / and a round HAT. / No WORDS, / and the whole world LAUGHED!",
+   "trick": "Chaplin = silent films, the Tramp",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 2,
+     "i": "clapper-board",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 300,
+     "y": 530,
+     "s": 1.1,
+     "p": "chaplin"
+    },
+    {
+     "c": 2,
+     "l": "Charlie Chaplin",
+     "x": 310,
+     "y": 750,
+     "w": 420,
+     "f": "BLU",
+     "sz": 44
+    },
+    {
+     "c": 4,
+     "l": "1889",
+     "x": 770,
+     "y": 480,
+     "w": 202,
+     "f": "RED",
+     "sz": 64,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 500,
+     "s": 280,
+     "o": 9,
+     "i": "film-projector",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 500,
+     "s": 270,
+     "i": "rolling-on-the-floor-laughing",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1895",
+   "rc": "The Proms",
+   "ask": "Last question. / What are the PROMS?",
+   "card": "What are the Proms?",
+   "o": [
+    "School exams",
+    "Summer concerts",
+    "Train tickets",
+    "Sweet cakes"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "SUMMER CONCERTS!",
+   "why": "Music to my EARS! / The Proms began / in {1895|eighteen ninety-five}. / Every SUMMER, / for EIGHT weeks, / there are CONCERTS / at the ROYAL ALBERT HALL. / The {BBC|B.B.C.} runs them. / Some people STAND / for the whole concert. / That is why tickets / can be very CHEAP!",
+   "trick": "Proms = summer concerts, since 1895",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 500,
+     "s": 280,
+     "i": "violin",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Since 1895",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "o": 8,
+     "i": "stadium",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "Albert Hall",
+     "x": 760,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 530,
+     "s": 0.8,
+     "p": "row2"
+    },
+    {
+     "c": 8,
+     "l": "Standing!",
+     "x": 760,
+     "y": 750,
+     "w": 297,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  }
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "STRATFORD!",
+   "It's SHAKESPEARE!",
+   "performing-arts",
+   "Stratford"
+  ],
+  [
+   "SCROOGE, the man who hates CHRISTMAS!",
+   "CHARLES DICKENS!",
+   "books",
+   "Scrooge"
+  ],
+  [
+   "Written by a LADY!",
+   "It's JANE AUSTEN!",
+   "open-book",
+   "By a Lady"
+  ],
+  [
+   "The detective, SHERLOCK HOLMES!",
+   "ARTHUR Conan Doyle!",
+   "magnifying-glass-tilted-left",
+   "Sherlock"
+  ],
+  [
+   "The play that began in {1952|nineteen fifty-two}!",
+   "It's The MOUSETRAP!",
+   "mouse-trap",
+   "1952"
+  ],
+  [
+   "Four boys from LIVERPOOL!",
+   "The BEATLES!",
+   "guitar",
+   "Liverpool"
+  ],
+  [
+   "Yellow FLOWERS by a lake!",
+   "The poet WORDSWORTH!",
+   "blossom",
+   "Daffodils"
+  ],
+  [
+   "Music every SUMMER in London!",
+   "The PROMS!",
+   "violin",
+   "Summer"
+  ]
+ ]
+}

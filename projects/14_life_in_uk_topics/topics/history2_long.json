@@ -1,0 +1,1074 @@
+{
+ "id": "history2_long",
+ "wide": true,
+ "title": "HISTORY: PART 2",
+ "thumb": "HISTORY 2",
+ "sub": "12 stories, 5,000 years",
+ "icons": [
+  "hut",
+  "elephant",
+  "sailboat",
+  "factory",
+  "hospital",
+  "scroll"
+ ],
+ "key": 1,
+ "bpm": 104,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, is there / even MORE history?",
+  "Oh YES, Raju! / Five THOUSAND years more! / We go from the STONE AGE / to the {20th|twentieth} century. / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "Uncle, I feel OLD!",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / Tea is OLD too. Drink up!"
+ ],
+ "outro": [
+  "I travelled five THOUSAND years!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / a FULL MOCK TEST! Twenty-four questions. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "Stone Age",
+   "rc": "Skara Brae",
+   "ask": "{Question 1|Question one}. / In {1850|eighteen fifty}, / a STORM in ORKNEY / uncovered WHAT?",
+   "card": "What did a storm uncover in Orkney, 1850?",
+   "o": [
+    "A pirate ship",
+    "A Stone Age village",
+    "A dinosaur",
+    "A supermarket"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "A SUPERMARKET!",
+   "why": "Older than that! / A STONE AGE VILLAGE! / It's called {SKARA BRAE|Scara Bray}. / It is about / five THOUSAND years old. / That's older / than the PYRAMIDS! / The houses have / stone BEDS, / and stone SHELVES. / Not very SOFT!",
+   "trick": "Skara Brae = Stone Age, Orkney",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "cloud-with-lightning-and-rain",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 300,
+     "y": 530,
+     "s": 1.1,
+     "p": "hut"
+    },
+    {
+     "c": 2,
+     "l": "Skara Brae",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 500,
+     "s": 200,
+     "o": 7,
+     "i": "camel",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "Older than pyramids",
+     "x": 750,
+     "y": 750,
+     "w": 474,
+     "f": "BLU",
+     "sz": 40,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 500,
+     "s": 270,
+     "i": "bed",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Stone beds",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "AD 43",
+   "rc": "the Romans",
+   "ask": "{Question 2|Question two}. / JULIUS CAESAR tried first. / But which EMPEROR / made Britain ROMAN?",
+   "card": "Which emperor made Britain Roman?",
+   "o": [
+    "Claudius",
+    "Nero",
+    "Julius",
+    "Pizza"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "Emperor PIZZA!",
+   "why": "Now I'm HUNGRY! / It was CLAUDIUS, / in the year / {43|forty-three}. / Caesar came / in {55 BC|fifty-five B.C.}, / but he did not STAY. / Claudius brought / a huge ARMY. / And, people say, / even ELEPHANTS!",
+   "trick": "AD 43 = Emperor Claudius",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "pizza",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "roman"
+    },
+    {
+     "c": 1,
+     "l": "Claudius, AD 43",
+     "x": 300,
+     "y": 750,
+     "w": 404,
+     "f": "RED",
+     "sz": 42
+    },
+    {
+     "c": 4,
+     "l": "55 BC: Caesar",
+     "x": 770,
+     "y": 480,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 530,
+     "s": 0.8,
+     "o": 9,
+     "p": "row1"
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 500,
+     "s": 320,
+     "i": "elephant",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Sutton Hoo",
+   "rc": "Anglo-Saxon ship",
+   "ask": "{Question 3|Question three}. / In {1939|nineteen thirty-nine}, / a digger found / an ANGLO-SAXON king. / Where was he BURIED?",
+   "card": "Where was this Anglo-Saxon king buried?",
+   "o": [
+    "In a ship",
+    "In a car",
+    "In a tree",
+    "In a bank"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "In a SHIP!",
+   "why": "Yes! A whole SHIP, / under a HILL! / It was / at SUTTON HOO, / in SUFFOLK. / There was GOLD, / a sword, / and a famous HELMET. / The helmet was BROKEN / in over / {500|five hundred} pieces. / What a PUZZLE!",
+   "trick": "Sutton Hoo = Anglo-Saxon ship burial",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 530,
+     "s": 1.05,
+     "p": "galleon"
+    },
+    {
+     "c": 3,
+     "l": "Sutton Hoo",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 500,
+     "s": 230,
+     "o": 7,
+     "i": "gem-stone",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 500,
+     "s": 1.1,
+     "p": "saxhelm"
+    },
+    {
+     "c": 9,
+     "l": "500+ pieces",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "789",
+   "rc": "the Vikings",
+   "ask": "{Question 4|Question four}. / The VIKINGS first attacked / in {789|seven hundred and eighty-nine}. / Where did they COME from?",
+   "card": "Where did the Vikings come from?",
+   "o": [
+    "Denmark & Norway",
+    "Spain & Italy",
+    "Wales",
+    "The Moon"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "From SPAIN?",
+   "why": "Brrr, much COLDER! / From DENMARK and NORWAY. / They took GOLD / from towns / and MONASTERIES. / But many STAYED, / and became FARMERS. / Towns like GRIMSBY / have VIKING names. / And their HORNED helmets? / Just a STORY!",
+   "trick": "Vikings = Denmark and Norway, 789",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 230,
+     "o": 1,
+     "i": "snowflake",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "viking"
+    },
+    {
+     "c": 1,
+     "l": "789",
+     "x": 300,
+     "y": 750,
+     "w": 168,
+     "f": "RED",
+     "sz": 64
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 500,
+     "s": 230,
+     "o": 5,
+     "i": "coin",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 500,
+     "s": 250,
+     "o": 7,
+     "i": "sheaf-of-rice",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "Farmers",
+     "x": 770,
+     "y": 750,
+     "w": 245,
+     "f": "GRN",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Grimsby",
+     "x": 770,
+     "y": 500,
+     "w": 306,
+     "f": "BLU",
+     "sz": 64,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 500,
+     "s": 230,
+     "i": "ox",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 530,
+     "s": 1.8,
+     "p": "cross"
+    }
+   ]
+  },
+  {
+   "yr": "1086",
+   "rc": "Domesday Book",
+   "ask": "{Question 5|Question five}. / William the CONQUEROR / made a famous BOOK / in {1086|ten eighty-six}. / What was INSIDE?",
+   "card": "What was in the Domesday Book?",
+   "o": [
+    "Love poems",
+    "Lists of land & animals",
+    "Recipes",
+    "Maps of Mars"
+   ],
+   "c": 1,
+   "p": 2,
+   "say": "RECIPES?",
+   "why": "No, much more BORING! / The {DOMESDAY|Doomsday} Book / was a giant LIST. / Who OWNS this land? / How many COWS? / How many PIGS? / Then the KING knew / how much TAX to take! / You can still / SEE it today.",
+   "trick": "1086 = Domesday Book, for tax",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 530,
+     "s": 1.1,
+     "o": 1,
+     "p": "will3"
+    },
+    {
+     "c": 1,
+     "x": 300,
+     "y": 530,
+     "s": 1.1,
+     "p": "domes"
+    },
+    {
+     "c": 1,
+     "l": "Domesday, 1086",
+     "x": 310,
+     "y": 750,
+     "w": 397,
+     "f": "RED",
+     "sz": 44
+    },
+    {
+     "c": 4,
+     "x": 680,
+     "y": 500,
+     "s": 200,
+     "o": 6,
+     "i": "cow",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 880,
+     "y": 500,
+     "s": 190,
+     "o": 6,
+     "i": "pig",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 500,
+     "s": 270,
+     "i": "money-bag",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Tax!",
+     "x": 770,
+     "y": 750,
+     "w": 168,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1587",
+   "rc": "Mary, Queen of Scots",
+   "ask": "{Question 6|Question six}. / MARY, Queen of SCOTS, / was a PRISONER. / Where did she hide / secret LETTERS?",
+   "card": "Where did Mary hide secret letters?",
+   "o": [
+    "In beer barrels",
+    "In a cake",
+    "In her shoe",
+    "On Facebook"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "On FACEBOOK!",
+   "why": "It was {1586|fifteen eighty-six}, Raju! / In BEER BARRELS! / But SPIES read them ALL. / Mary was a CATHOLIC. / Some people wanted her / to be QUEEN of England. / Her cousin, ELIZABETH, / was AFRAID. / In {1587|fifteen eighty-seven}, / Mary was EXECUTED.",
+   "trick": "1587 = Mary, Queen of Scots",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "lady6"
+    },
+    {
+     "c": 0,
+     "l": "Mary",
+     "x": 300,
+     "y": 750,
+     "w": 168,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "o": 3,
+     "p": "barrel"
+    },
+    {
+     "c": 2,
+     "x": 540,
+     "y": 400,
+     "s": 170,
+     "o": 3,
+     "i": "detective",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 500,
+     "s": 230,
+     "o": 6,
+     "i": "crown",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "o": 8,
+     "p": "liz1"
+    },
+    {
+     "c": 6,
+     "l": "Elizabeth I",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 500,
+     "s": 230,
+     "i": "axe",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "1587",
+     "x": 770,
+     "y": 750,
+     "w": 202,
+     "f": "RED",
+     "sz": 64
+    }
+   ]
+  },
+  {
+   "yr": "1746",
+   "rc": "Culloden",
+   "ask": "{Question 7|Question seven}. / BONNIE Prince CHARLIE / lost at {CULLODEN|Cull-oh-den}, in {1746|seventeen forty-six}. / HOW did he escape?",
+   "card": "How did Prince Charlie escape?",
+   "o": [
+    "Dressed as a maid",
+    "In a taxi",
+    "By balloon",
+    "He could fly"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "Dressed as a MAID!",
+   "why": "Correct! What a STORY! / He wanted / his family's CROWN back. / But the King's army / WON the battle. / FLORA {MacDONALD|MacDonald} / gave him a DRESS, / and a new name: / BETTY Burke! / A boat took them / to the island of SKYE.",
+   "trick": "1746 = Culloden, Jacobites lost",
+   "bg": [
+    "#2f3566",
+    "#4a4260"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "prince"
+    },
+    {
+     "c": 0,
+     "l": "Prince Charlie",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 500,
+     "s": 260,
+     "o": 5,
+     "i": "crossed-swords",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Culloden, 1746",
+     "x": 765,
+     "y": 750,
+     "w": 397,
+     "f": "RED",
+     "sz": 44,
+     "o": 5
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "maid"
+    },
+    {
+     "c": 8,
+     "l": "Betty Burke",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 9,
+     "x": 540,
+     "y": 600,
+     "s": 190,
+     "i": "canoe",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "James Watt",
+   "rc": "steam engine",
+   "ask": "{Question 8|Question eight}. / What did JAMES WATT / make BETTER?",
+   "card": "What did James Watt improve?",
+   "o": [
+    "The steam engine",
+    "The kettle",
+    "The umbrella",
+    "The bicycle"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "The KETTLE!",
+   "why": "He loved steam, but BIGGER! / It was the STEAM ENGINE. / His engine used / much less COAL. / Soon FACTORIES / used machines. / People left the FARMS / for the CITIES. / We call this / the INDUSTRIAL Revolution. / A {WATT|what} is now / a unit of POWER.",
+   "trick": "Watt = better steam engine",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "teapot",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "watt"
+    },
+    {
+     "c": 1,
+     "l": "James Watt",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1.4,
+     "x": 770,
+     "y": 500,
+     "s": 290,
+     "o": 4,
+     "i": "locomotive",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 500,
+     "s": 290,
+     "o": 10,
+     "i": "factory",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "l": "Industrial Revolution",
+     "x": 735,
+     "y": 750,
+     "w": 518,
+     "f": "RED",
+     "sz": 40,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 500,
+     "s": 260,
+     "i": "light-bulb",
+     "m": "bob"
+    },
+    {
+     "c": 11,
+     "l": "60 W",
+     "x": 770,
+     "y": 750,
+     "w": 168,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1851",
+   "rc": "Great Exhibition",
+   "ask": "{Question 9|Question nine}. / In {1851|eighteen fifty-one}, / LONDON built a giant / GLASS palace. / WHY?",
+   "card": "Why did London build a glass palace?",
+   "o": [
+    "For a big exhibition",
+    "For Cinderella",
+    "To grow tea",
+    "For football"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "For CINDERELLA!",
+   "why": "No glass SHOES here! / It was / the GREAT Exhibition, / in the CRYSTAL Palace. / Six MILLION visits! / People saw machines / from all over the WORLD. / And public TOILETS, / for one PENNY! / Some still say, / I need to spend a PENNY!",
+   "trick": "1851 = Great Exhibition, Hyde Park",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 1.4,
+     "o": 7,
+     "p": "palace"
+    },
+    {
+     "c": 3,
+     "l": "Crystal Palace, 1851",
+     "x": 540,
+     "y": 750,
+     "w": 582,
+     "f": "RED",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 4,
+     "l": "6 million visits",
+     "x": 540,
+     "y": 300,
+     "w": 444,
+     "f": "BLU",
+     "sz": 44,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 300,
+     "y": 500,
+     "s": 280,
+     "i": "toilet",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 500,
+     "s": 250,
+     "i": "coin",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "1 penny",
+     "x": 770,
+     "y": 750,
+     "w": 245,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1940",
+   "rc": "Dunkirk",
+   "ask": "{Question 10|Question ten}. / In {1940|nineteen forty}, / soldiers were TRAPPED / on the beach at DUNKIRK. / WHO helped?",
+   "card": "Who helped at Dunkirk in 1940?",
+   "o": [
+    "Small boats",
+    "Dolphins",
+    "Taxis",
+    "Nobody"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "DOLPHINS?",
+   "why": "Not dolphins. PEOPLE! / The NAVY went, / with hundreds / of small BOATS. / FISHING boats, / FAMILY boats! / They saved / over / {330,000|three hundred and thirty thousand} SOLDIERS. / We still say, / the DUNKIRK SPIRIT.",
+   "trick": "1940 = Dunkirk, the little ships",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 540,
+     "y": 400,
+     "s": 260,
+     "i": "ship",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 250,
+     "y": 590,
+     "s": 190,
+     "i": "sailboat",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 540,
+     "y": 600,
+     "s": 190,
+     "i": "speedboat",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 830,
+     "y": 590,
+     "s": 190,
+     "i": "sailboat",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "330,000+ saved",
+     "x": 540,
+     "y": 750,
+     "w": 427,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Dunkirk, 1940",
+     "x": 540,
+     "y": 750,
+     "w": 401,
+     "f": "RED",
+     "sz": 48,
+     "o": 7
+    }
+   ]
+  },
+  {
+   "yr": "1948",
+   "rc": "the NHS",
+   "ask": "{Question 11|Question eleven}. / The {NHS|N.H.S.} began / in {1948|nineteen forty-eight}. / WHO started it?",
+   "card": "Who started the NHS in 1948?",
+   "o": [
+    "Aneurin Bevan",
+    "Florence Nightingale",
+    "Dr Who",
+    "Winston Churchill"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "DOCTOR Who!",
+   "why": "Great SHOW, wrong DOCTOR! / It was {ANEURIN BEVAN|An-eye-rin Bevan}, / from WALES. / Before that, / many people could / not PAY a doctor. / Bevan said, / health care / must be FREE, / for RICH and POOR. / Thank you, NURSES!",
+   "trick": "1948 = Aneurin Bevan, the NHS",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "bevan"
+    },
+    {
+     "c": 1,
+     "l": "Bevan",
+     "x": 300,
+     "y": 750,
+     "w": 194,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 500,
+     "s": 250,
+     "o": 8,
+     "i": "money-with-wings",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 500,
+     "s": 290,
+     "i": "hospital",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Free care, 1948",
+     "x": 765,
+     "y": 750,
+     "w": 420,
+     "f": "GRN",
+     "sz": 44
+    },
+    {
+     "c": 10,
+     "x": 540,
+     "y": 430,
+     "s": 0.6,
+     "p": "nurse"
+    }
+   ]
+  },
+  {
+   "yr": "1979",
+   "rc": "Margaret Thatcher",
+   "ask": "Last question. / WHO was the first WOMAN / to be PRIME MINISTER?",
+   "card": "Who was the first woman Prime Minister?",
+   "o": [
+    "Margaret Thatcher",
+    "Queen Victoria",
+    "Theresa May",
+    "Mary Poppins"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "Margaret THATCHER!",
+   "why": "Correct! From {1979|nineteen seventy-nine} / to {1990|nineteen ninety}. / That's ELEVEN years! / Nobody was {PM|P.M.} longer / in the {20th|twentieth} century. / Her dad had a SHOP. / She studied CHEMISTRY. / Later came / THERESA May, / and LIZ Truss.",
+   "trick": "1979 = Margaret Thatcher",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "thatcher"
+    },
+    {
+     "c": 1,
+     "l": "1979 - 1990",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 530,
+     "s": 1,
+     "o": 5,
+     "p": "no10"
+    },
+    {
+     "c": 2,
+     "l": "11 years",
+     "x": 770,
+     "y": 750,
+     "w": 271,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 500,
+     "s": 270,
+     "o": 6,
+     "i": "convenience-store",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 500,
+     "s": 250,
+     "o": 8,
+     "i": "test-tube",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 500,
+     "s": 260,
+     "i": "ballot-box-with-ballot",
+     "m": "bob"
+    }
+   ]
+  }
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I say the YEAR or the clue. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "The year {43|forty-three}!",
+   "The ROMANS came to stay!",
+   "elephant",
+   "AD 43"
+  ],
+  [
+   "The year {789|seven hundred and eighty-nine}!",
+   "The first VIKINGS!",
+   "sailboat",
+   "789"
+  ],
+  [
+   "The year {1086|ten eighty-six}!",
+   "The {DOMESDAY|Doomsday} Book!",
+   "ledger",
+   "1086"
+  ],
+  [
+   "The year {1587|fifteen eighty-seven}!",
+   "MARY, Queen of Scots!",
+   "axe",
+   "1587"
+  ],
+  [
+   "The year {1746|seventeen forty-six}!",
+   "The battle of {CULLODEN|Cull-oh-den}!",
+   "crossed-swords",
+   "1746"
+  ],
+  [
+   "The year {1851|eighteen fifty-one}!",
+   "The GREAT Exhibition!",
+   "globe-showing-europe-africa",
+   "1851"
+  ],
+  [
+   "The year {1940|nineteen forty}!",
+   "The boats of DUNKIRK!",
+   "sailboat",
+   "1940"
+  ],
+  [
+   "The year {1948|nineteen forty-eight}!",
+   "The {NHS|N.H.S.} began!",
+   "hospital",
+   "1948"
+  ]
+ ]
+}
