@@ -59,6 +59,596 @@
      "spoken": "In the real test, you can watch the video as many times as you like. So look twice, then answer."
     }
    ]
+  },
+  {
+   "take": "E2",
+   "lines": [
+    {
+     "id": 200,
+     "key": "2:intro",
+     "text": "One motorway clip, three theory questions. Can you get them all?",
+     "spoken": "One motorway clip, three theory questions. Can you get them all?"
+    },
+    {
+     "id": 201,
+     "key": "2:watch",
+     "text": "Watch the lanes and the signs above them.",
+     "spoken": "Watch the lanes and the signs above them."
+    },
+    {
+     "id": 202,
+     "key": "2:q1",
+     "text": "Question one. After passing the lorry, why did the driver move back to the left?",
+     "spoken": "Question one. After passing the lorry, why did the driver move back to the left?"
+    },
+    {
+     "id": 203,
+     "key": "2:a1",
+     "text": "To return to the left lane. Keep in the left lane unless you are overtaking. Go back when it is safe to do so.",
+     "spoken": "To return to the left lane. Keep in the left lane unless you are overtaking. Go back when it is safe to do so."
+    },
+    {
+     "id": 204,
+     "key": "2:q2",
+     "text": "Question two. What does the red X above a lane mean?",
+     "spoken": "Question two. What does the red X above a lane mean?"
+    },
+    {
+     "id": 205,
+     "key": "2:a2",
+     "text": "The lane is closed. People or stopped vehicles may be ahead. You must not drive in it, so move safely to an open lane.",
+     "spoken": "The lane is closed. People or stopped vehicles may be ahead. You must not drive in it, so move safely to an open lane."
+    },
+    {
+     "id": 206,
+     "key": "2:q3",
+     "text": "Question three. The signs showed fifty in a red circle. What does that mean?",
+     "spoken": "Question three. The signs showed fifty in a red circle. What does that mean?"
+    },
+    {
+     "id": 207,
+     "key": "2:a3",
+     "text": "Do not go faster than fifty. A number in a red circle is a speed limit, and you must not go over it.",
+     "spoken": "Do not go faster than fifty. A number in a red circle is a speed limit, and you must not go over it."
+    },
+    {
+     "id": 208,
+     "key": "2:outro",
+     "text": "Lanes first, then the signs above them. That is how you read a motorway.",
+     "spoken": "Lanes first, then the signs above them. That is how you read a motorway."
+    }
+   ]
+  },
+  {
+   "take": "E3",
+   "lines": [
+    {
+     "id": 300,
+     "key": "3:intro",
+     "text": "You are driving past a school. Three questions, one short clip.",
+     "spoken": "You are driving past a school. Three questions, one short clip."
+    },
+    {
+     "id": 301,
+     "key": "3:watch",
+     "text": "Look for children, lights and road markings.",
+     "spoken": "Look for children, lights and road markings."
+    },
+    {
+     "id": 302,
+     "key": "3:q1",
+     "text": "Question one. Lights were flashing under the school sign. What should you do?",
+     "spoken": "Question one. Lights were flashing under the school sign. What should you do?"
+    },
+    {
+     "id": 303,
+     "key": "3:a1",
+     "text": "Drive very slowly until you are clear of the area. The flashing lights tell you that children may be crossing ahead.",
+     "spoken": "Drive very slowly until you are clear of the area. The flashing lights tell you that children may be crossing ahead."
+    },
+    {
+     "id": 304,
+     "key": "3:q2",
+     "text": "Question two. The school crossing patrol shows this sign. What must you do?",
+     "spoken": "Question two. The school crossing patrol shows this sign. What must you do?"
+    },
+    {
+     "id": 305,
+     "key": "3:a2",
+     "text": "Stop. When the patrol shows the stop for children sign, you must stop, and wait until everyone is across.",
+     "spoken": "Stop. When the patrol shows the stop for children sign, you must stop, and wait until everyone is across."
+    },
+    {
+     "id": 306,
+     "key": "3:q3",
+     "text": "Question three. May you stop on these yellow zigzags to drop off a child?",
+     "spoken": "Question three. May you stop on these yellow zigzags to drop off a child?"
+    },
+    {
+     "id": 307,
+     "key": "3:a3",
+     "text": "No. Where the signs forbid stopping, you must not even stop to drop someone off. A parked car hides the children.",
+     "spoken": "No. Where the signs forbid stopping, you must not even stop to drop someone off. A parked car hides the children."
+    },
+    {
+     "id": 308,
+     "key": "3:outro",
+     "text": "Near a school, slow down early. Children can appear from anywhere.",
+     "spoken": "Near a school, slow down early. Children can appear from anywhere."
+    }
+   ]
+  },
+  {
+   "take": "E4",
+   "lines": [
+    {
+     "id": 400,
+     "key": "4:intro",
+     "text": "A railway crosses your road. Would you know what to do?",
+     "spoken": "A railway crosses your road. Would you know what to do?"
+    },
+    {
+     "id": 401,
+     "key": "4:watch",
+     "text": "Watch the lights, the barriers and the road beyond.",
+     "spoken": "Watch the lights, the barriers and the road beyond."
+    },
+    {
+     "id": 402,
+     "key": "4:q1",
+     "text": "Question one. The amber light comes on before you reach the white line. What must you do?",
+     "spoken": "Question one. The amber light comes on before you reach the white line. What must you do?"
+    },
+    {
+     "id": 403,
+     "key": "4:a1",
+     "text": "Stop behind the white line. Keep going only if you have already crossed the line when the amber light comes on.",
+     "spoken": "Stop behind the white line. Keep going only if you have already crossed the line when the amber light comes on."
+    },
+    {
+     "id": 404,
+     "key": "4:q2",
+     "text": "Question two. A train has passed, but the red lights still flash. What now?",
+     "spoken": "Question two. A train has passed, but the red lights still flash. What now?"
+    },
+    {
+     "id": 405,
+     "key": "4:a2",
+     "text": "Keep waiting. Red lights that still flash mean another train will be passing soon.",
+     "spoken": "Keep waiting. Red lights that still flash mean another train will be passing soon."
+    },
+    {
+     "id": 406,
+     "key": "4:q3",
+     "text": "Question three. The lights are off, but cars are queuing ahead. When can you cross?",
+     "spoken": "Question three. The lights are off, but cars are queuing ahead. When can you cross?"
+    },
+    {
+     "id": 407,
+     "key": "4:a3",
+     "text": "When the road beyond is clear. Never drive onto a crossing until there is room for you on the other side.",
+     "spoken": "When the road beyond is clear. Never drive onto a crossing until there is room for you on the other side."
+    },
+    {
+     "id": 408,
+     "key": "4:outro",
+     "text": "At a level crossing, never guess. Wait for the lights, and wait for space.",
+     "spoken": "At a level crossing, never guess. Wait for the lights, and wait for space."
+    }
+   ]
+  },
+  {
+   "take": "E5",
+   "lines": [
+    {
+     "id": 500,
+     "key": "5:intro",
+     "text": "It is dark, and there are no street lights. Three questions.",
+     "spoken": "It is dark, and there are no street lights. Three questions."
+    },
+    {
+     "id": 501,
+     "key": "5:watch",
+     "text": "Look into the dark. Something is waiting there.",
+     "spoken": "Look into the dark. Something is waiting there."
+    },
+    {
+     "id": 502,
+     "key": "5:q1",
+     "text": "Question one. Why did the driver dip the headlights?",
+     "spoken": "Question one. Why did the driver dip the headlights?"
+    },
+    {
+     "id": 503,
+     "key": "5:a1",
+     "text": "Not to dazzle the other driver. You must not use your lights in a way that dazzles other road users.",
+     "spoken": "Not to dazzle the other driver. You must not use your lights in a way that dazzles other road users."
+    },
+    {
+     "id": 504,
+     "key": "5:q2",
+     "text": "Question two. Oncoming headlights dazzle you. What should you do?",
+     "spoken": "Question two. Oncoming headlights dazzle you. What should you do?"
+    },
+    {
+     "id": 505,
+     "key": "5:a2",
+     "text": "Slow down, and if necessary, stop. For a moment you cannot see what is in front of you.",
+     "spoken": "Slow down, and if necessary, stop. For a moment you cannot see what is in front of you."
+    },
+    {
+     "id": 506,
+     "key": "5:q3",
+     "text": "Question three. How fast should you drive on a dark road like this?",
+     "spoken": "Question three. How fast should you drive on a dark road like this?"
+    },
+    {
+     "id": 507,
+     "key": "5:a3",
+     "text": "Slow enough to stop well within the distance you can see to be clear. The walker appeared only in the headlights.",
+     "spoken": "Slow enough to stop well within the distance you can see to be clear. The walker appeared only in the headlights."
+    },
+    {
+     "id": 508,
+     "key": "5:outro",
+     "text": "At night, you see less. So leave yourself more time.",
+     "spoken": "At night, you see less. So leave yourself more time."
+    }
+   ]
+  },
+  {
+   "take": "E6",
+   "lines": [
+    {
+     "id": 600,
+     "key": "6:intro",
+     "text": "Heavy rain, a wet road, and three questions about it.",
+     "spoken": "Heavy rain, a wet road, and three questions about it."
+    },
+    {
+     "id": 601,
+     "key": "6:watch",
+     "text": "Watch the lorry ahead, and the water on the road.",
+     "spoken": "Watch the lorry ahead, and the water on the road."
+    },
+    {
+     "id": 602,
+     "key": "6:q1",
+     "text": "Question one. How much space should you leave behind the lorry in the rain?",
+     "spoken": "Question one. How much space should you leave behind the lorry in the rain?"
+    },
+    {
+     "id": 603,
+     "key": "6:a1",
+     "text": "At least double the gap you would leave on a dry road. On a wet road, you need much longer to stop.",
+     "spoken": "At least double the gap you would leave on a dry road. On a wet road, you need much longer to stop."
+    },
+    {
+     "id": 604,
+     "key": "6:q2",
+     "text": "Question two. Heavy spray, and you can see less than one hundred metres. Which lights must you use?",
+     "spoken": "Question two. Heavy spray, and you can see less than one hundred metres. Which lights must you use?"
+    },
+    {
+     "id": 605,
+     "key": "6:a2",
+     "text": "Headlights. You must use them when visibility is seriously reduced, even in the daytime.",
+     "spoken": "Headlights. You must use them when visibility is seriously reduced, even in the daytime."
+    },
+    {
+     "id": 606,
+     "key": "6:q3",
+     "text": "Question three. On deep water, the steering stops responding. What should you do?",
+     "spoken": "Question three. On deep water, the steering stops responding. What should you do?"
+    },
+    {
+     "id": 607,
+     "key": "6:a3",
+     "text": "Ease off the accelerator, and slow down gradually. Water is stopping your tyres from gripping the road.",
+     "spoken": "Ease off the accelerator, and slow down gradually. Water is stopping your tyres from gripping the road."
+    },
+    {
+     "id": 608,
+     "key": "6:outro",
+     "text": "Rain changes everything. More space, less speed, lights on.",
+     "spoken": "Rain changes everything. More space, less speed, lights on."
+    }
+   ]
+  },
+  {
+   "take": "E7",
+   "lines": [
+    {
+     "id": 700,
+     "key": "7:intro",
+     "text": "Two buses, one bus lane, three questions. Are you ready?",
+     "spoken": "Two buses, one bus lane, three questions. Are you ready?"
+    },
+    {
+     "id": 701,
+     "key": "7:watch",
+     "text": "Watch the buses, the people and the signs.",
+     "spoken": "Watch the buses, the people and the signs."
+    },
+    {
+     "id": 702,
+     "key": "7:q1",
+     "text": "Question one. The bus signals to pull away from the stop. What should you do?",
+     "spoken": "Question one. The bus signals to pull away from the stop. What should you do?"
+    },
+    {
+     "id": 703,
+     "key": "7:a1",
+     "text": "Let it go, if you can do so safely. Give priority to buses, especially when they signal to pull away from a stop.",
+     "spoken": "Let it go, if you can do so safely. Give priority to buses, especially when they signal to pull away from a stop."
+    },
+    {
+     "id": 704,
+     "key": "7:q2",
+     "text": "Question two. You pass a bus at a stop. What should you look out for?",
+     "spoken": "Question two. You pass a bus at a stop. What should you look out for?"
+    },
+    {
+     "id": 705,
+     "key": "7:a2",
+     "text": "People crossing the road. They get off the bus and may step out in front of it, where you cannot see them.",
+     "spoken": "People crossing the road. They get off the bus and may step out in front of it, where you cannot see them."
+    },
+    {
+     "id": 706,
+     "key": "7:q3",
+     "text": "Question three. It is Monday, half past eight in the morning. Why did the driver not use the left lane?",
+     "spoken": "Question three. It is Monday, half past eight in the morning. Why did the driver not use the left lane?"
+    },
+    {
+     "id": 707,
+     "key": "7:a3",
+     "text": "The bus lane was in operation. The sign shows the days and times. Outside those times, you may use the lane.",
+     "spoken": "The bus lane was in operation. The sign shows the days and times. Outside those times, you may use the lane."
+    },
+    {
+     "id": 708,
+     "key": "7:outro",
+     "text": "Where there is a bus, there are people. Look twice.",
+     "spoken": "Where there is a bus, there are people. Look twice."
+    }
+   ]
+  },
+  {
+   "take": "E8",
+   "lines": [
+    {
+     "id": 800,
+     "key": "8:intro",
+     "text": "Roadworks ahead. Three questions, and one clip to answer them.",
+     "spoken": "Roadworks ahead. Three questions, and one clip to answer them."
+    },
+    {
+     "id": 801,
+     "key": "8:watch",
+     "text": "Watch the signs, the lights and the cones.",
+     "spoken": "Watch the signs, the lights and the cones."
+    },
+    {
+     "id": 802,
+     "key": "8:q1",
+     "text": "Question one. What does the thirty sign at the roadworks mean?",
+     "spoken": "Question one. What does the thirty sign at the roadworks mean?"
+    },
+    {
+     "id": 803,
+     "key": "8:a1",
+     "text": "Do not go faster than thirty. A temporary speed limit is a real limit, and you must not go over it.",
+     "spoken": "Do not go faster than thirty. A temporary speed limit is a real limit, and you must not go over it."
+    },
+    {
+     "id": 804,
+     "key": "8:q2",
+     "text": "Question two. The road looks empty, but the temporary light is red. What must you do?",
+     "spoken": "Question two. The road looks empty, but the temporary light is red. What must you do?"
+    },
+    {
+     "id": 805,
+     "key": "8:a2",
+     "text": "Wait for the green light. You must obey all traffic lights, and temporary lights count too.",
+     "spoken": "Wait for the green light. You must obey all traffic lights, and temporary lights count too."
+    },
+    {
+     "id": 806,
+     "key": "8:q3",
+     "text": "Question three. What does the blue sign with the arrow tell you?",
+     "spoken": "Question three. What does the blue sign with the arrow tell you?"
+    },
+    {
+     "id": 807,
+     "key": "8:a3",
+     "text": "Keep to the right of it. It leads you past the works. And never drive through an area marked off by cones.",
+     "spoken": "Keep to the right of it. It leads you past the works. And never drive through an area marked off by cones."
+    },
+    {
+     "id": 808,
+     "key": "8:outro",
+     "text": "At roadworks, the temporary signs are the ones that count.",
+     "spoken": "At roadworks, the temporary signs are the ones that count."
+    }
+   ]
+  },
+  {
+   "take": "E9",
+   "lines": [
+    {
+     "id": 900,
+     "key": "9:intro",
+     "text": "A country road can surprise you. Three questions, one clip.",
+     "spoken": "A country road can surprise you. Three questions, one clip."
+    },
+    {
+     "id": 901,
+     "key": "9:watch",
+     "text": "Watch the road users, the lines and the bend.",
+     "spoken": "Watch the road users, the lines and the bend."
+    },
+    {
+     "id": 902,
+     "key": "9:q1",
+     "text": "Question one. How should you pass a horse and rider?",
+     "spoken": "Question one. How should you pass a horse and rider?"
+    },
+    {
+     "id": 903,
+     "key": "9:a1",
+     "text": "Slowly, with plenty of room. Ten miles an hour at most, and at least two metres of space, when it is safe.",
+     "spoken": "Slowly, with plenty of room. Ten miles an hour at most, and at least two metres of space, when it is safe."
+    },
+    {
+     "id": 904,
+     "key": "9:q2",
+     "text": "Question two. Why did the driver not overtake the tractor?",
+     "spoken": "Question two. Why did the driver not overtake the tractor?"
+    },
+    {
+     "id": 905,
+     "key": "9:a2",
+     "text": "The nearest white line was solid. You must not cross it to overtake a moving tractor like this.",
+     "spoken": "The nearest white line was solid. You must not cross it to overtake a moving tractor like this."
+    },
+    {
+     "id": 906,
+     "key": "9:q3",
+     "text": "Question three. A sharp bend is ahead. When should you slow down?",
+     "spoken": "Question three. A sharp bend is ahead. When should you slow down?"
+    },
+    {
+     "id": 907,
+     "key": "9:a3",
+     "text": "Before the bend. Bends are a hazard, so reduce your speed early, and be ready for something around the corner.",
+     "spoken": "Before the bend. Bends are a hazard, so reduce your speed early, and be ready for something around the corner."
+    },
+    {
+     "id": 908,
+     "key": "9:outro",
+     "text": "On a country road, expect something around every bend.",
+     "spoken": "On a country road, expect something around every bend."
+    }
+   ]
+  },
+  {
+   "take": "E10",
+   "lines": [
+    {
+     "id": 1000,
+     "key": "10:intro",
+     "text": "One left turn, three questions. Can you get them all?",
+     "spoken": "One left turn, three questions. Can you get them all?"
+    },
+    {
+     "id": 1001,
+     "key": "10:watch",
+     "text": "Watch who is beside you, and who is crossing.",
+     "spoken": "Watch who is beside you, and who is crossing."
+    },
+    {
+     "id": 1002,
+     "key": "10:q1",
+     "text": "Question one. Why did the driver wait before turning left?",
+     "spoken": "Question one. Why did the driver wait before turning left?"
+    },
+    {
+     "id": 1003,
+     "key": "10:a1",
+     "text": "The cyclist was going ahead. Never cut across a cyclist when you turn. Wait behind, then turn when it is safe.",
+     "spoken": "The cyclist was going ahead. Never cut across a cyclist when you turn. Wait behind, then turn when it is safe."
+    },
+    {
+     "id": 1004,
+     "key": "10:q2",
+     "text": "Question two. Someone is crossing the side road you turn into. What should you do?",
+     "spoken": "Question two. Someone is crossing the side road you turn into. What should you do?"
+    },
+    {
+     "id": 1005,
+     "key": "10:a2",
+     "text": "Give way and let them cross. You should also give way to people who are still waiting to cross.",
+     "spoken": "Give way and let them cross. You should also give way to people who are still waiting to cross."
+    },
+    {
+     "id": 1006,
+     "key": "10:q3",
+     "text": "Question three. What do these broken white lines across the road tell you?",
+     "spoken": "Question three. What do these broken white lines across the road tell you?"
+    },
+    {
+     "id": 1007,
+     "key": "10:a3",
+     "text": "Give way to the main road. You must give way to the traffic on it, so slow down, look both ways, and stop if you need to.",
+     "spoken": "Give way to the main road. You must give way to the traffic on it, so slow down, look both ways, and stop if you need to."
+    },
+    {
+     "id": 1008,
+     "key": "10:outro",
+     "text": "Before you turn, look for the people you could turn into.",
+     "spoken": "Before you turn, look for the people you could turn into."
+    }
+   ]
+  },
+  {
+   "take": "E11",
+   "lines": [
+    {
+     "id": 1100,
+     "key": "11:intro",
+     "text": "Blue lights in your mirror! Would you do the right thing?",
+     "spoken": "Blue lights in your mirror! Would you do the right thing?"
+    },
+    {
+     "id": 1101,
+     "key": "11:watch",
+     "text": "Keep an eye on the mirror at the top.",
+     "spoken": "Keep an eye on the mirror at the top."
+    },
+    {
+     "id": 1102,
+     "key": "11:q1",
+     "text": "Question one. An ambulance comes up behind you. What should you do?",
+     "spoken": "Question one. An ambulance comes up behind you. What should you do?"
+    },
+    {
+     "id": 1103,
+     "key": "11:a1",
+     "text": "Let it pass where it is safe. Do not panic, do not brake hard, and do not put other people in danger.",
+     "spoken": "Let it pass where it is safe. Do not panic, do not brake hard, and do not put other people in danger."
+    },
+    {
+     "id": 1104,
+     "key": "11:q2",
+     "text": "Question two. The light is red and a police car is behind you. Can you cross the line?",
+     "spoken": "Question two. The light is red and a police car is behind you. Can you cross the line?"
+    },
+    {
+     "id": 1105,
+     "key": "11:a2",
+     "text": "No, stay behind the line. Let it pass where you can, but keep to the traffic signs and lights.",
+     "spoken": "No, stay behind the line. Let it pass where you can, but keep to the traffic signs and lights."
+    },
+    {
+     "id": 1106,
+     "key": "11:q3",
+     "text": "Question three. What does the flashing amber light on this vehicle mean?",
+     "spoken": "Question three. What does the flashing amber light on this vehicle mean?"
+    },
+    {
+     "id": 1107,
+     "key": "11:a3",
+     "text": "A slow or stopped vehicle. It can be a recovery truck or a salt spreader, so come up to it with care.",
+     "spoken": "A slow or stopped vehicle. It can be a recovery truck or a salt spreader, so come up to it with care."
+    },
+    {
+     "id": 1108,
+     "key": "11:outro",
+     "text": "Stay calm, look in the mirror, and make space safely.",
+     "spoken": "Stay calm, look in the mirror, and make space safely."
+    }
+   ]
   }
  ]
 }

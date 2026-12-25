@@ -1,48 +1,40 @@
 // "Watch the clip, answer 3 questions": the picture is a clip window plus a question panel. The 3D world of the clip is in worldN.js.
 import { THREE, W, H, T, S, clamp, ease, pop, rnd, gl, g, renderer, scene, sun, cam, F, rr, label, caption } from '../../tools/drive3d/kit.js';
-import { signsReady, COL } from '../22_uk_road_signs_2/stage2.js';
-import { world, S0, END, C, Z } from './world1.js';
-const Q = T.qs, OUT = S.outro.start, CL = T.clip, A = world(), CAP = Object.fromEntries(T.lines.filter(l => !/^q/.test(l.key)).map(l => [l.key, l.cap])), BLUE = T.col, INK = '#0b1b33';
+import { signsReady } from '../22_uk_road_signs_2/stage2.js';
+import { INK, win, lerp, map, orb, between, proj, tag } from './ui.js';
+import * as w1 from './world1.js'; import * as w2 from './world2.js'; import * as w3 from './world3.js'; import * as w4 from './world4.js'; import * as w5 from './world5.js'; import * as w6 from './world6.js'; import * as w7 from './world7.js'; import * as w8 from './world8.js'; import * as w9 from './world9.js'; import * as w10 from './world10.js'; import * as w11 from './world11.js';
+const A = [w1, w2, w3, w4, w5, w6, w7, w8, w9, w10, w11][T.n - 1].world(), S0 = A.S0 || 0, ANS = A.ans, Q = T.qs, OUT = S.outro.start, CL = T.clip, END = CL.b - CL.a, CAP = Object.fromEntries(T.lines.filter(l => !/^q/.test(l.key)).map(l => [l.key, l.cap])), BLUE = T.col;
 T.lines.forEach(l => { if (/^q/.test(l.key)) l.end = l.start - 1; }); // the question is on the panel already, so no caption for it
-const lerp = (a, b, u) => a + (b - a) * u, map = (t, P) => { if (t <= P[0][0]) return P[0][1]; for (let i = 1; i < P.length; i++) if (t < P[i][0]) return lerp(P[i - 1][1], P[i][1], (t - P[i - 1][0]) / (P[i][0] - P[i - 1][0])); return P.at(-1)[1]; };
-// ---------- cameras ----------
-const eye = (c, big = 0, z = 0) => { const q = A.me.at(c), sx = -Math.sin(q.yaw), sf = Math.cos(q.yaw), at = (d, r, y) => [q.x + sx * d + sf * r, y, q.f + sf * d - sx * r], b = .012 * Math.sin(q.d * .9) * Math.min(1, q.v / 8); return { p: at(.4, .3, 1.6 + b), l: at(20, .3 - 4.2 * z, lerp(1.75, .7, big) + .8 * z + b), hfov: 52 - 20 * z }; };
-const orb = (x, y, f, d, el, az, hfov = 48) => { const e = el * Math.PI / 180, a = az * Math.PI / 180; return { p: [x + d * Math.cos(e) * Math.sin(a), y + d * Math.sin(e), f - d * Math.cos(e) * Math.cos(a)], l: [x, y, f], hfov }; };
-const ANS = [ // [clip time over the answer, camera, labels]
-  { s: L => [[0, 3.4], [L * .3, 6], [L * .5, 8.35], [L * .84, 8.75], [L, 10]], cam: (c, u) => { const q = A.me.at(c), z = ease((u - .3) / .2); return orb(lerp(1, -1.2, z), .8, lerp(q.f + 7, (q.f + A.bike.at(c).f) / 2 - .6, z), lerp(23, 10.5, z), lerp(20, 34, z), lerp(-14, -4, z)); },
-    draw(c, u) { const q = A.bike.at(c); if (u < .32) { tag('No room to pass', ...pt(R1, 2.4, A.me.at(c).f + 12), 46, 'r', pop(u / .05)); } if (u > .5 && u < .86) { const k = pop((u - .5) / .06), a = proj(q.x + .38, .3, q.f), b = proj(q.x + .38 + 1.5, .3, q.f); bar(a, b, k); tag('at least 1.5 m', (a[0] + b[0]) / 2, a[1] + 60, 50, 'y', k); } } },
-  { s: L => [[0, 11.6], [L * .3, 13.2], [L * .62, 14], [L, 17.2]], cam: () => orb(-1.4, .9, Z - 2.2, 17.5, 24, 22), draw(c, u) { const p = A.ped.at(c), a = proj(p.x, 2.3, p.f), on = c + S0 > 13.75; tag(on ? 'On the crossing: you MUST give way' : 'Waiting: you SHOULD give way', clamp(a[0], 360, 720), a[1] - 46, 42, on ? 'r' : 'y', pop(u / .05)); } },
-  { s: L => [[0, 20.6], [L * .2, 22.4], [L * .42, 25.4], [L * .75, 30], [L, 33.4]], cam: (c, u) => { const q = A.me.at(c), z = ease((q.f - 156) / 42); return orb(lerp(-2.5, 1, z), 0, lerp(q.f + 5, C - 5, z), lerp(27, 64, z), lerp(34, 50, z), lerp(-8, 0, z), 50); },
-    draw(c, u) { const q = A.me.at(c), a = proj(q.x, 2.2, q.f), s = c + S0, txt = s < 22 ? 'Right-hand lane' : s < 29.9 ? 'Signal right' : 'Signal left'; tag(txt, clamp(a[0] + (s < 29.9 ? 0 : 0), 200, W - 200), a[1] - 74, 46, s < 22 ? 'g' : 'y', pop(u / .05)); const h = proj(31, 0, C - 7); tag('Hillford', clamp(h[0], 150, W - 140), h[1], 44, 'w', ease((u - .3) / .06)); } }];
-const R1 = 1.9;
-// ---------- 2D helpers ----------
-let B = [20, 330, 1040, 960]; const proj = (x, y, f) => { const v = new THREE.Vector3(x, y, -f).project(cam); return [B[0] + (v.x + 1) / 2 * B[2], B[1] + (1 - v.y) / 2 * B[3]]; }, pt = proj;
-const log = (n, x0, x1, y0, y1) => window.LOG?.push([n, x0, x1, y0, y1].map(v => typeof v === 'number' ? Math.round(v) : v));
-function tag(txt, x, y, size, c, k = 1) { if (k <= .01) return; g.font = F(size, 900); const hw = g.measureText(txt).width / 2 + size * .55; label(txt, clamp(x, B[0] + hw + 10, B[0] + B[2] - hw - 10), clamp(y, B[1] + size, B[1] + B[3] - size), size, ...COL[c], k); }
-function bar(a, b, k) { const m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], x0 = lerp(m[0], a[0], k), x1 = lerp(m[0], b[0], k); for (const [w, c] of [[18, INK], [9, '#ffd92e']]) { g.strokeStyle = c; g.lineWidth = w; g.lineCap = 'round'; g.beginPath(); g.moveTo(x0, a[1]); g.lineTo(x1, b[1]); for (const x of [x0, x1]) { g.moveTo(x, a[1] - 18); g.lineTo(x, a[1] + 18); } g.stroke(); } }
+let B = win.B;
+// ---------- the driver's eyes ----------
+const eye = (c, big = 0) => { const q = A.me.at(c), h = q.yaw + (A.head?.(c) || 0) * Math.PI / 180, sx = -Math.sin(h), sf = Math.cos(h), at = (d, r, y) => [q.x + sx * d + sf * r, y, q.f + sf * d - sx * r], b = .012 * Math.sin(q.d * .9) * Math.min(1, q.v / 8); return { p: at(.4, .3, 1.6 + b), l: at(20, .3, lerp(1.75, .7, big) + b), hfov: 52 }; };
 function fit(txt, max, size, w = 800) { g.font = F(size, w); while (g.measureText(txt).width > max && size > 18) g.font = F(--size, w); return size; }
 function two(txt, max, size) { for (; size > 30; size--) { g.font = F(size, 900); const w = txt.split(' '); if (g.measureText(txt).width <= max) return [size, [txt]]; let best = null; for (let i = 1; i < w.length; i++) { const L = [w.slice(0, i).join(' '), w.slice(i).join(' ')], m = Math.max(...L.map(x => g.measureText(x).width)); if (m <= max && (!best || m < best[0])) best = [m, L]; } if (best) return [size, best[1]]; } }
 function bg(t) { const q = g.createLinearGradient(0, 0, 0, H); q.addColorStop(0, '#16356b'); q.addColorStop(1, '#081429'); g.fillStyle = q; g.fillRect(0, 0, W, H); g.fillStyle = 'rgba(255,255,255,.035)'; for (let i = -3; i < 9; i++) { const x = i * 260 + (t * 26) % 260; g.beginPath(); g.moveTo(x, H); g.lineTo(x + 110, H); g.lineTo(x + 910, 0); g.lineTo(x + 800, 0); g.fill(); } }
 function note() { g.font = F(25, 700); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = 'rgba(255,255,255,.75)'; g.fillText(T.note, W / 2, 1545); }
 // ---------- picture ----------
 const hemi = scene.children.find(o => o.isHemisphereLight), BIG = [20, 330, 1040, 960], SMALL = [20, 296, 1040, 560], CUTS = [CL.a, ...Q.flatMap(q => [q.a, q.r]), OUT];
-function world3d(c, v, me, line) { const e = A.st.env; A.st.G.visible = true; A.st.g = c; A.st.update(c, c); A.me.v.visible = me; A.path.forEach(o => { o.visible = line; }); scene.background.set(e.bg); scene.fog.color.set(e.bg); scene.fog.near = e.near; scene.fog.far = e.far; sun.intensity = e.sun; hemi.intensity = e.hemi;
+function world3d(c, v, me, line) { const e = A.st.env; A.st.G.visible = true; A.st.g = c; A.st.update(c, c); A.me.v.visible = me; if (A.me.beams) { A.me.v.children.forEach(o => { o.visible0 ??= 1; if (!A.me.beams.includes(o)) o.layers.set(me ? 0 : 1); o.traverse(q => { if (!A.me.beams.includes(q)) q.layers.set(me ? 0 : 1); }); }); A.me.v.visible = true; } A.path?.forEach(o => { o.visible = line; }); scene.background.set(e.bg); scene.fog.color.set(e.bg); scene.fog.near = e.near; scene.fog.far = e.far; sun.intensity = e.sun; hemi.intensity = e.hemi;
   cam.aspect = B[2] / B[3]; cam.fov = 2 * Math.atan(Math.tan(v.hfov * Math.PI / 360) / cam.aspect) * 180 / Math.PI; cam.position.set(v.p[0], v.p[1], -v.p[2]); cam.lookAt(v.l[0], v.l[1], -v.l[2]); cam.updateProjectionMatrix(); cam.updateMatrixWorld();
   const q = A.me.at(c), cx = me ? v.l[0] : q.x, cf = me ? v.l[2] : q.f + 24, b = me ? clamp(Math.hypot(...v.p.map((x, i) => x - v.l[i])) * .9, 14, 48) : 34, sc = sun.shadow.camera; sc.left = sc.bottom = -b; sc.right = sc.top = b; sc.near = 1; sc.far = 300; sc.updateProjectionMatrix(); sun.position.set(cx + 30, 90, -cf + 44); sun.target.position.set(cx, 0, -cf); sun.target.updateMatrixWorld();
   const [x, y, w, h] = B.map(Math.round); renderer.setViewport(x, H - y - h, w, h); renderer.setScissor(x, H - y - h, w, h); renderer.setScissorTest(true); if (!window.DRY) renderer.render(scene, cam); }
+function mirror(c) { // the inside mirror: a second picture that looks back, flipped
+  const w = 400, h = 116, X = W / 2 - w / 2, Y = B[1] + 18, q = A.me.at(c), sx = -Math.sin(q.yaw), sf = Math.cos(q.yaw); if (!window.DRY) { cam.aspect = w / h; cam.fov = 13; cam.position.set(q.x - sx * 2.4, 1.75, -(q.f - sf * 2.4)); cam.lookAt(q.x - sx * 22, 1.7, -(q.f - sf * 22)); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); renderer.setViewport(0, 0, w, h); renderer.setScissor(0, 0, w, h); renderer.render(scene, cam); }
+  g.save(); rr(X - 9, Y - 9, w + 18, h + 18, 40, '#15181d'); g.beginPath(); g.roundRect(X, Y, w, h, 32); g.clip(); g.translate(W, 0); g.scale(-1, 1); if (!window.DRY) g.drawImage(gl, 0, H - h, w, h, X, Y, w, h); g.restore(); }
 window.draw = t => {
   const i = Q.findLastIndex(q => t >= q.a), q = i >= 0 && t < OUT - .3 ? Q[i] : null, known = q && t >= q.r, mode = t >= OUT - .3 ? 'end' : q ? (known ? 'ans' : 'ask') : t >= CL.a ? 'clip' : 'intro';
-  const k = ease((t - Q[0].a + .1) / .5); B = BIG.map((v, j) => lerp(v, SMALL[j], k)); let s, v, me = false, u = 0;
-  if (mode === 'intro') { s = 3.5 + t * .9; me = true; const m = A.me.at(s - S0); v = orb(-1, 1, m.f + 7, 24, 17, -22 + t * 3); }
+  const k = ease((t - Q[0].a + .1) / .5); B = win.B = BIG.map((v, j) => lerp(v, SMALL[j], k)); let s, v, me = false, u = 0;
+  if (mode === 'intro') { const I = A.intro || {}; s = (I.s ?? 3.5) + t * .9; me = true; const m = A.me.at(s - S0); v = orb(m.x + (I.x ?? .9), 1, m.f + (I.f ?? 7), I.d ?? 24, I.el ?? 17, (I.az ?? -22) + t * 3); }
   else if (mode === 'clip') { s = Math.min(END, t - CL.a); v = eye(s - S0, 1 - k); }
-  else if (mode === 'ask') { const e = i === 2 ? q.read - .9 : q.r - .5; s = map(t, [[q.a + .4, q.seg[0]], [e, q.seg[1]]]); v = eye(s - S0, 0, i === 2 ? ease((t - e) / .9) : 0); }
-  else if (mode === 'ans') { const L = q.end - q.r; u = (t - q.r) / L; s = map(t - q.r, ANS[i].s(L)); me = true; v = ANS[i].cam(s - S0, u); }
-  else { s = 24 + (t - OUT) * 1.0; me = true; v = orb(0, 0, C, 62, 38, 30 + (t - OUT) * 5); }
+  else if (mode === 'ask') { const z = A.look?.[i], e = z ? q.read - .9 : q.r - .5; s = map(t, [[q.a + .4, q.seg[0]], [e, q.seg[1]]]); v = eye(s - S0); if (z) v = between(v, { p: v.p, l: z.slice(0, 3), hfov: z[3] }, ease((t - e) / .9)); }
+  else if (mode === 'ans') { const L = q.end - q.r; u = (t - q.r) / L; s = map(u, ANS[i].t); me = true; v = ANS[i].cam(s - S0, u); }
+  else { const E = A.end || {}; s = (E.s ?? 0) + (t - OUT) * (E.v ?? 1); me = true; const m = A.me.at(s - S0), a = E.at || [m.x, 1, m.f + 4]; v = orb(...a, E.d ?? 26, E.el ?? 24, (E.az ?? 24) + (t - OUT) * (E.turn ?? 4)); }
   g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; bg(t);
-  const c = s - S0; world3d(c, v, me, i === 2 && known && t < OUT - .3);
-  { const [x, y, w, h] = B; g.save(); g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 30; rr(x - 6, y - 6, w + 12, h + 12, 34, '#fff'); g.shadowColor = 'transparent'; g.beginPath(); g.roundRect(x, y, w, h, 28); g.clip(); if (!window.DRY) g.drawImage(gl, x, y, w, h, x, y, w, h);
+  const c = s - S0; world3d(c, v, me, i === (A.pathQ ?? 2) && known && t < OUT - .3);
+  { const [x, y, w, h] = B; g.save(); g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 30; rr(x - 6, y - 6, w + 12, h + 12, 34, '#fff'); g.shadowColor = 'transparent'; g.beginPath(); g.roundRect(x, y, w, h, 28); g.clip(); if (!window.DRY) g.drawImage(gl, x, y, w, h, x, y, w, h); A.sky2d?.(c, t, B, me, mode);
     if (!me) { g.fillStyle = '#d99a00'; g.beginPath(); g.ellipse(x + w * .42, y + h + 46, w * .56, 92, 0, 0, 7); g.fill(); g.fillStyle = '#ffc31f'; g.beginPath(); g.ellipse(x + w * .42, y + h + 56, w * .55, 92, 0, 0, 7); g.fill(); } // the bonnet
     if (mode === 'ans') ANS[i].draw(c, u);
+    if (A.mirror && !me) mirror(c);
     for (const b of CUTS) { const f = Math.abs(t - b) / .16; if (f < 1) { g.fillStyle = `rgba(255,255,255,${1 - f})`; g.fillRect(x, y, w, h); } }
     if (mode === 'clip' || mode === 'ask') { const n = mode === 'clip' ? (s < END ? 'VIDEO' : 'END') : 'WATCH AGAIN'; g.font = F(32, 900); label(n, x + w - 26 - g.measureText(n).width - 35, y + 46, 32, '#fff', 'rgba(8,16,30,.8)', 1, 'left'); rr(x + 24, y + h - 30, w - 48, 12, 6, 'rgba(8,16,30,.6)'); rr(x + 24, y + h - 30, Math.max(12, (w - 48) * s / END), 12, 6, '#ffd92e'); }
     g.restore(); }
@@ -56,5 +48,5 @@ window.draw = t => {
   if (mode === 'end') { const d = t - OUT + .3; label('IN THE REAL TEST', W / 2, 238, 54, INK, '#ffd92e', pop(d / .3)); T.facts.forEach(([a, b], n) => { const k = pop((d - .3 - n * .5) / .3); if (k <= .01) return; g.save(); g.translate(W / 2, 938 + n * 116); g.scale(k, k); rr(-500, -50, 1000, 100, 24, '#fff'); g.textBaseline = 'middle'; g.textAlign = 'center'; g.fillStyle = BLUE; fit(a, 210, 56, 900); g.fillText(a, -375, 3); g.textAlign = 'left'; g.fillStyle = INK; fit(b, 720, 44); g.fillText(b, -250, 3); g.restore(); }); note(); }
   caption(t, CAP); return true;
 };
-window.signals = { clip: CL, q: Q.map(q => [q.a, q.read, q.r, q.end]), outro: OUT }; window.gapAt = () => 0; window.checkCollisions = () => ({ n: 0 });
+window.signals = { clip: CL, q: Q.map(q => [q.a, q.read, q.r, q.end]), outro: OUT }; 
 window.ready = Promise.all([document.fonts.ready, signsReady()]).then(() => { window.draw(0); return true; });

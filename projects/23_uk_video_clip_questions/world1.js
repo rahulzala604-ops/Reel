@@ -1,8 +1,10 @@
 // Clip 1: a town road with a cyclist, a zebra crossing and a roundabout with two approach lanes. Times s = seconds in the clip; actors use c = s - S0.
-import { THREE, rnd, mat, add, box, white, tree, house, stage, F, K } from '../22_uk_road_signs_2/stage2.js';
+const W = 1080;
+import { THREE, clamp, ease, pop, rnd, mat, add, box, white, tree, house, stage, F, K } from '../22_uk_road_signs_2/stage2.js';
+import { L, R, lerp, map, orb, proj, tag, bar } from './ui.js';
 import { lamp } from '../22_uk_road_signs_2/places.js';
-export const S0 = 8.5, END = 21.3, C = 205, Z = 118;
-const L = -1.9, R = 1.9, D = Math.PI / 180, P = p => p.map(([s, x, f]) => [s - S0, x, f]);
+const S0 = 8.5, C = 205, Z = 118;
+const D = Math.PI / 180, P = p => p.map(([s, x, f]) => [s - S0, x, f]);
 const board = (c, w, h) => { // the direction sign: our own places
   c.fillStyle = '#fff'; c.fillRect(0, 0, w, h); c.strokeStyle = '#111'; c.lineWidth = w * .016; c.beginPath(); c.roundRect(w * .025, w * .025, w * .95, h - w * .05, w * .05); c.stroke();
   const x = w * .5, y = h * .67, r = w * .085; c.lineWidth = w * .05; c.beginPath(); c.moveTo(x, h * .9); c.lineTo(x, y + r); c.moveTo(x, y - r); c.lineTo(x, h * .29); c.stroke(); c.lineWidth = w * .035; c.beginPath(); c.moveTo(x - r, y); c.lineTo(w * .22, y); c.moveTo(x + r, y); c.lineTo(w * .78, y); c.stroke(); c.lineWidth = w * .04; c.beginPath(); c.arc(x, y, r, 0, 7); c.stroke();
@@ -38,5 +40,11 @@ export function world() {
   const ped = s.act('ped', P([[-3, -9, 113.6], [6, -5.6, 116.6], [9, -4.55, Z], [13.3, -4.5, Z], [14.2, -3.4, Z], [19.2, 4.7, Z], [22, 5.6, Z + 4], [30, 5.6, Z + 16]]), { top: '#d6336c' });
   s.act('ped', P([[-3, 5.4, 20], [30, 5.4, 58]]), { top: '#1f9e8f', hair: '#6b4a2b' }); s.act('ped', P([[-3, -5.3, 74], [30, -5.3, 36]]), { top: '#3f7ad6' });
   const n0 = G.children.length; s.path([[L, 142], [L, 166], [-2.1, 178], [-4, 185.6], ring(-50, 12.2), ring(-95, 12), ring(-140, 12), ring(-180, 12.2), [8.3, C + 9.8], [16.6, C + 5], [27, C + 2.2], [40, C + 2]], '#2dff9a', -99, 99, { w: 1.5, op: .6 });
-  return { st, me, bike, ped, path: G.children.slice(n0) };
+  const ans = [ // t: [part of the answer time, clip time]
+    { t: [[0, 3.4], [.3, 6], [.5, 8.35], [.84, 8.75], [1, 10]], cam: (c, u) => { const q = me.at(c), z = ease((u - .3) / .2); return orb(lerp(1, -1.2, z), .8, lerp(q.f + 7, (q.f + bike.at(c).f) / 2 - .6, z), lerp(23, 10.5, z), lerp(20, 34, z), lerp(-14, -4, z)); },
+      draw(c, u) { const q = bike.at(c); if (u < .32) tag('No room to pass', ...proj(R, 2.4, me.at(c).f + 12).slice(0, 2), 46, 'r', pop(u / .05)); if (u > .5 && u < .86) { const k = pop((u - .5) / .06), a = proj(q.x + .38, .3, q.f), b = proj(q.x + .38 + 1.5, .3, q.f); bar(a, b, k); tag('at least 1.5 m', (a[0] + b[0]) / 2, a[1] + 60, 50, 'y', k); } } },
+    { t: [[0, 11.6], [.3, 13.2], [.62, 14], [1, 17.2]], cam: () => orb(-1.4, .9, Z - 2.2, 17.5, 24, 22), draw(c, u) { const p = ped.at(c), a = proj(p.x, 2.3, p.f), on = c + S0 > 13.75; tag(on ? 'On the crossing: you MUST give way' : 'Waiting: you SHOULD give way', clamp(a[0], 360, 720), a[1] - 46, 42, on ? 'r' : 'y', pop(u / .05)); } },
+    { t: [[0, 20.6], [.2, 22.4], [.42, 25.4], [.75, 30], [1, 33.4]], cam: c => { const q = me.at(c), z = ease((q.f - 156) / 42); return orb(lerp(-2.5, 1, z), 0, lerp(q.f + 5, C - 5, z), lerp(27, 64, z), lerp(34, 50, z), lerp(-8, 0, z), 50); },
+      draw(c, u) { const q = me.at(c), a = proj(q.x, 2.2, q.f), s = c + S0; tag(s < 22 ? 'Right-hand lane' : s < 29.9 ? 'Signal right' : 'Signal left', clamp(a[0], 200, W - 200), a[1] - 74, 46, s < 22 ? 'g' : 'y', pop(u / .05)); const h = proj(31, 0, C - 7); tag('Hillford', clamp(h[0], 150, W - 140), h[1], 44, 'w', ease((u - .3) / .06)); } }];
+  return { st, S0, me, path: G.children.slice(n0), look: { 2: [-9.6, 4.2, 171, 32] }, ans, end: { s: 24, at: [0, 0, C], d: 62, el: 38, az: 30, turn: 5 } };
 }

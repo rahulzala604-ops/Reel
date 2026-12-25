@@ -1,0 +1,15 @@
+// Drawing helpers over the clip window, shared by scene.js and the worlds.
+import { THREE, clamp, ease, pop, g, cam, F, label } from '../../tools/drive3d/kit.js';
+import { COL } from '../22_uk_road_signs_2/stage2.js';
+export const INK = '#0b1b33', win = { B: [20, 330, 1040, 960] }, L = -1.9, R = 1.9;
+export const lerp = (a, b, u) => a + (b - a) * u, map = (t, P) => { if (t <= P[0][0]) return P[0][1]; for (let i = 1; i < P.length; i++) if (t < P[i][0]) return lerp(P[i - 1][1], P[i][1], (t - P[i - 1][0]) / (P[i][0] - P[i - 1][0])); return P.at(-1)[1]; };
+export const orb = (x, y, f, d, el, az, hfov = 48) => { const e = el * Math.PI / 180, a = az * Math.PI / 180; return { p: [x + d * Math.cos(e) * Math.sin(a), y + d * Math.sin(e), f - d * Math.cos(e) * Math.cos(a)], l: [x, y, f], hfov }; }; // looks at a point; az > 0 = from the right
+export const between = (v, w, u) => ({ p: v.p.map((q, i) => lerp(q, w.p[i], u)), l: v.l.map((q, i) => lerp(q, w.l[i], u)), hfov: lerp(v.hfov, w.hfov, u) });
+export const proj = (x, y, f) => { const v = new THREE.Vector3(x, y, -f).project(cam), B = win.B; return [B[0] + (v.x + 1) / 2 * B[2], B[1] + (1 - v.y) / 2 * B[3], v.z < 1]; };
+const log = (n, x0, x1, y0, y1) => window.LOG?.push([n, x0, x1, y0, y1].map(v => typeof v === 'number' ? Math.round(v) : v));
+export function tag(txt, x, y, size, c, k = 1) { if (k <= .01) return; const B = win.B; g.font = F(size, 900); const hw = g.measureText(txt).width / 2 + size * .55; x = clamp(x, B[0] + hw + 10, B[0] + B[2] - hw - 10); y = clamp(y, B[1] + size, B[1] + B[3] - size); if (k > .9) log(txt, x - hw, x + hw, y - size * .82, y + size * .82); label(txt, x, y, size, ...COL[c], k); }
+export function bar(a, b, k) { const m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], x0 = lerp(m[0], a[0], k), x1 = lerp(m[0], b[0], k); for (const [w, c] of [[18, INK], [9, '#ffd92e']]) { g.strokeStyle = c; g.lineWidth = w; g.lineCap = 'round'; g.beginPath(); g.moveTo(x0, a[1]); g.lineTo(x1, b[1]); for (const x of [x0, x1]) { g.moveTo(x, a[1] - 18); g.lineTo(x, a[1] + 18); } g.stroke(); } }
+export function strip(x0, x1, f0, f1, c, a = .5) { const P = [[x0, f0], [x1, f0], [x1, f1], [x0, f1]].map(([x, f]) => proj(x, .1, f)); if (P.some(p => !p[2])) return; g.save(); g.globalAlpha = a; g.fillStyle = c; g.beginPath(); P.forEach((p, i) => g[i ? 'lineTo' : 'moveTo'](p[0], p[1])); g.fill(); g.restore(); } // a coloured area on the road
+// labels of an answer: [text, actor or [x, y, f], from, to, colour, dx, dy] with from/to as parts of the answer time
+export const tags = L => (c, u) => { for (const [txt, on, a, b, col = 'g', dx = 0, dy = 0] of L) { const k = Math.min(pop((u - a) / .045), 1 - ease((u - b) / .03)); if (k <= .01) continue; let p; if (Array.isArray(on)) p = proj(...on); else { const q = on.at(c); p = proj(q.x, on.v.position.y + (on.h || 2) + .1, q.f); } if (p[2]) tag(txt, p[0] + dx, p[1] - 50 + dy, 44, col, k); } };
+export const go = (x, P) => P.map(([s, f, q]) => [s, q ?? x, f]); // a path from [[time, metres ahead, x if it differs]]
