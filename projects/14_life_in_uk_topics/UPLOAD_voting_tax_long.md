@@ -44,6 +44,7 @@ https://www.guinnessworldrecords.com/world-records/oldest-animal-charity
 https://votingcounts.org.uk/mp-surgeries
 
 Note: a bill to lower the UK voting age to 16 was in Parliament when we made this video (December 2026). Check the news before your test.
+https://rnid.org.uk/information-and-support/voting-in-uk-elections/register-to-vote/
 
 Voice: Piper TTS, trained on OpenSLR 83 (openslr.org/83), CC BY-SA 4.0
 Icons: Noto Emoji by Google, Apache 2.0

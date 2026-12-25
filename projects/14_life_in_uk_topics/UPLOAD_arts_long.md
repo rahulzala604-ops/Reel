@@ -43,6 +43,8 @@ https://www.thehistoryofart.org/william-turner/snow-storm
 https://wordsworth.org.uk/?p=14633
 https://www.charliechaplin.com/en/biography/articles/21-Overview-of-His-Life
 https://en.wikipedia.org/wiki/BBC_Proms
+https://en.wikipedia.org/wiki/The_Final_Problem
+https://jasna.org/austen/works/pride-prejudice/
 
 Voice: Piper TTS, trained on OpenSLR 83 (openslr.org/83), CC BY-SA 4.0
 Icons: Noto Emoji by Google, Apache 2.0

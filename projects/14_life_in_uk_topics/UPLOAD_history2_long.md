@@ -42,6 +42,9 @@ https://historicengland.org.uk/images-books/archive/collections/photographs/spen
 https://www.iwm.org.uk/history/what-you-need-to-know-about-the-dunkirk-evacuations
 https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-foundation-of-the-nhs
 https://www.gov.uk/government/history/past-prime-ministers/margaret-thatcher
+https://digital.nls.uk/scotlandspages/timeline/1587.html
+https://emidsvikings.ac.uk/items/great-grimsby
+https://ox.ac.uk/node/11331
 
 Voice: Piper TTS, trained on OpenSLR 83 (openslr.org/83), CC BY-SA 4.0
 Icons: Noto Emoji by Google, Apache 2.0
