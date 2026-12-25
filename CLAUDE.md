@@ -62,6 +62,8 @@ setup.sh                 installs every skill + OpenMontage on a new computer
   voice line ~10-50, music ~330, video clip (Kling 3 Pro) ~5,260. Check
   `account_get_usage` and ask the user before any video generation or a
   batch over ~10,000 credits.
+- Sound of a finished video: `-c:a aac -aac_coder fast -b:a 320k`. ffmpeg's default AAC
+  coder put short clicks into the voice (found in 22 finished videos).
 - Never put API keys in files that get committed; `.env` stays git-ignored.
 - The GitHub repo is public: never commit the user's photos, songs, or
   generated stills of their characters. Commit text files only for those.
