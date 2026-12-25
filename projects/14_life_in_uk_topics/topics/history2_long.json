@@ -219,9 +219,9 @@
     {
      "c": 0,
      "x": 290,
-     "y": 530,
-     "s": 1.05,
-     "p": "galleon"
+     "y": 540,
+     "s": 0.92,
+     "p": "longship"
     },
     {
      "c": 3,
@@ -555,7 +555,7 @@
    ],
    "c": 0,
    "p": 0,
-   "say": "Dressed as a MAID!",
+   "say": "He was dressed as a MAID!",
    "why": "Correct! What a STORY! / He wanted / his family's CROWN back. / But the King's army / WON the battle. / FLORA {MacDONALD|MacDonald} / gave him a DRESS, / and a new name: / BETTY Burke! / A boat took them / to the island of SKYE.",
    "trick": "1746 = Culloden, Jacobites lost",
    "bg": [
@@ -741,7 +741,7 @@
     {
      "c": 0,
      "x": 540,
-     "y": 500,
+     "y": 490,
      "s": 1.4,
      "o": 7,
      "p": "palace"
@@ -749,21 +749,21 @@
     {
      "c": 3,
      "l": "Crystal Palace, 1851",
-     "x": 540,
+     "x": 300,
      "y": 750,
-     "w": 582,
+     "w": 464,
      "f": "RED",
-     "sz": 48,
+     "sz": 37,
      "o": 7
     },
     {
      "c": 4,
      "l": "6 million visits",
-     "x": 540,
-     "y": 300,
-     "w": 444,
+     "x": 790,
+     "y": 750,
+     "w": 384,
      "f": "BLU",
-     "sz": 44,
+     "sz": 37,
      "o": 7
     },
     {
@@ -1044,7 +1044,7 @@
   ],
   [
    "The year {1086|ten eighty-six}!",
-   "The {DOMESDAY|Doomsday} Book!",
+   "It is the {DOMESDAY|Doomsday} Book!",
    "ledger",
    "1086"
   ],

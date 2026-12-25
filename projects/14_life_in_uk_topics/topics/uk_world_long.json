@@ -30,8 +30,8 @@
  ],
  "q": [
   {
-   "yr": "Commonwealth",
-   "rc": "56 countries",
+   "yr": "56",
+   "rc": "Commonwealth",
    "ask": "{Question 1|Question one}. / How many COUNTRIES are / in the COMMONWEALTH?",
    "card": "How many countries in the Commonwealth?",
    "o": [
@@ -42,7 +42,7 @@
    ],
    "c": 2,
    "p": 1,
-   "say": "Twenty-SEVEN?",
+   "say": "Is it {27|twenty-seven}?",
    "why": "Many, many MORE! / {56|Fifty-six} countries! / Like INDIA, CANADA, / and AUSTRALIA. / Most were once / in the British EMPIRE. / They JOIN by CHOICE. / KING CHARLES is the head, / but he has NO power / over them.",
    "trick": "Commonwealth = 56 countries, by choice",
    "bg": [
@@ -358,7 +358,7 @@
    ]
   },
   {
-   "yr": "46 countries",
+   "yr": "46",
    "rc": "Council of Europe",
    "ask": "{Question 5|Question five}. / The COUNCIL of EUROPE. / Is the {UK|U.K.} a MEMBER?",
    "card": "Is the UK in the Council of Europe?",
@@ -527,11 +527,10 @@
    "b": [
     {
      "c": 1,
-     "x": 250,
+     "x": 235,
      "y": 500,
-     "s": 260,
-     "i": "desert-island",
-     "m": "bob"
+     "s": 0.95,
+     "p": "isle"
     },
     {
      "c": 1,
@@ -546,9 +545,8 @@
      "c": 2,
      "x": 560,
      "y": 500,
-     "s": 260,
-     "i": "desert-island",
-     "m": "bob"
+     "s": 0.95,
+     "p": "isle"
     },
     {
      "c": 2,
@@ -643,11 +641,10 @@
     },
     {
      "c": 5,
-     "x": 860,
-     "y": 500,
-     "s": 220,
-     "i": "desert-island",
-     "m": "bob"
+     "x": 865,
+     "y": 520,
+     "s": 0.85,
+     "p": "isle"
     },
     {
      "c": 6,
@@ -986,7 +983,7 @@
  "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
  "rapid": [
   [
-   "{56|Fifty-six} COUNTRIES!",
+   "A family of {56|fifty-six} COUNTRIES!",
    "It's the COMMONWEALTH!",
    "globe-showing-europe-africa",
    "56"

@@ -38,6 +38,7 @@ GAP={q:.55 for q,_,_ in Q}|{a:THINK for _,a,_ in Q}|{e:.3 for _,_,e in Q}|{END:.
 t=.25; tl=[]; V=[]
 for i,((s,txt),a) in enumerate(zip(rows,A),1):
     t+=GAP.get(i,.15); h=SR//FPS
+    if i==Q[0][0] and D0.get('wide'): t=max(t,10.6)   # YouTube wants every chapter, the start too, to last 10 s
     env=np.array([np.sqrt((a[k:k+h]**2).mean()) for k in range(0,len(a),h)]); env=env/np.percentile(env,95)
     v=np.cumsum(env>.12)/max(1,(env>.12).sum()); at=lambda f:float(np.searchsorted(v,f)/FPS)
     words=shown(txt).split(); size=lambda w:len(w)*(2 if re.search(r'\d',w) else 1)+1+3*(w[-1] in '.!?')   # digits and stops take longer to say

@@ -10,7 +10,7 @@ function beat(t,b,ln,sw){
   if(b.m=='bob')y+=Math.sin(t*3+ph)*9;if(b.m=='shake')r=Math.sin(t*16)*7*Math.exp(-u*.7)+Math.sin(t*4)*3;
   if(b.m=='flicker')s=1+.06*Math.sin(t*11+ph)+.04*Math.sin(t*17+ph);if(b.m=='fromL'){x=mix(-250,b.x,ease(u/1.1));y+=Math.sin(t*4)*8;r=Math.sin(t*3)*4;k=1}
   if(b.m=='drop'){y=mix(b.y-330,b.y,back(u/.55));k=1}
-  const c=b.i?icon(b.i,b.s):b.p?G(0,0,b.s||1,PROP[b.p]()):label(0,0,b.w,b.l,COL[b.f||'INK'],'#fff',b.sz||50);
+  const c=b.i?icon(b.i,b.s):b.p?G(0,0,b.s||1,PROP[b.p]()):label(0,0,b.w,b.l,COL[b.f||'INK'],b.f=='YEL'?INK:'#fff',b.sz||50);
   return G(x,y,k*s*gone,c,r);
 }
 function explain(t,q,sw){
