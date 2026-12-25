@@ -76,11 +76,11 @@
    "card": "Who first built the Tower of London?",
    "o": [
     "Henry VIII",
-    "William the Conqueror",
+    "Raju",
     "Queen Victoria",
-    "Raju"
+    "William the Conqueror"
    ],
-   "c": 1,
+   "c": 3,
    "p": 0,
    "say": "{HENRY VIII|Henry the Eighth}!",
    "why": "No, WILLIAM the Conqueror, / after he won / in {1066|ten sixty-six}.",
@@ -154,13 +154,13 @@
    "ask": "{Question 4|Question four}. / Who was the FIRST wife / of {HENRY VIII|Henry the Eighth}?",
    "card": "Who was Henry VIII's first wife?",
    "o": [
-    "Anne Boleyn",
     "Catherine of Aragon",
+    "Anne Boleyn",
     "Jane Seymour",
     "Catherine Parr"
    ],
-   "c": 1,
-   "p": 0,
+   "c": 0,
+   "p": 1,
    "say": "ANNE BOLEYN?",
    "why": "Anne was wife number TWO! / First came CATHERINE, / a princess from SPAIN.",
    "trick": "First wife = Catherine of Aragon",
@@ -255,11 +255,11 @@
    "card": "What is Chequers?",
    "o": [
     "A board game",
-    "PM's country house",
+    "A cat",
     "A bank",
-    "A cat"
+    "PM's country house"
    ],
-   "c": 1,
+   "c": 3,
    "p": 0,
    "say": "It's a GAME!",
    "why": "Ha! It sounds like ONE! / It's the {PM's|P.M.'s} / house in the COUNTRY.",
@@ -304,12 +304,12 @@
    "card": "Who sits in the Cabinet?",
    "o": [
     "Cups and plates",
-    "Senior ministers",
     "Judges",
+    "Senior ministers",
     "All MPs"
    ],
-   "c": 1,
-   "p": 1,
+   "c": 2,
+   "p": 2,
    "say": "The top MINISTERS!",
    "why": "Yes! The {PM|P.M.} chooses / about {20|twenty} of them. / They USUALLY meet / every WEEK.",
    "trick": "Cabinet = PM + senior ministers",
@@ -342,12 +342,12 @@
    "ask": "{Question 8|Question eight}. / Which Englishman / SAILED around the WORLD, / by {1580|fifteen eighty}?",
    "card": "Who sailed round the world by 1580?",
    "o": [
-    "Francis Drake",
     "Captain Cook",
+    "Francis Drake",
     "Nelson",
     "Robin Hood"
    ],
-   "c": 0,
+   "c": 1,
    "p": 3,
    "say": "ROBIN HOOD?",
    "why": "In a FOREST? No! / FRANCIS DRAKE, / on the GOLDEN HIND.",
@@ -437,11 +437,11 @@
    "card": "Largest lake in Great Britain, by area?",
    "o": [
     "Loch Ness",
-    "Loch Lomond",
+    "My bath",
     "Windermere",
-    "My bath"
+    "Loch Lomond"
    ],
-   "c": 1,
+   "c": 3,
    "p": 0,
    "say": "LOCH NESS?",
    "why": "Loch Ness holds more WATER. / But LOCH LOMOND / covers more LAND.",
@@ -562,13 +562,13 @@
    "ask": "{Question 13|Question thirteen}. / Who LED Britain / for most of WORLD WAR TWO?",
    "card": "Who led Britain in most of WW2?",
    "o": [
-    "Winston Churchill",
-    "Tony Blair",
     "Robert Peel",
+    "Tony Blair",
+    "Winston Churchill",
     "Nelson"
    ],
-   "c": 0,
-   "p": 0,
+   "c": 2,
+   "p": 2,
    "say": "WINSTON CHURCHILL!",
    "why": "Yes! He became {PM|P.M.} / in {1940|nineteen forty}.",
    "trick": "Churchill = PM from 1940",
@@ -648,12 +648,12 @@
    "ask": "{Question 15|Question fifteen}. / CHRIS HOY won / SIX Olympic GOLDS. / In which SPORT?",
    "card": "Chris Hoy won six golds in...?",
    "o": [
-    "Cycling",
+    "Boxing",
     "Swimming",
     "Chess",
-    "Boxing"
+    "Cycling"
    ],
-   "c": 0,
+   "c": 3,
    "p": 2,
    "say": "CHESS!",
    "why": "His LEGS say no! / It's CYCLING. / He is from SCOTLAND.",
@@ -743,12 +743,12 @@
    "ask": "{Question 17|Question seventeen}. / Who DESIGNED / Saint PAUL'S Cathedral?",
    "card": "Who designed St Paul's Cathedral?",
    "o": [
-    "Christopher Wren",
-    "A small bird",
     "Isaac Newton",
+    "A small bird",
+    "Christopher Wren",
     "Shakespeare"
    ],
-   "c": 0,
+   "c": 2,
    "p": 1,
    "say": "A small BIRD?",
    "why": "Yes, a WREN is a bird! / But this is / Sir CHRISTOPHER WREN. / He built it after / the GREAT FIRE.",
@@ -799,11 +799,11 @@
    "card": "Which country joined in 1801?",
    "o": [
     "France",
-    "Ireland",
+    "India",
     "Wales",
-    "India"
+    "Ireland"
    ],
-   "c": 1,
+   "c": 3,
    "p": 2,
    "say": "Was it WALES?",
    "why": "Wales was already IN! / It was IRELAND. / The NEW name was / the UNITED KINGDOM.",
@@ -884,12 +884,12 @@
    "ask": "{Question 20|Question twenty}. / Where is / NELSON'S COLUMN?",
    "card": "Where is Nelson's Column?",
    "o": [
-    "Trafalgar Square",
-    "Hyde Park",
     "Cardiff",
+    "Hyde Park",
+    "Trafalgar Square",
     "On a ship"
    ],
-   "c": 0,
+   "c": 2,
    "p": 3,
    "say": "On a SHIP!",
    "why": "He is not at sea NOW! / He stands in LONDON, / in TRAFALGAR Square.",
@@ -928,12 +928,12 @@
    "ask": "{Question 21|Question twenty-one}. / The EDEN Project / has giant GREENHOUSES. / WHERE is it?",
    "card": "Where is the Eden Project?",
    "o": [
-    "Cornwall",
     "Scotland",
+    "Cornwall",
     "London",
     "The Bible"
    ],
-   "c": 0,
+   "c": 1,
    "p": 3,
    "say": "In the BIBLE!",
    "why": "Close! That's the GARDEN. / This one is / in CORNWALL.",
@@ -984,13 +984,13 @@
    "ask": "{Question 22|Question twenty-two}. / Britain made CONCORDE / with WHICH country?",
    "card": "Britain built Concorde with...?",
    "o": [
-    "France",
+    "Nobody",
     "Japan",
     "Canada",
-    "Nobody"
+    "France"
    ],
-   "c": 0,
-   "p": 0,
+   "c": 3,
+   "p": 3,
    "say": "With FRANCE!",
    "why": "Yes! It flew / FASTER than sound. / London to New YORK / in under FOUR hours!",
    "trick": "Concorde = Britain + France",
@@ -1038,13 +1038,13 @@
    "ask": "{Question 23|Question twenty-three}. / On the {11th|eleventh} of NOVEMBER, / what do people do / at ELEVEN o'clock?",
    "card": "11 November, 11 o'clock: what happens?",
    "o": [
-    "Eat cake",
     "2 minutes' silence",
+    "Eat cake",
     "Light fireworks",
     "Go to bed"
    ],
-   "c": 1,
-   "p": 1,
+   "c": 0,
+   "p": 0,
    "say": "Two minutes of SILENCE!",
    "why": "Yes. We remember / everyone who DIED / in the WARS.",
    "trick": "11 Nov = 2 minutes' silence",
@@ -1077,12 +1077,12 @@
    "ask": "Last question. / What is the King's / famous home in LONDON?",
    "card": "The King's famous home in London?",
    "o": [
-    "Buckingham Palace",
-    "10 Downing Street",
     "The Shard",
+    "10 Downing Street",
+    "Buckingham Palace",
     "Wembley"
    ],
-   "c": 0,
+   "c": 2,
    "p": 1,
    "say": "Is it number TEN?",
    "why": "That's the PRIME MINISTER! / The King has / BUCKINGHAM Palace.",

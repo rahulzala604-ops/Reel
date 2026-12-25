@@ -36,11 +36,11 @@
    "card": "What did a storm uncover in Orkney, 1850?",
    "o": [
     "A pirate ship",
-    "A Stone Age village",
     "A dinosaur",
+    "A Stone Age village",
     "A supermarket"
    ],
-   "c": 1,
+   "c": 2,
    "p": 3,
    "say": "A SUPERMARKET!",
    "why": "Older than that! / A STONE AGE VILLAGE! / It's called {SKARA BRAE|Scara Bray}. / It is about / five THOUSAND years old. / That's older / than the PYRAMIDS! / The houses have / stone BEDS, / and stone SHELVES. / Not very SOFT!",
@@ -201,13 +201,13 @@
    "ask": "{Question 3|Question three}. / In {1939|nineteen thirty-nine}, / a digger found / an ANGLO-SAXON king. / Where was he BURIED?",
    "card": "Where was this Anglo-Saxon king buried?",
    "o": [
-    "In a ship",
+    "In a bank",
     "In a car",
     "In a tree",
-    "In a bank"
+    "In a ship"
    ],
-   "c": 0,
-   "p": 0,
+   "c": 3,
+   "p": 3,
    "say": "In a SHIP!",
    "why": "Yes! A whole SHIP, / under a HILL! / It was / at SUTTON HOO, / in SUFFOLK. / There was GOLD, / a sword, / and a famous HELMET. / The helmet was BROKEN / in over / {500|five hundred} pieces. / What a PUZZLE!",
    "trick": "Sutton Hoo = Anglo-Saxon ship burial",
@@ -265,13 +265,13 @@
    "ask": "{Question 4|Question four}. / The VIKINGS first attacked / in {789|seven hundred and eighty-nine}. / Where did they COME from?",
    "card": "Where did the Vikings come from?",
    "o": [
-    "Denmark & Norway",
     "Spain & Italy",
+    "Denmark & Norway",
     "Wales",
     "The Moon"
    ],
-   "c": 0,
-   "p": 1,
+   "c": 1,
+   "p": 0,
    "say": "From SPAIN?",
    "why": "Brrr, much COLDER! / From DENMARK and NORWAY. / They took GOLD / from towns / and MONASTERIES. / But many STAYED, / and became FARMERS. / Towns like GRIMSBY / have VIKING names. / And their HORNED helmets? / Just a STORY!",
    "trick": "Vikings = Denmark and Norway, 789",
@@ -367,11 +367,11 @@
    "card": "What was in the Domesday Book?",
    "o": [
     "Love poems",
-    "Lists of land & animals",
+    "Maps of Mars",
     "Recipes",
-    "Maps of Mars"
+    "Lists of land & animals"
    ],
-   "c": 1,
+   "c": 3,
    "p": 2,
    "say": "RECIPES?",
    "why": "No, much more BORING! / The {DOMESDAY|Doomsday} Book / was a giant LIST. / Who OWNS this land? / How many COWS? / How many PIGS? / Then the KING knew / how much TAX to take! / You can still / SEE it today.",
@@ -548,13 +548,13 @@
    "ask": "{Question 7|Question seven}. / BONNIE Prince CHARLIE / lost at {CULLODEN|Cull-oh-den}, in {1746|seventeen forty-six}. / HOW did he escape?",
    "card": "How did Prince Charlie escape?",
    "o": [
-    "Dressed as a maid",
-    "In a taxi",
     "By balloon",
+    "In a taxi",
+    "Dressed as a maid",
     "He could fly"
    ],
-   "c": 0,
-   "p": 0,
+   "c": 2,
+   "p": 2,
    "say": "He was dressed as a MAID!",
    "why": "Correct! What a STORY! / He wanted / his family's CROWN back. / But the King's army / WON the battle. / FLORA {MacDONALD|MacDonald} / gave him a DRESS, / and a new name: / BETTY Burke! / A boat took them / to the island of SKYE.",
    "trick": "1746 = Culloden, Jacobites lost",
@@ -630,13 +630,13 @@
    "ask": "{Question 8|Question eight}. / What did JAMES WATT / make BETTER?",
    "card": "What did James Watt improve?",
    "o": [
-    "The steam engine",
     "The kettle",
+    "The steam engine",
     "The umbrella",
     "The bicycle"
    ],
-   "c": 0,
-   "p": 1,
+   "c": 1,
+   "p": 0,
    "say": "The KETTLE!",
    "why": "He loved steam, but BIGGER! / It was the STEAM ENGINE. / His engine used / much less COAL. / Soon FACTORIES / used machines. / People left the FARMS / for the CITIES. / We call this / the INDUSTRIAL Revolution. / A {WATT|what} is now / a unit of POWER.",
    "trick": "Watt = better steam engine",
@@ -723,12 +723,12 @@
    "ask": "{Question 9|Question nine}. / In {1851|eighteen fifty-one}, / LONDON built a giant / GLASS palace. / WHY?",
    "card": "Why did London build a glass palace?",
    "o": [
-    "For a big exhibition",
+    "For football",
     "For Cinderella",
     "To grow tea",
-    "For football"
+    "For a big exhibition"
    ],
-   "c": 0,
+   "c": 3,
    "p": 1,
    "say": "For CINDERELLA!",
    "why": "No glass SHOES here! / It was / the GREAT Exhibition, / in the CRYSTAL Palace. / Six MILLION visits! / People saw machines / from all over the WORLD. / And public TOILETS, / for one PENNY! / Some still say, / I need to spend a PENNY!",
@@ -873,13 +873,13 @@
    "ask": "{Question 11|Question eleven}. / The {NHS|N.H.S.} began / in {1948|nineteen forty-eight}. / WHO started it?",
    "card": "Who started the NHS in 1948?",
    "o": [
-    "Aneurin Bevan",
-    "Florence Nightingale",
     "Dr Who",
+    "Florence Nightingale",
+    "Aneurin Bevan",
     "Winston Churchill"
    ],
-   "c": 0,
-   "p": 2,
+   "c": 2,
+   "p": 0,
    "say": "DOCTOR Who!",
    "why": "Great SHOW, wrong DOCTOR! / It was {ANEURIN BEVAN|An-eye-rin Bevan}, / from WALES. / Before that, / many people could / not PAY a doctor. / Bevan said, / health care / must be FREE, / for RICH and POOR. / Thank you, NURSES!",
    "trick": "1948 = Aneurin Bevan, the NHS",
@@ -945,13 +945,13 @@
    "ask": "Last question. / WHO was the first WOMAN / to be PRIME MINISTER?",
    "card": "Who was the first woman Prime Minister?",
    "o": [
-    "Margaret Thatcher",
     "Queen Victoria",
+    "Margaret Thatcher",
     "Theresa May",
     "Mary Poppins"
    ],
-   "c": 0,
-   "p": 0,
+   "c": 1,
+   "p": 1,
    "say": "Margaret THATCHER!",
    "why": "Correct! From {1979|nineteen seventy-nine} / to {1990|nineteen ninety}. / That's ELEVEN years! / Nobody was {PM|P.M.} longer / in the {20th|twentieth} century. / Her dad had a SHOP. / She studied CHEMISTRY. / Later came / THERESA May, / and LIZ Truss.",
    "trick": "1979 = Margaret Thatcher",

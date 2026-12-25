@@ -43,6 +43,8 @@ To redo one voice line: delete `audio/TOPIC/NN.wav`, then `REUSE=1 sh build.sh T
 `python3 anim/takes.py TOPIC` checks every voice line with Whisper, makes new takes of the unclear ones and keeps the best.
 Then `REUSE=1 python3 anim/audio.py TOPIC` and `KEEP_AUDIO=1 sh build.sh TOPIC`.
 
+In a new topic, spread the right answers (`c` = 0 to 3) over A, B, C and D, so nobody can guess the pattern.
+
 New topic: copy a file in `topics/`, change it, build it. In the text, ` / ` starts a new caption,
 CAPITALS are highlighted, `{shown|spoken}` is for words the voice reads differently.
 In `b` (picture beats): `c` = caption number where it appears, `o` = where it leaves,
