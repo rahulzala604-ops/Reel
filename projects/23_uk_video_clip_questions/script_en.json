@@ -1,0 +1,64 @@
+{
+ "title": "UK video clip questions",
+ "takes": [
+  {
+   "take": "E1",
+   "lines": [
+    {
+     "id": 100,
+     "key": "1:intro",
+     "text": "In the theory test, three questions are about one short video. Can you get all three?",
+     "spoken": "In the theory test, three questions are about one short video. Can you get all three?"
+    },
+    {
+     "id": 101,
+     "key": "1:watch",
+     "text": "Watch the road, the signs and the people. In the real test, the video is silent.",
+     "spoken": "Watch the road, the signs and the people. In the real test, the video is silent."
+    },
+    {
+     "id": 102,
+     "key": "1:q1",
+     "text": "Question one. Why did the driver wait before passing the cyclist?",
+     "spoken": "Question one. Why did the driver wait before passing the cyclist?"
+    },
+    {
+     "id": 103,
+     "key": "1:a1",
+     "text": "Cars were coming the other way. Up to thirty miles an hour, leave a cyclist at least one and a half metres. So wait until there is room.",
+     "spoken": "Cars were coming the other way. Up to thirty miles an hour, leave a cyclist at least one and a half metres. So wait until there is room."
+    },
+    {
+     "id": 104,
+     "key": "1:q2",
+     "text": "Question two. The person was still on the pavement. Why did the driver stop?",
+     "spoken": "Question two. The person was still on the pavement. Why did the driver stop?"
+    },
+    {
+     "id": 105,
+     "key": "1:a2",
+     "text": "To give way to someone waiting. You should give way to people waiting to cross. And once they step onto the crossing, you must.",
+     "spoken": "To give way to someone waiting. You should give way to people waiting to cross. And once they step onto the crossing, you must."
+    },
+    {
+     "id": 106,
+     "key": "1:q3",
+     "text": "Question three. You want to go to Hillford. Which lane should you use at the roundabout?",
+     "spoken": "Question three. You want to go to Hillford. Which lane should you use at the roundabout?"
+    },
+    {
+     "id": 107,
+     "key": "1:a3",
+     "text": "The right-hand lane. The sign shows Hillford to the right. Signal right as you approach, then signal left after the exit before yours.",
+     "spoken": "The right-hand lane. The sign shows Hillford to the right. Signal right as you approach, then signal left after the exit before yours."
+    },
+    {
+     "id": 108,
+     "key": "1:outro",
+     "text": "In the real test, you can watch the video as many times as you like. So look twice, then answer.",
+     "spoken": "In the real test, you can watch the video as many times as you like. So look twice, then answer."
+    }
+   ]
+  }
+ ]
+}
