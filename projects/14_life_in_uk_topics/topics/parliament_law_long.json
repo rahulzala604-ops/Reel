@@ -1,0 +1,983 @@
+{
+ "id": "parliament_law_long",
+ "wide": true,
+ "title": "PARLIAMENT & LAW",
+ "thumb": "WHO RULES?",
+ "sub": "12 questions about power",
+ "icons": [
+  "classical-building",
+  "crown",
+  "ballot-box-with-ballot",
+  "balance-scale",
+  "scroll",
+  "judge"
+ ],
+ "key": 0,
+ "bpm": 108,
+ "think": 3.0,
+ "lw": 185,
+ "intro": [
+  "Uncle, who actually / RUNS this country?",
+  "Good question! / The KING? The {PM|P.M.}? / Or maybe YOU? / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "Uncle, can I be PRIME MINISTER?",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / First TEA, then POWER!"
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "Head of STATE!",
+   "It's the MONARCH!",
+   "crown",
+   "Head of State"
+  ],
+  [
+   "Number {10|ten}!",
+   "The PRIME MINISTER!",
+   "house",
+   "No. 10"
+  ],
+  [
+   "{650|Six hundred and fifty}!",
+   "That's the number of {MPs|em peas}!",
+   "classical-building",
+   "650"
+  ],
+  [
+   "Number {11|eleven}!",
+   "The CHANCELLOR lives there!",
+   "money-bag",
+   "No. 11"
+  ],
+  [
+   "Five YEARS!",
+   "The longest PARLIAMENT!",
+   "ballot-box-with-ballot",
+   "5 years"
+  ],
+  [
+   "HOLYROOD!",
+   "The SCOTTISH Parliament!",
+   "classical-building",
+   "Holyrood"
+  ],
+  [
+   "The year {1928|nineteen twenty-eight}!",
+   "WOMEN got an equal VOTE!",
+   "ballot-box-with-ballot",
+   "1928"
+  ],
+  [
+   "{12|Twelve} people in COURT!",
+   "A JURY in England!",
+   "balance-scale",
+   "12 people"
+  ]
+ ],
+ "outro": [
+  "Now I know WHO does WHAT!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / UK TRADITIONS. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "Monarch",
+   "rc": "Head of State",
+   "ask": "{Question 1|Question one}. / Who is the {UK's|U.K.'s} / HEAD OF STATE?",
+   "card": "Who is the UK's head of state?",
+   "o": [
+    "Prime Minister",
+    "The Monarch",
+    "The Speaker",
+    "Mayor of London"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "The PRIME MINISTER!",
+   "why": "No! The MONARCH, / the King or QUEEN, / is head of STATE. / The PRIME MINISTER / is head of the GOVERNMENT, / and does the daily work / of RUNNING the country.",
+   "trick": "Monarch = State  |  PM = Government",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "p": "king",
+     "x": 300,
+     "y": 530,
+     "s": 1.15
+    },
+    {
+     "c": 2,
+     "l": "Head of STATE",
+     "x": 300,
+     "y": 770,
+     "w": 400,
+     "f": "RED"
+    },
+    {
+     "c": 3,
+     "p": "pm",
+     "x": 780,
+     "y": 530,
+     "s": 1.15
+    },
+    {
+     "c": 4,
+     "l": "Head of GOVERNMENT",
+     "x": 770,
+     "y": 770,
+     "w": 480,
+     "f": "BLU",
+     "sz": 42
+    },
+    {
+     "c": 5,
+     "i": "briefcase",
+     "x": 940,
+     "y": 640,
+     "s": 140,
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "No. 10",
+   "rc": "Prime Minister",
+   "ask": "{Question 2|Question two}. / Where does the PRIME MINISTER / live and WORK?",
+   "card": "Where does the Prime Minister live and work?",
+   "o": [
+    "Buckingham Palace",
+    "10 Downing Street",
+    "Windsor Castle",
+    "Big Ben"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "{10|Ten} DOWNING STREET!",
+   "why": "Correct! It's a short WALK / from PARLIAMENT. / It looks like / an ordinary HOUSE, / but inside are OFFICES, / and the room where / the CABINET meets.",
+   "trick": "10 Downing Street = PM's home + office",
+   "bg": [
+    "#cfe3f5",
+    "#a9a9b8"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "p": "no10",
+     "x": 330,
+     "y": 800,
+     "s": 1
+    },
+    {
+     "c": 1,
+     "i": "classical-building",
+     "x": 780,
+     "y": 420,
+     "s": 250,
+     "m": "bob",
+     "o": 4
+    },
+    {
+     "c": 1,
+     "l": "Parliament",
+     "x": 780,
+     "y": 600,
+     "w": 320,
+     "f": "INK",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "i": "office-building",
+     "x": 690,
+     "y": 400,
+     "s": 190,
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "i": "briefcase",
+     "x": 890,
+     "y": 410,
+     "s": 170,
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "p": "cabinet",
+     "x": 780,
+     "y": 700,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "yr": "2 Houses",
+   "rc": "Commons + Lords",
+   "ask": "{Question 3|Question three}. / Parliament has / TWO HOUSES. / What are they CALLED?",
+   "card": "Which are the two Houses?",
+   "o": [
+    "Commons & Lords",
+    "Tudor & Stuart",
+    "Red & Blue",
+    "Kings & Queens"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "The RED house and the BLUE house?",
+   "why": "Very nice COLOURS, but no! / It's the house of COMMONS, / with GREEN benches. / We ELECT its members. / And the house of LORDS, / with RED benches. / Lords are NOT elected. / They CHECK new laws / very CAREFULLY.",
+   "trick": "Commons = elected | Lords = check laws",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "house",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 520,
+     "s": 1.1,
+     "p": "benchG"
+    },
+    {
+     "c": 1,
+     "l": "Commons",
+     "x": 290,
+     "y": 700,
+     "w": 245,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "x": 290,
+     "y": 340,
+     "s": 170,
+     "i": "ballot-box-with-ballot",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 790,
+     "y": 520,
+     "s": 1.1,
+     "p": "benchR"
+    },
+    {
+     "c": 4,
+     "l": "Lords",
+     "x": 790,
+     "y": 700,
+     "w": 194,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 7,
+     "x": 790,
+     "y": 340,
+     "s": 170,
+     "i": "magnifying-glass-tilted-left",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "650",
+   "rc": "MPs in Commons",
+   "ask": "{Question 4|Question four}. / How many {MPs|em peas} are there / in the house of COMMONS?",
+   "card": "How many MPs are there?",
+   "o": [
+    "100",
+    "365",
+    "650",
+    "1,000"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "There are {650|six hundred and fifty}!",
+   "why": "Correct! The UK is divided / into {650|six hundred and fifty} areas, / called CONSTITUENCIES. / Each one elects / ONE {MP|M.P.}, / a Member of PARLIAMENT. / You can WRITE to yours, / even if you voted / for someone ELSE!",
+   "trick": "650 areas = 650 MPs",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 480,
+     "s": 360,
+     "o": 4,
+     "i": "world-map",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "650 areas",
+     "x": 540,
+     "y": 755,
+     "w": 297,
+     "f": "BLU",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "pm"
+    },
+    {
+     "c": 4,
+     "l": "1 area = 1 MP",
+     "x": 310,
+     "y": 765,
+     "w": 401,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "envelope",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Speaker",
+   "rc": "keeps order",
+   "ask": "{Question 5|Question five}. / Who keeps ORDER / when {MPs|em peas} debate?",
+   "card": "Who keeps order in the Commons?",
+   "o": [
+    "The King",
+    "The Speaker",
+    "A policeman",
+    "The Chancellor"
+   ],
+   "c": 1,
+   "p": 2,
+   "say": "Is it a POLICEMAN?",
+   "why": "No, it's the SPEAKER! / The Speaker is an {MP|M.P.}, / CHOSEN by other {MPs|em peas}. / Debates get very LOUD, / so the Speaker shouts: / ORDER! ORDER! / And the Speaker / must be FAIR to everyone, / and not take SIDES.",
+   "trick": "The Speaker = fair, keeps order",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 530,
+     "s": 1.1,
+     "p": "speaker"
+    },
+    {
+     "c": 0,
+     "l": "The Speaker",
+     "x": 300,
+     "y": 765,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "x": 640,
+     "y": 560,
+     "s": 200,
+     "o": 6,
+     "i": "speaking-head",
+     "m": "bob"
+    },
+    {
+     "c": 3.3,
+     "x": 880,
+     "y": 560,
+     "s": 200,
+     "o": 6,
+     "i": "speaking-head",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "ORDER! ORDER!",
+     "x": 740,
+     "y": 370,
+     "w": 401,
+     "f": "RED",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 540,
+     "s": 290,
+     "i": "balance-scale",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "No. 11",
+   "rc": "Chancellor",
+   "ask": "{Question 6|Question six}. / Who is in charge of / the country's MONEY?",
+   "card": "Who is in charge of the UK's money?",
+   "o": [
+    "The King",
+    "The Speaker",
+    "The Chancellor",
+    "The Mayor"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "The KING? His FACE is on it!",
+   "why": "Ha! Good thinking, / but it's the CHANCELLOR / of the EXCHEQUER. / The Chancellor decides / about TAXES and SPENDING. / That plan is called / the BUDGET. / Look for the RED BOX, / outside number ELEVEN / DOWNING STREET!",
+   "trick": "Chancellor = money, 11 Downing Street",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 320,
+     "o": 1,
+     "i": "pound-banknote",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 270,
+     "y": 530,
+     "s": 1.1,
+     "p": "pm"
+    },
+    {
+     "c": 2,
+     "l": "The Chancellor",
+     "x": 290,
+     "y": 765,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 680,
+     "y": 500,
+     "s": 240,
+     "o": 7,
+     "i": "money-bag",
+     "m": "bob"
+    },
+    {
+     "c": 4.4,
+     "x": 880,
+     "y": 500,
+     "s": 220,
+     "o": 7,
+     "i": "hospital",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 740,
+     "y": 520,
+     "s": 1.5,
+     "p": "redbox"
+    }
+   ]
+  },
+  {
+   "yr": "5 years",
+   "rc": "longest term",
+   "ask": "{Question 7|Question seven}. / A general ELECTION must happen / at least every / how many YEARS?",
+   "card": "A general election: at least every...?",
+   "o": [
+    "3 years",
+    "4 years",
+    "5 years",
+    "7 years"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "{4|Four} YEARS?",
+   "why": "Nearly! It's FIVE. / A Parliament can last / FIVE YEARS at most. / But the PRIME MINISTER / can ask for an election EARLIER. / Then YOU choose / your local MP.",
+   "trick": "Parliament = 5 years maximum",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0.0,
+     "p": "yr1",
+     "x": 170,
+     "y": 360,
+     "s": 1
+    },
+    {
+     "c": 0.35,
+     "p": "yr2",
+     "x": 355,
+     "y": 360,
+     "s": 1
+    },
+    {
+     "c": 0.7,
+     "p": "yr3",
+     "x": 540,
+     "y": 360,
+     "s": 1
+    },
+    {
+     "c": 1.0499999999999998,
+     "p": "yr4",
+     "x": 725,
+     "y": 360,
+     "s": 1
+    },
+    {
+     "c": 1.4,
+     "p": "yr5",
+     "x": 910,
+     "y": 360,
+     "s": 1
+    },
+    {
+     "c": 2,
+     "l": "Maximum!",
+     "x": 880,
+     "y": 495,
+     "w": 270,
+     "f": "RED",
+     "sz": 46
+    },
+    {
+     "c": 3,
+     "p": "pm",
+     "x": 240,
+     "y": 650,
+     "s": 0.95
+    },
+    {
+     "c": 4,
+     "l": "Earlier? OK!",
+     "x": 560,
+     "y": 630,
+     "w": 330,
+     "f": "INK",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "i": "ballot-box-with-ballot",
+     "x": 620,
+     "y": 660,
+     "s": 260,
+     "m": "bob"
+    },
+    {
+     "c": 5.5,
+     "p": "ladyO",
+     "x": 870,
+     "y": 670,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "yr": "Holyrood",
+   "rc": "in Edinburgh",
+   "ask": "{Question 8|Question eight}. / Where does the / SCOTTISH PARLIAMENT meet?",
+   "card": "Where does the Scottish Parliament meet?",
+   "o": [
+    "Glasgow",
+    "Edinburgh",
+    "London",
+    "Aberdeen"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "It's in EDINBURGH!",
+   "why": "Well done! It's at HOLYROOD, / in EDINBURGH. / WALES has / the {SENEDD|Seneth}, in CARDIFF. / And NORTHERN IRELAND / has its ASSEMBLY / at STORMONT, in Belfast.",
+   "trick": "Edinburgh  •  Cardiff  •  Belfast",
+   "bg": [
+    "#d5d0f5",
+    "#8f86c9"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "p": "row1",
+     "x": 540,
+     "y": 310,
+     "s": 1
+    },
+    {
+     "c": 2,
+     "p": "row2",
+     "x": 540,
+     "y": 520,
+     "s": 1
+    },
+    {
+     "c": 4,
+     "p": "row3",
+     "x": 540,
+     "y": 730,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "yr": "1928",
+   "rc": "equal vote",
+   "ask": "{Question 9|Question nine}. / When could WOMEN vote / at the same AGE as men?",
+   "card": "When did women get an equal vote?",
+   "o": [
+    "1828",
+    "1928",
+    "1968",
+    "2008"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "In {1828|eighteen twenty-eight}?",
+   "why": "A hundred years LATER! / In {1918|nineteen eighteen}, some women / got the VOTE, / but only over THIRTY, / and only with PROPERTY. / In {1928|nineteen twenty-eight}, / it became EQUAL: / {21|twenty-one} for EVERYONE. / Women FOUGHT hard for this!",
+   "trick": "1918 = some women | 1928 = equal",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 250,
+     "y": 530,
+     "s": 1.05,
+     "p": "ladyV"
+    },
+    {
+     "c": 0.3,
+     "x": 450,
+     "y": 540,
+     "s": 1,
+     "p": "ladyO"
+    },
+    {
+     "c": 0,
+     "l": "VOTES FOR WOMEN",
+     "x": 350,
+     "y": 765,
+     "w": 453,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "l": "1918: over 30",
+     "x": 760,
+     "y": 380,
+     "w": 373,
+     "f": "RED",
+     "sz": 44
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 590,
+     "s": 230,
+     "i": "ballot-box-with-ballot",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "1928: equal at 21",
+     "x": 760,
+     "y": 455,
+     "w": 468,
+     "f": "GRN",
+     "sz": 44
+    }
+   ]
+  },
+  {
+   "yr": "Unwritten",
+   "rc": "constitution",
+   "ask": "{Question 10|Question ten}. / What is UNUSUAL about / the {UK's|U.K.'s} CONSTITUTION?",
+   "card": "What's unusual about the constitution?",
+   "o": [
+    "It's a secret",
+    "Not in one book",
+    "It's a poem",
+    "It's in Latin"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "Is it a SECRET?",
+   "why": "No secrets here! / Many countries have / ONE document / with all the main RULES. / The {UK|U.K.} does NOT. / Its rules come from / many LAWS, / old CUSTOMS, / and decisions by JUDGES. / So people call it UNWRITTEN.",
+   "trick": "UK constitution = not in one document",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "shushing-face",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 540,
+     "y": 500,
+     "s": 330,
+     "o": 4,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 540,
+     "y": 500,
+     "s": 2,
+     "o": 5,
+     "p": "cross"
+    },
+    {
+     "c": 6,
+     "x": 250,
+     "y": 500,
+     "s": 250,
+     "i": "books",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "Laws",
+     "x": 250,
+     "y": 690,
+     "w": 168,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 7,
+     "x": 540,
+     "y": 500,
+     "s": 230,
+     "i": "handshake",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Customs",
+     "x": 540,
+     "y": 690,
+     "w": 245,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 8,
+     "x": 830,
+     "y": 500,
+     "s": 250,
+     "i": "judge",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Judges",
+     "x": 830,
+     "y": 690,
+     "w": 220,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "2009",
+   "rc": "Supreme Court",
+   "ask": "{Question 11|Question eleven}. / What is the HIGHEST COURT / in the {UK|U.K.}?",
+   "card": "What is the UK's highest court?",
+   "o": [
+    "Crown Court",
+    "Supreme Court",
+    "Tennis court",
+    "Old Bailey"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "The SUPREME Court!",
+   "why": "Yes! And NOT a tennis court! / It opened in {2009|two thousand and nine}, / opposite PARLIAMENT. / Before that, / the top judges sat / in the house of LORDS. / Now they are SEPARATE. / JUDGES use the law. / PARLIAMENT makes the law.",
+   "trick": "2009 = the UK Supreme Court",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 560,
+     "s": 1.1,
+     "o": 1,
+     "p": "court"
+    },
+    {
+     "c": 0.3,
+     "x": 540,
+     "y": 480,
+     "s": 2,
+     "o": 1,
+     "p": "cross"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 510,
+     "s": 360,
+     "i": "classical-building"
+    },
+    {
+     "c": 1,
+     "l": "Supreme Court",
+     "x": 300,
+     "y": 755,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "l": "2009",
+     "x": 760,
+     "y": 360,
+     "w": 202,
+     "f": "RED",
+     "sz": 64
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 560,
+     "s": 1,
+     "o": 6,
+     "p": "benchR"
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 560,
+     "s": 290,
+     "i": "judge",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Jury",
+   "rc": "12 in England",
+   "ask": "Last question. / How many people / sit on a JURY in ENGLAND?",
+   "card": "How many people on a jury in England?",
+   "o": [
+    "10",
+    "12",
+    "15",
+    "20"
+   ],
+   "c": 1,
+   "p": 2,
+   "say": "Is it {15|fifteen}?",
+   "why": "That's SCOTLAND! / In ENGLAND and WALES, / it's TWELVE. / They are ORDINARY people, / picked at RANDOM / from the ELECTORAL REGISTER. / They decide if someone / is GUILTY or not.",
+   "trick": "England & Wales = 12  |  Scotland = 15",
+   "bg": [
+    "#f3e2c7",
+    "#b98a5c"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "l": "Scotland = 15",
+     "x": 540,
+     "y": 290,
+     "w": 400,
+     "f": "INK",
+     "o": 1
+    },
+    {
+     "c": 0,
+     "p": "flagS",
+     "x": 540,
+     "y": 540,
+     "s": 2.4,
+     "o": 1
+    },
+    {
+     "c": 1,
+     "p": "jury",
+     "x": 540,
+     "y": 500,
+     "s": 1
+    },
+    {
+     "c": 2,
+     "l": "12 jurors",
+     "x": 540,
+     "y": 265,
+     "w": 320,
+     "f": "GRN",
+     "sz": 54
+    },
+    {
+     "c": 4,
+     "l": "Chosen at random",
+     "x": 300,
+     "y": 780,
+     "w": 440,
+     "f": "BLU",
+     "sz": 44
+    },
+    {
+     "c": 6,
+     "i": "balance-scale",
+     "x": 850,
+     "y": 740,
+     "s": 170,
+     "m": "bob"
+    }
+   ]
+  }
+ ]
+}

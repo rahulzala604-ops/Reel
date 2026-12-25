@@ -20,17 +20,19 @@ if half:   # long videos: half-time break after question nq/2 and a fast round b
         if i==nq//2: HALF=len(rows)+1; rows+=[('R',half[0]),('C',half[1])]
         Q.append((len(rows)+1,len(rows)+2,len(rows)+3)); rows+=[('C',q['ask']),('R',q['say']),('C',q['why'])]
     RAP=len(rows)+1; rows.append(('C',D0['rapid_intro']))
-    for y,e,_ in rapid: rows+=[('C',y),('R',e)]
+    for y,e,*_ in rapid: rows+=[('C',y),('R',e)]
 else: Q=[(3+3*i,4+3*i,5+3*i) for i in range(nq)]
 END=len(rows)+1
 rows+=[('R',D0['outro'][0]),('C',D0['outro'][1])]
 def synth(a):
     i,(s,t)=a; m,p,pit=VO[s]; raw=f'build/{T}/r{i:02d}.wav'; out=f'audio/{T}/{i:02d}.wav'
-    if os.environ.get('REUSE') and Path(out).exists(): w=wave.open(out); return np.frombuffer(w.readframes(w.getnframes()),np.int16)/32768   # delete one NN.wav to redo only that line
+    txt=Path(f'audio/{T}/{i:02d}.txt')
+    if os.environ.get('REUSE') and Path(out).exists() and (not txt.exists() or txt.read_text()==spoken(t)): w=wave.open(out); return np.frombuffer(w.readframes(w.getnframes()),np.int16)/32768   # only a changed line, or one whose NN.wav was deleted, is made again
     subprocess.run([sys.executable,'-m','piper','-m',str(M/f'{m}.onnx'),'-f',raw,'--length-scale',p,'--sentence-silence','0.28'],input=spoken(t),text=True,check=True,capture_output=True)
-    subprocess.run(['ffmpeg','-v','error','-y','-i',raw,'-af',f'asetrate={int(22050*pit)},aresample={SR},atempo={1/pit:.4f},highpass=f=70,equalizer=f=180:t=q:w=1:g=2,equalizer=f=4000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=3:attack=10:release=150:makeup=2,silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-16:TP=-2:LRA=9','-ar',str(SR),'-ac','1',out],check=True)
+    subprocess.run(['ffmpeg','-v','error','-y','-i',raw,'-af',f'asetrate={int(22050*pit)},aresample={SR},atempo={1/pit:.4f},highpass=f=70,equalizer=f=180:t=q:w=1:g=2,equalizer=f=4000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=3:attack=10:release=150:makeup=2,silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-16:TP=-2:LRA=9','-ar',str(SR),'-ac','1',out],check=True); txt.write_text(spoken(t))
     w=wave.open(out); return np.frombuffer(w.readframes(w.getnframes()),np.int16)/32768
-A=list(ThreadPoolExecutor(4).map(synth,enumerate(rows,1)))
+A=list(ThreadPoolExecutor(int(os.environ.get('JOBS',4))).map(synth,enumerate(rows,1)))
+if os.environ.get('ONLY_VOICE'): sys.exit()
 THINK=D0.get('think',2.4)
 GAP={q:.55 for q,_,_ in Q}|{a:THINK for _,a,_ in Q}|{e:.3 for _,_,e in Q}|{END:.5,END+1:.3}|({HALF:.5,RAP:.5}|{RAP+1+2*i:1.0 for i in range(len(rapid))}|{RAP+2+2*i:1.3 for i in range(len(rapid))} if half else {})
 t=.25; tl=[]; V=[]

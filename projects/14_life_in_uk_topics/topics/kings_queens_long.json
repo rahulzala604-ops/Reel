@@ -1,0 +1,1168 @@
+{
+ "id": "kings_queens_long",
+ "wide": true,
+ "title": "KINGS & QUEENS",
+ "thumb": "KINGS",
+ "sub": "12 rulers, 12 big stories",
+ "icons": [
+  "crown",
+  "castle",
+  "crossed-swords",
+  "axe",
+  "scroll",
+  "spider"
+ ],
+ "key": -1,
+ "bpm": 104,
+ "think": 3.0,
+ "lw": 120,
+ "intro": [
+  "Uncle, so many KINGS, / and they all have / the SAME NAMES!",
+  "Don't WORRY! / Remember the STORY, / not just the NAME. / {12|Twelve} rulers, / over a thousand YEARS. / Keep your own SCORE!"
+ ],
+ "half": [
+  "Uncle, my CROWN is too HEAVY!",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / Even KINGS need TEA!"
+ ],
+ "rapid_card": [
+  "I say the year.",
+  "You shout the ruler!",
+  "8 dates. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I say the YEAR. / You shout the RULER, / before RAJU does!",
+ "rapid": [
+  [
+   "The year {878|eight seventy-eight}!",
+   "ALFRED the Great!",
+   "bread",
+   "878"
+  ],
+  [
+   "The year {1314|thirteen fourteen}!",
+   "ROBERT the BRUCE!",
+   "spider",
+   "1314"
+  ],
+  [
+   "The year {1415|fourteen fifteen}!",
+   "{HENRY V|Henry the Fifth}!",
+   "bow-and-arrow",
+   "1415"
+  ],
+  [
+   "The year {1534|fifteen thirty-four}!",
+   "{HENRY VIII|Henry the Eighth}!",
+   "church",
+   "1534"
+  ],
+  [
+   "The year {1588|fifteen eighty-eight}!",
+   "Queen {ELIZABETH I|Elizabeth the First}!",
+   "sailboat",
+   "1588"
+  ],
+  [
+   "The year {1649|sixteen forty-nine}!",
+   "{CHARLES I|Charles the First}!",
+   "axe",
+   "1649"
+  ],
+  [
+   "The year {1689|sixteen eighty-nine}!",
+   "WILLIAM and MARY!",
+   "scroll",
+   "1689"
+  ],
+  [
+   "The year {1952|nineteen fifty-two}!",
+   "Queen {ELIZABETH II|Elizabeth the Second}!",
+   "crown",
+   "1952"
+  ]
+ ],
+ "outro": [
+  "Now they're not all THE SAME!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / British SPORT. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "878",
+   "rc": "Alfred",
+   "ask": "{Question 1|Question one}. / Which king / beat the VIKINGS / in {878|the year eight hundred and seventy-eight}?",
+   "card": "Which king beat the Vikings, 878?",
+   "o": [
+    "King John",
+    "Alfred the Great",
+    "Henry VIII",
+    "King Arthur"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "Was it King ARTHUR?",
+   "why": "King Arthur is a LEGEND! / It was ALFRED the GREAT, / king of WESSEX. / First he had to HIDE / in the MARSHES. / A story says / he burned some CAKES there! / Then he came BACK, / and WON the battle / of EDINGTON.",
+   "trick": "878 = Alfred beats the Vikings",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "alfred"
+    },
+    {
+     "c": 1,
+     "l": "Alfred",
+     "x": 280,
+     "y": 765,
+     "w": 220,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 520,
+     "s": 280,
+     "o": 5,
+     "i": "sheaf-of-rice",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 560,
+     "s": 240,
+     "o": 7,
+     "i": "pancakes",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 400,
+     "s": 190,
+     "o": 7,
+     "i": "fire",
+     "m": "flicker"
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "i": "crossed-swords",
+     "m": "shake"
+    }
+   ]
+  },
+  {
+   "yr": "1314",
+   "rc": "Robert the Bruce",
+   "ask": "{Question 2|Question two}. / Who won the battle / of BANNOCKBURN / in {1314|thirteen fourteen}?",
+   "card": "Who won at Bannockburn, 1314?",
+   "o": [
+    "Robert the Bruce",
+    "Edward II",
+    "William I",
+    "Richard III"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "ROBERT the BRUCE!",
+   "why": "Yes! The king of SCOTLAND / beat a much BIGGER / English ARMY. / LEGEND says he was / hiding in a CAVE, / when he saw a SPIDER. / It fell AGAIN and AGAIN, / but never gave UP. / So he didn't EITHER!",
+   "trick": "1314 = Bruce wins at Bannockburn",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "bruce"
+    },
+    {
+     "c": 0,
+     "l": "Robert the Bruce",
+     "x": 310,
+     "y": 765,
+     "w": 479,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 0,
+     "x": 760,
+     "y": 460,
+     "s": 1.8,
+     "o": 3,
+     "p": "flagS"
+    },
+    {
+     "c": 4,
+     "x": 740,
+     "y": 440,
+     "s": 330,
+     "i": "spider-web",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 740,
+     "y": 560,
+     "s": 190,
+     "i": "spider",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1415",
+   "rc": "Henry V",
+   "ask": "{Question 3|Question three}. / In {1415|fourteen fifteen}, / {HENRY V|Henry the Fifth} won a famous battle / in FRANCE. / Which ONE?",
+   "card": "Henry V won which battle, 1415?",
+   "o": [
+    "Hastings",
+    "Trafalgar",
+    "Agincourt",
+    "Waterloo"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "Was it HASTINGS?",
+   "why": "No, Hastings is in ENGLAND! / This battle was at AGINCOURT. / The French army / was much BIGGER. / But it had RAINED, / and the field was MUD. / The French got STUCK, / and English and Welsh / ARCHERS did the rest.",
+   "trick": "1415 = Henry V wins at Agincourt",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "henry5"
+    },
+    {
+     "c": 1,
+     "l": "Henry V",
+     "x": 280,
+     "y": 765,
+     "w": 245,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 620,
+     "y": 560,
+     "s": 0.8,
+     "o": 7,
+     "p": "knight"
+    },
+    {
+     "c": 2.2,
+     "x": 760,
+     "y": 560,
+     "s": 0.8,
+     "o": 7,
+     "p": "knight"
+    },
+    {
+     "c": 2.4,
+     "x": 900,
+     "y": 560,
+     "s": 0.8,
+     "o": 7,
+     "p": "knight"
+    },
+    {
+     "c": 4,
+     "x": 760,
+     "y": 350,
+     "s": 230,
+     "o": 7,
+     "i": "cloud-with-rain",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 500,
+     "s": 330,
+     "i": "bow-and-arrow",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1534",
+   "rc": "Henry VIII",
+   "ask": "{Question 4|Question four}. / Why did {HENRY VIII|Henry the Eighth} / leave the Church of ROME?",
+   "card": "Why did Henry VIII leave Rome?",
+   "o": [
+    "Bad food",
+    "To end his marriage",
+    "To save money",
+    "He got lost"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "To end his MARRIAGE!",
+   "why": "Correct! He wanted a SON, / and a new WIFE. / But the POPE said NO. / So in {1534|fifteen thirty-four}, / Henry became HEAD / of the Church of ENGLAND. / In the end, / he had SIX wives. / The SIXTH one / lived LONGER than him!",
+   "trick": "1534 = Henry VIII, Church of England",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 270,
+     "y": 530,
+     "s": 1.1,
+     "p": "king"
+    },
+    {
+     "c": 0,
+     "l": "Henry VIII",
+     "x": 270,
+     "y": 765,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 760,
+     "y": 500,
+     "s": 330,
+     "o": 6,
+     "i": "church",
+     "m": "bob"
+    },
+    {
+     "c": 6.0,
+     "x": 570,
+     "y": 430,
+     "s": 0.62,
+     "p": "lady6"
+    },
+    {
+     "c": 6.12,
+     "x": 730,
+     "y": 430,
+     "s": 0.62,
+     "p": "eliza"
+    },
+    {
+     "c": 6.24,
+     "x": 890,
+     "y": 430,
+     "s": 0.62,
+     "p": "lady6"
+    },
+    {
+     "c": 6.36,
+     "x": 570,
+     "y": 660,
+     "s": 0.62,
+     "p": "eliza"
+    },
+    {
+     "c": 6.48,
+     "x": 730,
+     "y": 660,
+     "s": 0.62,
+     "p": "lady6"
+    },
+    {
+     "c": 6.6,
+     "x": 890,
+     "y": 660,
+     "s": 0.62,
+     "p": "eliza"
+    }
+   ]
+  },
+  {
+   "yr": "1588",
+   "rc": "Elizabeth I",
+   "ask": "{Question 5|Question five}. / Which QUEEN faced / the Spanish ARMADA / in {1588|fifteen eighty-eight}?",
+   "card": "Which queen faced the Armada, 1588?",
+   "o": [
+    "Queen Victoria",
+    "Elizabeth I",
+    "Queen Anne",
+    "Mary I"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "{Elizabeth I|Elizabeth the First}!",
+   "why": "Yes! SPAIN sent about / {130|a hundred and thirty} SHIPS to invade. / England sent / burning FIRESHIPS at them. / The Spanish PANICKED, / and STORMS wrecked many / on the way HOME.",
+   "trick": "1588 = Elizabeth I beats the Armada",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 230,
+     "y": 500,
+     "s": 1,
+     "p": "liz1"
+    },
+    {
+     "c": 0,
+     "l": "Elizabeth I",
+     "x": 230,
+     "y": 755,
+     "w": 310,
+     "f": "RED",
+     "sz": 50
+    },
+    {
+     "c": 1.0,
+     "x": 560,
+     "y": 620,
+     "s": 0.8,
+     "o": 5,
+     "p": "galleon"
+    },
+    {
+     "c": 1.2,
+     "x": 740,
+     "y": 470,
+     "s": 0.65,
+     "o": 5,
+     "p": "galleon"
+    },
+    {
+     "c": 1.4,
+     "x": 900,
+     "y": 640,
+     "s": 0.75,
+     "o": 5,
+     "p": "galleon"
+    },
+    {
+     "c": 3,
+     "x": 560,
+     "y": 440,
+     "s": 170,
+     "o": 5,
+     "i": "fire",
+     "m": "flicker"
+    },
+    {
+     "c": 3.3,
+     "x": 900,
+     "y": 460,
+     "s": 170,
+     "o": 5,
+     "i": "fire",
+     "m": "flicker"
+    },
+    {
+     "c": 5,
+     "x": 680,
+     "y": 350,
+     "s": 230,
+     "i": "cloud-with-lightning-and-rain",
+     "m": "bob"
+    },
+    {
+     "c": 5.3,
+     "x": 890,
+     "y": 380,
+     "s": 190,
+     "i": "cloud-with-lightning-and-rain",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 620,
+     "s": 0.95,
+     "p": "galleon",
+     "m": "shake"
+    }
+   ]
+  },
+  {
+   "yr": "1603",
+   "rc": "James I and VI",
+   "ask": "{Question 6|Question six}. / In {1603|sixteen oh three}, which KING / got BOTH crowns: / SCOTLAND and ENGLAND?",
+   "card": "Who became king of both, in 1603?",
+   "o": [
+    "Henry VIII",
+    "Charles I",
+    "James",
+    "William I"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "Was it {Henry VIII|Henry the Eighth}?",
+   "why": "No, it was JAMES! / ELIZABETH had / no CHILDREN. / So King James the SIXTH / of SCOTLAND / became James the FIRST / of ENGLAND. / One king, TWO crowns!",
+   "trick": "1603 = one king, two crowns",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 560,
+     "s": 1.15,
+     "o": 1,
+     "p": "james"
+    },
+    {
+     "c": 1,
+     "x": 300,
+     "y": 540,
+     "s": 1,
+     "o": 3,
+     "p": "liz1"
+    },
+    {
+     "c": 2,
+     "x": 720,
+     "y": 530,
+     "s": 230,
+     "o": 3,
+     "i": "baby"
+    },
+    {
+     "c": 2.4,
+     "x": 720,
+     "y": 530,
+     "s": 1.5,
+     "o": 3,
+     "p": "cross"
+    },
+    {
+     "c": 3,
+     "x": 540,
+     "y": 560,
+     "s": 1.15,
+     "p": "james"
+    },
+    {
+     "c": 3,
+     "l": "King James",
+     "x": 540,
+     "y": 785,
+     "w": 330,
+     "f": "BLU",
+     "sz": 50
+    },
+    {
+     "c": 4,
+     "x": 210,
+     "y": 540,
+     "s": 1.3,
+     "p": "flagS"
+    },
+    {
+     "c": 4,
+     "l": "James VI",
+     "x": 210,
+     "y": 690,
+     "w": 270,
+     "f": "INK",
+     "sz": 50
+    },
+    {
+     "c": 6,
+     "x": 870,
+     "y": 540,
+     "s": 1.3,
+     "p": "flagE"
+    },
+    {
+     "c": 6,
+     "l": "James I",
+     "x": 870,
+     "y": 690,
+     "w": 250,
+     "f": "INK",
+     "sz": 50
+    },
+    {
+     "c": 7,
+     "x": 210,
+     "y": 390,
+     "s": 0.95,
+     "p": "crown",
+     "m": "bob"
+    },
+    {
+     "c": 7.3,
+     "x": 870,
+     "y": 390,
+     "s": 0.95,
+     "p": "crown",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1649",
+   "rc": "Charles I",
+   "ask": "{Question 7|Question seven}. / Which KING was / EXECUTED in {1649|sixteen forty-nine}?",
+   "card": "Which king was executed in 1649?",
+   "o": [
+    "Charles I",
+    "George III",
+    "Henry V",
+    "James II"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "{George III|George the Third}?",
+   "why": "No, CHARLES the FIRST. / He believed GOD / gave him his POWER, / and he ignored PARLIAMENT. / They fought a CIVIL WAR. / The King LOST, / and he was EXECUTED / in LONDON.",
+   "trick": "1649 = Charles I loses his head",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 260,
+     "y": 530,
+     "s": 1.1,
+     "o": 6,
+     "p": "charles"
+    },
+    {
+     "c": 0,
+     "l": "Charles I",
+     "x": 260,
+     "y": 775,
+     "w": 280,
+     "f": "RED",
+     "sz": 50,
+     "o": 6
+    },
+    {
+     "c": 1,
+     "x": 560,
+     "y": 370,
+     "s": 190,
+     "o": 4,
+     "i": "sun",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 800,
+     "y": 520,
+     "s": 300,
+     "o": 6,
+     "i": "classical-building",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Parliament",
+     "x": 800,
+     "y": 730,
+     "w": 320,
+     "f": "BLU",
+     "sz": 50,
+     "o": 6
+    },
+    {
+     "c": 4,
+     "x": 530,
+     "y": 530,
+     "s": 210,
+     "o": 6,
+     "i": "crossed-swords",
+     "m": "shake"
+    },
+    {
+     "c": 6,
+     "x": 540,
+     "y": 520,
+     "s": 330,
+     "i": "axe",
+     "m": "shake"
+    },
+    {
+     "c": 6,
+     "l": "30 January 1649",
+     "x": 540,
+     "y": 760,
+     "w": 470,
+     "f": "INK",
+     "sz": 50
+    }
+   ]
+  },
+  {
+   "yr": "1653",
+   "rc": "Cromwell",
+   "ask": "{Question 8|Question eight}. / Who RULED England / when there was / NO KING?",
+   "card": "Who ruled when there was no king?",
+   "o": [
+    "Guy Fawkes",
+    "Duke of Wellington",
+    "Oliver Cromwell",
+    "Isaac Newton"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "Oliver CROMWELL!",
+   "why": "Correct! After the EXECUTION, / England was a REPUBLIC. / Cromwell became / LORD PROTECTOR. / When he DIED, / his SON couldn't keep control. / So Parliament invited / CHARLES the SECOND home / in {1660|sixteen sixty}.",
+   "trick": "No king: 1649 to 1660",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 260,
+     "y": 530,
+     "s": 1.1,
+     "o": 6,
+     "p": "cromwell"
+    },
+    {
+     "c": 0,
+     "l": "Cromwell",
+     "x": 260,
+     "y": 775,
+     "w": 280,
+     "f": "INK",
+     "sz": 50,
+     "o": 6
+    },
+    {
+     "c": 1,
+     "x": 720,
+     "y": 480,
+     "s": 1.6,
+     "o": 2,
+     "p": "crown"
+    },
+    {
+     "c": 1.4,
+     "x": 720,
+     "y": 480,
+     "s": 2.2,
+     "o": 2,
+     "p": "cross"
+    },
+    {
+     "c": 2,
+     "x": 720,
+     "y": 510,
+     "s": 300,
+     "o": 6,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Lord Protector",
+     "x": 720,
+     "y": 715,
+     "w": 400,
+     "f": "BLU",
+     "sz": 50,
+     "o": 6
+    },
+    {
+     "c": 7,
+     "x": 540,
+     "y": 555,
+     "s": 1.15,
+     "p": "charles2"
+    },
+    {
+     "c": 7,
+     "x": 540,
+     "y": 345,
+     "s": 1.2,
+     "p": "crown",
+     "m": "drop"
+    },
+    {
+     "c": 7,
+     "l": "Charles II",
+     "x": 540,
+     "y": 785,
+     "w": 300,
+     "f": "RED",
+     "sz": 50
+    },
+    {
+     "c": 8,
+     "x": 230,
+     "y": 560,
+     "s": 190,
+     "i": "party-popper",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "1660",
+     "x": 850,
+     "y": 560,
+     "w": 230,
+     "f": "GRN",
+     "sz": 70
+    }
+   ]
+  },
+  {
+   "yr": "1689",
+   "rc": "William and Mary",
+   "ask": "{Question 9|Question nine}. / In {1689|sixteen eighty-nine}, WILLIAM and MARY / accepted a list of RULES. / What was it CALLED?",
+   "card": "Which rules did they accept, 1689?",
+   "o": [
+    "Magna Carta",
+    "Bill of Rights",
+    "Highway Code",
+    "Menu"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "MAGNA CARTA?",
+   "why": "That was {1215|twelve fifteen}! / This was / the BILL of RIGHTS. / King {JAMES II|James the Second} had fled / to FRANCE. / So Parliament chose / William and Mary, / but with LIMITS. / Kings and queens now needed / Parliament's AGREEMENT.",
+   "trick": "1689 = Bill of Rights limits the king",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 540,
+     "y": 500,
+     "s": 340,
+     "o": 3,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Bill of Rights",
+     "x": 540,
+     "y": 755,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 300,
+     "y": 530,
+     "s": 1,
+     "o": 5,
+     "p": "james"
+    },
+    {
+     "c": 4,
+     "x": 740,
+     "y": 520,
+     "s": 280,
+     "o": 5,
+     "i": "sailboat",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 300,
+     "y": 530,
+     "s": 1.05,
+     "p": "will3"
+    },
+    {
+     "c": 6,
+     "x": 520,
+     "y": 540,
+     "s": 1.05,
+     "p": "eliza"
+    },
+    {
+     "c": 6,
+     "l": "William and Mary",
+     "x": 410,
+     "y": 765,
+     "w": 479,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 8,
+     "x": 810,
+     "y": 490,
+     "s": 270,
+     "i": "classical-building",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1714",
+   "rc": "George I",
+   "ask": "{Question 10|Question ten}. / King {GEORGE I|George the First} / came from GERMANY / in {1714|seventeen fourteen}. / What was his PROBLEM?",
+   "card": "What was George I's problem?",
+   "o": [
+    "No money",
+    "Little English",
+    "Bad teeth",
+    "Lost crown"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "He couldn't speak much ENGLISH!",
+   "why": "Exactly! So his MINISTERS / did more of the WORK. / One became the LEADER: / Sir Robert WALPOLE. / From {1721|seventeen twenty-one}, / he was the first / PRIME MINISTER. / He lived at / number {10|ten} DOWNING STREET, / and {PMs|P.M.s} still DO!",
+   "trick": "1714 = George I | 1721 = first PM",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "o": 3,
+     "p": "george1"
+    },
+    {
+     "c": 0,
+     "l": "George I",
+     "x": 280,
+     "y": 765,
+     "w": 271,
+     "f": "BLU",
+     "sz": 48,
+     "o": 3
+    },
+    {
+     "c": 0,
+     "x": 680,
+     "y": 440,
+     "s": 280,
+     "o": 3,
+     "i": "speech-balloon",
+     "m": "bob"
+    },
+    {
+     "c": 0.3,
+     "l": "Hallo?",
+     "x": 680,
+     "y": 430,
+     "w": 207,
+     "f": "INK",
+     "sz": 44,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "walpole"
+    },
+    {
+     "c": 3,
+     "l": "Walpole",
+     "x": 280,
+     "y": 765,
+     "w": 245,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "1721: first PM",
+     "x": 750,
+     "y": 360,
+     "w": 427,
+     "f": "INK",
+     "sz": 48
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 785,
+     "s": 0.6,
+     "p": "no10"
+    }
+   ]
+  },
+  {
+   "yr": "1952",
+   "rc": "Elizabeth II",
+   "ask": "{Question 11|Question eleven}. / Who REIGNED / the LONGEST?",
+   "card": "Who reigned the longest?",
+   "o": [
+    "Queen Victoria",
+    "Elizabeth II",
+    "George III",
+    "Henry VIII"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "Queen VICTORIA?",
+   "why": "So CLOSE! / VICTORIA reigned / for almost {64|sixty-four} YEARS. / But Queen ELIZABETH the SECOND / reigned for {70|seventy}! / She became Queen in {1952|nineteen fifty-two}, / and had her PLATINUM Jubilee / in {2022|twenty twenty-two}.",
+   "trick": "Elizabeth II = 70 years, the record",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 500,
+     "s": 1,
+     "p": "vic"
+    },
+    {
+     "c": 0,
+     "l": "Victoria",
+     "x": 280,
+     "y": 720,
+     "w": 250,
+     "f": "INK",
+     "sz": 50
+    },
+    {
+     "c": 2,
+     "l": "63 years",
+     "x": 280,
+     "y": 790,
+     "w": 250,
+     "f": "INK",
+     "sz": 44
+    },
+    {
+     "c": 3,
+     "x": 780,
+     "y": 500,
+     "s": 1.15,
+     "p": "liz2"
+    },
+    {
+     "c": 3,
+     "l": "Elizabeth II",
+     "x": 780,
+     "y": 735,
+     "w": 340,
+     "f": "RED",
+     "sz": 50
+    },
+    {
+     "c": 4,
+     "l": "70 years!",
+     "x": 540,
+     "y": 300,
+     "w": 300,
+     "f": "GRN",
+     "sz": 56
+    },
+    {
+     "c": 6,
+     "x": 540,
+     "y": 470,
+     "s": 200,
+     "i": "party-popper",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "2023",
+   "rc": "Charles III",
+   "ask": "Last question. / Where was {CHARLES III|Charles the Third} / CROWNED in {2023|twenty twenty-three}?",
+   "card": "Where was Charles III crowned?",
+   "o": [
+    "Windsor Castle",
+    "Buckingham Palace",
+    "Westminster Abbey",
+    "Wembley"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "In WESTMINSTER ABBEY!",
+   "why": "PERFECT! It was / the {6th|sixth} of MAY, {2023|twenty twenty-three}. / WILLIAM the CONQUEROR / was crowned there TOO, / in {1066|ten sixty-six}! / The CROWN is solid GOLD, / and weighs over / TWO KILOS. / That's a HEAVY hat!",
+   "trick": "2023 = Charles III, Westminster Abbey",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles3"
+    },
+    {
+     "c": 0,
+     "l": "Charles III",
+     "x": 280,
+     "y": 765,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 0,
+     "x": 760,
+     "y": 500,
+     "s": 330,
+     "o": 5,
+     "i": "church"
+    },
+    {
+     "c": 4,
+     "l": "1066",
+     "x": 760,
+     "y": 740,
+     "w": 185,
+     "f": "INK",
+     "sz": 56,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 1.9,
+     "p": "crown"
+    },
+    {
+     "c": 6,
+     "l": "2.2 kg of gold",
+     "x": 750,
+     "y": 720,
+     "w": 427,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1185 @@
+{
+ "id": "sports_long",
+ "wide": true,
+ "title": "BRITISH SPORT",
+ "thumb": "SPORT",
+ "sub": "12 sporting legends",
+ "icons": [
+  "soccer-ball",
+  "cricket-game",
+  "tennis",
+  "trophy",
+  "rugby-football",
+  "flag-in-hole"
+ ],
+ "key": 4,
+ "bpm": 118,
+ "think": 3.0,
+ "lw": 120,
+ "intro": [
+  "Uncle, are there questions / about SPORT too?",
+  "Of COURSE! / The British LOVE sport. / And they INVENTED / a lot of it! / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "Uncle, I need WATER!",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / Drink WATER, then RUN!"
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "SAINT ANDREWS!",
+   "The home of GOLF!",
+   "flag-in-hole",
+   "St Andrews"
+  ],
+  [
+   "The WEBB ELLIS Cup!",
+   "The RUGBY World Cup!",
+   "rugby-football",
+   "Webb Ellis Cup"
+  ],
+  [
+   "AINTREE!",
+   "The GRAND NATIONAL!",
+   "horse-racing",
+   "Aintree"
+  ],
+  [
+   "The ASHES!",
+   "It's CRICKET!",
+   "cricket-game",
+   "The Ashes"
+  ],
+  [
+   "The year {1954|nineteen fifty-four}!",
+   "ROGER BANNISTER'S mile!",
+   "stopwatch",
+   "1954"
+  ],
+  [
+   "The year {1966|nineteen sixty-six}!",
+   "England won the WORLD CUP!",
+   "trophy",
+   "1966"
+  ],
+  [
+   "The year {2012|twenty twelve}!",
+   "The London OLYMPICS!",
+   "sports-medal",
+   "2012"
+  ],
+  [
+   "The year {2022|twenty twenty-two}!",
+   "The LIONESSES won the Euros!",
+   "lion",
+   "2022"
+  ]
+ ],
+ "outro": [
+  "I'm ready for the OLYMPICS!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / INVENTORS and IDEAS. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "1457",
+   "rc": "Golf",
+   "ask": "{Question 1|Question one}. / Which famous sport / comes from SCOTLAND?",
+   "card": "Which sport comes from Scotland?",
+   "o": [
+    "Golf",
+    "Tennis",
+    "Cricket",
+    "Basketball"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "I think it's GOLF!",
+   "why": "Yes! SAINT ANDREWS / is called / the HOME of golf. / But in {1457|fourteen fifty-seven}, / a Scottish king BANNED it! / Men were playing GOLF, / when they should be / practising with their BOWS, / ready for WAR!",
+   "trick": "St Andrews = the home of golf",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 760,
+     "y": 500,
+     "s": 320,
+     "o": 4,
+     "i": "flag-in-hole",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "St Andrews",
+     "x": 760,
+     "y": 755,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 280,
+     "y": 530,
+     "s": 1.05,
+     "p": "bruce"
+    },
+    {
+     "c": 4,
+     "l": "1457: banned!",
+     "x": 310,
+     "y": 765,
+     "w": 401,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "x": 640,
+     "y": 500,
+     "s": 220,
+     "i": "flag-in-hole",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 640,
+     "y": 500,
+     "s": 1.3,
+     "p": "cross"
+    },
+    {
+     "c": 7,
+     "x": 870,
+     "y": 500,
+     "s": 230,
+     "i": "bow-and-arrow",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1823",
+   "rc": "Rugby",
+   "ask": "{Question 2|Question two}. / How did RUGBY begin, / in the famous STORY?",
+   "card": "How did rugby begin, in the story?",
+   "o": [
+    "A king made it",
+    "A boy ran with the ball",
+    "A ball got flat",
+    "It rained"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "A boy RAN with the ball!",
+   "why": "Correct! At Rugby SCHOOL, / in {1823|eighteen twenty-three}, / they were playing FOOTBALL. / A boy called / William WEBB ELLIS / took the ball in his ARMS, / and RAN! / It may be just a LEGEND, / but the World Cup TROPHY / has his NAME!",
+   "trick": "1823 = Webb Ellis, Rugby School",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 760,
+     "y": 490,
+     "s": 320,
+     "o": 3,
+     "i": "school"
+    },
+    {
+     "c": 2,
+     "x": 540,
+     "y": 640,
+     "s": 150,
+     "o": 5,
+     "i": "soccer-ball",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "webb"
+    },
+    {
+     "c": 4,
+     "l": "Webb Ellis",
+     "x": 290,
+     "y": 765,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "x": 640,
+     "y": 520,
+     "s": 230,
+     "o": 8,
+     "i": "rugby-football",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 500,
+     "s": 320,
+     "i": "trophy",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1839",
+   "rc": "Grand National",
+   "ask": "{Question 3|Question three}. / The GRAND NATIONAL / is a famous RACE. / WHO runs in it?",
+   "card": "Who runs in the Grand National?",
+   "o": [
+    "Dogs",
+    "Horses",
+    "Cars",
+    "Prime Ministers"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "PRIME MINISTERS?",
+   "why": "I would WATCH that! / No, it's for HORSES. / It's at AINTREE, / near LIVERPOOL, / every APRIL. / The horses jump / {30|thirty} FENCES. / One horse, RED RUM, / won it / THREE times!",
+   "trick": "Grand National = horses at Aintree",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 540,
+     "y": 480,
+     "s": 360,
+     "o": 5,
+     "i": "horse-racing",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Aintree, Liverpool",
+     "x": 540,
+     "y": 755,
+     "w": 531,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 300,
+     "y": 620,
+     "s": 1,
+     "o": 7,
+     "p": "fence"
+    },
+    {
+     "c": 5.2,
+     "x": 540,
+     "y": 620,
+     "s": 1,
+     "o": 7,
+     "p": "fence"
+    },
+    {
+     "c": 5.4,
+     "x": 780,
+     "y": 620,
+     "s": 1,
+     "o": 7,
+     "p": "fence"
+    },
+    {
+     "c": 5.6,
+     "x": 540,
+     "y": 400,
+     "s": 240,
+     "o": 7,
+     "i": "horse",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 300,
+     "y": 500,
+     "s": 300,
+     "i": "horse-face",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Red Rum",
+     "x": 300,
+     "y": 765,
+     "w": 245,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 9,
+     "x": 600,
+     "y": 500,
+     "s": 170,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 9.2,
+     "x": 760,
+     "y": 500,
+     "s": 170,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 9.4,
+     "x": 920,
+     "y": 500,
+     "s": 170,
+     "i": "trophy",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1877",
+   "rc": "Wimbledon",
+   "ask": "{Question 4|Question four}. / WIMBLEDON tennis / is played on / which SURFACE?",
+   "card": "Wimbledon is played on...?",
+   "o": [
+    "Clay",
+    "Concrete",
+    "Grass",
+    "Carpet"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "It's played on GRASS!",
+   "why": "Perfect! It began / in {1877|eighteen seventy-seven}. / It's the OLDEST tennis tournament / in the WORLD, / and the only GRAND SLAM / still played on GRASS. / Fans love STRAWBERRIES / and CREAM!",
+   "trick": "Wimbledon = 1877, tennis on grass",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 600,
+     "s": 1,
+     "p": "court"
+    },
+    {
+     "c": 0,
+     "x": 540,
+     "y": 430,
+     "s": 230,
+     "i": "tennis",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Since 1877",
+     "x": 280,
+     "y": 290,
+     "w": 330,
+     "f": "INK",
+     "sz": 50
+    },
+    {
+     "c": 2,
+     "x": 840,
+     "y": 420,
+     "s": 190,
+     "o": 6,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 250,
+     "y": 520,
+     "s": 210,
+     "i": "strawberry",
+     "m": "bob"
+    },
+    {
+     "c": 6.2,
+     "x": 830,
+     "y": 520,
+     "s": 210,
+     "i": "strawberry",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 830,
+     "y": 330,
+     "s": 150,
+     "i": "glass-of-milk",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1882",
+   "rc": "The Ashes",
+   "ask": "{Question 5|Question five}. / The ASHES is / a famous contest / in which SPORT?",
+   "card": "The Ashes: which sport?",
+   "o": [
+    "Rugby",
+    "Cricket",
+    "Golf",
+    "Boxing"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "BOXING?",
+   "why": "No, CRICKET! / It's ENGLAND / against AUSTRALIA. / In {1882|eighteen eighty-two}, England / LOST at home. / A newspaper JOKED / that English cricket had DIED, / and its ASHES / would go to AUSTRALIA!",
+   "trick": "The Ashes = England v Australia",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 540,
+     "s": 330,
+     "o": 1,
+     "i": "cricket-game",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 270,
+     "y": 430,
+     "s": 1.8,
+     "o": 5,
+     "p": "flagE"
+    },
+    {
+     "c": 1,
+     "l": "England",
+     "x": 270,
+     "y": 600,
+     "w": 260,
+     "f": "RED",
+     "sz": 50,
+     "o": 5
+    },
+    {
+     "c": 2,
+     "l": "v",
+     "x": 540,
+     "y": 430,
+     "w": 90,
+     "f": "INK",
+     "sz": 50,
+     "o": 5
+    },
+    {
+     "c": 2,
+     "x": 810,
+     "y": 430,
+     "s": 260,
+     "o": 5,
+     "i": "kangaroo",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Australia",
+     "x": 810,
+     "y": 600,
+     "w": 280,
+     "f": "GRN",
+     "sz": 50,
+     "o": 5
+    },
+    {
+     "c": 3,
+     "l": "1882",
+     "x": 540,
+     "y": 720,
+     "w": 220,
+     "f": "INK",
+     "sz": 60,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 310,
+     "y": 520,
+     "s": 300,
+     "i": "newspaper",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 730,
+     "y": 560,
+     "s": 1.3,
+     "p": "urn"
+    },
+    {
+     "c": 8,
+     "x": 910,
+     "y": 690,
+     "s": 170,
+     "i": "kangaroo",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1954",
+   "rc": "Bannister",
+   "ask": "{Question 6|Question six}. / Who was FIRST to run / a MILE in under / FOUR minutes?",
+   "card": "First to run a mile under 4 minutes?",
+   "o": [
+    "Mo Farah",
+    "Roger Bannister",
+    "Usain Bolt",
+    "Andy Murray"
+   ],
+   "c": 1,
+   "p": 2,
+   "say": "Was it Usain BOLT?",
+   "why": "No, ROGER BANNISTER! / It was {1954|nineteen fifty-four}, / in OXFORD. / His time was 3 minutes, / {59.4|fifty-nine point four} SECONDS. / And he was not / a full-time ATHLETE. / He was a MEDICAL STUDENT!",
+   "trick": "1954 = Bannister, mile under 4 min",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 540,
+     "s": 330,
+     "o": 7,
+     "i": "person-running-facing-right",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "Roger Bannister",
+     "x": 370,
+     "y": 290,
+     "w": 480,
+     "f": "BLU",
+     "sz": 50,
+     "o": 7
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 480,
+     "s": 280,
+     "o": 7,
+     "i": "stopwatch",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "3:59.4",
+     "x": 770,
+     "y": 710,
+     "w": 300,
+     "f": "RED",
+     "sz": 70,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 540,
+     "y": 550,
+     "s": 1.2,
+     "p": "doctor"
+    },
+    {
+     "c": 7,
+     "x": 850,
+     "y": 590,
+     "s": 230,
+     "i": "open-book",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1966",
+   "rc": "World Cup",
+   "ask": "{Question 7|Question seven}. / When did ENGLAND win / the men's football WORLD CUP?",
+   "card": "England men won the World Cup in...?",
+   "o": [
+    "1950",
+    "1966",
+    "1990",
+    "2012"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "In {1966|nineteen sixty-six}!",
+   "why": "GOAL! The final was / at WEMBLEY, in London. / England beat / WEST GERMANY, {4-2|four two}. / Geoff HURST scored THREE. / And captain BOBBY MOORE / lifted the TROPHY.",
+   "trick": "1966 = England win at Wembley",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 560,
+     "s": 280,
+     "o": 2,
+     "i": "soccer-ball",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 540,
+     "y": 480,
+     "s": 400,
+     "o": 2,
+     "i": "stadium"
+    },
+    {
+     "c": 2,
+     "x": 270,
+     "y": 410,
+     "s": 1.6,
+     "o": 4,
+     "p": "flagE"
+    },
+    {
+     "c": 2,
+     "l": "England 4",
+     "x": 270,
+     "y": 570,
+     "w": 300,
+     "f": "RED",
+     "sz": 50,
+     "o": 4
+    },
+    {
+     "c": 3,
+     "l": "W. Germany 2",
+     "x": 780,
+     "y": 570,
+     "w": 380,
+     "f": "INK",
+     "sz": 50,
+     "o": 4
+    },
+    {
+     "c": 3,
+     "x": 780,
+     "y": 410,
+     "s": 190,
+     "o": 4,
+     "i": "soccer-ball",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 300,
+     "y": 460,
+     "s": 200,
+     "o": 5,
+     "i": "soccer-ball",
+     "m": "bob"
+    },
+    {
+     "c": 4.25,
+     "x": 540,
+     "y": 460,
+     "s": 200,
+     "o": 5,
+     "i": "soccer-ball",
+     "m": "bob"
+    },
+    {
+     "c": 4.5,
+     "x": 780,
+     "y": 460,
+     "s": 200,
+     "o": 5,
+     "i": "soccer-ball",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "Hurst x 3",
+     "x": 540,
+     "y": 690,
+     "w": 300,
+     "f": "BLU",
+     "sz": 50,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 540,
+     "y": 600,
+     "s": 1.05,
+     "p": "footballer"
+    },
+    {
+     "c": 6,
+     "x": 540,
+     "y": 360,
+     "s": 220,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 240,
+     "y": 520,
+     "s": 190,
+     "i": "party-popper",
+     "m": "bob"
+    },
+    {
+     "c": 6.3,
+     "x": 850,
+     "y": 520,
+     "s": 190,
+     "i": "party-popper",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "2004",
+   "rc": "Kelly Holmes",
+   "ask": "{Question 8|Question eight}. / KELLY HOLMES / won TWO gold medals / at one Olympics. / In which SPORT?",
+   "card": "Kelly Holmes won 2 golds in...?",
+   "o": [
+    "Swimming",
+    "Running",
+    "Rowing",
+    "Cycling"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "Was it SWIMMING?",
+   "why": "No, RUNNING! / It was ATHENS, / in {2004|two thousand and four}. / She won the {800|eight hundred} metres, / and the {1,500|fifteen hundred} metres. / She was {34|thirty-four}, / and had been a SOLDIER! / So it's NEVER too late.",
+   "trick": "2004 = Kelly Holmes, 2 golds",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 500,
+     "s": 320,
+     "i": "woman-running",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "Kelly Holmes",
+     "x": 300,
+     "y": 765,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "x": 660,
+     "y": 440,
+     "s": 220,
+     "i": "1st-place-medal",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "800 m",
+     "x": 660,
+     "y": 610,
+     "w": 194,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 880,
+     "y": 440,
+     "s": 220,
+     "i": "1st-place-medal",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "1,500 m",
+     "x": 880,
+     "y": 610,
+     "w": 245,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 740,
+     "s": 130,
+     "i": "military-helmet",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "2005",
+   "rc": "Ellen MacArthur",
+   "ask": "{Question 9|Question nine}. / In {2005|two thousand and five}, / Ellen MACARTHUR went / around the world ALONE. / HOW?",
+   "card": "How did Ellen go round the world, alone?",
+   "o": [
+    "By balloon",
+    "By bicycle",
+    "By sailing boat",
+    "On foot"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "By SAILING boat!",
+   "why": "Yes! She sailed / without STOPPING, / for {71|seventy-one} DAYS. / It was a WORLD RECORD! / She slept only / in SHORT sleeps. / Then the Queen / made her a DAME. / That's like a KNIGHT, / but for a WOMAN.",
+   "trick": "2005 = MacArthur sails the world",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 760,
+     "y": 440,
+     "s": 280,
+     "o": 7,
+     "i": "globe-showing-europe-africa",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "x": 330,
+     "y": 540,
+     "s": 330,
+     "o": 7,
+     "i": "sailboat",
+     "m": "fromL"
+    },
+    {
+     "c": 2,
+     "l": "71 days",
+     "x": 760,
+     "y": 650,
+     "w": 245,
+     "f": "RED",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 4,
+     "x": 330,
+     "y": 340,
+     "s": 150,
+     "o": 6,
+     "i": "zzz",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 300,
+     "y": 530,
+     "s": 1.1,
+     "p": "ellen"
+    },
+    {
+     "c": 7,
+     "l": "Dame Ellen",
+     "x": 300,
+     "y": 765,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "sports-medal",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "2012",
+   "rc": "Olympics x3",
+   "ask": "{Question 10|Question ten}. / How many times / has LONDON hosted / the summer OLYMPICS?",
+   "card": "London hosted the Olympics...?",
+   "o": [
+    "Once",
+    "Twice",
+    "Three times",
+    "Four times"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "TWICE?",
+   "why": "One MORE! / {1908|Nineteen oh eight}, / {1948|nineteen forty-eight}, / and {2012|twenty twelve}. / In {2012|twenty twelve}, the main PARK / was in STRATFORD, / in EAST London.",
+   "trick": "London = 1908, 1948, 2012",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 230,
+     "y": 470,
+     "s": 210,
+     "i": "1st-place-medal",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "1908",
+     "x": 230,
+     "y": 650,
+     "w": 230,
+     "f": "BLU",
+     "sz": 66
+    },
+    {
+     "c": 2,
+     "x": 540,
+     "y": 470,
+     "s": 210,
+     "i": "1st-place-medal",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "1948",
+     "x": 540,
+     "y": 650,
+     "w": 230,
+     "f": "INK",
+     "sz": 66
+    },
+    {
+     "c": 3,
+     "x": 850,
+     "y": 470,
+     "s": 210,
+     "i": "1st-place-medal",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "2012",
+     "x": 850,
+     "y": 650,
+     "w": 230,
+     "f": "RED",
+     "sz": 66
+    },
+    {
+     "c": 5,
+     "l": "Stratford, East London",
+     "x": 540,
+     "y": 775,
+     "w": 580,
+     "f": "GRN",
+     "sz": 50
+    }
+   ]
+  },
+  {
+   "yr": "2013",
+   "rc": "Andy Murray",
+   "ask": "{Question 11|Question eleven}. / Which Scot won WIMBLEDON / in {2013|twenty thirteen}?",
+   "card": "Which Scot won Wimbledon in 2013?",
+   "o": [
+    "Andy Murray",
+    "Robert Burns",
+    "Sean Connery",
+    "Fred Perry"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "ANDY MURRAY!",
+   "why": "Yes! Before him, / the last BRITISH man / to win the singles / was FRED PERRY, / in {1936|nineteen thirty-six}. / That's {77|seventy-seven} YEARS! / Everyone was CRYING, / even UNCLE CLOCK. / Well, I had something / in my EYE.",
+   "trick": "2013 = Murray, 77 years after Perry",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 270,
+     "y": 530,
+     "s": 1.1,
+     "p": "murray"
+    },
+    {
+     "c": 0,
+     "l": "Andy Murray",
+     "x": 280,
+     "y": 765,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 0,
+     "x": 740,
+     "y": 480,
+     "s": 260,
+     "o": 3,
+     "i": "tennis",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Fred Perry 1936",
+     "x": 760,
+     "y": 400,
+     "w": 453,
+     "f": "INK",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 5,
+     "l": "77 years!",
+     "x": 760,
+     "y": 520,
+     "w": 375,
+     "f": "RED",
+     "sz": 64,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 650,
+     "s": 0.42,
+     "p": "uncle"
+    },
+    {
+     "c": 7.5,
+     "x": 840,
+     "y": 470,
+     "s": 70,
+     "i": "droplet",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "2022",
+   "rc": "The Lionesses",
+   "ask": "Last question. / Who are / the LIONESSES?",
+   "card": "Who are the Lionesses?",
+   "o": [
+    "Zoo animals",
+    "A pop group",
+    "England women's team",
+    "A TV show"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "Animals at the ZOO?",
+   "why": "ROAR! No! / They're ENGLAND'S / women's FOOTBALL team. / In {2022|twenty twenty-two}, / they won the EUROS. / They beat GERMANY / {2-1|two one}, at WEMBLEY. / And in {2025|twenty twenty-five}, / they won it AGAIN!",
+   "trick": "Lionesses = Euro 2022 + 2025",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 320,
+     "o": 1,
+     "i": "lion",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 250,
+     "y": 530,
+     "s": 0.95,
+     "p": "lioness"
+    },
+    {
+     "c": 1.2,
+     "x": 430,
+     "y": 540,
+     "s": 0.95,
+     "p": "lioness"
+    },
+    {
+     "c": 1,
+     "l": "The Lionesses",
+     "x": 340,
+     "y": 765,
+     "w": 401,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 760,
+     "y": 480,
+     "s": 290,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "2022",
+     "x": 680,
+     "y": 690,
+     "w": 168,
+     "f": "INK",
+     "sz": 48
+    },
+    {
+     "c": 7,
+     "l": "2025",
+     "x": 850,
+     "y": 690,
+     "w": 168,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  }
+ ]
+}

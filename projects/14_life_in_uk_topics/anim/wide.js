@@ -25,23 +25,23 @@ function captionWide(t){
   return G(960,1010,k,s);
 }
 
-const KD=i=>TL.kinds[i],RQ=TOPIC.rapid||[];
+const KD=i=>TL.kinds[i],RQ=TOPIC.rapid||[],LW=TOPIC.lw||120,RC=TOPIC.rapid_card||['I say the year.','You shout the event!','8 dates. Ready?'];
 const board=c=>G(960,474,.96,G(-540,-522,1,c));      // the portrait picture card, placed in the middle
 const timeline=t=>P('M150 58L1770 58','none','#ffffff',10)+Q.map((q,i)=>{const same=q.c==q.p,done=t>(same?at(q.a,.9):at(q.e)+.05),now=t>=L[q.q].t0-.35&&t<L[q.e].t1,x=150+i*(1620/(NQ-1));
-  return G(x,58,now?1.2:1,C(0,0,30,done?GRN:now?YEL:'#fff',`stroke="${INK}" stroke-width="6"`)+(done?P('M-13 2L-3 12L15 -11','none','#fff',8):T(0,12,34,i+1)))+(done?`<text x="${x}" y="126" font-size="36" fill="#fff" stroke="${INK}" stroke-width="9" paint-order="stroke" stroke-linejoin="round" text-anchor="middle">${q.yr}</text>`:'')}).join('');
+  return G(x,58,now?1.2:1,C(0,0,30,done?GRN:now?YEL:'#fff',`stroke="${INK}" stroke-width="6"`)+(done?P('M-13 2L-3 12L15 -11','none','#fff',8):T(0,12,34,i+1)))+(done?`<text x="${x}" y="126" font-size="${fit(q.yr,36,160)}" fill="#fff" stroke="${INK}" stroke-width="9" paint-order="stroke" stroke-linejoin="round" text-anchor="middle">${q.yr}</text>`:'')}).join('');
 const confetti=(t,o)=>{let s='';for(let i=0;i<60;i++){const u=t-o-(i%5)*.12;if(u>0){const y=-60+u*(330+i*37%240);if(y<1150){const x=(i*157)%W+Math.sin(u*3+i)*40;s+=R(x,y,20,32,4,[RED,YEL,GRN,BLU,'#fff'][i%5],`transform="rotate(${u*200+i*40} ${x} ${y})"`)}}}return s};
 const fit=(s,z,w)=>Math.min(z,w/(s.length*.56));
 function panel(t,si){
   const [k,n]=KD(si),o=TL.scenes[si];
-  if(k=='intro'){const h=ease((t-at(2)+.35)/.6);return G(mix(1180,960,h),390,(1+.01*Math.sin(t*5))*mix(1,.92,h),card(1080,470,BLU)+T(0,-120,64,'LIFE IN THE UK TEST','#fff')+T(0,36,168,TOPIC.title,YEL)+T(0,140,58,TOPIC.sub,'#fff')+TOPIC.icons.map((x,i)=>G(-450+i*180,300+Math.sin(t*3+i)*12,back((t+.3-i*.06)/.4),icon(x,150),Math.sin(t*2.5+i)*8)).join(''),Math.sin(t*3)*.8)}
+  if(k=='intro'){const h=ease((t-at(2)+.35)/.6);return G(mix(1180,960,h),390,(1+.01*Math.sin(t*5))*mix(1,.92,h),card(1080,470,BLU)+T(0,-120,64,'LIFE IN THE UK TEST','#fff')+T(0,36,fit(TOPIC.title,168,1010),TOPIC.title,YEL)+T(0,140,58,TOPIC.sub,'#fff')+TOPIC.icons.map((x,i)=>G(-450+i*180,300+Math.sin(t*3+i)*12,back((t+.3-i*.06)/.4),icon(x,150),Math.sin(t*2.5+i)*8)).join(''),Math.sin(t*3)*.8)}
   if(k=='half'){const m=ease((t-L[TL.half+1].t0)/.4);return G(960,470,back((t-o)/.4),card(980,600,CREAM)+T(0,-160,120,'HALF TIME',RED)+G(-220,60+Math.sin(t*3)*8,1,icon('hot-beverage',280))+T(190,20,150,'6 / 12')+T(190,110,56,'What is your score?')+[0,1,2].map(i=>P(`M${-270+i*46} ${-70+Math.sin(t*4+i)*8}q-14 -20 0 -38`,'none','#b9b2a4',8,`opacity="${m}"`)).join('')+R(-420,215,840,30,15,'#fff',OUT)+R(-414,221,414,18,9,GRN))}
   if(k=='rapid'){
     let j=-1;RQ.forEach((r,i)=>{if(t>=L[TL.rap+1+2*i].t0-.25)j=i});
-    if(j<0)return G(960,470,back((t-o)/.4),card(980,600,INK)+T(0,-90,140,'FAST ROUND',YEL)+T(0,20,64,'I say the year.','#fff')+T(0,110,64,'You shout the event!','#fff')+T(0,220,52,'8 dates. Ready?',YEL));
-    const y=L[TL.rap+1+2*j],a=L[TL.rap+2+2*j],r=RQ[j],yr=r[0].match(/\d+/)[0],an=r[1].replace(/\{([^|]*)\|[^}]*\}/,'$1').replace(/^It's /,''),rev=t>a.t0+.05,u=cl((t-y.t1)/(a.t0-y.t1));
-    return G(960,470,back((t-y.t0+.25)/.3),card(980,640,rev?'#e9f9ec':CREAM)+T(0,-65,220,yr,rev?GRN:INK)+(rev?G(0,95,back((t-a.t0)/.35),icon(r[2],190))+T(0,262,fit(an,84,880),an):T(0,155,190,'?',RED)+R(-400,220,800,40,20,'#fff',OUT)+R(-394,226,788*(1-u),28,14,u>.66?RED:GRN))
+    if(j<0)return G(960,470,back((t-o)/.4),card(980,600,INK)+T(0,-90,140,'FAST ROUND',YEL)+T(0,20,64,RC[0],'#fff')+T(0,110,64,RC[1],'#fff')+T(0,220,52,RC[2],YEL));
+    const y=L[TL.rap+1+2*j],a=L[TL.rap+2+2*j],r=RQ[j],yr=r[3]||r[0].match(/\d+/)[0],an=r[1].replace(/\{([^|]*)\|[^}]*\}/g,'$1').replace(/^It's /,''),rev=t>a.t0+.05,u=cl((t-y.t1)/(a.t0-y.t1));
+    return G(960,470,back((t-y.t0+.25)/.3),card(980,640,rev?'#e9f9ec':CREAM)+T(0,-65,fit(yr,220,860),yr,rev?GRN:INK)+(rev?G(0,95,back((t-a.t0)/.35),icon(r[2],190))+T(0,262,fit(an,84,880),an):T(0,155,190,'?',RED)+R(-400,220,800,40,20,'#fff',OUT)+R(-394,226,788*(1-u),28,14,u>.66?RED:GRN))
       +RQ.map((_,i)=>C(-196+i*56,-275,15,i<j||(i==j&&rev)?GRN:'#fff',`stroke="${INK}" stroke-width="5"`)).join(''));}
-  if(k=='end')return G(960,480,back((t-o)/.4),card(1010,680)+T(0,-250,76,'Take a screenshot!')+Q.map((q,i)=>pop(t,o+.3+i*.08,0,0,Lt(-470+Math.floor(i/6)*480,-165+(i%6)*72,42,q.yr,RED)+Lt(-340+Math.floor(i/6)*480,-165+(i%6)*72,fit(q.rc,42,330),q.rc))).join('')+pop(t,at(TL.end+1,.12),0,285,label(0,0,860,`Your score?   __ / ${NQ}   Comment below!`,RED,'#fff',48)))+confetti(t,o);
+  if(k=='end')return G(960,480,back((t-o)/.4),card(1010,680)+T(0,-250,76,'Take a screenshot!')+Q.map((q,i)=>pop(t,o+.3+i*.08,0,0,Lt(-470+Math.floor(i/6)*480,-165+(i%6)*72,fit(q.yr,42,LW),q.yr,RED)+Lt(-460+LW+Math.floor(i/6)*480,-165+(i%6)*72,fit(q.rc,42,450-LW),q.rc))).join('')+pop(t,at(TL.end+1,.12),0,285,label(0,0,860,`Your score?   __ / ${NQ}   Comment below!`,RED,'#fff',48)))+confetti(t,o);
   const q=Q[n],sw=L[q.e].t0+(q.c==q.p?.75:1.15);
   return board((t<sw+.35?quiz(t,q,o):'')+(t>sw?explain(t,q,sw):''));
 }
@@ -66,5 +66,5 @@ function frame(t){
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${s}`+R(0,H-10,W*cl(t/TL.D),10,0,RED)+'</svg>';
 }
 const thumb=()=>{document.getElementById('r').innerHTML=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`+worldWide(3,6,1)+G(1250,190,1,R(-590,-110,1180,220,40,RED,OUT)+T(0,48,150,'LIFE IN THE UK','#fff'),-2)
-  +`<text x="1250" y="570" font-size="300" fill="${YEL}" stroke="${INK}" stroke-width="36" paint-order="stroke" stroke-linejoin="round" text-anchor="middle">${TOPIC.title.replace('UK ','')}</text>`+G(1250,730,1,R(-520,-85,1040,170,40,'#fff',OUT)+T(0,38,108,'Can you get '+NQ+'/'+NQ+'?'),1.5)
-  +['castle','crossed-swords','fire','military-helmet'].map((n,i)=>G(800+i*300,930,1,icon(n,230),i%2?6:-6)).join('')+G(350,1050,1.5,raju(1.2,{talk:.7,mood:'panic',lh:[-128,-452],rh:[128,-452],look:[.8,-.3]}))+'</svg>'};
+  +`<text x="1250" y="570" font-size="${fit(TOPIC.thumb||"HISTORY",300,1180)}" fill="${YEL}" stroke="${INK}" stroke-width="36" paint-order="stroke" stroke-linejoin="round" text-anchor="middle">${TOPIC.thumb||TOPIC.title.replace('UK ','')}</text>`+G(1250,730,1,R(-520,-85,1040,170,40,'#fff',OUT)+T(0,38,108,'Can you get '+NQ+'/'+NQ+'?'),1.5)
+  +[0,1,3,5].map(i=>TOPIC.icons[i]).map((n,i)=>G(800+i*300,930,1,icon(n,230),i%2?6:-6)).join('')+G(350,1050,1.5,raju(1.2,{talk:.7,mood:'panic',lh:[-128,-452],rh:[128,-452],look:[.8,-.3]}))+'</svg>'};
