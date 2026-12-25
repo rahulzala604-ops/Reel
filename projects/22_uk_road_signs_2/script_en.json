@@ -1,0 +1,1695 @@
+{
+ "title": "UK road signs 2",
+ "takes": [
+  {
+   "take": "E1",
+   "lines": [
+    {
+     "id": 100,
+     "key": "1:intro",
+     "text": "Can you tell what's round the corner? Eight road signs, three seconds each.",
+     "spoken": "Can you tell what's round the corner? Eight road signs, three seconds each."
+    },
+    {
+     "id": 101,
+     "key": "1:s1",
+     "text": "A roundabout. Slow down, choose your lane early, and give way to traffic from the right.",
+     "spoken": "A roundabout. Slow down, choose your lane early, and give way to traffic from the right."
+    },
+    {
+     "id": 102,
+     "key": "1:s2",
+     "text": "A side road joins from the right. Watch for cars pulling out, and don't overtake near it.",
+     "spoken": "A side road joins from the right. Watch for cars pulling out, and don't overtake near it."
+    },
+    {
+     "id": 103,
+     "key": "1:s3",
+     "text": "A staggered junction. First a side road on the left, then one on the right.",
+     "spoken": "A staggered junction. First a side road on the left, then one on the right."
+    },
+    {
+     "id": 104,
+     "key": "1:s4",
+     "text": "Traffic merges from the left. Check your mirrors, and adjust your speed to let them in.",
+     "spoken": "Traffic merges from the left. Check your mirrors, and adjust your speed to let them in."
+    },
+    {
+     "id": 105,
+     "key": "1:s5",
+     "text": "The road bends to the right. Slow down before the bend, not in the middle of it.",
+     "spoken": "The road bends to the right. Slow down before the bend, not in the middle of it."
+    },
+    {
+     "id": 106,
+     "key": "1:s6",
+     "text": "A double bend, first to the left. Ease off early, and stay in your lane.",
+     "spoken": "A double bend, first to the left. Ease off early, and stay in your lane."
+    },
+    {
+     "id": 107,
+     "key": "1:s7",
+     "text": "There is a junction on the bend. Drivers pulling out may not see you until late.",
+     "spoken": "There is a junction on the bend. Drivers pulling out may not see you until late."
+    },
+    {
+     "id": 108,
+     "key": "1:s8",
+     "text": "Traffic lights are ahead. Ease off the accelerator, because they may change to red.",
+     "spoken": "Traffic lights are ahead. Ease off the accelerator, because they may change to red."
+    },
+    {
+     "id": 109,
+     "key": "1:outro",
+     "text": "Which sign nearly caught you out? Tell us in the comments.",
+     "spoken": "Which sign nearly caught you out? Tell us in the comments."
+    }
+   ]
+  },
+  {
+   "take": "E2",
+   "lines": [
+    {
+     "id": 200,
+     "key": "2:intro",
+     "text": "Hills, water, wind and ice. Can you read these eight warning signs?",
+     "spoken": "Hills, water, wind and ice. Can you read these eight warning signs?"
+    },
+    {
+     "id": 201,
+     "key": "2:s1",
+     "text": "A steep hill down. Choose a low gear early, and save your brakes.",
+     "spoken": "A steep hill down. Choose a low gear early, and save your brakes."
+    },
+    {
+     "id": 202,
+     "key": "2:s2",
+     "text": "A steep hill up. Twenty percent means you climb one metre in every five.",
+     "spoken": "A steep hill up. Twenty percent means you climb one metre in every five."
+    },
+    {
+     "id": 203,
+     "key": "2:s3",
+     "text": "After a ford your brakes may be wet. Press them gently to check they work.",
+     "spoken": "After a ford your brakes may be wet. Press them gently to check they work."
+    },
+    {
+     "id": 204,
+     "key": "2:s4",
+     "text": "A ford is where water crosses the road. Check how deep it is, then drive through slowly.",
+     "spoken": "A ford is where water crosses the road. Check how deep it is, then drive through slowly."
+    },
+    {
+     "id": 205,
+     "key": "2:s5",
+     "text": "The road leads to a quayside or river bank. Go slowly, there may be no barrier.",
+     "spoken": "The road leads to a quayside or river bank. Go slowly, there may be no barrier."
+    },
+    {
+     "id": 206,
+     "key": "2:s6",
+     "text": "An opening bridge. Stop at the red lights, and wait until the bridge is back in place.",
+     "spoken": "An opening bridge. Stop at the red lights, and wait until the bridge is back in place."
+    },
+    {
+     "id": 207,
+     "key": "2:s7",
+     "text": "Side winds. Hold the wheel firmly, and leave bikes and high vehicles more room.",
+     "spoken": "Side winds. Hold the wheel firmly, and leave bikes and high vehicles more room."
+    },
+    {
+     "id": 208,
+     "key": "2:s8",
+     "text": "Risk of ice. Slow down, and be gentle with the brakes, steering and accelerator.",
+     "spoken": "Risk of ice. Slow down, and be gentle with the brakes, steering and accelerator."
+    },
+    {
+     "id": 209,
+     "key": "2:outro",
+     "text": "Have you ever driven through a ford? Tell us in the comments.",
+     "spoken": "Have you ever driven through a ford? Tell us in the comments."
+    }
+   ]
+  },
+  {
+   "take": "E3",
+   "lines": [
+    {
+     "id": 300,
+     "key": "3:intro",
+     "text": "Not everyone on the road has a driving licence. Who are these signs about?",
+     "spoken": "Not everyone on the road has a driving licence. Who are these signs about?"
+    },
+    {
+     "id": 301,
+     "key": "3:s1",
+     "text": "Cattle may be on the road. If a herd blocks your way, stop and switch off your engine.",
+     "spoken": "Cattle may be on the road. If a herd blocks your way, stop and switch off your engine."
+    },
+    {
+     "id": 302,
+     "key": "3:s2",
+     "text": "Drive slowly, give them plenty of room, and don't sound your horn.",
+     "spoken": "Drive slowly, give them plenty of room, and don't sound your horn."
+    },
+    {
+     "id": 303,
+     "key": "3:s3",
+     "text": "Wild horses or ponies may be in the road. Nobody controls them, so pass very slowly.",
+     "spoken": "Wild horses or ponies may be in the road. Nobody controls them, so pass very slowly."
+    },
+    {
+     "id": 304,
+     "key": "3:s4",
+     "text": "Toads cross here to reach their breeding ponds, mostly on mild, wet nights in spring.",
+     "spoken": "Toads cross here to reach their breeding ponds, mostly on mild, wet nights in spring."
+    },
+    {
+     "id": 305,
+     "key": "3:s5",
+     "text": "Wild fowl, such as ducks, may be in the road. Slow down and let them cross.",
+     "spoken": "Wild fowl, such as ducks, may be in the road. Slow down and let them cross."
+    },
+    {
+     "id": 306,
+     "key": "3:s6",
+     "text": "Metal bars stop animals getting out, but cars can drive over. Cross it slowly.",
+     "spoken": "Metal bars stop animals getting out, but cars can drive over. Cross it slowly."
+    },
+    {
+     "id": 307,
+     "key": "3:s7",
+     "text": "Farm vehicles may be in the road. Hang back, and don't rush to overtake.",
+     "spoken": "Farm vehicles may be in the road. Hang back, and don't rush to overtake."
+    },
+    {
+     "id": 308,
+     "key": "3:s8",
+     "text": "Rocks may fall, or already lie on the road. Look well ahead, and be ready to steer round them.",
+     "spoken": "Rocks may fall, or already lie on the road. Look well ahead, and be ready to steer round them."
+    },
+    {
+     "id": 309,
+     "key": "3:outro",
+     "text": "What's the strangest animal you have met on the road? Tell us below.",
+     "spoken": "What's the strangest animal you have met on the road? Tell us below."
+    }
+   ]
+  },
+  {
+   "take": "E4",
+   "lines": [
+    {
+     "id": 400,
+     "key": "4:intro",
+     "text": "A red circle usually means no. But who does it stop? Try these eight.",
+     "spoken": "A red circle usually means no. But who does it stop? Try these eight."
+    },
+    {
+     "id": 401,
+     "key": "4:s1",
+     "text": "No motor vehicles, except motorbikes without a sidecar. The sign only shows a car.",
+     "spoken": "No motor vehicles, except motorbikes without a sidecar. The sign only shows a car."
+    },
+    {
+     "id": 402,
+     "key": "4:s2",
+     "text": "No solo motorbikes. Solo means without a sidecar. Cars may still drive in.",
+     "spoken": "No solo motorbikes. Solo means without a sidecar. Cars may still drive in."
+    },
+    {
+     "id": 403,
+     "key": "4:s3",
+     "text": "No goods vehicles over 7.5 tonnes. It counts the full loaded weight, even when empty.",
+     "spoken": "No goods vehicles over seven point five tonnes. It counts the full loaded weight, even when empty."
+    },
+    {
+     "id": 404,
+     "key": "4:s4",
+     "text": "No articulated vehicles. That means a cab pulling a long trailer that can bend behind it.",
+     "spoken": "No articulated vehicles. That means a cab pulling a long trailer that can bend behind it."
+    },
+    {
+     "id": 405,
+     "key": "4:s5",
+     "text": "No horse-drawn vehicles. Riding a horse has a different sign.",
+     "spoken": "No horse-drawn vehicles. Riding a horse has a different sign."
+    },
+    {
+     "id": 406,
+     "key": "4:s6",
+     "text": "No ridden or accompanied horses. So you can't ride one, or lead one on foot.",
+     "spoken": "No ridden or accompanied horses. So you can't ride one, or lead one on foot."
+    },
+    {
+     "id": 407,
+     "key": "4:s7",
+     "text": "No towed caravans. The road may be too narrow or too steep, so plan another route.",
+     "spoken": "No towed caravans. The road may be too narrow or too steep, so plan another route."
+    },
+    {
+     "id": 408,
+     "key": "4:s8",
+     "text": "No pedestrians. You'll see it where walking isn't safe, like some tunnels and fast roads.",
+     "spoken": "No pedestrians. You'll see it where walking isn't safe, like some tunnels and fast roads."
+    },
+    {
+     "id": 409,
+     "key": "4:outro",
+     "text": "Red circle means don't. How many did you get out of eight?",
+     "spoken": "Red circle means don't. How many did you get out of eight?"
+    }
+   ]
+  },
+  {
+   "take": "E5",
+   "lines": [
+    {
+     "id": 500,
+     "key": "5:intro",
+     "text": "Blue circles give orders. Red circles say no. Do you know these eight?",
+     "spoken": "Blue circles give orders. Red circles say no. Do you know these eight?"
+    },
+    {
+     "id": 501,
+     "key": "5:s1",
+     "text": "No left turn. The red bar across the arrow means that turn is banned.",
+     "spoken": "No left turn. The red bar across the arrow means that turn is banned."
+    },
+    {
+     "id": 502,
+     "key": "5:s2",
+     "text": "Drive the way the arrow points. A blue circle is an order, not advice.",
+     "spoken": "Drive the way the arrow points. A blue circle is an order, not advice."
+    },
+    {
+     "id": 503,
+     "key": "5:s3",
+     "text": "A one-way street. Cars may pass you on both sides, so check both mirrors.",
+     "spoken": "A one-way street. Cars may pass you on both sides, so check both mirrors."
+    },
+    {
+     "id": 504,
+     "key": "5:s4",
+     "text": "No vehicles wider than two metres. Arrows at the sides mean width.",
+     "spoken": "No vehicles wider than two metres. Arrows at the sides mean width."
+    },
+    {
+     "id": 505,
+     "key": "5:s5",
+     "text": "The whole length counts. The car and the trailer together must be shorter than shown.",
+     "spoken": "The whole length counts. The car and the trailer together must be shorter than shown."
+    },
+    {
+     "id": 506,
+     "key": "5:s6",
+     "text": "A weak bridge, eighteen tonnes at most. But the bottom plate lets empty vehicles cross.",
+     "spoken": "A weak bridge, eighteen tonnes at most. But the bottom plate lets empty vehicles cross."
+    },
+    {
+     "id": 507,
+     "key": "5:s7",
+     "text": "You must stop when a police officer or traffic warden shows this sign.",
+     "spoken": "You must stop when a police officer or traffic warden shows this sign."
+    },
+    {
+     "id": 508,
+     "key": "5:s8",
+     "text": "You must stop when a school crossing patrol shows this sign. Wait until the road is clear.",
+     "spoken": "You must stop when a school crossing patrol shows this sign. Wait until the road is clear."
+    },
+    {
+     "id": 509,
+     "key": "5:outro",
+     "text": "Blue circle, do it. Red circle, don't. What was your score?",
+     "spoken": "Blue circle, do it. Red circle, don't. What was your score?"
+    }
+   ]
+  },
+  {
+   "take": "E6",
+   "lines": [
+    {
+     "id": 600,
+     "key": "6:intro",
+     "text": "Fast, slow, or somewhere in between? Eight signs about your speed.",
+     "spoken": "Fast, slow, or somewhere in between? Eight signs about your speed."
+    },
+    {
+     "id": 601,
+     "key": "6:s1",
+     "text": "A twenty zone. Expect humps and narrow places, so keep a steady low speed.",
+     "spoken": "A twenty zone. Expect humps and narrow places, so keep a steady low speed."
+    },
+    {
+     "id": 602,
+     "key": "6:s2",
+     "text": "The twenty zone ends here, and a thirty limit starts.",
+     "spoken": "The twenty zone ends here, and a thirty limit starts."
+    },
+    {
+     "id": 603,
+     "key": "6:s3",
+     "text": "The minimum speed ends here. You no longer have to drive at thirty or more.",
+     "spoken": "The minimum speed ends here. You no longer have to drive at thirty or more."
+    },
+    {
+     "id": 604,
+     "key": "6:s4",
+     "text": "Speed cameras are used in this area. Check your speed, but don't brake suddenly.",
+     "spoken": "Speed cameras are used in this area. Check your speed, but don't brake suddenly."
+    },
+    {
+     "id": 605,
+     "key": "6:s5",
+     "text": "Two cameras time you over a distance. Slowing down just at the camera won't help.",
+     "spoken": "Two cameras time you over a distance. Slowing down just at the camera won't help."
+    },
+    {
+     "id": 606,
+     "key": "6:s6",
+     "text": "It's advice for the bend. Thirty is the most you should do round it.",
+     "spoken": "It's advice for the bend. Thirty is the most you should do round it."
+    },
+    {
+     "id": 607,
+     "key": "6:s7",
+     "text": "The thirty limit starts right at the village sign. Slow down before you reach it.",
+     "spoken": "The thirty limit starts right at the village sign. Slow down before you reach it."
+    },
+    {
+     "id": 608,
+     "key": "6:s8",
+     "text": "The limit changes with the traffic. Cameras are watching, so obey the number you see.",
+     "spoken": "The limit changes with the traffic. Cameras are watching, so obey the number you see."
+    },
+    {
+     "id": 609,
+     "key": "6:outro",
+     "text": "Have you been caught out by any of these? Be honest, in the comments.",
+     "spoken": "Have you been caught out by any of these? Be honest, in the comments."
+    }
+   ]
+  },
+  {
+   "take": "E7",
+   "lines": [
+    {
+     "id": 700,
+     "key": "7:intro",
+     "text": "Hundreds of bridges are hit by tall vehicles every year. Would you fit?",
+     "spoken": "Hundreds of bridges are hit by tall vehicles every year. Would you fit?"
+    },
+    {
+     "id": 701,
+     "key": "7:s1",
+     "text": "Nothing higher than 4.4 metres may pass a red circle. It's the law.",
+     "spoken": "Nothing higher than four point four metres may pass a red circle. It's the law."
+    },
+    {
+     "id": 702,
+     "key": "7:s2",
+     "text": "Low headroom ahead. Know how high your vehicle is before you set off.",
+     "spoken": "Low headroom ahead. Know how high your vehicle is before you set off."
+    },
+    {
+     "id": 703,
+     "key": "7:s3",
+     "text": "An arch bridge. It's highest in the middle, so tall vehicles use the centre of the road.",
+     "spoken": "An arch bridge. It's highest in the middle, so tall vehicles use the centre of the road."
+    },
+    {
+     "id": 704,
+     "key": "7:s4",
+     "text": "High vehicles need the middle of the road here. If there's no room, let them through first.",
+     "spoken": "High vehicles need the middle of the road here. If there's no room, let them through first."
+    },
+    {
+     "id": 705,
+     "key": "7:s5",
+     "text": "The low bridge is still two miles away. High vehicles have time to take another road.",
+     "spoken": "The low bridge is still two miles away. High vehicles have time to take another road."
+    },
+    {
+     "id": 706,
+     "key": "7:s6",
+     "text": "Part of a building hangs over the road, so tall vehicles could hit it.",
+     "spoken": "Part of a building hangs over the road, so tall vehicles could hit it."
+    },
+    {
+     "id": 707,
+     "key": "7:s7",
+     "text": "A beam has found a vehicle that's too high. If it's you, turn off before the bridge.",
+     "spoken": "A beam has found a vehicle that's too high. If it's you, turn off before the bridge."
+    },
+    {
+     "id": 708,
+     "key": "7:s8",
+     "text": "The stripes make a low bridge easy to see. Never guess whether you will fit.",
+     "spoken": "The stripes make a low bridge easy to see. Never guess whether you will fit."
+    },
+    {
+     "id": 709,
+     "key": "7:outro",
+     "text": "Do you know how high your vehicle is? Write it in the comments.",
+     "spoken": "Do you know how high your vehicle is? Write it in the comments."
+    }
+   ]
+  },
+  {
+   "take": "E8",
+   "lines": [
+    {
+     "id": 800,
+     "key": "8:intro",
+     "text": "A train can't swerve, and it can't stop quickly. Do you know these eight signs?",
+     "spoken": "A train can't swerve, and it can't stop quickly. Do you know these eight signs?"
+    },
+    {
+     "id": 801,
+     "key": "8:s1",
+     "text": "It marks a level crossing with no gate or barrier. Look and listen for trains.",
+     "spoken": "It marks a level crossing with no gate or barrier. Look and listen for trains."
+    },
+    {
+     "id": 802,
+     "key": "8:s2",
+     "text": "Another train is coming. Keep waiting as long as the red lights flash.",
+     "spoken": "Another train is coming. Keep waiting as long as the red lights flash."
+    },
+    {
+     "id": 803,
+     "key": "8:s3",
+     "text": "It could get stuck on the crossing. Drivers of long, low vehicles must phone first.",
+     "spoken": "It could get stuck on the crossing. Drivers of long, low vehicles must phone first."
+    },
+    {
+     "id": 804,
+     "key": "8:s4",
+     "text": "Live electric cables hang over the crossing. The plate shows the safe height.",
+     "spoken": "Live electric cables hang over the crossing. The plate shows the safe height."
+    },
+    {
+     "id": 805,
+     "key": "8:s5",
+     "text": "Red bars count down to a level crossing. Three, two, one, then be ready to stop.",
+     "spoken": "Red bars count down to a level crossing. Three, two, one, then be ready to stop."
+    },
+    {
+     "id": 806,
+     "key": "8:s6",
+     "text": "Large or very slow vehicles must phone first, and phone again once they are across.",
+     "spoken": "Large or very slow vehicles must phone first, and phone again once they are across."
+    },
+    {
+     "id": 807,
+     "key": "8:s7",
+     "text": "If you break down on a crossing, get everyone out first. Then phone the signal operator.",
+     "spoken": "If you break down on a crossing, get everyone out first. Then phone the signal operator."
+    },
+    {
+     "id": 808,
+     "key": "8:s8",
+     "text": "Give way to trains. Slow down, look both ways, and stop if one is coming.",
+     "spoken": "Give way to trains. Slow down, look both ways, and stop if one is coming."
+    },
+    {
+     "id": 809,
+     "key": "8:outro",
+     "text": "If the lights flash, stop. How many did you get out of eight?",
+     "spoken": "If the lights flash, stop. How many did you get out of eight?"
+    }
+   ]
+  },
+  {
+   "take": "E9",
+   "lines": [
+    {
+     "id": 900,
+     "key": "9:intro",
+     "text": "Trams can't steer around you. Do you know these eight tram signs?",
+     "spoken": "Trams can't steer around you. Do you know these eight tram signs?"
+    },
+    {
+     "id": 901,
+     "key": "9:s1",
+     "text": "Trams cross ahead. They can't steer round you, so look both ways.",
+     "spoken": "Trams cross ahead. They can't steer round you, so look both ways."
+    },
+    {
+     "id": 902,
+     "key": "9:s2",
+     "text": "Trams only. You must not enter a road or lane reserved for trams.",
+     "spoken": "Trams only. You must not enter a road or lane reserved for trams."
+    },
+    {
+     "id": 903,
+     "key": "9:s3",
+     "text": "Only trams and buses. Others may go in only if the sign shows them.",
+     "spoken": "Only trams and buses. Others may go in only if the sign shows them."
+    },
+    {
+     "id": 904,
+     "key": "9:s4",
+     "text": "Give way to trams. There are no lights here, so look both ways and stop if one is near.",
+     "spoken": "Give way to trams. There are no lights here, so look both ways and stop if one is near."
+    },
+    {
+     "id": 905,
+     "key": "9:s5",
+     "text": "It reminds people on foot to look both ways. Trams can come from both directions.",
+     "spoken": "It reminds people on foot to look both ways. Trams can come from both directions."
+    },
+    {
+     "id": 906,
+     "key": "9:s6",
+     "text": "White bar signals are only for trams. A tram may go while your light is still red.",
+     "spoken": "White bar signals are only for trams. A tram may go while your light is still red."
+    },
+    {
+     "id": 907,
+     "key": "9:s7",
+     "text": "Diamond signs are only for tram drivers, and the speed is in kilometres per hour.",
+     "spoken": "Diamond signs are only for tram drivers, and the speed is in kilometres per hour."
+    },
+    {
+     "id": 908,
+     "key": "9:s8",
+     "text": "They show the space a tram needs as it moves. Never stop or park inside it.",
+     "spoken": "They show the space a tram needs as it moves. Never stop or park inside it."
+    },
+    {
+     "id": 909,
+     "key": "9:outro",
+     "text": "Is there a tram in your town? Tell us where, in the comments.",
+     "spoken": "Is there a tram in your town? Tell us where, in the comments."
+    }
+   ]
+  },
+  {
+   "take": "E10",
+   "lines": [
+    {
+     "id": 1000,
+     "key": "10:intro",
+     "text": "One wrong turn into a bus lane can mean a fine. Do you know these signs?",
+     "spoken": "One wrong turn into a bus lane can mean a fine. Do you know these signs?"
+    },
+    {
+     "id": 1001,
+     "key": "10:s1",
+     "text": "No buses. That means vehicles built for more than eight passengers, and local buses.",
+     "spoken": "No buses. That means vehicles built for more than eight passengers, and local buses."
+    },
+    {
+     "id": 1002,
+     "key": "10:s2",
+     "text": "Only buses, cycles and taxis. In your own car, you must stay out.",
+     "spoken": "Only buses, cycles and taxis. In your own car, you must stay out."
+    },
+    {
+     "id": 1003,
+     "key": "10:s3",
+     "text": "A bus lane starts ahead. Check the times, and move over in good time.",
+     "spoken": "A bus lane starts ahead. Check the times, and move over in good time."
+    },
+    {
+     "id": 1004,
+     "key": "10:s4",
+     "text": "This lane works from Monday to Friday. Outside the times shown, any driver may use it.",
+     "spoken": "This lane works from Monday to Friday. Outside the times shown, any driver may use it."
+    },
+    {
+     "id": 1005,
+     "key": "10:s5",
+     "text": "A contraflow bus lane. Buses come towards you there, so never drift into it.",
+     "spoken": "A contraflow bus lane. Buses come towards you there, so never drift into it."
+    },
+    {
+     "id": 1006,
+     "key": "10:s6",
+     "text": "The bus lane ends. Check your left mirror, then you may use both lanes.",
+     "spoken": "The bus lane ends. Check your left mirror, then you may use both lanes."
+    },
+    {
+     "id": 1007,
+     "key": "10:s7",
+     "text": "No stopping at these times, except for buses. Not even for a moment.",
+     "spoken": "No stopping at these times, except for buses. Not even for a moment."
+    },
+    {
+     "id": 1008,
+     "key": "10:s8",
+     "text": "A short piece of road just for buses. Cars must take another way.",
+     "spoken": "A short piece of road just for buses. Cars must take another way."
+    },
+    {
+     "id": 1009,
+     "key": "10:outro",
+     "text": "Have you ever had a bus lane fine? Tell us the story below.",
+     "spoken": "Have you ever had a bus lane fine? Tell us the story below."
+    }
+   ]
+  },
+  {
+   "take": "E11",
+   "lines": [
+    {
+     "id": 1100,
+     "key": "11:intro",
+     "text": "Cyclists have their own signs, and drivers need to know them too.",
+     "spoken": "Cyclists have their own signs, and drivers need to know them too."
+    },
+    {
+     "id": 1101,
+     "key": "11:s1",
+     "text": "No cycling. A red circle bans what's inside it, even without a red bar.",
+     "spoken": "No cycling. A red circle bans what's inside it, even without a red bar."
+    },
+    {
+     "id": 1102,
+     "key": "11:s2",
+     "text": "A route for cycles only. Cars must keep out.",
+     "spoken": "A route for cycles only. Cars must keep out."
+    },
+    {
+     "id": 1103,
+     "key": "11:s3",
+     "text": "Cyclists and people on foot share the whole path, so everyone takes care.",
+     "spoken": "Cyclists and people on foot share the whole path, so everyone takes care."
+    },
+    {
+     "id": 1104,
+     "key": "11:s4",
+     "text": "The line splits the path. One side is for cycles, the other for people on foot.",
+     "spoken": "The line splits the path. One side is for cycles, the other for people on foot."
+    },
+    {
+     "id": 1105,
+     "key": "11:s5",
+     "text": "A recommended route for cyclists. Cars use it too, so leave 1.5 metres when you pass.",
+     "spoken": "A recommended route for cyclists. Cars use it too, so leave one point five metres when you pass."
+    },
+    {
+     "id": 1106,
+     "key": "11:s6",
+     "text": "A cycle lane. You must not drive or park in it when it's in operation.",
+     "spoken": "A cycle lane. You must not drive or park in it when it's in operation."
+    },
+    {
+     "id": 1107,
+     "key": "11:s7",
+     "text": "Cyclists may come towards you here, even though the street is one-way for you.",
+     "spoken": "Cyclists may come towards you here, even though the street is one-way for you."
+    },
+    {
+     "id": 1108,
+     "key": "11:s8",
+     "text": "Wait behind the first white line. The box in front is for cyclists.",
+     "spoken": "Wait behind the first white line. The box in front is for cyclists."
+    },
+    {
+     "id": 1109,
+     "key": "11:outro",
+     "text": "Do you cycle, drive, or both? Tell us in the comments.",
+     "spoken": "Do you cycle, drive, or both? Tell us in the comments."
+    }
+   ]
+  },
+  {
+   "take": "E12",
+   "lines": [
+    {
+     "id": 1200,
+     "key": "12:intro",
+     "text": "Some streets are built to slow you down. Can you read their signs?",
+     "spoken": "Some streets are built to slow you down. Can you read their signs?"
+    },
+    {
+     "id": 1201,
+     "key": "12:s1",
+     "text": "A pedestrian zone. Here motor vehicles may go in only to load or unload.",
+     "spoken": "A pedestrian zone. Here motor vehicles may go in only to load or unload."
+    },
+    {
+     "id": 1202,
+     "key": "12:s2",
+     "text": "The pedestrian zone ends here. Grey with black lines means a rule is over.",
+     "spoken": "The pedestrian zone ends here. Grey with black lines means a rule is over."
+    },
+    {
+     "id": 1203,
+     "key": "12:s3",
+     "text": "Road humps, not a bridge. Slow down before the first one, and keep your speed low.",
+     "spoken": "Road humps, not a bridge. Slow down before the first one, and keep your speed low."
+    },
+    {
+     "id": 1204,
+     "key": "12:s4",
+     "text": "People may use the whole street here. Drive slowly, and be ready to stop.",
+     "spoken": "People may use the whole street here. Drive slowly, and be ready to stop."
+    },
+    {
+     "id": 1205,
+     "key": "12:s5",
+     "text": "A Quiet Lane is shared by walkers, cyclists, horse riders and drivers. Go slowly.",
+     "spoken": "A Quiet Lane is shared by walkers, cyclists, horse riders and drivers. Go slowly."
+    },
+    {
+     "id": 1206,
+     "key": "12:s6",
+     "text": "Expect humps and narrow places, built to slow you down. Keep a steady low speed.",
+     "spoken": "Expect humps and narrow places, built to slow you down. Keep a steady low speed."
+    },
+    {
+     "id": 1207,
+     "key": "12:s7",
+     "text": "You have priority over oncoming vehicles. Still check that they really stop.",
+     "spoken": "You have priority over oncoming vehicles. Still check that they really stop."
+    },
+    {
+     "id": 1208,
+     "key": "12:s8",
+     "text": "Rumble strips warn you of a bend or a junction ahead, so slow down.",
+     "spoken": "Rumble strips warn you of a bend or a junction ahead, so slow down."
+    },
+    {
+     "id": 1209,
+     "key": "12:outro",
+     "text": "Is there a street near you that needs humps? Tell us below.",
+     "spoken": "Is there a street near you that needs humps? Tell us below."
+    }
+   ]
+  },
+  {
+   "take": "E13",
+   "lines": [
+    {
+     "id": 1300,
+     "key": "13:intro",
+     "text": "Park, load, wait or drive on? These eight plates can cost you a fine.",
+     "spoken": "Park, load, wait or drive on? These eight plates can cost you a fine."
+    },
+    {
+     "id": 1301,
+     "key": "13:s1",
+     "text": "No waiting. You may still stop to let passengers in or out.",
+     "spoken": "No waiting. You may still stop to let passengers in or out."
+    },
+    {
+     "id": 1302,
+     "key": "13:s2",
+     "text": "No waiting from eight until six. After that you may park, unless other signs say no.",
+     "spoken": "No waiting from eight until six. After that you may park, unless other signs say no."
+    },
+    {
+     "id": 1303,
+     "key": "13:s3",
+     "text": "Two yellow marks on the kerb mean no loading at any time.",
+     "spoken": "Two yellow marks on the kerb mean no loading at any time."
+    },
+    {
+     "id": 1304,
+     "key": "13:s4",
+     "text": "Yes. One kerb mark means no loading only at the times on the plate.",
+     "spoken": "Yes. One kerb mark means no loading only at the times on the plate."
+    },
+    {
+     "id": 1305,
+     "key": "13:s5",
+     "text": "No waiting at any time on the verge or footway. Keep off the grass and the pavement.",
+     "spoken": "No waiting at any time on the verge or footway. Keep off the grass and the pavement."
+    },
+    {
+     "id": 1306,
+     "key": "13:s6",
+     "text": "Follow the arrows. To the right, loading is banned at any time.",
+     "spoken": "Follow the arrows. To the right, loading is banned at any time."
+    },
+    {
+     "id": 1307,
+     "key": "13:s7",
+     "text": "From eleven at night until five in the morning, only taxis may stop here.",
+     "spoken": "From eleven at night until five in the morning, only taxis may stop here."
+    },
+    {
+     "id": 1308,
+     "key": "13:s8",
+     "text": "Only in an emergency. It works like the hard shoulder on a motorway.",
+     "spoken": "Only in an emergency. It works like the hard shoulder on a motorway."
+    },
+    {
+     "id": 1309,
+     "key": "13:outro",
+     "text": "Which plate confuses you most? Tell us in the comments.",
+     "spoken": "Which plate confuses you most? Tell us in the comments."
+    }
+   ]
+  },
+  {
+   "take": "E14",
+   "lines": [
+    {
+     "id": 1400,
+     "key": "14:intro",
+     "text": "You found a space. But can you really park there? Check the sign.",
+     "spoken": "You found a space. But can you really park there? Check the sign."
+    },
+    {
+     "id": 1401,
+     "key": "14:s1",
+     "text": "A parking place. Read any plate with it for the rules.",
+     "spoken": "A parking place. Read any plate with it for the rules."
+    },
+    {
+     "id": 1402,
+     "key": "14:s2",
+     "text": "Twenty minutes, then no return within forty. After seven in the evening there's no limit.",
+     "spoken": "Twenty minutes, then no return within forty. After seven in the evening there's no limit."
+    },
+    {
+     "id": 1403,
+     "key": "14:s3",
+     "text": "Only disabled badge holders. Without a Blue Badge, leave it free.",
+     "spoken": "Only disabled badge holders. Without a Blue Badge, leave it free."
+    },
+    {
+     "id": 1404,
+     "key": "14:s4",
+     "text": "Permit holders only. With no permit, find another place.",
+     "spoken": "Permit holders only. With no permit, find another place."
+    },
+    {
+     "id": 1405,
+     "key": "14:s5",
+     "text": "Pay at the machine first. Then leave the ticket where it can be seen.",
+     "spoken": "Pay at the machine first. Then leave the ticket where it can be seen."
+    },
+    {
+     "id": 1406,
+     "key": "14:s6",
+     "text": "Loading only. When you have finished loading, move your vehicle.",
+     "spoken": "Loading only. When you have finished loading, move your vehicle."
+    },
+    {
+     "id": 1407,
+     "key": "14:s7",
+     "text": "Partly on the pavement. Without this sign, keep your car on the road.",
+     "spoken": "Partly on the pavement. Without this sign, keep your car on the road."
+    },
+    {
+     "id": 1408,
+     "key": "14:s8",
+     "text": "Only electric vehicles that are charging, from Monday to Saturday, eight until six.",
+     "spoken": "Only electric vehicles that are charging, from Monday to Saturday, eight until six."
+    },
+    {
+     "id": 1409,
+     "key": "14:outro",
+     "text": "What's the hardest place to park in your town? Tell us below.",
+     "spoken": "What's the hardest place to park in your town? Tell us below."
+    }
+   ]
+  },
+  {
+   "take": "E15",
+   "lines": [
+    {
+     "id": 1500,
+     "key": "15:intro",
+     "text": "Red lines, zones and clearways. Stop in the wrong place and you may pay.",
+     "spoken": "Red lines, zones and clearways. Stop in the wrong place and you may pay."
+    },
+    {
+     "id": 1501,
+     "key": "15:s1",
+     "text": "An urban clearway. At these times you may only stop to drop off or pick up passengers.",
+     "spoken": "An urban clearway. At these times you may only stop to drop off or pick up passengers."
+    },
+    {
+     "id": 1502,
+     "key": "15:s2",
+     "text": "Double red lines. No stopping at any time, not even to drop someone off.",
+     "spoken": "Double red lines. No stopping at any time, not even to drop someone off."
+    },
+    {
+     "id": 1503,
+     "key": "15:s3",
+     "text": "A single red line works only at the times shown. At nine in the evening you may stop.",
+     "spoken": "A single red line works only at the times shown. At nine in the evening you may stop."
+    },
+    {
+     "id": 1504,
+     "key": "15:s4",
+     "text": "A red route clearway has signs, but no red lines. Don't stop, not even on the verge.",
+     "spoken": "A red route clearway has signs, but no red lines. Don't stop, not even on the verge."
+    },
+    {
+     "id": 1505,
+     "key": "15:s5",
+     "text": "This is a red route bus stop. Keep it clear for buses, at any time.",
+     "spoken": "This is a red route bus stop. Keep it clear for buses, at any time."
+    },
+    {
+     "id": 1506,
+     "key": "15:s6",
+     "text": "A controlled zone. Its times apply to the yellow lines inside, so remember them.",
+     "spoken": "A controlled zone. Its times apply to the yellow lines inside, so remember them."
+    },
+    {
+     "id": 1507,
+     "key": "15:s7",
+     "text": "The controlled zone ends here. From now on, read the signs on each street.",
+     "spoken": "The controlled zone ends here. From now on, read the signs on each street."
+    },
+    {
+     "id": 1508,
+     "key": "15:s8",
+     "text": "Lorries over five tonnes can't wait here at these times. Cars are not affected.",
+     "spoken": "Lorries over five tonnes can't wait here at these times. Cars are not affected."
+    },
+    {
+     "id": 1509,
+     "key": "15:outro",
+     "text": "How many did you get out of eight? Save this before you park.",
+     "spoken": "How many did you get out of eight? Save this before you park."
+    }
+   ]
+  },
+  {
+   "take": "E16",
+   "lines": [
+    {
+     "id": 1600,
+     "key": "16:intro",
+     "text": "The road itself is talking to you. Can you read these eight markings?",
+     "spoken": "The road itself is talking to you. Can you read these eight markings?"
+    },
+    {
+     "id": 1601,
+     "key": "16:s1",
+     "text": "Stop behind the solid line. Double broken lines would only mean give way.",
+     "spoken": "Stop behind the solid line. Double broken lines would only mean give way."
+    },
+    {
+     "id": 1602,
+     "key": "16:s2",
+     "text": "The edge is broken, so enter only if it's safe. A solid edge means keep out.",
+     "spoken": "The edge is broken, so enter only if it's safe. A solid edge means keep out."
+    },
+    {
+     "id": 1603,
+     "key": "16:s3",
+     "text": "Leave the marked space empty, so others can use the side road.",
+     "spoken": "Leave the marked space empty, so others can use the side road."
+    },
+    {
+     "id": 1604,
+     "key": "16:s4",
+     "text": "Follow the arrow for your direction, and get into that lane early.",
+     "spoken": "Follow the arrow for your direction, and get into that lane early."
+    },
+    {
+     "id": 1605,
+     "key": "16:s5",
+     "text": "Yellow bars before a roundabout. They get closer together to warn you to slow down.",
+     "spoken": "Yellow bars before a roundabout. They get closer together to warn you to slow down."
+    },
+    {
+     "id": 1606,
+     "key": "16:s6",
+     "text": "Red on the left, white between lanes, and amber by the central reservation.",
+     "spoken": "Red on the left, white between lanes, and amber by the central reservation."
+    },
+    {
+     "id": 1607,
+     "key": "16:s7",
+     "text": "You drifted over the edge line. Its raised ribs warn you, so steer gently back.",
+     "spoken": "You drifted over the edge line. Its raised ribs warn you, so steer gently back."
+    },
+    {
+     "id": 1608,
+     "key": "16:s8",
+     "text": "Yellow school zigzags. Never stop here, not even to drop off a child.",
+     "spoken": "Yellow school zigzags. Never stop here, not even to drop off a child."
+    },
+    {
+     "id": 1609,
+     "key": "16:outro",
+     "text": "Which marking do you see every day? Tell us in the comments.",
+     "spoken": "Which marking do you see every day? Tell us in the comments."
+    }
+   ]
+  },
+  {
+   "take": "E17",
+   "lines": [
+    {
+     "id": 1700,
+     "key": "17:intro",
+     "text": "On a motorway, the most important signs are above you. Look up!",
+     "spoken": "On a motorway, the most important signs are above you. Look up!"
+    },
+    {
+     "id": 1701,
+     "key": "17:s1",
+     "text": "With no red circle, fifty is the top speed advised for the conditions.",
+     "spoken": "With no red circle, fifty is the top speed advised for the conditions."
+    },
+    {
+     "id": 1702,
+     "key": "17:s2",
+     "text": "A red circle makes it a legal limit, and cameras may be checking.",
+     "spoken": "A red circle makes it a legal limit, and cameras may be checking."
+    },
+    {
+     "id": 1703,
+     "key": "17:s3",
+     "text": "Everyone must leave the motorway at the next exit, so get into the left lane early.",
+     "spoken": "Everyone must leave the motorway at the next exit, so get into the left lane early."
+    },
+    {
+     "id": 1704,
+     "key": "17:s4",
+     "text": "The left lane is closed ahead. Check your mirrors, and move right in good time.",
+     "spoken": "The left lane is closed ahead. Check your mirrors, and move right in good time."
+    },
+    {
+     "id": 1705,
+     "key": "17:s5",
+     "text": "All lanes are closed. Stop, and never use the hard shoulder to get round it.",
+     "spoken": "All lanes are closed. Stop, and never use the hard shoulder to get round it."
+    },
+    {
+     "id": 1706,
+     "key": "17:s6",
+     "text": "Check your mirrors and slow down. Thick fog can start suddenly.",
+     "spoken": "Check your mirrors and slow down. Thick fog can start suddenly."
+    },
+    {
+     "id": 1707,
+     "key": "17:s7",
+     "text": "The temporary restrictions are over, so the normal limit applies again.",
+     "spoken": "The temporary restrictions are over, so the normal limit applies again."
+    },
+    {
+     "id": 1708,
+     "key": "17:s8",
+     "text": "Keep two chevrons between you and the car in front. That gives you a safe gap.",
+     "spoken": "Keep two chevrons between you and the car in front. That gives you a safe gap."
+    },
+    {
+     "id": 1709,
+     "key": "17:outro",
+     "text": "Which signal was new for you? Tell us in the comments.",
+     "spoken": "Which signal was new for you? Tell us in the comments."
+    }
+   ]
+  },
+  {
+   "take": "E18",
+   "lines": [
+    {
+     "id": 1800,
+     "key": "18:intro",
+     "text": "Blue signs, big speeds. How well do you read the motorway?",
+     "spoken": "Blue signs, big speeds. How well do you read the motorway?"
+    },
+    {
+     "id": 1801,
+     "key": "18:s1",
+     "text": "Half a mile. Twenty five is the junction number, so check your mirrors and move left.",
+     "spoken": "Half a mile. Twenty five is the junction number, so check your mirrors and move left."
+    },
+    {
+     "id": 1802,
+     "key": "18:s2",
+     "text": "Fifty nine miles. After a junction, this sign confirms that you're on the right road.",
+     "spoken": "Fifty nine miles. After a junction, this sign confirms that you're on the right road."
+    },
+    {
+     "id": 1803,
+     "key": "18:s3",
+     "text": "Ten miles. If you feel tired, stop there for a break.",
+     "spoken": "Ten miles. If you feel tired, stop there for a break."
+    },
+    {
+     "id": 1804,
+     "key": "18:s4",
+     "text": "The slip road becomes an extra lane on the left. Stay in your lane, and watch for joining cars.",
+     "spoken": "The slip road becomes an extra lane on the left. Stay in your lane, and watch for joining cars."
+    },
+    {
+     "id": 1805,
+     "key": "18:s5",
+     "text": "The right-hand lane ends in two hundred yards. Check your mirrors, and move left early.",
+     "spoken": "The right-hand lane ends in two hundred yards. Check your mirrors, and move left early."
+    },
+    {
+     "id": 1806,
+     "key": "18:s6",
+     "text": "An emergency area, three hundred yards ahead. Use it only in an emergency.",
+     "spoken": "An emergency area, three hundred yards ahead. Use it only in an emergency."
+    },
+    {
+     "id": 1807,
+     "key": "18:s7",
+     "text": "Tell them to the operator if you break down. They show exactly where you are.",
+     "spoken": "Tell them to the operator if you break down. They show exactly where you are."
+    },
+    {
+     "id": 1808,
+     "key": "18:s8",
+     "text": "There's no hard shoulder for four hundred yards. If you can, get past this part first.",
+     "spoken": "There's no hard shoulder for four hundred yards. If you can, get past this part first."
+    },
+    {
+     "id": 1809,
+     "key": "18:outro",
+     "text": "What's the longest motorway trip you've done? Tell us below.",
+     "spoken": "What's the longest motorway trip you've done? Tell us below."
+    }
+   ]
+  },
+  {
+   "take": "E19",
+   "lines": [
+    {
+     "id": 1900,
+     "key": "19:intro",
+     "text": "No sat nav, just signs. Could you still find your way?",
+     "spoken": "No sat nav, just signs. Could you still find your way?"
+    },
+    {
+     "id": 1901,
+     "key": "19:s1",
+     "text": "The sign is a map of the roundabout. Count clockwise, Leeds is the second exit.",
+     "spoken": "The sign is a map of the roundabout. Count clockwise, Leeds is the second exit."
+    },
+    {
+     "id": 1902,
+     "key": "19:s2",
+     "text": "Brackets mean you're not on that road yet. This way takes you to it.",
+     "spoken": "Brackets mean you're not on that road yet. This way takes you to it."
+    },
+    {
+     "id": 1903,
+     "key": "19:s3",
+     "text": "Park and Ride. Leave your car here, and take the bus into town.",
+     "spoken": "Park and Ride. Leave your car here, and take the bus into town."
+    },
+    {
+     "id": 1904,
+     "key": "19:s4",
+     "text": "This way to the ferry for cars and lorries.",
+     "spoken": "This way to the ferry for cars and lorries."
+    },
+    {
+     "id": 1905,
+     "key": "19:s5",
+     "text": "Black signs show the route recommended for lorries. Here it goes to the docks.",
+     "spoken": "Black signs show the route recommended for lorries. Here it goes to the docks."
+    },
+    {
+     "id": 1906,
+     "key": "19:s6",
+     "text": "Drive on to the roundabout and come back. Never turn round in the road here.",
+     "spoken": "Drive on to the roundabout and come back. Never turn round in the road here."
+    },
+    {
+     "id": 1907,
+     "key": "19:s7",
+     "text": "A white sign with a red border leads to a military site, like these barracks.",
+     "spoken": "A white sign with a red border leads to a military site, like these barracks."
+    },
+    {
+     "id": 1908,
+     "key": "19:s8",
+     "text": "It guides emergency vehicles to an incident. Keep the way clear for them.",
+     "spoken": "It guides emergency vehicles to an incident. Keep the way clear for them."
+    },
+    {
+     "id": 1909,
+     "key": "19:outro",
+     "text": "Sat nav or signs, which do you trust more? Tell us below.",
+     "spoken": "Sat nav or signs, which do you trust more? Tell us below."
+    }
+   ]
+  },
+  {
+   "take": "E20",
+   "lines": [
+    {
+     "id": 2000,
+     "key": "20:intro",
+     "text": "Brown signs mean a fun day out. But where do these eight lead?",
+     "spoken": "Brown signs mean a fun day out. But where do these eight lead?"
+    },
+    {
+     "id": 2001,
+     "key": "20:s1",
+     "text": "A theme park. Brown signs point to places for visitors.",
+     "spoken": "A theme park. Brown signs point to places for visitors."
+    },
+    {
+     "id": 2002,
+     "key": "20:s2",
+     "text": "Roman remains, like an old villa, a fort or part of a wall.",
+     "spoken": "Roman remains, like an old villa, a fort or part of a wall."
+    },
+    {
+     "id": 2003,
+     "key": "20:s3",
+     "text": "Oak leaves are the sign of the National Trust, which looks after old houses and gardens.",
+     "spoken": "Oak leaves are the sign of the National Trust, which looks after old houses and gardens."
+    },
+    {
+     "id": 2004,
+     "key": "20:s4",
+     "text": "A safari park. It's a place to visit, not a warning about this road.",
+     "spoken": "A safari park. It's a place to visit, not a warning about this road."
+    },
+    {
+     "id": 2005,
+     "key": "20:s5",
+     "text": "A nature reserve. Ducks in the road would be in a red triangle.",
+     "spoken": "A nature reserve. Ducks in the road would be in a red triangle."
+    },
+    {
+     "id": 2006,
+     "key": "20:s6",
+     "text": "To the beach. That's a sandcastle, not a real one.",
+     "spoken": "To the beach. That's a sandcastle, not a real one."
+    },
+    {
+     "id": 2007,
+     "key": "20:s7",
+     "text": "A camping and caravan site, three hundred yards ahead.",
+     "spoken": "A camping and caravan site, three hundred yards ahead."
+    },
+    {
+     "id": 2008,
+     "key": "20:s8",
+     "text": "A picnic area. On a long drive, take a fifteen minute break every two hours.",
+     "spoken": "A picnic area. On a long drive, take a fifteen minute break every two hours."
+    },
+    {
+     "id": 2009,
+     "key": "20:outro",
+     "text": "Which one would you visit first? Tell us in the comments.",
+     "spoken": "Which one would you visit first? Tell us in the comments."
+    }
+   ]
+  },
+  {
+   "take": "E21",
+   "lines": [
+    {
+     "id": 2100,
+     "key": "21:intro",
+     "text": "Some signs don't order you, they help you. Do you know these eight?",
+     "spoken": "Some signs don't order you, they help you. Do you know these eight?"
+    },
+    {
+     "id": 2101,
+     "key": "21:s1",
+     "text": "No through road. You can drive in, but you must come back the same way.",
+     "spoken": "No through road. You can drive in, but you must come back the same way."
+    },
+    {
+     "id": 2102,
+     "key": "21:s2",
+     "text": "Pull in to let others pass. And never park in a passing place.",
+     "spoken": "Pull in to let others pass. And never park in a passing place."
+    },
+    {
+     "id": 2103,
+     "key": "21:s3",
+     "text": "This one isn't open day and night. And a blue hospital sign means no emergency department at all.",
+     "spoken": "This one isn't open day and night. And a blue hospital sign means no emergency department at all."
+    },
+    {
+     "id": 2104,
+     "key": "21:s4",
+     "text": "The two directions are kept apart, usually by grass or a barrier in the middle.",
+     "spoken": "The two directions are kept apart, usually by grass or a barrier in the middle."
+    },
+    {
+     "id": 2105,
+     "key": "21:s5",
+     "text": "It warns lorry drivers that this road won't suit them. A ban would be a red circle.",
+     "spoken": "It warns lorry drivers that this road won't suit them. A ban would be a red circle."
+    },
+    {
+     "id": 2106,
+     "key": "21:s6",
+     "text": "In a road tunnel. In an emergency, follow it to the way out.",
+     "spoken": "In a road tunnel. In an emergency, follow it to the way out."
+    },
+    {
+     "id": 2107,
+     "key": "21:s7",
+     "text": "The police warn of danger or an accident ahead. Slow down, and be ready to stop.",
+     "spoken": "The police warn of danger or an accident ahead. Slow down, and be ready to stop."
+    },
+    {
+     "id": 2108,
+     "key": "21:s8",
+     "text": "The layout has changed, so don't drive from memory. Follow the new signs and lines.",
+     "spoken": "The layout has changed, so don't drive from memory. Follow the new signs and lines."
+    },
+    {
+     "id": 2109,
+     "key": "21:outro",
+     "text": "Which one was new for you? Tell us in the comments.",
+     "spoken": "Which one was new for you? Tell us in the comments."
+    }
+   ]
+  },
+  {
+   "take": "E22",
+   "lines": [
+    {
+     "id": 2200,
+     "key": "22:intro",
+     "text": "Red means stop, green means go. But what do these eight lights mean?",
+     "spoken": "Red means stop, green means go. But what do these eight lights mean?"
+    },
+    {
+     "id": 2201,
+     "key": "22:s1",
+     "text": "Green means go if the way is clear. Give way to people who are still crossing.",
+     "spoken": "Green means go if the way is clear. Give way to people who are still crossing."
+    },
+    {
+     "id": 2202,
+     "key": "22:s2",
+     "text": "Stop. The second signal counts just like the first one.",
+     "spoken": "Stop. The second signal counts just like the first one."
+    },
+    {
+     "id": 2203,
+     "key": "22:s3",
+     "text": "Turning right should be easier now. Still check that oncoming traffic has stopped.",
+     "spoken": "Turning right should be easier now. Still check that oncoming traffic has stopped."
+    },
+    {
+     "id": 2204,
+     "key": "22:s4",
+     "text": "For cyclists. They may turn green a little earlier, so bikes can move off first.",
+     "spoken": "For cyclists. They may turn green a little earlier, so bikes can move off first."
+    },
+    {
+     "id": 2205,
+     "key": "22:s5",
+     "text": "Lane control. A green arrow means this lane is open to you.",
+     "spoken": "Lane control. A green arrow means this lane is open to you."
+    },
+    {
+     "id": 2206,
+     "key": "22:s6",
+     "text": "The lane is closed to you. Traffic may be coming the other way.",
+     "spoken": "The lane is closed to you. Traffic may be coming the other way."
+    },
+    {
+     "id": 2207,
+     "key": "22:s7",
+     "text": "This lane is closed ahead, so move to the next lane on the left.",
+     "spoken": "This lane is closed ahead, so move to the next lane on the left."
+    },
+    {
+     "id": 2208,
+     "key": "22:s8",
+     "text": "Treat it as a junction with no signs at all. Nobody has priority, so take great care.",
+     "spoken": "Treat it as a junction with no signs at all. Nobody has priority, so take great care."
+    },
+    {
+     "id": 2209,
+     "key": "22:outro",
+     "text": "Which light surprised you? Tell us in the comments.",
+     "spoken": "Which light surprised you? Tell us in the comments."
+    }
+   ]
+  },
+  {
+   "take": "E23",
+   "lines": [
+    {
+     "id": 2300,
+     "key": "23:intro",
+     "text": "Zebra, puffin, toucan, pelican. It's not a zoo, it's how we cross the road.",
+     "spoken": "Zebra, puffin, toucan, pelican. It's not a zoo, it's how we cross the road."
+    },
+    {
+     "id": 2301,
+     "key": "23:s1",
+     "text": "Give way to people waiting to cross. Once they're on the crossing, you must.",
+     "spoken": "Give way to people waiting to cross. Once they're on the crossing, you must."
+    },
+    {
+     "id": 2302,
+     "key": "23:s2",
+     "text": "Sensors give people enough time to cross. And there's no flashing amber light.",
+     "spoken": "Sensors give people enough time to cross. And there's no flashing amber light."
+    },
+    {
+     "id": 2303,
+     "key": "23:s3",
+     "text": "A toucan is for walkers and cyclists. Two can cross, and cyclists may ride.",
+     "spoken": "A toucan is for walkers and cyclists. Two can cross, and cyclists may ride."
+    },
+    {
+     "id": 2304,
+     "key": "23:s4",
+     "text": "Horse riders. This button is often higher up, so they can reach it from the saddle.",
+     "spoken": "Horse riders. This button is often higher up, so they can reach it from the saddle."
+    },
+    {
+     "id": 2305,
+     "key": "23:s5",
+     "text": "Don't start to cross now. If you're already on the crossing, keep walking.",
+     "spoken": "Don't start to cross now. If you're already on the crossing, keep walking."
+    },
+    {
+     "id": 2306,
+     "key": "23:s6",
+     "text": "A parallel crossing has a cycle route beside the stripes. Give way to cyclists too.",
+     "spoken": "A parallel crossing has a cycle route beside the stripes. Give way to cyclists too."
+    },
+    {
+     "id": 2307,
+     "key": "23:s7",
+     "text": "A staggered crossing counts as two. Wait for the green figure on each side.",
+     "spoken": "A staggered crossing counts as two. Wait for the green figure on each side."
+    },
+    {
+     "id": 2308,
+     "key": "23:s8",
+     "text": "The seconds left to finish crossing. Don't start once the green figure has gone.",
+     "spoken": "The seconds left to finish crossing. Don't start once the green figure has gone."
+    },
+    {
+     "id": 2309,
+     "key": "23:outro",
+     "text": "Which animal fooled you? Tell us in the comments.",
+     "spoken": "Which animal fooled you? Tell us in the comments."
+    }
+   ]
+  },
+  {
+   "take": "E24",
+   "lines": [
+    {
+     "id": 2400,
+     "key": "24:intro",
+     "text": "Road works ahead! Can you read these eight signs before the cones?",
+     "spoken": "Road works ahead! Can you read these eight signs before the cones?"
+    },
+    {
+     "id": 2401,
+     "key": "24:s1",
+     "text": "Road works ahead. Slow down, follow any temporary limit, and watch for workers.",
+     "spoken": "Road works ahead. Slow down, follow any temporary limit, and watch for workers."
+    },
+    {
+     "id": 2402,
+     "key": "24:s2",
+     "text": "Loose chippings. Slow down, because stones can fly up and you can skid.",
+     "spoken": "Loose chippings. Slow down, because stones can fly up and you can skid."
+    },
+    {
+     "id": 2403,
+     "key": "24:s3",
+     "text": "The road level changes suddenly because of the works. Cross it slowly.",
+     "spoken": "The road level changes suddenly because of the works. Cross it slowly."
+    },
+    {
+     "id": 2404,
+     "key": "24:s4",
+     "text": "Wait at this sign when the light is red, so others have room to pass.",
+     "spoken": "Wait at this sign when the light is red, so others have room to pass."
+    },
+    {
+     "id": 2405,
+     "key": "24:s5",
+     "text": "Go means you may drive through. When it shows stop, you must wait.",
+     "spoken": "Go means you may drive through. When it shows stop, you must wait."
+    },
+    {
+     "id": 2406,
+     "key": "24:s6",
+     "text": "Road workers can stop you for a short time. Wait until the sign is taken away.",
+     "spoken": "Road workers can stop you for a short time. Wait until the sign is taken away."
+    },
+    {
+     "id": 2407,
+     "key": "24:s7",
+     "text": "There are no road markings yet. Keep left, and leave more space.",
+     "spoken": "There are no road markings yet. Keep left, and leave more space."
+    },
+    {
+     "id": 2408,
+     "key": "24:s8",
+     "text": "The tar is still wet. Drive slowly until you are past it.",
+     "spoken": "The tar is still wet. Drive slowly until you are past it."
+    },
+    {
+     "id": 2409,
+     "key": "24:outro",
+     "text": "Where are the worst road works near you? Tell us below.",
+     "spoken": "Where are the worst road works near you? Tell us below."
+    }
+   ]
+  },
+  {
+   "take": "E25",
+   "lines": [
+    {
+     "id": 2500,
+     "key": "25:intro",
+     "text": "Lanes move, lanes close, lorries stop. Can you handle big road works?",
+     "spoken": "Lanes move, lanes close, lorries stop. Can you handle big road works?"
+    },
+    {
+     "id": 2501,
+     "key": "25:s1",
+     "text": "The red bar shows the closed lane. Check your mirrors, and move over in good time.",
+     "spoken": "The red bar shows the closed lane. Check your mirrors, and move over in good time."
+    },
+    {
+     "id": 2502,
+     "key": "25:s2",
+     "text": "The centre lane is closed. Keep left, because traffic comes towards you on the right.",
+     "spoken": "The centre lane is closed. Keep left, because traffic comes towards you on the right."
+    },
+    {
+     "id": 2503,
+     "key": "25:s3",
+     "text": "Sharp bends take you onto a temporary road. Slow down, and stay in your lane.",
+     "spoken": "Sharp bends take you onto a temporary road. Slow down, and stay in your lane."
+    },
+    {
+     "id": 2504,
+     "key": "25:s4",
+     "text": "An extra traffic lane opens on the left. Check your mirrors before you move into it.",
+     "spoken": "An extra traffic lane opens on the left. Check your mirrors before you move into it."
+    },
+    {
+     "id": 2505,
+     "key": "25:s5",
+     "text": "Wait to be rescued. Recovery from these road works is free.",
+     "spoken": "Wait to be rescued. Recovery from these road works is free."
+    },
+    {
+     "id": 2506,
+     "key": "25:s6",
+     "text": "This gap is only for works vehicles. Never follow them in.",
+     "spoken": "This gap is only for works vehicles. Never follow them in."
+    },
+    {
+     "id": 2507,
+     "key": "25:s7",
+     "text": "The arrow tells you to pass on the right. Go slowly, workers may be close.",
+     "spoken": "The arrow tells you to pass on the right. Go slowly, workers may be close."
+    },
+    {
+     "id": 2508,
+     "key": "25:s8",
+     "text": "Follow the convoy vehicle through the works. It drives at about ten miles per hour.",
+     "spoken": "Follow the convoy vehicle through the works. It drives at about ten miles per hour."
+    },
+    {
+     "id": 2509,
+     "key": "25:outro",
+     "text": "How many did you get out of eight? Share it with a new driver.",
+     "spoken": "How many did you get out of eight? Share it with a new driver."
+    }
+   ]
+  },
+  {
+   "take": "E26",
+   "lines": [
+    {
+     "id": 2600,
+     "key": "26:intro",
+     "text": "Cameras, charges and zones. Do you know when you have to pay?",
+     "spoken": "Cameras, charges and zones. Do you know when you have to pay?"
+    },
+    {
+     "id": 2601,
+     "key": "26:s1",
+     "text": "A road charge, like the Congestion Charge in London. Check if you must pay.",
+     "spoken": "A road charge, like the Congestion Charge in London. Check if you must pay."
+    },
+    {
+     "id": 2602,
+     "key": "26:s2",
+     "text": "Class A is for buses, coaches and taxis. Only class D can charge private cars.",
+     "spoken": "Class A is for buses, coaches and taxis. Only class D can charge private cars."
+    },
+    {
+     "id": 2603,
+     "key": "26:s3",
+     "text": "You pay only if your vehicle doesn't meet the emission standard. Check it before you go.",
+     "spoken": "You pay only if your vehicle doesn't meet the emission standard. Check it before you go."
+    },
+    {
+     "id": 2604,
+     "key": "26:s4",
+     "text": "In Scotland you can't pay to get in. A vehicle that fails the standard is not allowed.",
+     "spoken": "In Scotland you can't pay to get in. A vehicle that fails the standard is not allowed."
+    },
+    {
+     "id": 2605,
+     "key": "26:s5",
+     "text": "There must be at least two people in the car. This lane rewards sharing.",
+     "spoken": "There must be at least two people in the car. This lane rewards sharing."
+    },
+    {
+     "id": 2606,
+     "key": "26:s6",
+     "text": "Dart Charge has no booths. Pay online by midnight the day after you cross.",
+     "spoken": "Dart Charge has no booths. Pay online by midnight the day after you cross."
+    },
+    {
+     "id": 2607,
+     "key": "26:s7",
+     "text": "The bollard rises behind the bus, and it could wreck your car.",
+     "spoken": "The bollard rises behind the bus, and it could wreck your car."
+    },
+    {
+     "id": 2608,
+     "key": "26:s8",
+     "text": "It lights up when you drive too fast for this place. So slow down.",
+     "spoken": "It lights up when you drive too fast for this place. So slow down."
+    },
+    {
+     "id": 2609,
+     "key": "26:outro",
+     "text": "That's all twenty six parts. Which one was the hardest?",
+     "spoken": "That's all twenty six parts. Which one was the hardest?"
+    }
+   ]
+  }
+ ]
+}
