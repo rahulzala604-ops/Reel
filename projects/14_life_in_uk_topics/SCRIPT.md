@@ -13,9 +13,23 @@ All words, options, pictures and timings live in `topics/*.json`.
 | Inventors & Ideas | `topics/inventors.json` | Baird, Fleming, Berners-Lee, Newton, Whittle |
 | UK Places | `topics/places.json` | Ben Nevis, Giant's Causeway, Stonehenge, Hadrian's Wall, Tower of London |
 
-Long landscape versions of all seven topics (1920x1080, about 5 minutes, 12 questions, half time, fast round): `topics/*_long.json`.
-Upload text, chapters and sources: `UPLOAD_*_long.md`. Upload order: history, parliament_law, traditions, kings_queens, sports, inventors, places
-(each one announces the next). `"wide": true` in a topic turns this layout on (`anim/wide.js`).
+Long landscape videos (1920x1080, 5 to 6 minutes, 12 questions, half time, fast round): `topics/*_long.json`.
+Upload text, chapters and sources: `UPLOAD_*_long.md`. Upload order: history, parliament_law, traditions, kings_queens, sports, inventors, places,
+values, arts, people, law_police, voting_tax, uk_world, history2, mock_test (each one announces the next).
+
+| Long video only | Questions |
+|---|---|
+| `values` British values & citizenship | democracy, rule of law, liberty, respect, community, oath, who takes the test, pass mark, anthem, Equality Act, Union Flag, UK or Great Britain |
+| `arts` Arts, books & music | Shakespeare, Chaucer, Dickens, Austen, Conan Doyle, The Mousetrap, Handel, The Beatles, Turner Prize, Wordsworth, Chaplin, the Proms |
+| `people` People, religion & daily life | population, Welsh and Gaelic, pounds and pence, Church of England, Eid and Vaisakhi, Windrush, flowers, food, TV licence, dogs, alcohol, Mother's Day |
+| `law_police` Law & police | civil law, 999, Robert Peel, age 10, magistrates, barristers, small claims, Habeas Corpus, Human Rights Act, forced marriage, knives, not proven |
+| `voting_tax` Voting, tax & community | age 18, register, photo ID, secret ballot, income tax, NI number, council, driving, MOT, giving blood, RSPCA, MP's surgery |
+| `uk_world` The UK & the world | Commonwealth, its Games, UN, NATO, Council of Europe, leaving the EU, Isle of Man, Falklands, Indian soldiers, Irish border, Channel Tunnel, Greenwich |
+| `history2` UK history part 2 | Skara Brae, Claudius, Sutton Hoo, Vikings, Domesday Book, Mary Queen of Scots, Culloden, Watt, Great Exhibition, Dunkirk, NHS, Thatcher |
+| `mock_test` Full mock test | 24 questions, 18 to pass; `"pass": 18` turns on the pass / try again card |
+
+May get old: voting age (a bill for votes at 16), Scotland's "not proven" (ended in January 2026), Glasgow 2026, number of NATO and Commonwealth countries.
+ `"wide": true` in a topic turns this layout on (`anim/wide.js`).
 
 ## Build
 

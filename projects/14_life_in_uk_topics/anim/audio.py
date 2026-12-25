@@ -35,10 +35,10 @@ A=list(ThreadPoolExecutor(int(os.environ.get('JOBS',4))).map(synth,enumerate(row
 if os.environ.get('ONLY_VOICE'): sys.exit()
 THINK=D0.get('think',2.4)
 GAP={q:.55 for q,_,_ in Q}|{a:THINK for _,a,_ in Q}|{e:.3 for _,_,e in Q}|{END:.5,END+1:.3}|({HALF:.5}|({RAP:.5} if rapid else {})|{RAP+1+2*i:1.0 for i in range(len(rapid))}|{RAP+2+2*i:1.3 for i in range(len(rapid))} if half else {})
-t=.25; tl=[]; V=[]
+t=.25; PQ=.4; tl=[]; V=[]
 for i,((s,txt),a) in enumerate(zip(rows,A),1):
     t+=GAP.get(i,.15); h=SR//FPS
-    if i==Q[0][0] and D0.get('wide'): t=max(t,10.6)   # YouTube wants every chapter, the start too, to last 10 s
+    if D0.get('wide') and any(i==x[0] for x in Q): t=max(t,PQ+10.2); PQ=t   # YouTube wants every chapter, the start too, to last 10 s
     env=np.array([np.sqrt((a[k:k+h]**2).mean()) for k in range(0,len(a),h)]); env=env/np.percentile(env,95)
     v=np.cumsum(env>.12)/max(1,(env>.12).sum()); at=lambda f:float(np.searchsorted(v,f)/FPS)
     words=shown(txt).split(); size=lambda w:len(w)*(2 if re.search(r'\d',w) else 1)+1+3*(w[-1] in '.!?')   # digits and stops take longer to say
