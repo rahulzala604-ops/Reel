@@ -1325,8 +1325,8 @@
     {
      "id": 2103,
      "key": "21:s3",
-     "text": "This one isn't open day and night. And a blue hospital sign means no emergency department at all.",
-     "spoken": "This one isn't open day and night. And a blue hospital sign means no emergency department at all."
+     "text": "This one is not open twenty four hours a day. And a blue hospital sign means no emergency department at all.",
+     "spoken": "This one is not open twenty four hours a day. And a blue hospital sign means no emergency department at all."
     },
     {
      "id": 2104,
@@ -1639,7 +1639,7 @@
      "id": 2601,
      "key": "26:s1",
      "text": "A road charge, like the Congestion Charge in London. Check if you must pay.",
-     "spoken": "A road charge, like the Congestion Charge in London. Check if you must pay."
+     "spoken": "A road charge, like the conjestion Charge in London. Check if you must pay."
     },
     {
      "id": 2602,
