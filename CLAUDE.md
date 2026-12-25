@@ -20,6 +20,9 @@ tools/song_prep.py       song or song reel -> audio/song.m4a, lyric frame sheets
 tools/check_stills.py    finds blank bands in generated stills, writes *_crop.png
 tools/story_overlay.py   time tags, phone chat screens, letters, "Tum kya karoge? A/B" cards
 tools/piper_voice.py     free offline Hindi voiceover with Piper (no ElevenLabs credits)
+tools/blender_kit.py       3D characters, materials, effects on Blender (pip install bpy), free
+tools/render_story.py      renders projects/NN/scene.py with Cycles (tools/render_all.sh = all shots)
+tools/finish_story.py      3D shots + voice + sfx + score + word captions -> final reel
 .claude/skills/song-reel the full song -> lyric reel workflow
 openmontage -> ../OpenMontage   (symlink; run `claude` inside it for OpenMontage work)
 setup.sh                 installs every skill + OpenMontage on a new computer
@@ -45,6 +48,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 |---|---|
 | Song / viral song reel -> lyric music video with the couple | **song-reel** (`.claude/skills/song-reel`, tools/song_prep.py, tools/check_stills.py) |
 | "Tum kya karoge?" second-person drama reel (hook, flashback, A/B choice, Part 2) | ElevenLabs stills, voice from ElevenLabs (07) or free Piper via tools/piper_voice.py (08), tools/story_overlay.py, then tools/assemble_reel.py |
+| Realistic 3D story / explainer reel with real motion, zero credits (11, 12, 13) | tools/blender_kit.py + render_all.sh + finish_story.py, Piper voice; ~2.7 s render per frame at 480x854 |
 | Stills + voice -> reel, cut/trim/captions/export | **ffmpeg-skill** (via tools/assemble_reel.py) |
 | User's own talking-head video -> edited reel | **ghost-editor** (Mac Apple-silicon only) |
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
