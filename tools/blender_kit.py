@@ -430,7 +430,7 @@ def main(shots, scene_file):
 
 # ---------------------------------------------------------------- animation
 
-ANIM_FPS = 15                                            # rendered; ffmpeg fills in the frames between, up to 30
+ANIM_FPS = 15                                            # each frame is shown twice; computed in-between frames tore fast objects apart
 
 
 def ease(t, start=0, length=1):
@@ -508,7 +508,7 @@ def animate(shots, scene_file):
             sys.exit(f"Failed: {n}\n{(folder / f'{n}.log').read_text()[-1500:]}")
         if not a.preview:
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(ANIM_FPS), "-i", str(folder / n / "%04d.png"), "-vf",
-                            "minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:vsbmc=1:scd=none,scale=1080:1920:flags=lanczos,"
+                            "fps=30,scale=1080:1920:flags=lanczos,"
                             "unsharp=5:5:.5,format=yuv420p", "-c:v", "libx264", "-crf", "14", str(base / "clips" / f"{n}.mp4")], check=True)
         print("done", n, flush=True)
     if a.preview:
