@@ -1,0 +1,50 @@
+{
+  "output": "final/Magnetic_Hill_reel.mp4",
+  "size": [
+    1080,
+    1920
+  ],
+  "cues": "cues.txt",
+  "caption_style": "plain",
+  "caption_size": 17,
+  "music": "audio/music.wav",
+  "music_volume": -24,
+  "shots": [
+    {
+      "video": "clips/01_sadak.mp4",
+      "start": 0,
+      "duration": 4.67,
+      "voice": "audio/01_narr.mp3"
+    },
+    {
+      "video": "clips/02_chumbak.mp4",
+      "start": 0,
+      "duration": 4.56,
+      "voice": "audio/02_narr.mp3"
+    },
+    {
+      "video": "clips/03_seedhi_line.mp4",
+      "start": 0,
+      "duration": 5.4,
+      "voice": "audio/03_narr.mp3"
+    },
+    {
+      "video": "clips/04_dimaag.mp4",
+      "start": 0,
+      "duration": 2.89,
+      "voice": "audio/04_narr.mp3"
+    },
+    {
+      "video": "clips/05_model.mp4",
+      "start": 0,
+      "duration": 5.06,
+      "voice": "audio/05_narr.mp3"
+    },
+    {
+      "video": "clips/06_paani.mp4",
+      "start": 0,
+      "duration": 4.38,
+      "voice": "audio/06_narr.mp3"
+    }
+  ]
+}

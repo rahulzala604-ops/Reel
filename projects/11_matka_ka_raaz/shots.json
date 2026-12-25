@@ -1,15 +1,50 @@
 {
-  "output": "final/Matka_Ka_Raaz_reel.mp4",
-  "size": [1080, 1920],
+  "output": "final/Matka_Ka_Raaz_animated.mp4",
+  "size": [
+    1080,
+    1920
+  ],
   "cues": "cues.txt",
   "caption_style": "plain",
   "caption_size": 17,
+  "music": "audio/music.wav",
+  "music_volume": -24,
   "shots": [
-    {"image": "images/01_matka.png", "duration": 4.53, "voice": "audio/01_narr.mp3", "zoom": "in", "zoom_amount": 1.12},
-    {"image": "images/02_boondein.png", "duration": 2.31, "voice": "audio/02_narr.mp3", "zoom": "in", "zoom_amount": 1.14},
-    {"image": "images/03_kata_matka.png", "duration": 5.32, "voice": "audio/03_narr.mp3", "zoom": "in", "zoom_amount": 1.1},
-    {"image": "images/04_deewar.png", "duration": 4.61, "voice": "audio/04_narr.mp3", "zoom": "in", "zoom_amount": 1.12},
-    {"image": "images/05_chammach.png", "duration": 5.4, "voice": "audio/05_narr.mp3", "zoom": "in", "zoom_amount": 1.1},
-    {"image": "images/06_paint.png", "duration": 4.4, "voice": "audio/06_narr.mp3", "zoom": "out", "zoom_amount": 1.12}
+    {
+      "video": "clips/01_matka.mp4",
+      "start": 0,
+      "duration": 4.53,
+      "voice": "audio/01_narr.mp3"
+    },
+    {
+      "video": "clips/02_boondein.mp4",
+      "start": 0,
+      "duration": 2.31,
+      "voice": "audio/02_narr.mp3"
+    },
+    {
+      "video": "clips/03_kata_matka.mp4",
+      "start": 0,
+      "duration": 5.32,
+      "voice": "audio/03_narr.mp3"
+    },
+    {
+      "video": "clips/04_deewar.mp4",
+      "start": 0,
+      "duration": 4.61,
+      "voice": "audio/04_narr.mp3"
+    },
+    {
+      "video": "clips/05_chammach.mp4",
+      "start": 0,
+      "duration": 5.4,
+      "voice": "audio/05_narr.mp3"
+    },
+    {
+      "video": "clips/06_paint.mp4",
+      "start": 0,
+      "duration": 4.4,
+      "voice": "audio/06_narr.mp3"
+    }
   ]
 }

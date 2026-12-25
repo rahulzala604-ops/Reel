@@ -11,13 +11,21 @@ See projects/11_matka_ka_raaz/scene.py. Then:
   ~/.blender-venv/bin/python projects/NN_name/scene.py                 1080x1920 into images/, six in ~10 min (4 cores)
   ~/.blender-venv/bin/python projects/NN_name/scene.py --only 02,06    just these
 
+Moving pictures: a function per shot that builds the scene and returns update(t, duration), ending in
+kit.animate({...}, __file__). See projects/14_magnetic_hill/anim.py. Shot lengths come from shots.json ("video" shots).
+  anim.py --preview     4 frames per shot, one sheet, ~1 min
+  anim.py               720x1280 clips into clips/, ~25 min for 27 s on 4 cores; frames already made are kept (--fresh redoes them)
+
 Units: one unit is about the subject's radius. The camera looks along +Y, Z is up.
 """
 import argparse
+import json
 import math
 import random
+import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 import bpy                                               # first: bmesh and mathutils only exist once bpy is loaded
@@ -418,3 +426,98 @@ def main(shots, scene_file):
         subprocess.run(["ffmpeg", "-v", "error", "-y", *files, "-filter_complex", row, "-frames:v", "1",
                         str(out / "sheet.png")], check=True)
         print(out / "sheet.png")
+
+
+# ---------------------------------------------------------------- animation
+
+ANIM_FPS = 15                                            # rendered; ffmpeg fills in the frames between, up to 30
+
+
+def ease(t, start=0, length=1):
+    """0 before start, 1 after start + length, smooth in between."""
+    x = min(1, max(0, (t - start) / length))
+    return x * x * (3 - 2 * x)
+
+
+def push_in(amount=.12, side=0):
+    """Slow camera move towards what it looks at; call the result with 0..1."""
+    cam = bpy.context.scene.camera
+    home, forward = cam.location.copy(), cam.matrix_basis.to_quaternion() @ Vector((0, 0, -1))
+    right, far = cam.matrix_basis.to_quaternion() @ Vector((1, 0, 0)), home.length
+
+    def move(x):
+        cam.location = home + forward * far * amount * x + right * side * x
+    return move
+
+
+def animate(shots, scene_file):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--preview", action="store_true")
+    ap.add_argument("--fresh", action="store_true")
+    ap.add_argument("--only")
+    ap.add_argument("--one", nargs=5, metavar=("NAME", "W", "H", "SECONDS", "OUT"), help=argparse.SUPPRESS)
+    a = ap.parse_args()
+
+    if a.one:                                            # child process: one shot
+        name, w, h, seconds, out = a.one
+        seconds = float(seconds)
+        reset(int(w), int(h), 3)
+        sc = bpy.context.scene
+        c = sc.cycles
+        c.max_bounces, c.transmission_bounces, c.adaptive_threshold = 3, 2, .05
+        c.denoising_quality, c.denoising_prefilter = "FAST", "FAST"
+        sc.render.use_persistent_data = True
+        sc.render.threads_mode, sc.render.threads = "FIXED", 2   # two shots render side by side on 4 cores
+        sc.render.image_settings.file_format = "PNG"
+        update = shots[name]()
+        total = math.ceil(seconds * ANIM_FPS) + 2
+        for f in ([int(total * k) for k in (.04, .35, .65, .95)] if a.preview else range(total)):
+            png = Path(out) / f"{f:04d}.png"
+            if png.exists():
+                continue
+            update(f / ANIM_FPS, seconds)
+            sc.render.filepath = str(png.with_suffix(".part.png"))
+            bpy.ops.render.render(write_still=True)
+            png.with_suffix(".part.png").rename(png)
+        return
+
+    base = Path(scene_file).resolve().parent
+    seconds = {Path(s["video"]).stem: s["duration"] for s in json.loads((base / "shots.json").read_text())["shots"] if "video" in s}
+    names = [n for n in shots if not a.only or n.startswith(tuple(a.only.split(",")))]
+    size = ("270", "480") if a.preview else ("720", "1280")
+    folder = base / "build" / ("anim_preview" if a.preview else "frames")
+    (base / "clips").mkdir(exist_ok=True)
+    waiting, running = list(names), {}
+    while waiting or running:
+        while waiting and len(running) < 2:
+            n = waiting.pop(0)
+            out = folder / n
+            if a.fresh or a.preview:
+                shutil.rmtree(out, ignore_errors=True)
+            out.mkdir(parents=True, exist_ok=True)
+            log = open(folder / f"{n}.log", "w")
+            running[n] = subprocess.Popen([sys.executable, scene_file, *(["--preview"] if a.preview else []), "--one", n, *size,
+                                           str(seconds[n]), str(out)], stdout=log, stderr=log)
+        n = next((k for k, job in running.items() if job.poll() is not None), None)
+        if n is None:
+            time.sleep(.5)
+            continue
+        if running.pop(n).returncode or "Traceback" in (folder / f"{n}.log").read_text():
+            for job in running.values():
+                job.terminate()
+            sys.exit(f"Failed: {n}\n{(folder / f'{n}.log').read_text()[-1500:]}")
+        if not a.preview:
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(ANIM_FPS), "-i", str(folder / n / "%04d.png"), "-vf",
+                            "minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:vsbmc=1:scd=none,scale=1080:1920:flags=lanczos,"
+                            "unsharp=5:5:.5,format=yuv420p", "-c:v", "libx264", "-crf", "14", str(base / "clips" / f"{n}.mp4")], check=True)
+        print("done", n, flush=True)
+    if a.preview:
+        rows = []
+        for n in names:
+            files = sorted((folder / n).glob("*.png"))
+            subprocess.run(["ffmpeg", "-v", "error", "-y", *(x for f in files for x in ("-i", str(f))), "-filter_complex",
+                            f"hstack=inputs={len(files)}", str(folder / f"{n}.png")], check=True)
+            rows.append(folder / f"{n}.png")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", *(x for f in rows for x in ("-i", str(f))), "-filter_complex",
+                        f"vstack=inputs={len(rows)}" if len(rows) > 1 else "null", str(folder / "sheet.png")], check=True)
+        print(folder / "sheet.png")

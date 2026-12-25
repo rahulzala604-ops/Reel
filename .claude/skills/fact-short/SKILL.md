@@ -66,7 +66,7 @@ printf 'characters/\nimages/\naudio/\nclips/\nbuild/\nfinal/\n' > .gitignore
 01|अगर तुम गर्मी में मटके का पानी पियो, तो लगेगा कि मिट्टी ही ठंडी होती है।|Agar tum garmi mein matke ka paani piyo, toh lagega ki mitti hi thandi hoti hai.
 ```
 
-- Free: `python3 ../../tools/piper_voice.py voice_lines.txt audio --pace 1.0 --pause 0.2`
+- Free, **demos only** (non-commercial dataset, not for a monetised channel): `python3 ../../tools/piper_voice.py voice_lines.txt audio --pace 1.0 --pause 0.2`
 - ElevenLabs: `eleven_v4`, one file per line named `audio/01_narr.mp3`. Check `account_get_usage` first.
   Keep one narrator for all fact shorts so people know the channel by its voice.
 
@@ -85,8 +85,9 @@ Three ways, cheapest first:
 1. **Blender by code, 0 credits.** Best for objects, machines, cross-sections. Not for faces.
    `tools/blender_kit.py` has the parts (lathe, drops, arrows, studio, camera);
    `projects/11_matka_ka_raaz/scene.py` shows how to use them.
-   Moving 3D is possible too, only slow: a test camera move took ~7 s per frame at 540x960 on 4 cores,
-   so a 27 s short is about 1.5 hours of rendering. Say so before you start one.
+   **Make it move**: YouTube does not pay for slideshow-like videos. Write `anim.py` with `kit.animate`
+   (reference: `projects/14_magnetic_hill/anim.py`), `--preview` first, then the full render in the background.
+   Every shot needs one visible action, and the "Lekin" gets the biggest one.
 2. **ElevenLabs stills**, `gemini-3.1-flash-image`, ~315 credits each. For people and places. Prompt start:
    `Vertical 9:16 semi-realistic 3D animated film still, full-bleed. One clear subject in the upper two thirds: <subject and action>. <cutaway or macro>. Plain <colour> background, bright soft key light, no text, no logo, no watermark.`
    Characters: one model sheet first, as in CLAUDE.md.
@@ -107,7 +108,7 @@ python3 $S/look.py final/*.mp4 --tiles 6x2 --width 1800 --safe reels
 ```
 
 Read the look sheet: captions readable and not over the subject, no blank bands, first frame already has the subject.
-Music: a quiet sneaky / pizzicato bed, `"music": "audio/music.mp3"`. The reel also works with voice alone.
+Music: `python3 ../../tools/pluck_music.py SECONDS audio/music.wav --seed N`, `"music": "audio/music.wav"`, volume -24. The reel also works with voice alone.
 
 ## 6. Deliver
 
