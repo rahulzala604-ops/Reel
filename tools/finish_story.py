@@ -24,8 +24,8 @@ def vid(n):
     if o.exists() and o.stat().st_mtime > src.stat().st_mtime: return
     extra = getattr(E, "FX", {}).get(n, "")
     vf = (f"minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=fdiff:scd_threshold=6," if n not in getattr(E, "NO_INTERP", ()) else f"fps={FPS},") + \
-        "scale=1080:1920:flags=lanczos,unsharp=5:5:.55:3:3:0,split[a][b];[b]scale=270:-2,gblur=9,scale=1080:1920,curves=all='0/0 .55/0 1/.55'[g];[a][g]blend=all_mode=screen:all_opacity=.55," + \
-        "vignette=PI/5.2,eq=saturation=1.10:contrast=1.03,noise=alls=4:allf=t" + extra + f",format=yuv420p,tpad=stop_mode=clone:stop_duration=.3,trim=duration={T[n]:.4f},setpts=PTS-STARTPTS"
+        "scale=1080:1920:flags=lanczos,setsar=1,unsharp=5:5:0.55:3:3:0,format=gbrp,split[a][b];[b]scale=270:480,gblur=9,scale=1080:1920,setsar=1,curves=all='0/0 0.55/0 1/0.55'[g];[a][g]blend=all_mode=screen:all_opacity=0.45,format=yuv420p," + \
+        "vignette=PI/5.2,eq=saturation=1.10:contrast=1.03,noise=alls=4:allf=t" + extra + f",format=yuv420p,tpad=stop_mode=clone:stop_duration=0.5,trim=duration={T[n]:.4f},setpts=PTS-STARTPTS"
     sh("ffmpeg", "-v", "error", "-y", "-i", src, "-filter_complex", vf, "-r", FPS, "-an", "-c:v", "libx264", "-crf", 15, "-preset", "veryfast", o)
 with ThreadPoolExecutor(3) as ex: list(ex.map(vid, names))
 (B / "list.txt").write_text("".join(f"file 'u_{n}.mp4'\n" for n in names))
