@@ -25,7 +25,7 @@ def vid(n):
     extra = getattr(E, "FX", {}).get(n, "")
     vf = (f"minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=fdiff:scd_threshold=6," if n not in getattr(E, "NO_INTERP", ()) else f"fps={FPS},") + \
         "scale=1080:1920:flags=lanczos,setsar=1,unsharp=5:5:0.55:3:3:0,format=gbrp,split[a][b];[b]scale=270:480,gblur=9,scale=1080:1920,setsar=1,curves=all='0/0 0.55/0 1/0.55'[g];[a][g]blend=all_mode=screen:all_opacity=0.45,format=yuv420p," + \
-        "vignette=PI/5.2,eq=saturation=1.10:contrast=1.03,noise=alls=4:allf=t" + extra + f",format=yuv420p,tpad=stop_mode=clone:stop_duration=0.5,trim=duration={T[n]:.4f},setpts=PTS-STARTPTS"
+        "vignette=PI/9,eq=saturation=1.10:contrast=1.02:gamma=1.16,noise=alls=2:allf=t" + extra + f",format=yuv420p,tpad=stop_mode=clone:stop_duration=0.5,trim=duration={T[n]:.4f},setpts=PTS-STARTPTS"
     sh("ffmpeg", "-v", "error", "-y", "-i", src, "-filter_complex", vf, "-r", FPS, "-an", "-c:v", "libx264", "-crf", 15, "-preset", "veryfast", o)
 with ThreadPoolExecutor(3) as ex: list(ex.map(vid, names))
 (B / "list.txt").write_text("".join(f"file 'u_{n}.mp4'\n" for n in names))
@@ -110,4 +110,5 @@ wav(B / "score.wav", SS.score(E.MUSIC[0], total, [st[n] + d for n, d in E.MUSIC[
 sh("ffmpeg", "-v", "error", "-y", "-i", B / "pic.mp4", "-i", B / "voice_fx.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", B / "a.mp4")
 skill("audio", B / "a.mp4", "--music", B / "score.wav", "--duck", "--music-volume", -15, "--stereo", "-o", B / "b.mp4")
 skill("caption", B / "b.mp4", "--ass", B / "cap.ass", "-o", B / "c.mp4")
-out = P / "final" / E.OUT; out.parent.mkdir(exist_ok=True); skill("export", B / "c.mp4", "--preset", "reels", "-o", out); skill("check", out, "--platform", "reels"); print("Done:", out, f"{total:.1f}s")
+out = P / "final" / E.OUT; out.parent.mkdir(exist_ok=True); skill("export", B / "c.mp4", "--preset", "reels", "-o", B / "d.mp4")
+sh("ffmpeg", "-v", "error", "-y", "-i", B / "d.mp4", "-c:v", "libx264", "-preset", "medium", "-crf", 21, "-maxrate", "9M", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", out); skill("check", out, "--platform", "reels"); print("Done:", out, f"{total:.1f}s")
