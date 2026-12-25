@@ -49,9 +49,10 @@ sawaal wali pehli line, saaf 3D tasveer, beech mein "Lekin", aakhri line mein sa
 | 01 | Pappu Ki Photo (3D cartoon, Bombay 1975) | Tayyar: 40 sec reel |
 | 02 | Rain Couple (hand-drawn 2D, baarish) | Characters + 1 scene tayyar, script baaki |
 | 03 | Baagan Vichon (couple, Punjabi gaana) | Tayyar: 39.5 sec lyric reel (images/gaana sirf local) |
-| 11 | Matka Ka Raaz (fact short, 3D) | Tayyar: 27 sec sample, 0 credits |
+| 11 | Matka Ka Raaz (fact short, 3D) | Tayyar: 27 sec animated demo, 0 credits |
 | 12 | Manjhi Ka Pahaad (sachchi kahani) | Script tayyar, tasveerein baaki |
 | 13 | Aaine Wala Chor (apni kahani) | Script tayyar, tasveerein baaki |
+| 14 | Magnetic Hill Ka Asli Raaz | Tayyar: 27 sec animated demo, 0 credits |
 
 ## Skills
 

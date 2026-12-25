@@ -14,7 +14,7 @@ See projects/11_matka_ka_raaz/scene.py. Then:
 Moving pictures: a function per shot that builds the scene and returns update(t, duration), ending in
 kit.animate({...}, __file__). See projects/14_magnetic_hill/anim.py. Shot lengths come from shots.json ("video" shots).
   anim.py --preview     4 frames per shot, one sheet, ~1 min
-  anim.py               720x1280 clips into clips/, ~25 min for 27 s on 4 cores; frames already made are kept (--fresh redoes them)
+  anim.py               720x1280 clips into clips/, ~30 min for 27 s on 4 cores; frames already made are kept (--fresh redoes them)
 
 Units: one unit is about the subject's radius. The camera looks along +Y, Z is up.
 """
