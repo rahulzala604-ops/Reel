@@ -2,6 +2,7 @@
 """Free offline Hindi voiceover with Piper (the TTS engine OpenMontage uses) -- no ElevenLabs credits.
 
 Reads a lines file, one voice line per row:   NN|हिंदी टेक्स्ट
+(a third column, |Roman caption, is for tools/short_captions.py and is not spoken)
 writes audio/NN_narr.mp3 for each row, already cleaned up for a reel:
 slower drama pace, low-cut, a little warmth and compression, short room echo,
 silence trimmed at both ends, loudness evened out.
@@ -51,7 +52,7 @@ def main():
     for row in Path(a.lines).read_text(encoding="utf-8").splitlines():
         if not row.strip() or row.startswith("#"):
             continue
-        num, text = row.split("|", 1)
+        num, text = row.split("|")[:2]
         with tempfile.NamedTemporaryFile(suffix=".wav") as raw:
             subprocess.run([sys.executable, "-m", "piper", "-m", str(model), "-f", raw.name,
                             "--length-scale", str(a.pace), "--sentence-silence", str(a.pause)],

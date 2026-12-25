@@ -33,6 +33,15 @@ Viral gaane ki reel ya mp3 Claude Code mein upload karo aur bolo "is gaane pe vi
 
 Gaana, apni photos aur bani hui images GitHub pe mat daalo (repo public hai).
 
+## Fact short (Zack D. Films wala format)
+
+Claude Code ko bolo "is topic pe short banao: ...". `fact-short` skill 26-36 sec ka short banati hai:
+sawaal wali pehli line, saaf 3D tasveer, beech mein "Lekin", aakhri line mein sabse mazedaar baat.
+
+- Channel ka poora analysis (4,375 shorts, numbers aur links): [`research/zackdfilms/ANALYSIS.md`](research/zackdfilms/ANALYSIS.md)
+- 13 taiyaar topics, source ke saath: [`.claude/skills/fact-short/TOPICS.md`](.claude/skills/fact-short/TOPICS.md)
+- 0 credits mein bhi banta hai: awaaz Piper se, 3D tasveer Blender se (`tools/blender_kit.py`)
+
 ## Projects
 
 | # | Naam | Haal |
@@ -40,6 +49,9 @@ Gaana, apni photos aur bani hui images GitHub pe mat daalo (repo public hai).
 | 01 | Pappu Ki Photo (3D cartoon, Bombay 1975) | Tayyar: 40 sec reel |
 | 02 | Rain Couple (hand-drawn 2D, baarish) | Characters + 1 scene tayyar, script baaki |
 | 03 | Baagan Vichon (couple, Punjabi gaana) | Tayyar: 39.5 sec lyric reel (images/gaana sirf local) |
+| 11 | Matka Ka Raaz (fact short, 3D) | Tayyar: 27 sec sample, 0 credits |
+| 12 | Manjhi Ka Pahaad (sachchi kahani) | Script tayyar, tasveerein baaki |
+| 13 | Aaine Wala Chor (apni kahani) | Script tayyar, tasveerein baaki |
 
 ## Skills
 

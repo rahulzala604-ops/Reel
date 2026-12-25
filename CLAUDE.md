@@ -20,7 +20,11 @@ tools/song_prep.py       song or song reel -> audio/song.m4a, lyric frame sheets
 tools/check_stills.py    finds blank bands in generated stills, writes *_crop.png
 tools/story_overlay.py   time tags, phone chat screens, letters, "Tum kya karoge? A/B" cards
 tools/piper_voice.py     free offline Hindi voiceover with Piper (no ElevenLabs credits)
+tools/short_captions.py  voice_lines.txt + shots.json -> cues.txt with 1-3-word captions
+tools/blender_kit.py     free 3D pictures from code (pots, drops, cutaways, arrows), no credits
 .claude/skills/song-reel the full song -> lyric reel workflow
+.claude/skills/fact-short topic -> 26-36 s fact/story short; TOPICS.md has 13 ready topics
+research/zackdfilms/     measured breakdown of the Zack D. Films channel (Dec 2026)
 openmontage -> ../OpenMontage   (symlink; run `claude` inside it for OpenMontage work)
 setup.sh                 installs every skill + OpenMontage on a new computer
 ```
@@ -44,6 +48,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | Job | Use |
 |---|---|
 | Song / viral song reel -> lyric music video with the couple | **song-reel** (`.claude/skills/song-reel`, tools/song_prep.py, tools/check_stills.py) |
+| Fact, true story, what-if or how-it-works short ("Zack D Films jaisa", "is topic pe short banao") | **fact-short** (`.claude/skills/fact-short`) |
 | "Tum kya karoge?" second-person drama reel (hook, flashback, A/B choice, Part 2) | ElevenLabs stills, voice from ElevenLabs (07) or free Piper via tools/piper_voice.py (08), tools/story_overlay.py, then tools/assemble_reel.py |
 | Stills + voice -> reel, cut/trim/captions/export | **ffmpeg-skill** (via tools/assemble_reel.py) |
 | User's own talking-head video -> edited reel | **ghost-editor** (Mac Apple-silicon only) |
@@ -69,6 +74,12 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 `pip install piper-tts`, then `python3 -m piper.download_voices --download-dir ~/.piper/models hi_IN-pratham-medium`.
 hi_IN-pratham-medium (male) was the clearest in a whisper test; rohan (male) and priyamvada (female) also work.
 edge-tts (anything2explainer) is blocked by this environment's network.
+
+## Free 3D pictures (Blender, offline)
+
+`python3 -m venv ~/.blender-venv && ~/.blender-venv/bin/pip install bpy` (about 1 GB; bpy 5.3 needs Python 3.13).
+A project keeps its pictures in `scene.py`, built from `tools/blender_kit.py`; see `projects/11_matka_ka_raaz/scene.py`.
+Always `--preview` first (six pictures in ~30 s), then the full size (~10 min on 4 CPU cores).
 
 ## Proven voices (ElevenLabs, Hindi)
 
