@@ -1,0 +1,4 @@
+#!/bin/bash
+# Blender on a virtual screen, with the MCP add-on listening on localhost:9876
+export DISABLE_TELEMETRY=true
+exec xvfb-run -a -s "-screen 0 1280x800x24" blender "$@"

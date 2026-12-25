@@ -20,6 +20,7 @@ tools/song_prep.py       song or song reel -> audio/song.m4a, lyric frame sheets
 tools/check_stills.py    finds blank bands in generated stills, writes *_crop.png
 tools/story_overlay.py   time tags, phone chat screens, letters, "Tum kya karoge? A/B" cards
 tools/piper_voice.py     free offline Hindi voiceover with Piper (no ElevenLabs credits)
+tools/ai3d/              Blender MCP + photo-to-3D setup and scripts (see blender-3d skill)
 .claude/skills/song-reel the full song -> lyric reel workflow
 openmontage -> ../OpenMontage   (symlink; run `claude` inside it for OpenMontage work)
 setup.sh                 installs every skill + OpenMontage on a new computer
@@ -48,6 +49,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | Stills + voice -> reel, cut/trim/captions/export | **ffmpeg-skill** (via tools/assemble_reel.py) |
 | User's own talking-head video -> edited reel | **ghost-editor** (Mac Apple-silicon only) |
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
+| 3D scene, 3D character from a photo, rigging, Blender animation | **blender-3d** (`.claude/skills/blender-3d`, tools/ai3d/) |
 | Topic -> narrated motion-graphics explainer | **anything2explainer** (personal use only) |
 | Script -> full produced video, charts, Piper offline voice | **OpenMontage** (`cd openmontage && claude`) |
 

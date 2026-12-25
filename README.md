@@ -33,6 +33,16 @@ Viral gaane ki reel ya mp3 Claude Code mein upload karo aur bolo "is gaane pe vi
 
 Gaana, apni photos aur bani hui images GitHub pe mat daalo (repo public hai).
 
+## 3D animation (Blender)
+
+```bash
+bash tools/ai3d/setup.sh            # Blender MCP + 3 AI models (~25 GB)
+bash tools/ai3d/setup.sh blender    # sirf Blender + MCP
+```
+
+Phir Claude Code ko bolo "Blender mein 3D scene banao". `blender-3d` skill baaki karti hai:
+photos -> 3D duniya, ek photo -> 3D character, auto skeleton, Poly Haven ki free lighting aur textures.
+
 ## Projects
 
 | # | Naam | Haal |
@@ -50,3 +60,8 @@ Gaana, apni photos aur bani hui images GitHub pe mat daalo (repo public hai).
 | Anything2Explainer (sirf personal use) | https://github.com/Vincentwei1021/anything2explainer |
 | Claude Shorts | https://github.com/AgriciDaniel/claude-shorts |
 | OpenMontage | https://github.com/calesthio/OpenMontage |
+| MCP for Blender | https://github.com/ahujasid/mcp-for-blender |
+| MapAnything | https://github.com/facebookresearch/map-anything |
+| Hunyuan3D-2 | https://github.com/Tencent-Hunyuan/Hunyuan3D-2 |
+| UniRig | https://github.com/VAST-AI-Research/UniRig |
+| Poly Haven (free assets) | https://polyhaven.com |
