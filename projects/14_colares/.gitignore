@@ -1,0 +1,6 @@
+# public repo: voice and pictures stay local (sources in images/CREDITS.md)
+audio/
+images/*.jpg
+images/*.png
+src/__pycache__/
+__pycache__/
