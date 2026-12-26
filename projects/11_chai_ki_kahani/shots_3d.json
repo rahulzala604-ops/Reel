@@ -1,0 +1,121 @@
+{
+  "output": "final/Chai_Ki_Asli_Kahani_3D.mp4",
+  "size": [
+    1080,
+    1920
+  ],
+  "cues": "cues.txt",
+  "music": "audio/music.mp3",
+  "music_volume": -22,
+  "caption_size": 20,
+  "shots": [
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 0,
+      "duration": 4.118,
+      "voice": "audio/01_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 4.118,
+      "duration": 1.637,
+      "voice": "audio/02_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 5.755,
+      "duration": 4.562,
+      "voice": "audio/03_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 10.317,
+      "duration": 2.231,
+      "voice": "audio/04_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 12.548,
+      "duration": 2.91,
+      "voice": "audio/05_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 15.458,
+      "duration": 7.821,
+      "voice": "audio/06_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 23.279,
+      "duration": 6.515,
+      "voice": "audio/07_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 29.794,
+      "duration": 5.0,
+      "voice": "audio/08_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 34.794,
+      "duration": 5.836,
+      "voice": "audio/09_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 40.63,
+      "duration": 6.437,
+      "voice": "audio/10_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 47.067,
+      "duration": 3.746,
+      "voice": "audio/11_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 50.813,
+      "duration": 5.888,
+      "voice": "audio/12_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 56.701,
+      "duration": 6.045,
+      "voice": "audio/13_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 62.746,
+      "duration": 5.157,
+      "voice": "audio/14_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 67.903,
+      "duration": 4.425,
+      "voice": "audio/15_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 72.328,
+      "duration": 2.858,
+      "voice": "audio/16_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 75.186,
+      "duration": 5.496,
+      "voice": "audio/17_narr.mp3"
+    },
+    {
+      "video": "film3d/film_silent.mp4",
+      "start": 80.682,
+      "duration": 6.746,
+      "voice": "audio/18_narr.mp3"
+    }
+  ]
+}

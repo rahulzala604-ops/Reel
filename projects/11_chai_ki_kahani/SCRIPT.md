@@ -57,3 +57,25 @@ python3 tools/assemble_reel.py projects/11_chai_ki_kahani/shots.json
 ## Licences
 Emoji artwork: Google Noto Emoji (Apache-2.0) via the MIT-licensed npm sprite @svgmoji/noto.
 Music: synthesised here, no samples.
+
+## 3D version (cinematic-3d-film skill)
+
+`final/Chai_Ki_Asli_Kahani_3D.mp4`: the same voices, music and captions, with every shot rebuilt as a
+real-time 3D film in Three.js (one HTML file, no models or images from outside, seeded and driven by film
+time so each render is identical). Still 0 ElevenLabs credits.
+
+- 12 sets made in code (`film3d/src/`): Kaka's night tapri (colour), Calcutta 1930, tea-garden hills,
+  port with steamship, godown with falling price chart, company office, Howrah station with the
+  free-tea stall, chai van in the villages, kirana shop with 1-paisa packets and poster, a gathering
+  around a chai cauldron, Gandhiji's desk (charkha, spectacles, *Key to Health*), and "80%" today.
+- Look: PBR materials with canvas-made textures, shadows, HDR bulb/fire light with bloom, steam and
+  smoke particles, light shafts, ACES tone mapping, split-tone grade; flashbacks get a sepia
+  old-film pass (flicker, scratches, dust, grain).
+- Characters' mouths move with the loudness of their Piper line (`film3d/prep_data.py`).
+- Render: `cd film3d && npm i && node build.mjs && node render.js video film_silent.mp4 1080 1920 30`
+  (headless Chromium, ~1.5 s a frame on 4 CPU cores with SwiftShader), then
+  `python3 tools/assemble_reel.py projects/11_chai_ki_kahani/shots_3d.json`.
+- `film3d/film.html` also plays in a browser with Play / Record (MediaRecorder) and Low / High quality.
+
+Caption fix (Dec 2026): "Kaka, ek cutting." and "Chai nahi beta, parampara hai!" were re-timed; the
+second line had shown 1.2 s early, during Rohan's shot.
