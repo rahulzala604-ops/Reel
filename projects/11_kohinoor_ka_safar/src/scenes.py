@@ -279,7 +279,7 @@ def blood(c, T, t, k):
 def years(c, T, t, k):
     t2 = TM[37]['s']-.1
     if T < t2:
-        z = lerp(1.5, 1.8, k); x, y = M2.xy(68.5, 32.2); c.save(); M2.cam(c, z, x, y); M2.draw(c); M2.route(c, T, TM[36]['s'], 2.6, [MASH, (62.2, 34.35), (65.7, 31.6), KAB], z, 26); M2.city(c, T, TM[36]['s']+1.8, *KAB, 'KABUL', z); M2.city(c, T, 0, *DEL, 'DILLI', z, dy=26); M2.city(c, T, 0, *MASH, 'MASHHAD', z); c.restore(); vig(c); tag(c, T, cue(36, 'sattar'), 250, 130, '~70 SAAL', 'India se bahar'); return
+        z = lerp(1.5, 1.8, k); x, y = M2.xy(68.5, 32.2); c.save(); M2.cam(c, z, x, y); M2.draw(c); M2.route(c, T, TM[36]['s'], 2.6, [MASH, (62.2, 34.35), (65.7, 31.6), KAB], z, 26); M2.city(c, T, TM[36]['s']+1.8, *KAB, 'KABUL', z); M2.city(c, T, 0, *DEL, 'DILLI', z, dy=26); M2.city(c, T, 0, *MASH, 'MASHHAD', z); c.restore(); vig(c); tag(c, T, cue(36, 'sattar'), 1030, 130, '~70 SAAL', 'India se bahar'); return
     ts = int(t*12)/12; q = random.Random(ts); c.save(); c.translate(q.uniform(-1.5, 1.5), q.uniform(-1.5, 1.5)); grad(c, [(0, '8a7048'), (.7, 'd9bd8c'), (1, 'a88a5a')]); c.rectangle(-20, 560, 1400, 200); sc(c, hx('4c3a22')); c.fill()
     [(c.rectangle(x-20, 90, 40, 480), sc(c, hx('6e5835')), c.fill()) for x in (90, 1190)]; c.rectangle(-20, 60, 1400, 40); c.fill()
     if T < cue(37, 'baap')-.1:
