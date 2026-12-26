@@ -14,7 +14,7 @@ def chunks(s, m=26):
     """One sentence never shares a caption with the next; long ones split evenly (at commas if possible), no single-word leftovers."""
     out = []
     for q in re.findall(r"[^.?!]+[.?!]", s):
-        w = q.split()
+        w = q.strip().split(" ")  # not split(): letters of DVLA are glued with no-break spaces
         for n in range(1, len(w) + 1):
             best = None
             for c in itertools.combinations(range(1, len(w)), n - 1):
@@ -22,7 +22,7 @@ def chunks(s, m=26):
                 if max(map(len, p)) <= m: k = sum((len(x) - len(q) / n) ** 2 - 60 * x.endswith(",") for x in p); best = min(best or (1e9,), (k, p))
             if best: out += best[1]; break
     return [re.sub(r"[.,]$", "", c) for c in out]
-SHOW = lambda q: q.replace("D V L A", "DVLA").replace("C P R", "CPR").replace("sorn", "SORN")  # said letter by letter, shown as one word
+LET = r"\b[A-Z](?:[ \u00a0][A-Z])+\b"; GLUE = lambda q: re.sub(LET, lambda m: m[0].replace(" ", "\u00a0"), q); SHOW = lambda q: re.sub(LET, lambda m: m[0].replace("\u00a0", "").replace(" ", ""), q).replace("sorn", "SORN")  # said letter by letter, shown as one word
 t = .25; T = []; V = []; Q = []
 SRC = [(k, s, f"audio/en/{n * 100 + i:02d}.wav") for i, (k, s) in enumerate(lines(n))] if n else OPENING
 if LONG: SRC[-1] = ("outro", LONG["outro"], LONG["wav"])
@@ -33,7 +33,7 @@ for i, (k, s, wav) in enumerate(SRC):
     m = min(900, len(x)); x[:m] *= np.linspace(0, 1, m); x[-m:] *= np.linspace(1, 0, m); d = len(x) / SR
     if k[0] == "s" and n: q = E["signs"][i - 1]; t += .35; Q.append(dict(a=round(t, 3), **{k: q[k] for k in ("key", "q", "opts", "ok")})); t += GUESS + .25
     if k == "outro": t += .4
-    c = chunks(s); W = [w[1] for w in (WL[str(int(wav[-7:-4].lstrip("/")))] if wav.startswith("..") else words[f"{n}:{k}"])]; tot = sum(len(q) + 2 for q in c); cu = []; wi = 0; ch = 0
+    c = chunks(GLUE(s)); W = [w[1] for w in (WL[str(int(wav[-7:-4].lstrip("/")))] if wav.startswith("..") else words[f"{n}:{k}"])]; tot = sum(len(q) + 2 for q in c); cu = []; wi = 0; ch = 0
     for q in c:
         cu.append(round(t + ((max(0, W[wi] - a / SR) if wi else 0) if len(W) == len(s.split()) else ch / tot * d), 3)); wi += len(q.split()); ch += len(q) + 2
     T.append(dict(key=k, start=round(t, 3), end=round(t + d, 3), cap=[SHOW(q) for q in c], cues=cu)); V.append((t, x)); t += d + (.55 if k[0] == "s" else .5)

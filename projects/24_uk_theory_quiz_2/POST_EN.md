@@ -280,7 +280,7 @@ Checked with: The Highway Code. Contains public sector information licensed unde
 
 ## 13. Motorway trouble
 
-**Title:** Stuck on the m-way UK Theory Test Quiz: Motorway trouble (8 Questions)
+**Title:** Stuck on the M-way UK Theory Test Quiz: Motorway trouble (8 Questions)
 
 **Caption:**
 
@@ -487,7 +487,7 @@ Checked with: The Highway Code. Contains public sector information licensed unde
 
 ## 22. After a crash
 
-**Title:** Crash! now what? UK Theory Test Quiz: After a crash (8 Questions)
+**Title:** Crash! Now what? UK Theory Test Quiz: After a crash (8 Questions)
 
 **Caption:**
 
