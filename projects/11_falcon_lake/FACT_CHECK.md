@@ -25,3 +25,8 @@ Checked against: https://en.wikipedia.org/wiki/Falcon_Lake_Incident
 ## Pilot mein kya kiya
 Upar ke 1 aur 2 theek kiye; 12:15 aur "unsolved" nahi bole. Jo sirf Michalak ne kaha use "bayaan" kaha gaya hai.
 Saare documents code se bane recreation hain aur un par RECREATION likha hai; chitron par KALPANIK CHITRAN.
+
+## Part 1 (Cold Open + Chapter 1, user ki voiceover)
+Audio se kaate gaye phrases: "barabar doori par bane jale hue gol nishaan" aur "58 saal baad bhi Canada ki
+sarkaar ki file mein". DND/sarkari file mein "unsolved" ka source ab bhi nahi mila, isliye screen par
+"UNSOLVED?" sawaal ki tarah hai. "35 foot chaudi" voice mein waisa hi hai (source "long" kehta hai).

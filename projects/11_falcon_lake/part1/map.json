@@ -1,0 +1,4 @@
+{"maps":[{"name":"world","source":"https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json","object":"countries",
+"projection":{"type":"equirect","lon0":-45,"lat0":50},"keep":["Canada","Poland"],
+"neighbors":{"source":"https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json","object":"countries","keep":["United States of America","Greenland","Iceland","Ireland","United Kingdom","Norway","Sweden","Finland","Denmark","Germany","France","Spain","Portugal","Italy","Netherlands","Belgium","Switzerland","Austria","Czechia","Slovakia","Hungary","Ukraine","Belarus","Lithuania","Latvia","Estonia","Romania","Slovenia","Croatia"],"dark":[],"clip":[-135,24,40,80]},
+"frame":[-128,28,38,76],"places":{"Winnipeg":[49.9,-97.14],"Poland":[52.1,19.4]}}]}
