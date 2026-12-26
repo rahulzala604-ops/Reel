@@ -61,6 +61,10 @@ In `b` (picture beats): `c` = caption number where it appears, `o` = where it le
 
 `node anim/render.js history_long thumb` -> `final/life_in_uk_history_long_thumbnail.jpg`.
 
+## Where the finished videos are
+
+`final/` is git-ignored, so the videos are not in this repo. All 33 finished videos (projects 11 to 14: 23 long, 10 short), their thumbnails and the YouTube titles and descriptions are kept in the owner's Claude account on three private pages: "Life in the UK videos 1 se 8", "9 se 15" (also the 10 shorts) and "16 se 23". Each long video is stored as 4 playable parts; the page joins them into the original file on download, with no re-encoding.
+
 ## Credits
 
 - Voices: Piper, offline. Raju = en_US-joe-medium (CC0). Uncle = en_GB-northern_english_male-medium,
