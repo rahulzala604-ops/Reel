@@ -1,0 +1,17 @@
+{
+  "output": "final/maharani_ki_moochh_2d.mp4",
+  "size": [1080, 1920],
+  "cues": "cartoon2d/cues.txt",
+  "music": "audio/2d_music.mp3",
+  "music_volume": -20,
+  "caption_size": 18,
+  "shots": [
+    {"video": "clips/2d_film.mp4", "start": 0, "duration": 4.0, "voice": "audio/2d_01.mp3"},
+    {"video": "clips/2d_film.mp4", "start": 4, "duration": 4.0, "voice": "audio/2d_02.mp3"},
+    {"video": "clips/2d_film.mp4", "start": 8, "duration": 4.0, "voice": "audio/2d_03.mp3"},
+    {"video": "clips/2d_film.mp4", "start": 12, "duration": 4.0, "voice": "audio/2d_04.mp3"},
+    {"video": "clips/2d_film.mp4", "start": 16, "duration": 6.0, "voice": "audio/2d_05.mp3"},
+    {"video": "clips/2d_film.mp4", "start": 22, "duration": 4.0, "voice": "audio/2d_06.mp3"},
+    {"video": "clips/2d_film.mp4", "start": 26, "duration": 4.0, "voice": "audio/2d_07.mp3"}
+  ]
+}

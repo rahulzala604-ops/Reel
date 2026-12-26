@@ -105,3 +105,13 @@ Kuch clips dobara banane padte hain, isliye ~80,000 credits rakh ke chalo. Har p
 
 ## Caption style
 Moti white font, black outline, neeche-beech mein; har line 2–4 shabd.
+
+## Free 2D version (bina credits)
+Yahi kahani code se bane 2D cartoon mein: `cartoon2d/`. Awaaz Piper, music aur effects synth. Kling version isse alag hai (`shots.json`).
+
+```
+python3 cartoon2d/make_audio.py                      # awaaz, music, munh ka data, cues
+python3 cartoon2d/render.py                          # clips/2d_film.mp4 (sirf kuch frame: render.py 5:3.6)
+python3 ../../tools/assemble_reel.py shots_2d.json   # final/maharani_ki_moochh_2d.mp4
+```
+Piper voices chahiye: hi_IN-pratham-medium, hi_IN-priyamvada-medium.
