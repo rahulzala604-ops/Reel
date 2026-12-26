@@ -47,6 +47,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | Song / viral song reel -> lyric music video with the couple | **song-reel** (`.claude/skills/song-reel`, tools/song_prep.py, tools/check_stills.py) |
 | "Tum kya karoge?" second-person drama reel (hook, flashback, A/B choice, Part 2) | ElevenLabs stills, voice from ElevenLabs (07) or free Piper via tools/piper_voice.py (08), tools/story_overlay.py, then tools/assemble_reel.py |
 | No ElevenLabs credits left: explainer / story with code-drawn stills | Piper voices + tools/emoji_art.py + a project make_scenes.py (see projects/11_chai_ki_kahani), synth music, then tools/assemble_reel.py |
+| Animation / motion graphic / intro that must not look stiff or cheap | **motion-director** (`.claude/skills/motion-director`, by Pawan Joshi) |
 | Stills + voice -> reel, cut/trim/captions/export | **ffmpeg-skill** (via tools/assemble_reel.py) |
 | User's own talking-head video -> edited reel | **ghost-editor** (Mac Apple-silicon only) |
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
