@@ -105,7 +105,7 @@
    "yr": "597",
    "rc": "St Augustine",
    "ask": "{Question 2|Question two}. / In {597|five ninety-seven}, / Saint AUGUSTINE landed / in KENT. / Who SENT him?",
-   "card": "Who sent St Augustine to England?",
+   "card": "Who sent St Augustine to England?",
    "o": [
     "Robin Hood",
     "A Viking",
@@ -279,7 +279,7 @@
    "yr": "1284",
    "rc": "castles in Wales",
    "ask": "{Question 4|Question four}. / King EDWARD the FIRST / took control of WALES. / What did he BUILD there?",
-   "card": "What did Edward I build in Wales?",
+   "card": "What did Edward I build in Wales?",
    "o": [
     "Windmills",
     "Hotels",
@@ -528,7 +528,7 @@
    "yr": "Mary I",
    "rc": "1553 to 1558",
    "ask": "{Question 7|Question seven}. / Queen MARY the FIRST / had a terrible NICKNAME. / What was it?",
-   "card": "What was Mary I's nickname?",
+   "card": "What was Mary I's nickname?",
    "o": [
     "Merry Mary",
     "Bloody Mary",
