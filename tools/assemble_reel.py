@@ -33,12 +33,15 @@ import subprocess
 import sys
 from pathlib import Path
 
+# ffmpeg-skill 5.x is one command; versions before that were Python files in scripts/
 SKILL = Path(os.environ.get(
     "FFMPEG_SKILL_DIR", Path.home() / ".claude/skills/ffmpeg-skill")) / "scripts"
+CLI = ["ffmpeg-skill"] if shutil.which("ffmpeg-skill") else ["npx", "-y", "ffmpeg-skill"]
 
 
 def run(tool, *args):
-    cmd = [sys.executable, str(SKILL / f"{tool}.py"), *map(str, args),
+    script = SKILL / f"{tool}.py"
+    cmd = [*([sys.executable, str(script)] if script.exists() else [*CLI, tool]), *map(str, args),
            "--overwrite", "--json-brief"]
     p = subprocess.run(cmd, capture_output=True, text=True)
     try:
@@ -58,8 +61,8 @@ def main():
     spec_path = Path(sys.argv[1]).resolve()
     base = spec_path.parent
     spec = json.loads(spec_path.read_text())
-    if not SKILL.is_dir():
-        sys.exit(f"ffmpeg-skill not found at {SKILL}; run ./setup.sh first")
+    if not SKILL.is_dir() and not shutil.which(CLI[0]):
+        sys.exit("ffmpeg-skill not found: install Node.js (for npx) or run ./setup.sh first")
 
     w, h = spec.get("size", [1080, 1920])
     build = base / "build"

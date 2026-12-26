@@ -1,0 +1,17 @@
+{
+  "output": "final/maharani_ki_moochh.mp4",
+  "size": [1080, 1920],
+  "cues": "cues.txt",
+  "music": "audio/music.mp3",
+  "music_volume": -16,
+  "caption_size": 22,
+  "shots": [
+    {"video": "clips/01.mp4", "start": 0, "duration": 4.0, "voice": "audio/01_narr.mp3"},
+    {"video": "clips/02.mp4", "start": 0, "duration": 4.0, "voice": "audio/02_clip.mp3"},
+    {"video": "clips/03.mp4", "start": 0, "duration": 4.0, "voice": "audio/03_narr.mp3"},
+    {"video": "clips/04.mp4", "start": 0, "duration": 4.0, "voice": "audio/04_narr.mp3"},
+    {"video": "clips/05.mp4", "start": 0, "duration": 6.0, "voice": "audio/05_clip.mp3"},
+    {"video": "clips/06.mp4", "start": 0, "duration": 4.0, "voice": "audio/06_narr.mp3"},
+    {"video": "clips/07.mp4", "start": 0, "duration": 4.0, "voice": "audio/07_clip.mp3"}
+  ]
+}
