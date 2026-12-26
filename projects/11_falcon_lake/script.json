@@ -1,0 +1,108 @@
+{
+ "title": "Falcon Lake - cold open pilot",
+ "takes": [
+  {
+   "take": "cold_open",
+   "lines": [
+    {
+     "id": 1,
+     "text": "20 May 1967. Canada ka ek ghana jungle.",
+     "spoken": "20 May 1967. Canada ka ek ghana jungle.",
+     "devanagari": "बीस मई, उन्नीस सौ सड़सठ। कनाडा का एक घना जंगल।",
+     "gap_after": 0.7
+    },
+    {
+     "id": 2,
+     "text": "Pachaas saal ka ek mechanic, chattaan ke saamne khada hai.",
+     "spoken": "Pachaas saal ka ek mechanic, chattaan ke saamne khada hai.",
+     "devanagari": "पचास साल का एक मैकेनिक, चट्टान के सामने खड़ा है।",
+     "gap_after": 0.6
+    },
+    {
+     "id": 3,
+     "text": "Uske bayaan ke mutabik, saamne ek chamakti hui cheez hai. Kareeb 35 foot lambi.",
+     "spoken": "Uske bayaan ke mutabik, saamne ek chamakti hui cheez hai. Kareeb 35 foot lambi.",
+     "devanagari": "उसके बयान के मुताबिक, सामने एक चमकती हुई चीज़ है। करीब पैंतीस फुट लंबी।",
+     "gap_after": 0.6
+    },
+    {
+     "id": 4,
+     "text": "Aur uske andar se, insaani awaazein aa rahi hain.",
+     "spoken": "Aur uske andar se, insaani awaazein aa rahi hain.",
+     "devanagari": "और उसके अंदर से, इंसानी आवाज़ें आ रही हैं।",
+     "gap_after": 1.1
+    },
+    {
+     "id": 5,
+     "text": "Woh use chhoota hai, aur dastana pighal jaata hai.",
+     "spoken": "Woh use chhoota hai, aur dastana pighal jaata hai.",
+     "devanagari": "वो उसे छूता है, और दस्ताना पिघल जाता है।",
+     "gap_after": 0.6
+    },
+    {
+     "id": 6,
+     "text": "Phir garam gas ka ek jhoka, aur uski shirt jal uthti hai.",
+     "spoken": "Phir garam gas ka ek jhoka, aur uski shirt jal uthti hai.",
+     "devanagari": "फिर गरम गैस का एक झोंका, और उसकी शर्ट जल उठती है।",
+     "gap_after": 1.3
+    },
+    {
+     "id": 7,
+     "text": "Yahan tak, ye sirf uska bayaan hai. Koi doosra gavaah nahi tha.",
+     "spoken": "Yahan tak, ye sirf uska bayaan hai. Koi doosra gavaah nahi tha.",
+     "devanagari": "यहाँ तक, ये सिर्फ़ उसका बयान है। कोई दूसरा गवाह नहीं था।",
+     "gap_after": 0.7
+    },
+    {
+     "id": 8,
+     "text": "Lekin iske baad jo hua, woh record mein hai.",
+     "spoken": "Lekin iske baad jo hua, woh record mein hai.",
+     "devanagari": "लेकिन इसके बाद जो हुआ, वो रिकॉर्ड में है।",
+     "gap_after": 0.7
+    },
+    {
+     "id": 9,
+     "text": "Usi dopahar, ek constable ne uski topi par jalne ka nishaan dekha.",
+     "spoken": "Usi dopahar, ek constable ne uski topi par jalne ka nishaan dekha.",
+     "devanagari": "उसी दोपहर, एक कॉन्स्टेबल ने उसकी टोपी पर जलने का निशान देखा।",
+     "gap_after": 0.6
+    },
+    {
+     "id": 10,
+     "text": "Usi raat, Winnipeg ke hospital mein uske jalne ka ilaaj hua.",
+     "spoken": "Usi raat, Winnipeg ke hospital mein uske jalne ka ilaaj hua.",
+     "devanagari": "उसी रात, विनिपेग के हॉस्पिटल में उसके जलने का इलाज हुआ।",
+     "gap_after": 0.6
+    },
+    {
+     "id": 11,
+     "text": "Do din baad akhbaar mein chhapa: mujhe UFO ne jalaya.",
+     "spoken": "Do din baad akhbaar mein chhapa: mujhe UFO ne jalaya.",
+     "devanagari": "दो दिन बाद अख़बार में छपा, मुझे यू एफ ओ ने जलाया।",
+     "gap_after": 0.6
+    },
+    {
+     "id": 12,
+     "text": "Aur November mein, Raksha Mantri ne kaha: jaanch ki report public nahi hogi.",
+     "spoken": "Aur November mein, Raksha Mantri ne kaha: jaanch ki report public nahi hogi.",
+     "devanagari": "और नवंबर में, रक्षा मंत्री ने कहा, जाँच की रिपोर्ट पब्लिक नहीं होगी।",
+     "gap_after": 0.9
+    },
+    {
+     "id": 13,
+     "text": "To us din, us jungle mein, asal mein hua kya tha?",
+     "spoken": "To us din, us jungle mein, asal mein hua kya tha?",
+     "devanagari": "तो उस दिन, उस जंगल में, असल में हुआ क्या था?",
+     "gap_after": 1.4
+    },
+    {
+     "id": 14,
+     "text": "Ye kahani hai, Stefan Michalak ki.",
+     "spoken": "Ye kahani hai, Stefan Michalak ki.",
+     "devanagari": "ये कहानी है, स्टेफ़ान मिखालक की।",
+     "gap_after": 0
+    }
+   ]
+  }
+ ]
+}

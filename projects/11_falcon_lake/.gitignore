@@ -1,0 +1,8 @@
+audio/
+assets/
+out/
+fonts/
+photos.json
+__pycache__/
+sfx_cues.json
+SCRIPT.md
