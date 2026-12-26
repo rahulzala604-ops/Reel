@@ -19,7 +19,8 @@ tools/assemble_reel.py   stills + voices + captions + music/song -> Reels-ready 
 tools/song_prep.py       song or song reel -> audio/song.m4a, lyric frame sheets, beats
 tools/check_stills.py    finds blank bands in generated stills, writes *_crop.png
 tools/story_overlay.py   time tags, phone chat screens, letters, "Tum kya karoge? A/B" cards
-tools/piper_voice.py     free offline Hindi voiceover with Piper (no ElevenLabs credits)
+tools/piper_voice.py     free offline Hindi voiceover with Piper (no ElevenLabs credits); --pitch for a 2nd character
+tools/emoji_art.py       crisp large Noto emoji (SVG -> PIL) for credit-free stills; sepia() for flashbacks
 .claude/skills/song-reel the full song -> lyric reel workflow
 openmontage -> ../OpenMontage   (symlink; run `claude` inside it for OpenMontage work)
 setup.sh                 installs every skill + OpenMontage on a new computer
@@ -45,6 +46,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 |---|---|
 | Song / viral song reel -> lyric music video with the couple | **song-reel** (`.claude/skills/song-reel`, tools/song_prep.py, tools/check_stills.py) |
 | "Tum kya karoge?" second-person drama reel (hook, flashback, A/B choice, Part 2) | ElevenLabs stills, voice from ElevenLabs (07) or free Piper via tools/piper_voice.py (08), tools/story_overlay.py, then tools/assemble_reel.py |
+| No ElevenLabs credits left: explainer / story with code-drawn stills | Piper voices + tools/emoji_art.py + a project make_scenes.py (see projects/11_chai_ki_kahani), synth music, then tools/assemble_reel.py |
 | Stills + voice -> reel, cut/trim/captions/export | **ffmpeg-skill** (via tools/assemble_reel.py) |
 | User's own talking-head video -> edited reel | **ghost-editor** (Mac Apple-silicon only) |
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
@@ -69,6 +71,12 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 `pip install piper-tts`, then `python3 -m piper.download_voices --download-dir ~/.piper/models hi_IN-pratham-medium`.
 hi_IN-pratham-medium (male) was the clearest in a whisper test; rohan (male) and priyamvada (female) also work.
 edge-tts (anything2explainer) is blocked by this environment's network.
+`--pitch -3` turns pratham into an older second male voice (used for Kaka in 11).
+
+## Free pictures (no credits)
+
+`pip install cairosvg`; `tools/emoji_art.py` downloads the Noto emoji sprite on first use
+(registry.npmjs.org, ~27 MB, to ~/.cache/noto-emoji). Example: projects/11_chai_ki_kahani/make_scenes.py.
 
 ## Proven voices (ElevenLabs, Hindi)
 

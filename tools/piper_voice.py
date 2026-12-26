@@ -8,7 +8,10 @@ silence trimmed at both ends, loudness evened out.
 
 Usage:
   python3 tools/piper_voice.py projects/NN_name/voice_lines.txt projects/NN_name/audio
-      [--voice hi_IN-pratham-medium] [--pace 1.12] [--pause 0.3] [--plain]
+      [--voice hi_IN-pratham-medium] [--pace 1.12] [--pause 0.3] [--pitch -3] [--plain]
+
+--pitch shifts the voice by semitones without changing its speed (e.g. -3 = an older, heavier
+voice), so one Piper model can play two characters.
 
 Voices (download once):  python3 -m piper.download_voices --download-dir ~/.piper/models hi_IN-pratham-medium
   hi_IN-pratham-medium     male, the clearest in our whisper test   (default)
@@ -40,6 +43,7 @@ def main():
     ap.add_argument("--pace", type=float, default=1.12, help="Piper length scale; >1 is slower")
     ap.add_argument("--pause", type=float, default=0.3, help="silence between sentences, seconds")
     ap.add_argument("--plain", action="store_true", help="skip the narrator clean-up")
+    ap.add_argument("--pitch", type=float, default=0.0, help="semitones up (+) or down (-), speed unchanged")
     a = ap.parse_args()
 
     model = MODELS / f"{a.voice}.onnx"
@@ -57,7 +61,14 @@ def main():
                             "--length-scale", str(a.pace), "--sentence-silence", str(a.pause)],
                            input=text.strip(), text=True, check=True, capture_output=True)
             dst = out / f"{num.strip()}_narr.mp3"
-            fx = ["-af", FX] if not a.plain else []
+            chain = [] if a.plain else [FX]
+            if a.pitch:
+                rate = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries",
+                                           "stream=sample_rate", "-of", "csv=p=0", raw.name],
+                                          capture_output=True, text=True).stdout.strip())
+                f = 2 ** (a.pitch / 12)
+                chain.insert(0, f"asetrate={rate * f:.0f},aresample={rate},atempo={1 / f:.5f}")
+            fx = ["-af", ",".join(chain)] if chain else []
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw.name, *fx, "-ar", "44100",
                             "-ac", "1", "-b:a", "160k", str(dst)], check=True)
         dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
