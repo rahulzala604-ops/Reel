@@ -1625,6 +1625,331 @@
      "spoken": "How many did you get out of eight? Follow for the next topic."
     }
    ]
+  },
+  {
+   "take": "E26",
+   "lines": [
+    {
+     "id": 2600,
+     "key": "26:intro",
+     "text": "No speed sign, and people all around. What do you do? Try these eight questions.",
+     "spoken": "No speed sign, and people all around. What do you do? Try these eight questions."
+    },
+    {
+     "id": 2601,
+     "key": "26:s1",
+     "text": "Thirty miles an hour, unless a sign shows another limit. In Wales, it is usually twenty.",
+     "spoken": "Thirty miles an hour, unless a sign shows another limit. In Wales, it is usually twenty."
+    },
+    {
+     "id": 2602,
+     "key": "26:s2",
+     "text": "Be ready to stop. It can change to amber at any moment.",
+     "spoken": "Be ready to stop. It can change to amber at any moment."
+    },
+    {
+     "id": 2603,
+     "key": "26:s3",
+     "text": "Leave a gap. Then other cars can get in and out.",
+     "spoken": "Leave a gap. Then other cars can get in and out."
+    },
+    {
+     "id": 2604,
+     "key": "26:s4",
+     "text": "Slow down, and sound your horn. The driver may not see you.",
+     "spoken": "Slow down, and sound your horn. The driver may not see you."
+    },
+    {
+     "id": 2605,
+     "key": "26:s5",
+     "text": "Cancel it. If not, other drivers may think you will turn again.",
+     "spoken": "Cancel it. If not, other drivers may think you will turn again."
+    },
+    {
+     "id": 2606,
+     "key": "26:s6",
+     "text": "People may walk in the road. Drive slowly, and give them room.",
+     "spoken": "People may walk in the road. Drive slowly, and give them room."
+    },
+    {
+     "id": 2607,
+     "key": "26:s7",
+     "text": "It may stay in the left lane all the way round. Hold back.",
+     "spoken": "It may stay in the left lane all the way round. Hold back."
+    },
+    {
+     "id": 2608,
+     "key": "26:s8",
+     "text": "You may not see a small child. Get out and look, or ask for help.",
+     "spoken": "You may not see a small child. Get out and look, or ask for help."
+    },
+    {
+     "id": 2609,
+     "key": "26:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E27",
+   "lines": [
+    {
+     "id": 2700,
+     "key": "27:intro",
+     "text": "Signals, numbers and lights. Do you know what they mean? Try these eight questions.",
+     "spoken": "Signals, numbers and lights. Do you know what they mean? Try these eight questions."
+    },
+    {
+     "id": 2701,
+     "key": "27:s1",
+     "text": "The car will go left, or stop on the left.",
+     "spoken": "The car will go left, or stop on the left."
+    },
+    {
+     "id": 2702,
+     "key": "27:s2",
+     "text": "The driver is braking. Ease off, and keep your gap.",
+     "spoken": "The driver is braking. Ease off, and keep your gap."
+    },
+    {
+     "id": 2703,
+     "key": "27:s3",
+     "text": "Seventy miles an hour, for a car without a trailer.",
+     "spoken": "Seventy miles an hour, for a car without a trailer."
+    },
+    {
+     "id": 2704,
+     "key": "27:s4",
+     "text": "Adjust your speed, or move over if it is safe.",
+     "spoken": "Adjust your speed, or move over if it is safe."
+    },
+    {
+     "id": 2705,
+     "key": "27:s5",
+     "text": "It is the number of the junction. Use it to find your exit.",
+     "spoken": "It is the number of the junction. Use it to find your exit."
+    },
+    {
+     "id": 2706,
+     "key": "27:s6",
+     "text": "Slow down in good time, and think about another route.",
+     "spoken": "Slow down in good time, and think about another route."
+    },
+    {
+     "id": 2707,
+     "key": "27:s7",
+     "text": "They mark a large, heavy vehicle. Give it plenty of room.",
+     "spoken": "They mark a large, heavy vehicle. Give it plenty of room."
+    },
+    {
+     "id": 2708,
+     "key": "27:s8",
+     "text": "Keep going, and clear the crossing. Never stop on the rails.",
+     "spoken": "Keep going, and clear the crossing. Never stop on the rails."
+    },
+    {
+     "id": 2709,
+     "key": "27:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E28",
+   "lines": [
+    {
+     "id": 2800,
+     "key": "28:intro",
+     "text": "Bright lights, curved mirrors and loose stones. Ready? Try these eight questions.",
+     "spoken": "Bright lights, curved mirrors and loose stones. Ready? Try these eight questions."
+    },
+    {
+     "id": 2801,
+     "key": "28:s1",
+     "text": "Move the small lever under the mirror. The lights look softer.",
+     "spoken": "Move the small lever under the mirror. The lights look softer."
+    },
+    {
+     "id": 2802,
+     "key": "28:s2",
+     "text": "You see more. But cars look smaller, and further away, than they are.",
+     "spoken": "You see more. But cars look smaller, and further away, than they are."
+    },
+    {
+     "id": 2803,
+     "key": "28:s3",
+     "text": "So that you can see it sooner. It is harder to see than a car.",
+     "spoken": "So that you can see it sooner. It is harder to see than a car."
+    },
+    {
+     "id": 2804,
+     "key": "28:s4",
+     "text": "You may see a car in the glass. Still edge out slowly, and look.",
+     "spoken": "You may see a car in the glass. Still edge out slowly, and look."
+    },
+    {
+     "id": 2805,
+     "key": "28:s5",
+     "text": "The car may need more distance to stop. So slow down early.",
+     "spoken": "The car may need more distance to stop. So slow down early."
+    },
+    {
+     "id": 2806,
+     "key": "28:s6",
+     "text": "All four wheels push the car. But it does not stop any sooner.",
+     "spoken": "All four wheels push the car. But it does not stop any sooner."
+    },
+    {
+     "id": 2807,
+     "key": "28:s7",
+     "text": "They grip less, so you need more distance to stop.",
+     "spoken": "They grip less, so you need more distance to stop."
+    },
+    {
+     "id": 2808,
+     "key": "28:s8",
+     "text": "It can lean more in bends. Slow down, and put heavy things low.",
+     "spoken": "It can lean more in bends. Slow down, and put heavy things low."
+    },
+    {
+     "id": 2809,
+     "key": "28:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E29",
+   "lines": [
+    {
+     "id": 2900,
+     "key": "29:intro",
+     "text": "Look after your car, and save money too. Try these eight questions.",
+     "spoken": "Look after your car, and save money too. Try these eight questions."
+    },
+    {
+     "id": 2901,
+     "key": "29:s1",
+     "text": "The pressure goes up, and oil can leak. Keep it below the top mark.",
+     "spoken": "The pressure goes up, and oil can leak. Keep it below the top mark."
+    },
+    {
+     "id": 2902,
+     "key": "29:s2",
+     "text": "Take it there in a closed can. Never pour it down a drain.",
+     "spoken": "Take it there in a closed can. Never pour it down a drain."
+    },
+    {
+     "id": 2903,
+     "key": "29:s3",
+     "text": "A healthy engine burns less fuel, and makes less smoke.",
+     "spoken": "A healthy engine burns less fuel, and makes less smoke."
+    },
+    {
+     "id": 2904,
+     "key": "29:s4",
+     "text": "It can save fuel, when your speed is right for fifth gear.",
+     "spoken": "It can save fuel, when your speed is right for fifth gear."
+    },
+    {
+     "id": 2905,
+     "key": "29:s5",
+     "text": "The engine works harder here. A lower gear gives more pull.",
+     "spoken": "The engine works harder here. A lower gear gives more pull."
+    },
+    {
+     "id": 2906,
+     "key": "29:s6",
+     "text": "A cold engine uses more fuel. Join your trips, or walk.",
+     "spoken": "A cold engine uses more fuel. Join your trips, or walk."
+    },
+    {
+     "id": 2907,
+     "key": "29:s7",
+     "text": "Nothing. It has no exhaust, so the air in the street is cleaner.",
+     "spoken": "Nothing. It has no exhaust, so the air in the street is cleaner."
+    },
+    {
+     "id": 2908,
+     "key": "29:s8",
+     "text": "On petrol and diesel cars, the fumes must be within the limits.",
+     "spoken": "On petrol and diesel cars, the fumes must be within the limits."
+    },
+    {
+     "id": 2909,
+     "key": "29:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E30",
+   "lines": [
+    {
+     "id": 3000,
+     "key": "30:intro",
+     "text": "Caravan, papers and an emergency. The last eight questions. Are you ready?",
+     "spoken": "Caravan, papers and an emergency. The last eight questions. Are you ready?"
+    },
+    {
+     "id": 3001,
+     "key": "30:s1",
+     "text": "It is fitted at the tow bar. It helps to keep the caravan in line.",
+     "spoken": "It is fitted at the tow bar. It helps to keep the caravan in line."
+    },
+    {
+     "id": 3002,
+     "key": "30:s2",
+     "text": "Look in the handbook of your car. The tow bar has its own limit too.",
+     "spoken": "Look in the handbook of your car. The tow bar has its own limit too."
+    },
+    {
+     "id": 3003,
+     "key": "30:s3",
+     "text": "Use the adult belt. Only for a short, unexpected and necessary trip.",
+     "spoken": "Use the adult belt. Only for a short, unexpected and necessary trip."
+    },
+    {
+     "id": 3004,
+     "key": "30:s4",
+     "text": "First insurance, then tax. And an M O T, if the car needs one.",
+     "spoken": "First insurance, then tax. And an M O T, if the car needs one."
+    },
+    {
+     "id": 3005,
+     "key": "30:s5",
+     "text": "The registered keeper. That is the name in the log book.",
+     "spoken": "The registered keeper. That is the name in the log book."
+    },
+    {
+     "id": 3006,
+     "key": "30:s6",
+     "text": "You can get a fine. And after a crash, your insurer may not pay.",
+     "spoken": "You can get a fine. And after a crash, your insurer may not pay."
+    },
+    {
+     "id": 3007,
+     "key": "30:s7",
+     "text": "Hazard lights on, engine off. Then use the emergency phone.",
+     "spoken": "Hazard lights on, engine off. Then use the emergency phone."
+    },
+    {
+     "id": 3008,
+     "key": "30:s8",
+     "text": "It can be shock. Call nine nine nine, and keep the person warm.",
+     "spoken": "It can be shock. Call nine nine nine, and keep the person warm."
+    },
+    {
+     "id": 3009,
+     "key": "30:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
   }
  ]
 }

@@ -576,3 +576,118 @@ Follow for the next topic.
 Checked with: Child seats, Construction and Use, reg. 90, The Highway Code, Towing checks. Contains public sector information licensed under the Open Government Licence v3.0. Our own practice questions, not connected to DVSA.
 
 #UKDrivingTest #TheoryTest #TowingAndChildren #LearnerDriver #HighwayCode #LearnToDrive
+
+## 26. Town driving
+
+**Title:** What limit? UK Theory Test Quiz: Town driving (8 Questions)
+
+**Caption:**
+
+No speed sign, and people all around. What do you do? Try these eight questions. How many did you get out of 8? Tell us in the comments 👇
+
+✅ Street lights, no signs: 30
+✅ Green for long? Be ready to stop
+✅ In a queue: keep side roads clear
+✅ Not seen you? Horn, ready to stop
+✅ After the turn: cancel the signal
+✅ Closed pavement: people in road
+✅ Horse in the left lane: any exit
+✅ Children near? Get out and check
+
+Follow for the next topic.
+
+Checked with: The Highway Code, Traffic lights (theorytest.org.uk). Contains public sector information licensed under the Open Government Licence v3.0. Our own practice questions, not connected to DVSA.
+
+#UKDrivingTest #TheoryTest #TownDriving #LearnerDriver #HighwayCode #LearnToDrive
+
+## 27. Signals and big roads
+
+**Title:** Read the road! UK Theory Test Quiz: Signals and big roads (8 Questions)
+
+**Caption:**
+
+Signals, numbers and lights. Do you know what they mean? Try these eight questions. How many did you get out of 8? Tell us in the comments 👇
+
+✅ Arm in a circle: going left
+✅ Brake lights: it is slowing
+✅ Dual carriageway, national: 70
+✅ Cars joining: make room
+✅ Number on black: the junction
+✅ Delays ahead? Think: another route
+✅ Red and yellow boards: big lorry
+✅ Over the line already? Keep going
+
+Follow for the next topic.
+
+Checked with: Joining a motorway (RAC), The Highway Code. Contains public sector information licensed under the Open Government Licence v3.0. Our own practice questions, not connected to DVSA.
+
+#UKDrivingTest #TheoryTest #SignalsAndBigRoads #LearnerDriver #HighwayCode #LearnToDrive
+
+## 28. See and grip
+
+**Title:** Dazzled! UK Theory Test Quiz: See and grip (8 Questions)
+
+**Caption:**
+
+Bright lights, curved mirrors and loose stones. Ready? Try these eight questions. How many did you get out of 8? Tell us in the comments 👇
+
+✅ Lights behind: anti-dazzle mirror
+✅ Curved mirror: a wider view
+✅ Bikers: lights by day to be seen
+✅ No view? Use reflections
+✅ Gravel: ABS may need more room
+✅ 4x4: more grip to pull away
+✅ Worn tyres: longer to stop
+✅ Heavy roof load: less stable
+
+Follow for the next topic.
+
+Checked with: 4x4 in winter (Beyond Driving), Blocked view (theorytest.org.uk), Braking distances (AA), Dazzle (Wheels within Wales), Door mirrors (How a Car Works), Roof load (theorytest.org.uk), The Highway Code, Worn tyres (TyreSafe). Contains public sector information licensed under the Open Government Licence v3.0. Our own practice questions, not connected to DVSA.
+
+#UKDrivingTest #TheoryTest #SeeAndGrip #LearnerDriver #HighwayCode #LearnToDrive
+
+## 29. Car care
+
+**Title:** Too much oil? UK Theory Test Quiz: Car care (8 Questions)
+
+**Caption:**
+
+Look after your car, and save money too. Try these eight questions. How many did you get out of 8? Tell us in the comments 👇
+
+✅ Too much oil can cause leaks
+✅ Old oil: council recycling site
+✅ Regular service: less fuel
+✅ Third to fifth can save fuel
+✅ Uphill: change to a lower gear
+✅ Short trips waste fuel
+✅ Electric car: no exhaust fumes
+✅ MOT: exhaust fumes are tested
+
+Follow for the next topic.
+
+Checked with: Electric cars (Defra AQEG), Engine oil (Warwickshire Council), Fuel tips (AA), Gears (Fleet News), Gears on hills (RAC), MOT manual: exhaust, Short trips (NZTA), Too much oil (Jalopnik). Contains public sector information licensed under the Open Government Licence v3.0. Our own practice questions, not connected to DVSA.
+
+#UKDrivingTest #TheoryTest #CarCare #LearnerDriver #HighwayCode #LearnToDrive
+
+## 30. Trips and papers
+
+**Title:** Ready to go? UK Theory Test Quiz: Trips and papers (8 Questions)
+
+**Caption:**
+
+Caravan, papers and an emergency. The last eight questions. Are you ready? How many did you get out of 8? Tell us in the comments 👇
+
+✅ Caravan in wind: a stabiliser
+✅ Tow ball limit: car handbook
+✅ Age 3+, emergency: adult belt
+✅ Insurance first, then tax
+✅ Tax: the registered keeper
+✅ No MOT: insurer may not pay
+✅ Tunnel: hazards on, call for help
+✅ Pale, cold, fast breath: shock
+
+Follow for the next topic.
+
+Checked with: Car tax (Ageas), Child seats, Dartford tunnel, No MOT (MoneySuperMarket), Nose weight (Caravan Club), Shock (St John Ambulance), Stabilisers (Camping Club), Who pays (DVLA). Contains public sector information licensed under the Open Government Licence v3.0. Our own practice questions, not connected to DVSA.
+
+#UKDrivingTest #TheoryTest #TripsAndPapers #LearnerDriver #HighwayCode #LearnToDrive

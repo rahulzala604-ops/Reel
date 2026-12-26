@@ -1,10 +1,10 @@
-# UK theory quiz 2: 25 episodes, 200 questions that the earlier videos do not have
+# UK theory quiz 2: 30 episodes, 240 questions that the earlier videos do not have
 
 3D animation, English voice (Voice C), 9:16, about 80 seconds each, 0 credits.
-The user sent a list of 750 theory questions (kept out of this repo). These 200 cover the points from it that projects 17 to 23 did not have yet.
+The user sent a list of 750 theory questions (kept out of this repo). These 240 cover the points from it that projects 17 to 23 did not have yet.
 All questions are in our own words, not from the DVSA question bank. Every answer was checked on the page in the Source column.
 
-Files: `episodes.py` + `episodes_b.py` + `episodes_c.py` questions and spoken lines, `sets_a.js` + `sets_b.js` + `sets_c.js` the 3D action of each question, `lib.js` helpers on top of the stage of project 22 and the quiz screen of project 19.
+Files: `episodes.py` + `episodes_b.py` + `episodes_c.py` + `episodes_d.py` questions and spoken lines, `sets_a.js` + `sets_b.js` + `sets_c.js` + `sets_d.js` the 3D action of each question, `lib.js` helpers on top of the stage of project 22 and the quiz screen of project 19.
 Build: record with `tools/voicestudio_batch.py`, then `python3 words.py N` and `bash build.sh N`. `bash qa.sh N` makes test pictures without the voice.
 
 ## 1. Seeing: CAN YOU SEE IT?
@@ -331,3 +331,68 @@ Build: record with `tools/voicestudio_batch.py`, then `python3 words.py N` and `
 | 6 | A two-year-old in your own car. | Always in a child seat | [Child seats](https://www.gov.uk/child-car-seats-the-rules/when-a-child-can-travel-without-a-car-seat) |
 | 7 | Which door should children use? | The kerb side | [Rule 102](https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102) |
 | 8 | Children in the back. Use the... | Child locks | [Rule 102](https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102) |
+
+## 26. Town driving: WHAT LIMIT?
+
+| # | Question | Answer | Source |
+|---|---|---|---|
+| 1 | Street lights in England, no speed signs. | 30 mph | [Rule 124](https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158) |
+| 2 | This light has been green for a long time. | Be ready to stop | [Traffic lights (theorytest.org.uk)](https://theorytest.org.uk/youre-approaching-traffic-lights-what-should-you-do-if-the-green-light-has-been-showing-for-some-time/) |
+| 3 | You queue in traffic beside a side road. | Leave it clear | [Rule 151](https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158) |
+| 4 | A car reverses off a drive towards you. | Horn, and be ready to stop | [Rule 112](https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158) |
+| 5 | After a turn, your indicator still flashes. | Cancel it | [Rule 103](https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158) |
+| 6 | The pavement is closed for repairs. | Expect people in the road | [Rule 206](https://www.gov.uk/guidance/the-highway-code/road-users-requiring-extra-care-204-to-225) |
+| 7 | A horse in the left lane of a roundabout. | It may go any way | [Rule 187](https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203) |
+| 8 | Children play behind your car. You reverse. | Get out and check | [Rule 202](https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203) |
+
+## 27. Signals and big roads: READ THE ROAD!
+
+| # | Question | Answer | Source |
+|---|---|---|---|
+| 1 | The driver's arm goes round and round. | Turning left | [Signals](https://www.gov.uk/guidance/the-highway-code/signals-to-other-road-users) |
+| 2 | Red lights come on in front of you. | It is braking | [Signals](https://www.gov.uk/guidance/the-highway-code/signals-to-other-road-users) |
+| 3 | Dual carriageway, national speed limit. Car? | 70 mph | [Rule 124](https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158) |
+| 4 | Cars join from the slip road on your left. | Make room if it is safe | [Joining a motorway (RAC)](https://www.rac.co.uk/drive/advice/driving-advice/middle-lane-hogging/) |
+| 5 | A motorway sign shows 25 on black. | The junction number | [Traffic signs](https://www.gov.uk/guidance/the-highway-code/traffic-signs) |
+| 6 | An electronic sign says: long delays ahead. | Think of another route | [Rule 230](https://www.gov.uk/guidance/the-highway-code/driving-in-adverse-weather-conditions-226-to-237) |
+| 7 | Red and yellow boards on the back. | A large, heavy vehicle | [Vehicle markings](https://www.gov.uk/guidance/the-highway-code/vehicle-markings) |
+| 8 | You are over the line. The amber comes on. | Keep going | [Rule 293](https://www.gov.uk/guidance/the-highway-code/road-works-level-crossings-and-tramways-288-to-307) |
+
+## 28. See and grip: DAZZLED!
+
+| # | Question | Answer | Source |
+|---|---|---|---|
+| 1 | Bright lights in your mirror at night. | Set it to anti-dazzle | [Dazzle (Wheels within Wales)](https://www.wheelswithinwales.uk/avoiding-reducing-dangerous-dazzle/) |
+| 2 | Why are many door mirrors curved? | They show a wider view | [Door mirrors (How a Car Works)](https://www.howacarworks.com/advanced-driving/using-the-mirrors) |
+| 3 | A motorbike with its lights on by day. Why? | To be seen | [Rule 86](https://www.gov.uk/guidance/the-highway-code/rules-for-motorcyclists-83-to-88) |
+| 4 | Parked cars block your view. What helps? | Shop window reflections | [Blocked view (theorytest.org.uk)](https://theorytest.org.uk/youre-waiting-to-emerge-at-a-junction-your-view-is-restricted-by-parked-vehicles-what-can-help-you-to-see-traffic-on-the-road-youre-joining/) |
+| 5 | ABS brakes on loose gravel. | May need more distance | [Braking distances (AA)](https://www.theaa.com/breakdown-cover/advice/stopping-distances) |
+| 6 | What is better with four-wheel drive? | Grip when you pull away | [4x4 in winter (Beyond Driving)](https://www.beyonddriving.co.uk/a-guide-to-driving-4x4s-in-the-winter/) |
+| 7 | Worn tyres on a wet road. You will... | Need longer to stop | [Worn tyres (TyreSafe)](https://www.tyresafe.org/about-tyresafe/latest-news/drip-drip-drop-little-april-showers-bring-a-big-risk-on-the-roads/) |
+| 8 | A heavy load on the roof. The car is... | Less stable | [Roof load (theorytest.org.uk)](https://theorytest.org.uk/how-will-a-heavy-load-on-your-roof-rack-affect-your-vehicles-handling/) |
+
+## 29. Car care: TOO MUCH OIL?
+
+| # | Question | Answer | Source |
+|---|---|---|---|
+| 1 | Too much oil in the engine can cause... | Oil leaks | [Too much oil (Jalopnik)](https://jalopnik.com/1840003/overfill-engine-oil-dangers/) |
+| 2 | Where does old engine oil go? | Council recycling site | [Engine oil (Warwickshire Council)](https://www.warwickshire.gov.uk/waste-recycling/restricted-waste/8) |
+| 3 | Regular servicing helps your car to... | Use less fuel | [Fuel tips (AA)](https://www.theaa.com/driving-advice/fuels-environment/drive-smart) |
+| 4 | Fourth gear left out: third to fifth. | It can save fuel | [Gears (Fleet News)](https://www.fleetnews.co.uk/fleet-management/simple-steps-to-cutting-your-fuel-consumption/41294) |
+| 5 | Uphill, your car slows down. What helps? | A lower gear | [Gears on hills (RAC)](https://www.rac.co.uk/drive/advice/learning-to-drive/how-to-drive-a-manual/) |
+| 6 | Four very short car trips every day... | Waste fuel | [Short trips (NZTA)](https://nzta.govt.nz/vehicles/choosing-the-right-vehicle/fuel-efficient-driving) |
+| 7 | What comes out of an electric car's exhaust? | Nothing: it has none | [Electric cars (Defra AQEG)](https://uk-air.defra.gov.uk/research/aqeg/zero-emission-vehicles) |
+| 8 | In the MOT, the garage also tests... | The exhaust fumes | [MOT manual: exhaust](https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/8-nuisance) |
+
+## 30. Trips and papers: READY TO GO?
+
+| # | Question | Answer | Source |
+|---|---|---|---|
+| 1 | Wind pushes your caravan. What helps? | A stabiliser | [Stabilisers (Camping Club)](https://www.campingandcaravanningclub.co.uk/advice/equipment/towing-safe-for-the-road) |
+| 2 | How much weight may push on the tow ball? | Look in the car handbook | [Nose weight (Caravan Club)](https://www.caravanclub.co.uk/advice-and-training/technical-advice/noseweights) |
+| 3 | Emergency trip, no child seat. Age five. | Use the adult belt | [Child seats](https://www.gov.uk/child-car-seats-the-rules/when-a-child-can-travel-without-a-car-seat) |
+| 4 | What do you need before you tax a car? | Insurance | [Car tax (Ageas)](https://www.ageas.co.uk/solved/your-car/everything-you-need-to-know-about-car-tax/) |
+| 5 | Who must tax a car? | The registered keeper | [Who pays (DVLA)](https://insidedvla.blog.gov.uk/2023/03/28/5-myth-busting-facts-about-taxing-your-vehicle) |
+| 6 | You drive with no MOT. What can happen? | Insurer may not pay | [No MOT (MoneySuperMarket)](https://www.moneysupermarket.com/car-insurance/insurance-without-mot/) |
+| 7 | Your car breaks down in a tunnel. | Hazards on, call for help | [Dartford tunnel](https://www.connectplusm25.co.uk/wp-content/uploads/2020/02/S160265_Dartford_Tunnel_Safety_Poster_-_Update.pdf) |
+| 8 | A crash. Pale, cold skin, fast breathing. | Shock | [Shock (St John Ambulance)](https://www.sja.org.uk/first-aid-advice/shock/) |

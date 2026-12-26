@@ -1,5 +1,5 @@
 """UK theory quiz, part 2: the topics and facts projects 17-23 did not cover yet. `python3 episodes.py` writes script_en.json.
-Every question is written by us (not from the DVSA question bank). src = Highway Code rule or annex, or a key of LINKS. The 3D action of each question is in sets_a.js, sets_b.js and sets_c.js under the same key."""
+Every question is written by us (not from the DVSA question bank). src = Highway Code rule or annex, or a key of LINKS. The 3D action of each question is in sets_a.js to sets_d.js under the same key."""
 import json
 G = "https://www.gov.uk/"; MOT = G + "guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/"
 LINKS = {"Eyesight rules": G + "driving-eyesight-rules", "Drink-drive penalties": G + "drink-driving-penalties", "Fuel tips (DfT)": G + "government/news/save-money-on-your-holiday-driving", "Hazardous waste": G + "hazardous-waste-disposal",
@@ -97,10 +97,17 @@ def lines(n):
     e = EP[n]; return [("intro", e["intro"])] + [(f"s{i+1}", s["say"]) for i, s in enumerate(e["signs"])] + [("outro", OUTRO)]
 if True:  # episodes 10 to 25 live in two more files
     import sys; sys.modules.setdefault("episodes", sys.modules[__name__])
-    from episodes_b import EP as B; from episodes_c import EP as C; EP.update(B); EP.update(C)
+    from episodes_b import EP as B; from episodes_c import EP as C; from episodes_d import EP as D4; EP.update(B); EP.update(C); EP.update(D4)
 LINKS["Baby CPR (Resus Council UK)"] = "https://www.resus.org.uk/about-us/news-and-events/rcuk-updates-baby-and-child-cpr-book-reflect-major-2025-guideline-changes"; LINKS["Signals"] = "https://www.gov.uk/guidance/the-highway-code/signals-to-other-road-users"; LINKS["Traffic signs"] = "https://www.gov.uk/guidance/the-highway-code/traffic-signs"
+LINKS.update({"Traffic lights (theorytest.org.uk)": "https://theorytest.org.uk/youre-approaching-traffic-lights-what-should-you-do-if-the-green-light-has-been-showing-for-some-time/", "Joining a motorway (RAC)": "https://www.rac.co.uk/drive/advice/driving-advice/middle-lane-hogging/",
+ "Vehicle markings": "https://www.gov.uk/guidance/the-highway-code/vehicle-markings", "Dazzle (Wheels within Wales)": "https://www.wheelswithinwales.uk/avoiding-reducing-dangerous-dazzle/", "Door mirrors (How a Car Works)": "https://www.howacarworks.com/advanced-driving/using-the-mirrors",
+ "Blocked view (theorytest.org.uk)": "https://theorytest.org.uk/youre-waiting-to-emerge-at-a-junction-your-view-is-restricted-by-parked-vehicles-what-can-help-you-to-see-traffic-on-the-road-youre-joining/", "Braking distances (AA)": "https://www.theaa.com/breakdown-cover/advice/stopping-distances", "4x4 in winter (Beyond Driving)": "https://www.beyonddriving.co.uk/a-guide-to-driving-4x4s-in-the-winter/",
+ "Roof load (theorytest.org.uk)": "https://theorytest.org.uk/how-will-a-heavy-load-on-your-roof-rack-affect-your-vehicles-handling/", "Too much oil (Jalopnik)": "https://jalopnik.com/1840003/overfill-engine-oil-dangers/", "Engine oil (Warwickshire Council)": "https://www.warwickshire.gov.uk/waste-recycling/restricted-waste/8",
+ "Fuel tips (AA)": "https://www.theaa.com/driving-advice/fuels-environment/drive-smart", "Gears (Fleet News)": "https://www.fleetnews.co.uk/fleet-management/simple-steps-to-cutting-your-fuel-consumption/41294", "Electric cars (Defra AQEG)": "https://uk-air.defra.gov.uk/research/aqeg/zero-emission-vehicles", "Gears on hills (RAC)": "https://www.rac.co.uk/drive/advice/learning-to-drive/how-to-drive-a-manual/", "Short trips (NZTA)": "https://nzta.govt.nz/vehicles/choosing-the-right-vehicle/fuel-efficient-driving", "Worn tyres (TyreSafe)": "https://www.tyresafe.org/about-tyresafe/latest-news/drip-drip-drop-little-april-showers-bring-a-big-risk-on-the-roads/", "MOT manual: exhaust": MOT + "8-nuisance",
+ "Stabilisers (Camping Club)": "https://www.campingandcaravanningclub.co.uk/advice/equipment/towing-safe-for-the-road", "Nose weight (Caravan Club)": "https://www.caravanclub.co.uk/advice-and-training/technical-advice/noseweights", "Car tax (Ageas)": "https://www.ageas.co.uk/solved/your-car/everything-you-need-to-know-about-car-tax/",
+ "Who pays (DVLA)": "https://insidedvla.blog.gov.uk/2023/03/28/5-myth-busting-facts-about-taxing-your-vehicle", "No MOT (MoneySuperMarket)": "https://www.moneysupermarket.com/car-insurance/insurance-without-mot/", "Shock (St John Ambulance)": "https://www.sja.org.uk/first-aid-advice/shock/"})
 if __name__ == "__main__":
-    keys = [q["key"] for e in EP.values() for q in e["signs"]]; assert len(set(keys)) == len(keys) == 200, len(keys)
+    keys = [q["key"] for e in EP.values() for q in e["signs"]]; assert len(set(keys)) == len(keys) == 240, len(keys)
     for n, e in EP.items():
         assert len(e["signs"]) == 8
         for s in e["signs"]:
