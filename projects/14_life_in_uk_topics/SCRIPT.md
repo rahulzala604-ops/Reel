@@ -70,7 +70,7 @@ In `b` (picture beats): `c` = caption number where it appears, `o` = where it le
 
 ## Where the finished videos are
 
-`final/` is git-ignored, so the videos are not in this repo. All 33 finished videos (projects 11 to 14: 23 long, 10 short), their thumbnails and the YouTube titles and descriptions are kept in the owner's Claude account on three private pages: "Life in the UK videos 1 se 8", "9 se 15" (also the 10 shorts) and "16 se 23". Each long video is stored as 4 playable parts; the page joins them into the original file on download, with no re-encoding.
+`final/` is git-ignored, so the videos are not in this repo. All 40 finished videos (projects 11 to 14: 30 long, 10 short), their thumbnails and the YouTube titles and descriptions are kept in the owner's Claude account on four private pages: "Life in the UK videos 1 se 8", "9 se 15" (also the 10 shorts), "16 se 23" and "24 se 30". Each long video is stored as 4 playable parts; the page joins them into the original file on download, with no re-encoding.
 
 ## Credits
 
