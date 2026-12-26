@@ -1,0 +1,1096 @@
+{
+ "id": "industry_empire_long",
+ "wide": true,
+ "title": "INDUSTRY & EMPIRE",
+ "thumb": "EMPIRE",
+ "sub": "12 questions, 1770 to 1907",
+ "icons": [
+  "factory",
+  "ship",
+  "globe-showing-asia-australia",
+  "thread",
+  "sports-medal",
+  "locomotive"
+ ],
+ "key": -1,
+ "bpm": 110,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, what is an EMPIRE? / Is it a CINEMA?",
+  "Ha! Not THIS one! / Ships, factories, / WIGS and CURRY. / Good things, / and very SAD things. / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "Uncle, I want a CURRY / from {1810|eighteen ten}!",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / It will be a bit COLD, Raju!"
+ ],
+ "outro": [
+  "I know the EMPIRE now, / and I'm HUNGRY!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / MODERN HISTORY. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "1770",
+   "rc": "Captain Cook",
+   "ask": "{Question 1|Question one}. / In {1770|seventeen seventy}, / Captain JAMES COOK / made a map of a COAST, / far, far away. / Which COUNTRY was it?",
+   "card": "Which coast did Captain Cook map?",
+   "o": [
+    "Canada",
+    "India",
+    "Australia",
+    "Egypt"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "It was AUSTRALIA!",
+   "why": "Correct! He sailed / in a ship / called the ENDEAVOUR. / He mapped the EAST coast / of AUSTRALIA, / and claimed it / for BRITAIN. / But people already / LIVED there, / the ABORIGINAL people, / for many THOUSANDS of years!",
+   "trick": "1770 = Captain Cook = Australia",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "cookC"
+    },
+    {
+     "c": 0,
+     "l": "Captain Cook",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 520,
+     "s": 1.05,
+     "o": 3,
+     "p": "galleon"
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 500,
+     "s": 310,
+     "i": "globe-showing-asia-australia",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 930,
+     "y": 640,
+     "s": 150,
+     "i": "kangaroo",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "East coast, 1770",
+     "x": 720,
+     "y": 750,
+     "w": 444,
+     "f": "RED",
+     "sz": 44
+    }
+   ]
+  },
+  {
+   "yr": "Arkwright",
+   "rc": "cotton mills",
+   "ask": "{Question 2|Question two}. / Richard ARKWRIGHT was / a king of COTTON factories. / What was his FIRST job?",
+   "card": "What was Arkwright's first job?",
+   "o": [
+    "Barber",
+    "Baker",
+    "Pilot",
+    "Doctor"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "Was he a BAKER?",
+   "why": "Cotton BREAD? No, thank you! / He was a BARBER, / and he made WIGS. / Then he used / new MACHINES / to make cotton THREAD. / In {1771|seventeen seventy-one}, / he built a MILL / at CROMFORD, / with machines / that ran on WATER power.",
+   "trick": "Arkwright = barber, then cotton mills",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "baguette-bread",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "arkw"
+    },
+    {
+     "c": 1,
+     "l": "Arkwright",
+     "x": 300,
+     "y": 750,
+     "w": 297,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 510,
+     "s": 1.3,
+     "o": 3,
+     "p": "wigst"
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 6,
+     "i": "thread",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 750,
+     "y": 520,
+     "s": 1.35,
+     "p": "mill"
+    },
+    {
+     "c": 8,
+     "l": "Cromford, 1771",
+     "x": 740,
+     "y": 750,
+     "w": 397,
+     "f": "RED",
+     "sz": 44
+    }
+   ]
+  },
+  {
+   "yr": "1776",
+   "rc": "13 colonies",
+   "ask": "{Question 3|Question three}. / In {1776|seventeen seventy-six}, / {13|thirteen} colonies / LEFT the British Empire. / Which COUNTRY did they make?",
+   "card": "The 13 colonies became...?",
+   "o": [
+    "Brazil",
+    "Canada",
+    "Mexico",
+    "The USA"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "The {USA|U.S.A.}!",
+   "why": "Yes! They had to pay TAX / to BRITAIN, / but they had no VOTE / in Parliament. / They said, / no TAX, / without a VOICE! / On the fourth of JULY, / {1776|seventeen seventy-six}, / they said, we are FREE! / In {1783|seventeen eighty-three}, / Britain AGREED.",
+   "trick": "4 July 1776 = American independence",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 260,
+     "o": 8,
+     "i": "money-bag",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "TAX",
+     "x": 300,
+     "y": 750,
+     "w": 161,
+     "f": "RED",
+     "sz": 60,
+     "o": 8
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 260,
+     "o": 8,
+     "i": "ballot-box-with-ballot",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 1.2,
+     "o": 8,
+     "p": "cross"
+    },
+    {
+     "c": 2,
+     "l": "No vote",
+     "x": 760,
+     "y": 750,
+     "w": 245,
+     "f": "INK",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 300,
+     "y": 480,
+     "s": 2,
+     "p": "flagUS"
+    },
+    {
+     "c": 8,
+     "l": "4 July 1776",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "i": "fireworks",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "1783: Yes, OK!",
+     "x": 760,
+     "y": 750,
+     "w": 397,
+     "f": "GRN",
+     "sz": 44
+    }
+   ]
+  },
+  {
+   "yr": "Clearances",
+   "rc": "Scotland, sheep",
+   "ask": "{Question 4|Question four}. / In the HIGHLANDS of Scotland, / many families were / pushed OFF their land. / What came in their PLACE?",
+   "card": "What replaced Highland families?",
+   "o": [
+    "Robots",
+    "Hotels",
+    "Sheep",
+    "Elephants"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "I think it was SHEEP!",
+   "why": "Sadly, YES. / LANDLORDS could make / more MONEY from sheep. / Thousands of families / LOST their homes. / Some went to the COAST. / Many went by SHIP / to CANADA / and AMERICA. / We call this time / the Highland CLEARANCES.",
+   "trick": "Highland Clearances = sheep came in",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 1.1,
+     "p": "wools"
+    },
+    {
+     "c": 0,
+     "l": "Sheep in...",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 500,
+     "s": 260,
+     "o": 3,
+     "i": "money-bag",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 680,
+     "y": 530,
+     "s": 0.9,
+     "o": 6,
+     "p": "highl"
+    },
+    {
+     "c": 3.3,
+     "x": 870,
+     "y": 530,
+     "s": 0.9,
+     "o": 6,
+     "p": "servant"
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "i": "ship",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "...families out",
+     "x": 760,
+     "y": 750,
+     "w": 453,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1810",
+   "rc": "curry in London",
+   "ask": "{Question 5|Question five}. / In {1810|eighteen ten}, / Sake Dean {MAHOMED|Muh-ho-med} / opened something NEW / in LONDON. / What was it?",
+   "card": "What did Sake Dean Mahomed open?",
+   "o": [
+    "A school",
+    "A zoo",
+    "A cinema",
+    "Indian restaurant"
+   ],
+   "c": 3,
+   "p": 2,
+   "say": "A CINEMA?",
+   "why": "No films in {1810|eighteen ten}, Raju! / It was the first / INDIAN RESTAURANT / in Britain! / He came from INDIA. / His place was called / the Hindoostane COFFEE House. / It CLOSED quite soon. / But today, / CURRY is a big favourite / all over the {UK|U.K.}!",
+   "trick": "1810 = first Indian restaurant",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "film-projector",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "mahomed"
+    },
+    {
+     "c": 1,
+     "l": "S. D. Mahomed",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "o": 5,
+     "i": "curry-rice",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 8,
+     "i": "teacup-without-handle",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "London, 1810",
+     "x": 760,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 9,
+     "x": 680,
+     "y": 500,
+     "s": 230,
+     "i": "curry-rice",
+     "m": "bob"
+    },
+    {
+     "c": 9.3,
+     "x": 890,
+     "y": 500,
+     "s": 170,
+     "i": "red-heart",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "l": "Yum!",
+     "x": 770,
+     "y": 750,
+     "w": 168,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1832",
+   "rc": "Reform Act",
+   "ask": "{Question 6|Question six}. / Old SARUM was / an EMPTY hill. / But how many {MPs|em peas} / did it send to Parliament?",
+   "card": "How many MPs did empty Old Sarum have?",
+   "o": [
+    "None",
+    "2",
+    "10",
+    "100"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "NONE! It's EMPTY!",
+   "why": "You would THINK so! / But it had TWO {MPs|em peas}! / Only a few people / could VOTE there. / And big new CITIES, / like MANCHESTER, / had NONE! / In {1832|eighteen thirty-two}, / the great REFORM Act / fixed MANY of these. / Bye bye, empty hill!",
+   "trick": "1832 = Reform Act = fairer seats",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 510,
+     "s": 1.05,
+     "p": "mound"
+    },
+    {
+     "c": 1,
+     "l": "Old Sarum: 2 MPs",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 42
+    },
+    {
+     "c": 4,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "o": 7,
+     "i": "factory",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "Manchester: 0",
+     "x": 750,
+     "y": 750,
+     "w": 373,
+     "f": "BLU",
+     "sz": 44,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Reform Act 1832",
+     "x": 750,
+     "y": 750,
+     "w": 404,
+     "f": "GRN",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "1838",
+   "rc": "the Chartists",
+   "ask": "{Question 7|Question seven}. / In {1838|eighteen thirty-eight}, / the CHARTISTS had / a list of SIX demands. / What was the BIG one?",
+   "card": "What did the Chartists want most?",
+   "o": [
+    "Votes for all men",
+    "Free beer",
+    "More rain",
+    "No school"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "VOTES for all MEN!",
+   "why": "Well done! / At that time, / most WORKING men / could NOT vote. / The Chartists wanted / a vote for every man / over {21|twenty-one}. / And a SECRET ballot. / Parliament said NO. / But LATER, / nearly all of their ideas / became LAW!",
+   "trick": "1838 = Chartists = 6 demands",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 1.4,
+     "o": 2,
+     "p": "banner6"
+    },
+    {
+     "c": 2,
+     "x": 240,
+     "y": 530,
+     "s": 0.95,
+     "p": "manT"
+    },
+    {
+     "c": 2.3,
+     "x": 430,
+     "y": 530,
+     "s": 1.05,
+     "p": "manB"
+    },
+    {
+     "c": 3,
+     "l": "No vote!",
+     "x": 330,
+     "y": 750,
+     "w": 271,
+     "f": "RED",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 8,
+     "i": "ballot-box-with-ballot",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "Over 21",
+     "x": 760,
+     "y": 750,
+     "w": 245,
+     "f": "BLU",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 490,
+     "s": 1.15,
+     "p": "banner6"
+    },
+    {
+     "c": 11,
+     "l": "Ideas became law",
+     "x": 740,
+     "y": 750,
+     "w": 427,
+     "f": "GRN",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "1845",
+   "rc": "Irish Famine",
+   "ask": "{Question 8|Question eight}. / In {1845|eighteen forty-five}, / a terrible FAMINE / began in IRELAND. / Which FOOD failed?",
+   "card": "Which crop failed in Ireland in 1845?",
+   "o": [
+    "Bananas",
+    "Rice",
+    "Potatoes",
+    "Cheese"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "It was the POTATOES.",
+   "why": "Yes. A DISEASE killed / the POTATO plants. / Many poor families / had almost / NOTHING else to eat. / About a MILLION people / DIED. / Another million, or MORE, / left IRELAND, / for AMERICA and Britain. / It is a very SAD story.",
+   "trick": "1845 = Irish Famine = potatoes",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 500,
+     "s": 280,
+     "i": "potato",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 500,
+     "s": 1.1,
+     "o": 5,
+     "p": "cross"
+    },
+    {
+     "c": 2,
+     "l": "Ireland, 1845",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 7,
+     "i": "candle",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 500,
+     "s": 310,
+     "i": "ship",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Over 1 million left",
+     "x": 740,
+     "y": 750,
+     "w": 474,
+     "f": "RED",
+     "sz": 40
+    }
+   ]
+  },
+  {
+   "yr": "1856",
+   "rc": "Victoria Cross",
+   "ask": "{Question 9|Question nine}. / Queen VICTORIA made / a new MEDAL in {1856|eighteen fifty-six}. / What is it FOR?",
+   "card": "What is the Victoria Cross for?",
+   "o": [
+    "Good cooking",
+    "Great bravery",
+    "Long sleep",
+    "Fast running"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "Good COOKING?",
+   "why": "Your curry is NICE, / but not THAT nice! / The VICTORIA CROSS / is for great BRAVERY / in WAR. / It began after / the CRIMEAN War. / On the medal / are TWO words, / FOR VALOUR. / It's the HIGHEST / British medal for courage.",
+   "trick": "VC = highest medal for bravery",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 2,
+     "i": "cook",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 280,
+     "y": 560,
+     "s": 1.1,
+     "p": "vic"
+    },
+    {
+     "c": 2,
+     "l": "Queen Victoria",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2.4,
+     "x": 760,
+     "y": 500,
+     "s": 1.35,
+     "p": "vc"
+    },
+    {
+     "c": 9,
+     "l": "For Valour",
+     "x": 760,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Brunel",
+   "rc": "bridges, railways",
+   "ask": "{Question 10|Question ten}. / BRUNEL was / a great ENGINEER. / What did he build / across a VALLEY in BRISTOL?",
+   "card": "What did Brunel design in Bristol?",
+   "o": [
+    "A big slide",
+    "A castle",
+    "A pyramid",
+    "A suspension bridge"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "A BRIDGE!",
+   "why": "Yes! The CLIFTON / Suspension Bridge. / He also built / the Great Western RAILWAY, / from LONDON to BRISTOL. / Sadly, he DIED in {1859|eighteen fifty-nine}. / His friends / FINISHED the bridge, / in {1864|eighteen sixty-four}. / And it's still OPEN today!",
+   "trick": "Brunel = bridge + railway",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 1.05,
+     "o": 2,
+     "p": "clifton"
+    },
+    {
+     "c": 1,
+     "l": "Clifton Bridge",
+     "x": 540,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48,
+     "o": 2
+    },
+    {
+     "c": 2,
+     "x": 270,
+     "y": 570,
+     "s": 1.1,
+     "p": "brunel"
+    },
+    {
+     "c": 2,
+     "l": "Brunel",
+     "x": 290,
+     "y": 750,
+     "w": 220,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "o": 6,
+     "i": "locomotive",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "London - Bristol",
+     "x": 740,
+     "y": 750,
+     "w": 427,
+     "f": "GRN",
+     "sz": 42,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 740,
+     "y": 500,
+     "s": 0.6,
+     "p": "clifton"
+    },
+    {
+     "c": 8,
+     "l": "Opened 1864",
+     "x": 740,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Kipling",
+   "rc": "The Jungle Book",
+   "ask": "{Question 11|Question eleven}. / KIPLING wrote / The JUNGLE Book. / In which COUNTRY / was he BORN?",
+   "card": "Where was Rudyard Kipling born?",
+   "o": [
+    "India",
+    "Scotland",
+    "Kenya",
+    "China"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "In CHINA?",
+   "why": "Nearly the right CONTINENT! / He was born in INDIA, / in {BOMBAY|Bom-bay}, / now called MUMBAI. / Remember MOWGLI, / and the TIGER? / In {1907|nineteen oh seven}, / he won / the NOBEL PRIZE. / He was the FIRST winner / who wrote in ENGLISH!",
+   "trick": "Kipling = India, The Jungle Book",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "kipling"
+    },
+    {
+     "c": 0,
+     "l": "Rudyard Kipling",
+     "x": 300,
+     "y": 750,
+     "w": 453,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 480,
+     "s": 1.9,
+     "o": 4,
+     "p": "flagIN"
+    },
+    {
+     "c": 3,
+     "l": "Mumbai",
+     "x": 760,
+     "y": 750,
+     "w": 220,
+     "f": "RED",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 5,
+     "x": 680,
+     "y": 500,
+     "s": 210,
+     "o": 8,
+     "i": "tiger-face",
+     "m": "bob"
+    },
+    {
+     "c": 5.3,
+     "x": 880,
+     "y": 500,
+     "s": 200,
+     "o": 8,
+     "i": "wolf",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "The Jungle Book",
+     "x": 770,
+     "y": 750,
+     "w": 404,
+     "f": "GRN",
+     "sz": 42,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 500,
+     "s": 280,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Nobel, 1907",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1899",
+   "rc": "Boer War",
+   "ask": "Last question. / The BOER War began / in {1899|eighteen ninety-nine}. / In which COUNTRY / was it?",
+   "card": "Where was the Boer War?",
+   "o": [
+    "South Korea",
+    "South Africa",
+    "South Pole",
+    "South London"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "In South AFRICA!",
+   "why": "Correct! And not / in South LONDON! / The BOERS were / mostly DUTCH farmers. / They fought / the British EMPIRE, / until {1902|nineteen oh two}. / Many people DIED, / also from DISEASE. / People in Britain / began to ASK, / is the Empire RIGHT?",
+   "trick": "1899 to 1902 = Boer War, S. Africa",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "boer"
+    },
+    {
+     "c": 2,
+     "l": "Boer farmer",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 530,
+     "s": 1.05,
+     "o": 10,
+     "p": "soldiers"
+    },
+    {
+     "c": 6,
+     "l": "1899 - 1902",
+     "x": 760,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 680,
+     "y": 500,
+     "s": 230,
+     "i": "newspaper",
+     "m": "bob"
+    },
+    {
+     "c": 11,
+     "x": 890,
+     "y": 500,
+     "s": 200,
+     "i": "question-mark",
+     "m": "bob"
+    }
+   ]
+  }
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "A captain on a very LONG trip!",
+   "It's Captain COOK!",
+   "ship",
+   "Long trip"
+  ],
+  [
+   "From WIGS to cotton!",
+   "It's Richard {ARKWRIGHT|Ark-right}!",
+   "thread",
+   "Wigs, cotton"
+  ],
+  [
+   "The fourth of JULY, {1776|seventeen seventy-six}!",
+   "American INDEPENDENCE!",
+   "scroll",
+   "4 July 1776"
+  ],
+  [
+   "The first Indian RESTAURANT!",
+   "Sake Dean {MAHOMED|Muh-ho-med}!",
+   "curry-rice",
+   "First curry"
+  ],
+  [
+   "The year {1832|eighteen thirty-two}!",
+   "The great REFORM Act!",
+   "ballot-box-with-ballot",
+   "1832"
+  ],
+  [
+   "SIX demands on a paper!",
+   "The CHARTISTS!",
+   "megaphone",
+   "6 demands"
+  ],
+  [
+   "A medal, for {VALOUR|valor}!",
+   "The VICTORIA Cross!",
+   "sports-medal",
+   "For Valour"
+  ],
+  [
+   "He wrote The JUNGLE Book!",
+   "Rudyard KIPLING!",
+   "tiger",
+   "Jungle Book"
+  ]
+ ]
+}

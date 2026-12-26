@@ -1,0 +1,1212 @@
+{
+ "id": "parliament2_long",
+ "wide": true,
+ "title": "PARLIAMENT: PART 2",
+ "thumb": "PARLIAMENT 2",
+ "sub": "12 more questions about power",
+ "icons": [
+  "classical-building",
+  "door",
+  "megaphone",
+  "ballot-box-with-ballot",
+  "balance-scale",
+  "open-book"
+ ],
+ "key": 1,
+ "bpm": 108,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "ORDER! ORDER! / I'm the SPEAKER now!",
+  "Sit DOWN, Raju! / Today, a SLAMMED door, / WHIPS, / and a YOUTH court. / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "I VOTE for / a longer BREAK!",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / The law is PASSED!"
+ ],
+ "outro": [
+  "Uncle, one day / I will be {PM|P.M.}!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / SPORT, PLACES and INVENTIONS. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "Life peers",
+   "rc": "House of Lords",
+   "ask": "{Question 1|Question one}. / In the House of LORDS, / there are LIFE PEERS. / How LONG / do they stay a peer?",
+   "card": "How long is a life peer a peer?",
+   "o": [
+    "Until lunch",
+    "One week",
+    "5 years",
+    "For life"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "For LIFE! / It's in the NAME!",
+   "why": "Clever BOY! / But their CHILDREN / do NOT get the title. / The KING appoints them, / when the {PM|P.M.} ASKS. / OLD books talk about / HEREDITARY peers. / They got the seat / from their FAMILY. / A new law / ENDED that, / in {2026|twenty twenty-six}.",
+   "trick": "Life peer = for life, not inherited",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "lord"
+    },
+    {
+     "c": 0,
+     "l": "A life peer",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 500,
+     "s": 250,
+     "o": 3,
+     "i": "child",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 1.1,
+     "o": 3,
+     "p": "cross"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "o": 5,
+     "p": "charles3"
+    },
+    {
+     "c": 3,
+     "l": "The King",
+     "x": 770,
+     "y": 750,
+     "w": 271,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 9,
+     "i": "open-book",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "Old book",
+     "x": 760,
+     "y": 750,
+     "w": 271,
+     "f": "INK",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "New law, 2026",
+     "x": 760,
+     "y": 750,
+     "w": 373,
+     "f": "GRN",
+     "sz": 44
+    }
+   ]
+  },
+  {
+   "yr": "Black Rod",
+   "rc": "3 knocks",
+   "ask": "{Question 2|Question two}. / BLACK ROD walks / to the House of COMMONS. / What do the {MPs|em peas} do?",
+   "card": "What do MPs do when Black Rod comes?",
+   "o": [
+    "Shut the door",
+    "Sing a song",
+    "Give flowers",
+    "Hide"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "They give FLOWERS!",
+   "why": "They SLAM the door! / BANG! / Right in the FACE! / Then Black Rod knocks / THREE times. / It shows / the Commons is FREE, / and does not OBEY / the KING. / Then they open the door, / walk to the LORDS, / and hear the KING'S SPEECH.",
+   "trick": "Black Rod = door shut, 3 knocks",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "blackrod"
+    },
+    {
+     "c": 1,
+     "l": "Black Rod",
+     "x": 300,
+     "y": 750,
+     "w": 297,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 0,
+     "x": 760,
+     "y": 500,
+     "s": 330,
+     "o": 9,
+     "i": "door",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "BANG!",
+     "x": 760,
+     "y": 750,
+     "w": 237,
+     "f": "RED",
+     "sz": 64,
+     "o": 3
+    },
+    {
+     "c": 4,
+     "l": "Knock x 3",
+     "x": 760,
+     "y": 750,
+     "w": 297,
+     "f": "RED",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles3"
+    },
+    {
+     "c": 11,
+     "l": "King's Speech",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Hansard",
+   "rc": "every word",
+   "ask": "{Question 3|Question three}. / What is HANSARD?",
+   "card": "What is Hansard?",
+   "o": [
+    "A football team",
+    "A sandwich",
+    "A record of debates",
+    "A policeman"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "A SANDWICH! / With HAM!",
+   "why": "HAM-sard? No, Raju! / Hansard is a RECORD / of what is SAID / in PARLIAMENT. / Every DEBATE, / every VOTE. / You can READ it, / FREE, / on the INTERNET. / So {MPs|em peas} cannot say, / I NEVER said that!",
+   "trick": "Hansard = record of debates",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 290,
+     "o": 1,
+     "i": "sandwich",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 300,
+     "y": 500,
+     "s": 310,
+     "i": "open-book",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Hansard",
+     "x": 300,
+     "y": 750,
+     "w": 245,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 250,
+     "o": 6,
+     "i": "speaking-head",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "i": "laptop",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Free to read",
+     "x": 760,
+     "y": 750,
+     "w": 375,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1 seat",
+   "rc": "by-election",
+   "ask": "{Question 4|Question four}. / An {MP|M.P.} DIES, / or leaves the job. / What happens NEXT?",
+   "card": "An MP leaves. What happens?",
+   "o": [
+    "A party",
+    "A by-election",
+    "Nothing",
+    "The seat is sold"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "A BY-election!",
+   "why": "Correct! NOT a / BYE BYE election! / Only that ONE area votes. / They choose / a NEW {MP|M.P.}. / Every other {MP|M.P.} / stays in their SEAT. / A GENERAL election / is for ALL {650|six hundred and fifty}. / A BY-election / is for ONE.",
+   "trick": "By-election = one new MP",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 260,
+     "o": 2,
+     "i": "waving-hand",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 300,
+     "y": 500,
+     "s": 300,
+     "i": "ballot-box-with-ballot",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "1 area votes",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "o": 7,
+     "p": "pm"
+    },
+    {
+     "c": 4,
+     "l": "1 new MP",
+     "x": 770,
+     "y": 750,
+     "w": 271,
+     "f": "GRN",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "General: 650 seats",
+     "x": 740,
+     "y": 460,
+     "w": 472,
+     "f": "INK",
+     "sz": 42
+    },
+    {
+     "c": 9,
+     "l": "By-election: 1 seat",
+     "x": 740,
+     "y": 580,
+     "w": 495,
+     "f": "RED",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "PMQs",
+   "rc": "Wednesday noon",
+   "ask": "{Question 5|Question five}. / Every WEDNESDAY / at NOON, / {MPs|em peas} ask / the PRIME MINISTER questions. / Is it QUIET?",
+   "card": "What is Prime Minister's Questions like?",
+   "o": [
+    "Very noisy",
+    "Silent",
+    "A picnic",
+    "A dance"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "It's very NOISY!",
+   "why": "Like your SCHOOL! / The {PM|P.M.} must ANSWER, / for half an HOUR. / The leader of / the OPPOSITION / gets SIX questions. / That is the leader / of the SECOND biggest party. / They sit / FACE to FACE. / You can watch it on {TV|T.V.}!",
+   "trick": "PMQs = Wednesday, 12 noon",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 260,
+     "o": 1,
+     "i": "twelve-oclock",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 270,
+     "y": 530,
+     "s": 1.1,
+     "p": "pm"
+    },
+    {
+     "c": 1,
+     "l": "The PM",
+     "x": 290,
+     "y": 750,
+     "w": 220,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "x": 790,
+     "y": 530,
+     "s": 1.1,
+     "p": "ladyR"
+    },
+    {
+     "c": 4,
+     "l": "The Opposition",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "x": 535,
+     "y": 440,
+     "s": 170,
+     "o": 9,
+     "i": "speaking-head",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "6 questions",
+     "x": 535,
+     "y": 560,
+     "w": 290,
+     "f": "INK",
+     "sz": 38,
+     "o": 9
+    },
+    {
+     "c": 10,
+     "x": 535,
+     "y": 440,
+     "s": 190,
+     "i": "television",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Whips",
+   "rc": "party discipline",
+   "ask": "{Question 6|Question six}. / In each PARTY, / some {MPs|em peas} are called WHIPS. / What is their JOB?",
+   "card": "What do party whips do?",
+   "o": [
+    "Serve tea",
+    "Whip cream",
+    "Ride horses",
+    "Get MPs to vote"
+   ],
+   "c": 3,
+   "p": 1,
+   "say": "They whip CREAM!",
+   "why": "Yum! But NO. / They make sure / their {MPs|em peas} come, / and VOTE / with the party. / They send a LETTER. / THREE lines / under a vote / means, you MUST come! / The word WHIP / comes from HUNTING, / and the man / with the DOGS.",
+   "trick": "Whips = make MPs vote together",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 290,
+     "o": 1,
+     "i": "shortcake",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "manT"
+    },
+    {
+     "c": 1,
+     "l": "A whip",
+     "x": 300,
+     "y": 750,
+     "w": 220,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 490,
+     "s": 1.25,
+     "o": 9,
+     "p": "line3"
+    },
+    {
+     "c": 6,
+     "l": "3 lines = come!",
+     "x": 750,
+     "y": 750,
+     "w": 420,
+     "f": "RED",
+     "sz": 44,
+     "o": 9
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 500,
+     "s": 270,
+     "o": 5,
+     "i": "ballot-box-with-ballot",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "dog-face",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Neutral",
+   "rc": "civil servants",
+   "ask": "{Question 7|Question seven}. / CIVIL SERVANTS work / for the GOVERNMENT. / Which PARTY / must they SUPPORT?",
+   "card": "Which party do civil servants support?",
+   "o": [
+    "The King's",
+    "The biggest",
+    "None at work",
+    "The oldest"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "The BIGGEST party?",
+   "why": "NO party, at work! / They must be NEUTRAL. / Governments CHANGE, / but civil servants STAY. / They give advice, / and help to make / the PLANS work. / Their values are / INTEGRITY, HONESTY, / OBJECTIVITY / and IMPARTIALITY. / Try to say THAT fast!",
+   "trick": "Civil servants = politically neutral",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 530,
+     "s": 1.05,
+     "p": "people3"
+    },
+    {
+     "c": 0,
+     "l": "Civil servants",
+     "x": 300,
+     "y": 750,
+     "w": 397,
+     "f": "BLU",
+     "sz": 44
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 7,
+     "i": "balance-scale",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Neutral",
+     "x": 760,
+     "y": 750,
+     "w": 245,
+     "f": "GRN",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 8,
+     "l": "Integrity",
+     "x": 760,
+     "y": 430,
+     "w": 278,
+     "f": "RED",
+     "sz": 44
+    },
+    {
+     "c": 8,
+     "l": "Honesty",
+     "x": 760,
+     "y": 510,
+     "w": 230,
+     "f": "BLU",
+     "sz": 44
+    },
+    {
+     "c": 9,
+     "l": "Objectivity",
+     "x": 760,
+     "y": 590,
+     "w": 325,
+     "f": "GRN",
+     "sz": 44
+    },
+    {
+     "c": 10,
+     "l": "Impartiality",
+     "x": 760,
+     "y": 670,
+     "w": 349,
+     "f": "INK",
+     "sz": 44
+    }
+   ]
+  },
+  {
+   "yr": "Free",
+   "rc": "watch debates",
+   "ask": "{Question 8|Question eight}. / Can YOU go inside, / and watch a DEBATE / in Parliament?",
+   "card": "Can the public watch debates?",
+   "o": [
+    "Never",
+    "Yes, for free",
+    "Only lords",
+    "Yes, for £500"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "Yes, and it's FREE!",
+   "why": "Exactly! There is / a PUBLIC gallery. / You wait in a LINE, / and go IN. / For the {PM's|P.M.'s} questions, / you need a TICKET. / Ask your {MP|M.P.}. / It's FREE too. / But no SHOUTING, / no SINGING, / and no CRISPS, Raju!",
+   "trick": "Public gallery = watch for free",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 360,
+     "o": 2,
+     "i": "classical-building",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "Free!",
+     "x": 540,
+     "y": 750,
+     "w": 237,
+     "f": "GRN",
+     "sz": 64,
+     "o": 2
+    },
+    {
+     "c": 2,
+     "x": 280,
+     "y": 530,
+     "s": 1,
+     "p": "people5"
+    },
+    {
+     "c": 2,
+     "l": "Public gallery",
+     "x": 300,
+     "y": 750,
+     "w": 397,
+     "f": "BLU",
+     "sz": 44
+    },
+    {
+     "c": 4,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 8,
+     "i": "ticket",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "PMQs: ask your MP",
+     "x": 740,
+     "y": 750,
+     "w": 450,
+     "f": "RED",
+     "sz": 42,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "shushing-face",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "90 MLAs",
+   "rc": "Stormont",
+   "ask": "{Question 9|Question nine}. / STORMONT is a building / near BELFAST. / Who MEETS there?",
+   "card": "Who meets at Stormont?",
+   "o": [
+    "A rock band",
+    "The King's horses",
+    "The NI Assembly",
+    "The Vikings"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "Northern Ireland's ASSEMBLY!",
+   "why": "Well done! It has / {90|ninety} members, / called {MLAs|M. L. A.'s}. / An OLD book may say / {108|one hundred and eight}. / Two sides / must SHARE the power. / That's part of / the Good FRIDAY Agreement. / They decide / about SCHOOLS, / FARMING and HEALTH.",
+   "trick": "Stormont = 90 MLAs, N. Ireland",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 1.15,
+     "o": 5,
+     "p": "stormo"
+    },
+    {
+     "c": 1,
+     "l": "90 MLAs",
+     "x": 540,
+     "y": 750,
+     "w": 276,
+     "f": "RED",
+     "sz": 56,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 300,
+     "y": 490,
+     "s": 0.62,
+     "p": "stormo"
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 9,
+     "i": "handshake",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "Share the power",
+     "x": 740,
+     "y": 750,
+     "w": 420,
+     "f": "BLU",
+     "sz": 44,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 660,
+     "y": 500,
+     "s": 190,
+     "i": "school",
+     "m": "bob"
+    },
+    {
+     "c": 11,
+     "x": 880,
+     "y": 500,
+     "s": 190,
+     "i": "tractor",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "Stormont",
+     "x": 300,
+     "y": 750,
+     "w": 271,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Influence",
+   "rc": "pressure groups",
+   "ask": "{Question 10|Question ten}. / A group wants / to change a LAW. / But it does NOT want / to be the GOVERNMENT. / What is it?",
+   "card": "A group that influences government?",
+   "o": [
+    "A cricket team",
+    "A choir",
+    "A gang",
+    "A pressure group"
+   ],
+   "c": 3,
+   "p": 0,
+   "say": "A CRICKET team?",
+   "why": "They only change / the SCORE! / It's a PRESSURE group. / Like GREENPEACE, / for the PLANET. / Or the {CBI|C. B. I.}, / for BUSINESS. / Or LIBERTY, / for your RIGHTS. / They WRITE, they MARCH, / and they TALK to {MPs|em peas}.",
+   "trick": "Pressure group = influences laws",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 2,
+     "i": "cricket-game",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 280,
+     "y": 530,
+     "s": 1,
+     "p": "people5"
+    },
+    {
+     "c": 2,
+     "l": "Pressure group",
+     "x": 300,
+     "y": 750,
+     "w": 397,
+     "f": "BLU",
+     "sz": 44
+    },
+    {
+     "c": 3,
+     "x": 650,
+     "y": 420,
+     "s": 180,
+     "o": 9,
+     "i": "seedling",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Greenpeace",
+     "x": 850,
+     "y": 420,
+     "w": 269,
+     "f": "GRN",
+     "sz": 38,
+     "o": 9
+    },
+    {
+     "c": 5,
+     "x": 650,
+     "y": 560,
+     "s": 180,
+     "o": 9,
+     "i": "briefcase",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "CBI",
+     "x": 850,
+     "y": 560,
+     "w": 132,
+     "f": "BLU",
+     "sz": 42,
+     "o": 9
+    },
+    {
+     "c": 7,
+     "x": 650,
+     "y": 700,
+     "s": 180,
+     "o": 9,
+     "i": "balance-scale",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Liberty",
+     "x": 850,
+     "y": 700,
+     "w": 215,
+     "f": "RED",
+     "sz": 40,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "i": "placard",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "10 to 17",
+   "rc": "youth court",
+   "ask": "{Question 11|Question eleven}. / In England and WALES, / a {YOUTH|Youth} court is / for which AGES?",
+   "card": "Which ages go to a youth court?",
+   "o": [
+    "0 to 5",
+    "10 to 17",
+    "18 to 30",
+    "Over 65"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "From {10|ten} to {17|seventeen}!",
+   "why": "Correct! There is / no JURY. / The PUBLIC / cannot go in. / Everyone uses / FIRST names. / A PARENT must come, / if you are UNDER {16|sixteen}. / And NEWSPAPERS / usually cannot print / the child's NAME.",
+   "trick": "Youth court = ages 10 to 17",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 220,
+     "y": 500,
+     "s": 190,
+     "i": "boy",
+     "m": "bob"
+    },
+    {
+     "c": 0.3,
+     "x": 400,
+     "y": 500,
+     "s": 190,
+     "i": "girl",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "10 to 17",
+     "x": 310,
+     "y": 750,
+     "w": 306,
+     "f": "BLU",
+     "sz": 56
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 260,
+     "o": 6,
+     "i": "no-entry",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "No public",
+     "x": 760,
+     "y": 750,
+     "w": 297,
+     "f": "RED",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 270,
+     "o": 8,
+     "i": "family",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "+ a parent",
+     "x": 760,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 500,
+     "s": 270,
+     "i": "newspaper",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 1.1,
+     "p": "cross"
+    }
+   ]
+  },
+  {
+   "yr": "Sheriff",
+   "rc": "Scotland",
+   "ask": "Last question. / A SHERIFF is / a kind of JUDGE. / Not in a COWBOY film! / In which {UK|U.K.} NATION?",
+   "card": "Where is a sheriff a judge?",
+   "o": [
+    "Scotland",
+    "Wales",
+    "England",
+    "Texas"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "In TEXAS! / Yee-HA!",
+   "why": "Get off your HORSE, Raju! / It's SCOTLAND! / Most serious cases / go to a SHERIFF Court. / A Scottish jury / has {15|fifteen} people. / In ENGLAND, / it is {12|twelve}. / Old books say NOT PROVEN. / That verdict / ENDED, / in {2026|twenty twenty-six}.",
+   "trick": "Sheriff = judge in Scotland, 15 jurors",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "cowboy-hat-face",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "sheriff"
+    },
+    {
+     "c": 1,
+     "l": "A sheriff",
+     "x": 300,
+     "y": 750,
+     "w": 297,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 480,
+     "s": 1.8,
+     "o": 4,
+     "p": "flagS"
+    },
+    {
+     "c": 1,
+     "l": "Scotland",
+     "x": 770,
+     "y": 750,
+     "w": 271,
+     "f": "GRN",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 5,
+     "l": "Jury: 15",
+     "x": 760,
+     "y": 470,
+     "w": 375,
+     "f": "RED",
+     "sz": 72,
+     "o": 8
+    },
+    {
+     "c": 7,
+     "l": "England: 12",
+     "x": 760,
+     "y": 600,
+     "w": 349,
+     "f": "INK",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 1.1,
+     "p": "cross"
+    },
+    {
+     "c": 11,
+     "l": "Ended 2026",
+     "x": 760,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  }
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "A lord until they DIE!",
+   "It's a LIFE PEER!",
+   "crown",
+   "Life peer"
+  ],
+  [
+   "Knock, knock, KNOCK!",
+   "It's BLACK ROD!",
+   "door",
+   "3 knocks"
+  ],
+  [
+   "EVERY word, written down!",
+   "It's HANSARD!",
+   "open-book",
+   "Every word"
+  ],
+  [
+   "ONE seat is empty!",
+   "It's a BY-election!",
+   "ballot-box-with-ballot",
+   "1 seat"
+  ],
+  [
+   "Wednesday at NOON!",
+   "Prime Minister's QUESTIONS!",
+   "twelve-oclock",
+   "Wed, 12:00"
+  ],
+  [
+   "They make {MPs|em peas} VOTE together!",
+   "The WHIPS!",
+   "megaphone",
+   "Vote!"
+  ],
+  [
+   "{90|Ninety} members at STORMONT!",
+   "Northern IRELAND'S Assembly!",
+   "classical-building",
+   "Stormont"
+  ],
+  [
+   "{15|Fifteen} people on a JURY!",
+   "It's SCOTLAND!",
+   "balance-scale",
+   "15 people"
+  ]
+ ]
+}

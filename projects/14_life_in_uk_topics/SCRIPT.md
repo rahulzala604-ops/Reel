@@ -15,7 +15,8 @@ All words, options, pictures and timings live in `topics/*.json`.
 
 Long landscape videos (1920x1080, 5 to 6 minutes, 12 questions, half time, fast round): `topics/*_long.json`.
 Upload text, chapters and sources: `UPLOAD_*_long.md`. Upload order: history, parliament_law, traditions, kings_queens, sports, inventors, places,
-values, arts, people, law_police, voting_tax, uk_world, history2, mock_test (each one announces the next).
+values, arts, people, law_police, voting_tax, uk_world, history2, mock_test, then history3, industry_empire, modern_history, writers, art_design, stage_screen, parliament2,
+sport_places2 (each one announces the next; the last one sends people back to the mock test). 23 long videos, 288 questions.
 
 | Long video only | Questions |
 |---|---|
@@ -27,8 +28,16 @@ values, arts, people, law_police, voting_tax, uk_world, history2, mock_test (eac
 | `uk_world` The UK & the world | Commonwealth, its Games, UN, NATO, Council of Europe, leaving the EU, Isle of Man, Falklands, Indian soldiers, Irish border, Channel Tunnel, Greenwich |
 | `history2` UK history part 2 | Skara Brae, Claudius, Sutton Hoo, Vikings, Domesday Book, Mary Queen of Scots, Culloden, Watt, Great Exhibition, Dunkirk, NHS, Thatcher |
 | `mock_test` Full mock test | 24 questions, 18 to pass; `"pass": 18` turns on the pass / try again card |
+| `history3` UK history part 3 | St Columba, St Augustine, Cnut, Edward I in Wales, Hundred Years War, Tyndale's Bible, Mary I, Pepys, Halley's Comet, Huguenots, the Boyne, Glencoe |
+| `industry_empire` Industry & empire | Captain Cook, Arkwright, American independence, Highland Clearances, first Indian restaurant, Reform Act 1832, Chartists, Irish Famine, Victoria Cross, Brunel, Kipling, Boer War |
+| `modern_history` Modern history | the Somme, Easter Rising, partition of Ireland, BBC TV, Battle of Britain, the Blitz, Beveridge, Butler Act, Attlee, Ugandan Asians, Good Friday Agreement, 2010 coalition |
+| `writers` Writers & poets | Milton, Blake, Byron, Keats, Stevenson, Hardy, Owen, Waugh, Tolkien, Dahl, Rowling, Booker Prize |
+| `art_design` Art & buildings | Holbein, Inigo Jones, Gainsborough, Constable, Capability Brown, Chippendale, Henry Moore, Lutyens, Clarice Cliff, Hockney, Mary Quant, Zaha Hadid |
+| `stage_screen` Music, film & theatre | Purcell, Gilbert & Sullivan, Elgar, Eisteddfod, Britten, Glastonbury, pantomime, Edinburgh Fringe, Olivier Awards, Hitchcock, Nick Park, BAFTA |
+| `parliament2` Parliament part 2 | life peers, Black Rod, Hansard, by-elections, PMQs, whips, civil service, public gallery, Stormont, pressure groups, youth court, Sheriff Court |
+| `sport_places2` Sport, places & inventions 2 | Jackie Stewart, Tanni Grey-Thompson, Torvill & Dean, Six Nations, Redgrave, Royal Ascot, National Trust, London Eye, hovercraft, cash machine, insulin, Harrier |
 
-May get old: voting age (a bill for votes at 16), Scotland's "not proven" (ended in January 2026), Glasgow 2026, number of NATO and Commonwealth countries.
+May get old: hereditary peers (ended in April 2026; an old handbook may still list them), voting age (a bill for votes at 16), Scotland's "not proven" (ended in January 2026), Glasgow 2026, number of NATO and Commonwealth countries.
  `"wide": true` in a topic turns this layout on (`anim/wide.js`).
 
 ## Build

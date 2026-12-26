@@ -1,0 +1,1007 @@
+{
+ "id": "art_design_long",
+ "wide": true,
+ "title": "ART & BUILDINGS",
+ "thumb": "ART",
+ "sub": "12 questions: paint, stone and mini skirts",
+ "icons": [
+  "artist-palette",
+  "framed-picture",
+  "classical-building",
+  "chair",
+  "person-swimming",
+  "jeans"
+ ],
+ "key": 0,
+ "bpm": 112,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, look! / I painted a CAT!",
+  "Is that a cat? / I thought it was a BUS! / Today, REAL artists. / Paintings, gardens / and a MINI SKIRT! / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "Uncle, I will paint / your FACE!",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / Oh no. My poor FACE!"
+ ],
+ "outro": [
+  "Now I am an ARTIST too!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / MUSIC, FILM and THEATRE. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "Holbein",
+   "rc": "painted Anne",
+   "ask": "{Question 1|Question one}. / HOLBEIN painted / ANNE of CLEVES / for HENRY the Eighth. / WHY?",
+   "card": "Why did Holbein paint Anne of Cleves?",
+   "o": [
+    "For a stamp",
+    "Henry wanted a wife",
+    "For her cat",
+    "For a passport"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "For her PASSPORT?",
+   "why": "Ha! No PASSPORTS then! / Henry was looking / for wife number FOUR. / He LIKED the picture, / so he said YES. / Then he met her... / and he was NOT happy! / They married in {1540|fifteen forty}, / and it ended / after SIX months. / Never trust / a PROFILE picture!",
+   "trick": "Holbein = Anne of Cleves for Henry",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "identification-card",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 250,
+     "y": 530,
+     "s": 1.1,
+     "o": 4,
+     "p": "holbein"
+    },
+    {
+     "c": 1,
+     "l": "Holbein",
+     "x": 270,
+     "y": 750,
+     "w": 245,
+     "f": "BLU",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 490,
+     "s": 1.35,
+     "p": "cleves"
+    },
+    {
+     "c": 3,
+     "l": "Anne of Cleves",
+     "x": 760,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 280,
+     "y": 560,
+     "s": 1,
+     "p": "king"
+    },
+    {
+     "c": 4,
+     "l": "Henry VIII",
+     "x": 290,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Jones",
+   "rc": "Queen's House",
+   "ask": "{Question 2|Question two}. / INIGO JONES designed / the QUEEN'S HOUSE in Greenwich. / In which COUNTRY / did he get his IDEAS?",
+   "card": "Where did Inigo Jones get his ideas?",
+   "o": [
+    "Italy",
+    "China",
+    "Norway",
+    "The Moon"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "In ITALY!",
+   "why": "Yes! He TRAVELLED there, / and saw / old ROMAN buildings. / He brought that STYLE home. / The Queen's House was / the FIRST building / in ENGLAND / in the CLASSICAL style. / He also designed / the BANQUETING House, / in LONDON.",
+   "trick": "Inigo Jones = classical style",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "inigo"
+    },
+    {
+     "c": 0,
+     "l": "Inigo Jones",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 0,
+     "x": 760,
+     "y": 480,
+     "s": 1.9,
+     "o": 5,
+     "p": "flagIT"
+    },
+    {
+     "c": 1,
+     "l": "Italy",
+     "x": 760,
+     "y": 750,
+     "w": 194,
+     "f": "GRN",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 330,
+     "i": "classical-building",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "Queen's House",
+     "x": 750,
+     "y": 750,
+     "w": 373,
+     "f": "RED",
+     "sz": 44,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Banqueting House",
+     "x": 740,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "1770",
+   "rc": "The Blue Boy",
+   "ask": "{Question 3|Question three}. / Thomas GAINSBOROUGH painted / a boy in / a shiny BLUE suit. / What is it CALLED?",
+   "card": "What is Gainsborough's painting called?",
+   "o": [
+    "Blue Monday",
+    "The Cold Boy",
+    "Smurf",
+    "The Blue Boy"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "The BLUE Boy!",
+   "why": "Easy one! / He painted it / around {1770|seventeen seventy}. / Gainsborough was FAMOUS / for PORTRAITS, / pictures of PEOPLE. / But the boy / does not live in BRITAIN now. / He MOVED / to CALIFORNIA, / and he never came HOME!",
+   "trick": "Gainsborough = The Blue Boy",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "gains"
+    },
+    {
+     "c": 0,
+     "l": "Gainsborough",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 0,
+     "x": 760,
+     "y": 490,
+     "s": 1.3,
+     "o": 8,
+     "p": "blueboy"
+    },
+    {
+     "c": 1,
+     "l": "The Blue Boy",
+     "x": 760,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 480,
+     "s": 2,
+     "p": "flagUS"
+    },
+    {
+     "c": 9,
+     "l": "California",
+     "x": 760,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1821",
+   "rc": "The Hay Wain",
+   "ask": "{Question 4|Question four}. / John CONSTABLE painted / the HAY WAIN. / What IS a wain?",
+   "card": "What is a 'wain'?",
+   "o": [
+    "A storm",
+    "A pig",
+    "A cart",
+    "A farmer"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "Is it RAIN? / A hay... STORM?",
+   "why": "Nice try! It's a CART. / A cart for HAY, / standing in a RIVER. / He painted it / in {1821|eighteen twenty-one}. / Constable LOVED / the COUNTRYSIDE, / in SUFFOLK and ESSEX. / You can see it / FREE, / in the NATIONAL Gallery.",
+   "trick": "Constable = countryside, Hay Wain",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 745,
+     "y": 490,
+     "s": 1.25,
+     "p": "haywain"
+    },
+    {
+     "c": 4,
+     "l": "The Hay Wain, 1821",
+     "x": 740,
+     "y": 750,
+     "w": 472,
+     "f": "RED",
+     "sz": 42
+    },
+    {
+     "c": 0,
+     "x": 280,
+     "y": 500,
+     "s": 270,
+     "o": 1,
+     "i": "cloud-with-rain",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 250,
+     "y": 530,
+     "s": 1.1,
+     "p": "constab"
+    },
+    {
+     "c": 1,
+     "l": "Constable",
+     "x": 270,
+     "y": 750,
+     "w": 297,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Brown",
+   "rc": "gardens",
+   "ask": "{Question 5|Question five}. / CAPABILITY BROWN / was his NICKNAME. / What did he DESIGN?",
+   "card": "What did Capability Brown design?",
+   "o": [
+    "Trains",
+    "Hats",
+    "Gardens",
+    "Cakes"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "Big GARDENS!",
+   "why": "Right! His real name / was LANCELOT. / He told rich people, / your garden has / great CAPABILITIES! / So the name STUCK. / He made LAKES / and soft green HILLS. / They look NATURAL, / but he PLANNED it all! / Go and see / BLENHEIM Palace.",
+   "trick": "Capability Brown = parks and lakes",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 510,
+     "s": 1.05,
+     "o": 1,
+     "p": "parkl"
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "capab"
+    },
+    {
+     "c": 1,
+     "l": "Lancelot Brown",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 310,
+     "o": 6,
+     "i": "deciduous-tree",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 735,
+     "y": 510,
+     "s": 0.68,
+     "p": "parkl"
+    },
+    {
+     "c": 10,
+     "l": "Blenheim Palace",
+     "x": 730,
+     "y": 750,
+     "w": 420,
+     "f": "RED",
+     "sz": 44
+    }
+   ]
+  },
+  {
+   "yr": "Chairs",
+   "rc": "Chippendale",
+   "ask": "{Question 6|Question six}. / What did / Thomas CHIPPENDALE MAKE?",
+   "card": "What did Thomas Chippendale make?",
+   "o": [
+    "Cartoons",
+    "Furniture",
+    "Chocolate",
+    "Guitars"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "CARTOONS! / Chip and DALE!",
+   "why": "Wrong CHIP, Raju! / He made FURNITURE. / Beautiful CHAIRS / and tables. / He was born / in YORKSHIRE. / In {1754|seventeen fifty-four}, / he put his DESIGNS / in a BOOK. / So everybody / could COPY them, / and they DID!",
+   "trick": "Chippendale = famous furniture",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 290,
+     "o": 1,
+     "i": "chipmunk",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 270,
+     "y": 530,
+     "s": 1.1,
+     "p": "watt"
+    },
+    {
+     "c": 1,
+     "l": "Chippendale",
+     "x": 290,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 490,
+     "s": 1.2,
+     "o": 7,
+     "p": "chairC"
+    },
+    {
+     "c": 2,
+     "l": "Lovely chairs!",
+     "x": 760,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 680,
+     "y": 500,
+     "s": 230,
+     "i": "open-book",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 890,
+     "y": 500,
+     "s": 0.8,
+     "p": "chairC"
+    },
+    {
+     "c": 7,
+     "l": "Design book, 1754",
+     "x": 750,
+     "y": 750,
+     "w": 450,
+     "f": "GRN",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "Moore",
+   "rc": "sculptor",
+   "ask": "{Question 7|Question seven}. / Henry MOORE / made HUGE figures. / What were many / made OF?",
+   "card": "What were many Henry Moore works made of?",
+   "o": [
+    "Sand",
+    "Cheese",
+    "Paper",
+    "Bronze"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "They are BRONZE!",
+   "why": "Yes! He was a SCULPTOR, / and the son / of a coal MINER, / in YORKSHIRE. / His figures have / big round SHAPES, / and HOLES. / Many stand OUTSIDE, / in FIELDS. / SHEEP love them. / They SLEEP next to them!",
+   "trick": "Henry Moore = big bronze sculptures",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 270,
+     "y": 530,
+     "s": 1.1,
+     "p": "moore"
+    },
+    {
+     "c": 0,
+     "l": "Henry Moore",
+     "x": 290,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 0,
+     "x": 750,
+     "y": 500,
+     "s": 1.25,
+     "o": 8,
+     "p": "bronze"
+    },
+    {
+     "c": 4,
+     "l": "Bronze",
+     "x": 750,
+     "y": 750,
+     "w": 220,
+     "f": "RED",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 740,
+     "y": 440,
+     "s": 0.95,
+     "p": "bronze"
+    },
+    {
+     "c": 9,
+     "x": 750,
+     "y": 610,
+     "s": 0.8,
+     "p": "wools"
+    }
+   ]
+  },
+  {
+   "yr": "Lutyens",
+   "rc": "the Cenotaph",
+   "ask": "{Question 8|Question eight}. / The CENOTAPH stands / in LONDON. / It's by Edwin {LUTYENS|Lutchens}. / What does the NAME mean?",
+   "card": "What does 'cenotaph' mean?",
+   "o": [
+    "Empty tomb",
+    "Big stone",
+    "Bus stop",
+    "Tall tower"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "A BIG STONE?",
+   "why": "It means EMPTY TOMB. / The first one was only / WOOD and PLASTER, / in {1919|nineteen nineteen}. / People loved it, / so he built it / in STONE, / in {1920|nineteen twenty}. / Every NOVEMBER, / the KING puts / a WREATH there. / {Lutyens|Lutchens} also planned / New DELHI!",
+   "trick": "Cenotaph = Lutyens, Remembrance Day",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 510,
+     "s": 1.15,
+     "p": "cenotaph"
+    },
+    {
+     "c": 0,
+     "l": "Empty tomb",
+     "x": 300,
+     "y": 765,
+     "w": 334,
+     "f": "RED",
+     "sz": 50
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 530,
+     "s": 1,
+     "o": 8,
+     "p": "lutyens"
+    },
+    {
+     "c": 5,
+     "l": "Lutyens",
+     "x": 770,
+     "y": 750,
+     "w": 245,
+     "f": "BLU",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 1.25,
+     "o": 11,
+     "p": "poppy"
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 510,
+     "s": 1.15,
+     "p": "indiaG"
+    },
+    {
+     "c": 12,
+     "l": "New Delhi",
+     "x": 770,
+     "y": 750,
+     "w": 297,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Cliff",
+   "rc": "pottery",
+   "ask": "{Question 9|Question nine}. / Clarice CLIFF made / bright ORANGE and BLUE things / in the {1920s|nineteen twenties}. / What WERE they?",
+   "card": "What did Clarice Cliff make?",
+   "o": [
+    "Cups and plates",
+    "Carpets",
+    "Bicycles",
+    "Wedding dresses"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "CUPS and PLATES!",
+   "why": "Yes! She made POTTERY. / Her style is / ART DECO. / In {1927|nineteen twenty-seven}, / she began a range / called BIZARRE! / Bizarre means / very STRANGE. / Strong SHAPES, / strong COLOURS! / Now COLLECTORS / pay a LOT for them.",
+   "trick": "Clarice Cliff = Art Deco pottery",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 270,
+     "y": 530,
+     "s": 1.1,
+     "p": "clariceC"
+    },
+    {
+     "c": 0,
+     "l": "Clarice Cliff",
+     "x": 290,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 0,
+     "x": 745,
+     "y": 490,
+     "s": 1.33,
+     "p": "jugs"
+    },
+    {
+     "c": 3,
+     "l": "Bizarre, 1927",
+     "x": 750,
+     "y": 750,
+     "w": 401,
+     "f": "RED",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 760,
+     "y": 690,
+     "s": 170,
+     "i": "money-with-wings",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1967",
+   "rc": "A Bigger Splash",
+   "ask": "{Question 10|Question ten}. / David HOCKNEY painted / A BIGGER SPLASH, / in {1967|nineteen sixty-seven}. / Who made the SPLASH?",
+   "card": "Who is in Hockney's Bigger Splash?",
+   "o": [
+    "Raju",
+    "A whale",
+    "The King",
+    "Nobody we can see"
+   ],
+   "c": 3,
+   "p": 0,
+   "say": "ME! It was ME!",
+   "why": "You were not BORN then! / There is a POOL, / and a big SPLASH. / But the person / is already UNDER the water. / Hockney came / from YORKSHIRE. / He painted this / in sunny CALIFORNIA. / He was a big name / in POP ART.",
+   "trick": "Hockney = pop art, A Bigger Splash",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 540,
+     "y": 510,
+     "s": 1.35,
+     "o": 5,
+     "p": "pool"
+    },
+    {
+     "c": 5,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "hockney"
+    },
+    {
+     "c": 5,
+     "l": "David Hockney",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 7,
+     "x": 740,
+     "y": 490,
+     "s": 0.9,
+     "p": "pool"
+    },
+    {
+     "c": 9,
+     "l": "Pop art, 1967",
+     "x": 740,
+     "y": 750,
+     "w": 401,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Quant",
+   "rc": "1960s fashion",
+   "ask": "{Question 11|Question eleven}. / Mary QUANT made / the MINI SKIRT famous. / She named it / after her favourite... WHAT?",
+   "card": "The mini skirt was named after a...?",
+   "o": [
+    "Mouse",
+    "Car",
+    "Cake",
+    "Phone"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "Minnie MOUSE?",
+   "why": "Ha! No, it was a CAR. / The MINI! / Quant had a SHOP, / called BAZAAR, / on the KING'S Road, / in LONDON. / It was the {1960s|nineteen sixties}. / Young people / wanted to have FUN. / Skirts went UP, / and GRANDMAS / went, OH NO!",
+   "trick": "Mary Quant = the mini skirt, 1960s",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "mouse-face",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 740,
+     "y": 500,
+     "s": 1.2,
+     "o": 3,
+     "p": "mini"
+    },
+    {
+     "c": 1,
+     "l": "The Mini",
+     "x": 740,
+     "y": 750,
+     "w": 271,
+     "f": "RED",
+     "sz": 48,
+     "o": 3
+    },
+    {
+     "c": 2,
+     "x": 270,
+     "y": 530,
+     "s": 1.1,
+     "p": "quant"
+    },
+    {
+     "c": 2,
+     "l": "Mary Quant",
+     "x": 290,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 500,
+     "s": 1.6,
+     "p": "skirt"
+    },
+    {
+     "c": 6,
+     "l": "The mini skirt",
+     "x": 760,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 11,
+     "l": "OH NO!",
+     "x": 760,
+     "y": 750,
+     "w": 258,
+     "f": "RED",
+     "sz": 60
+    }
+   ]
+  },
+  {
+   "yr": "Hadid",
+   "rc": "Aquatics Centre",
+   "ask": "Last question. / ZAHA HADID designed / a building for / the {2012|twenty twelve} OLYMPICS. / For which SPORT?",
+   "card": "Zaha Hadid's 2012 building: which sport?",
+   "o": [
+    "Tennis",
+    "Football",
+    "Swimming",
+    "Chess"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "For SWIMMING!",
+   "why": "Yes! The London / AQUATICS Centre. / Its ROOF looks like / a big WAVE. / Zaha was born / in BAGHDAD, in IRAQ. / She was the FIRST woman / to win / the PRITZKER Prize. / That's like / the NOBEL prize, / for BUILDINGS!",
+   "trick": "Zaha Hadid = London Aquatics Centre",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 1.1,
+     "o": 4,
+     "p": "aquat"
+    },
+    {
+     "c": 1,
+     "l": "Aquatics Centre",
+     "x": 540,
+     "y": 750,
+     "w": 453,
+     "f": "BLU",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 270,
+     "y": 530,
+     "s": 1.1,
+     "p": "zaha"
+    },
+    {
+     "c": 4,
+     "l": "Zaha Hadid",
+     "x": 290,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4.3,
+     "x": 740,
+     "y": 500,
+     "s": 0.68,
+     "o": 6,
+     "p": "aquat"
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Pritzker, 2004",
+     "x": 760,
+     "y": 750,
+     "w": 397,
+     "f": "RED",
+     "sz": 44
+    }
+   ]
+  }
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "The boy in BLUE clothes!",
+   "It's by GAINSBOROUGH!",
+   "t-shirt",
+   "Blue boy"
+  ],
+  [
+   "A hay cart in a RIVER!",
+   "It's by CONSTABLE!",
+   "horse-face",
+   "Hay cart"
+  ],
+  [
+   "The garden man, CAPABILITY!",
+   "It's Lancelot BROWN!",
+   "deciduous-tree",
+   "Gardens"
+  ],
+  [
+   "Very famous FURNITURE!",
+   "It's CHIPPENDALE!",
+   "chair",
+   "Chairs"
+  ],
+  [
+   "The CENOTAPH in London!",
+   "It's by {LUTYENS|Lutchens}!",
+   "classical-building",
+   "Cenotaph"
+  ],
+  [
+   "Big BRONZE statues!",
+   "It's Henry MOORE!",
+   "moai",
+   "Bronze"
+  ],
+  [
+   "A big SPLASH!",
+   "It's David HOCKNEY!",
+   "person-swimming",
+   "Splash"
+  ],
+  [
+   "The MINI skirt!",
+   "It's Mary QUANT!",
+   "dress",
+   "Mini skirt"
+  ]
+ ]
+}

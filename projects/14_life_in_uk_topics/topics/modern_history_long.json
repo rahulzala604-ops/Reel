@@ -1,0 +1,990 @@
+{
+ "id": "modern_history_long",
+ "wide": true,
+ "title": "MODERN HISTORY",
+ "thumb": "MODERN UK",
+ "sub": "12 questions, 1916 to 2010",
+ "icons": [
+  "television",
+  "airplane",
+  "house",
+  "school",
+  "dove",
+  "handshake"
+ ],
+ "key": 3,
+ "bpm": 108,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, were YOU there / for ALL of this?",
+  "I'm a CLOCK, Raju! / I see EVERYTHING! / Two World Wars, / the first {TV|T.V.}, / and free SCHOOL. / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "Uncle, can I sleep / in a TUBE station?",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / Only if you take a PILLOW!"
+ ],
+ "outro": [
+  "Uncle, you are / a very OLD clock!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / WRITERS and POETS. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "1916",
+   "rc": "the Somme",
+   "ask": "{Question 1|Question one}. / The battle of the SOMME / began on the first of JULY, / {1916|nineteen sixteen}. / Where IS the Somme?",
+   "card": "Where is the Somme?",
+   "o": [
+    "Wales",
+    "Germany",
+    "Turkey",
+    "France"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "It's in FRANCE!",
+   "why": "Yes, in the FIRST World War. / On the first DAY alone, / there were about / {57,000|fifty-seven thousand} BRITISH casualties. / More than {19,000|nineteen thousand} / of them DIED. / It was the WORST day / in British army HISTORY. / That is why / we wear a POPPY, / and REMEMBER.",
+   "trick": "1 July 1916 = the Somme, France",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 530,
+     "s": 1.05,
+     "p": "soldiers"
+    },
+    {
+     "c": 0,
+     "l": "WW1, France",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "l": "1 July 1916",
+     "x": 770,
+     "y": 420,
+     "w": 373,
+     "f": "INK",
+     "sz": 52,
+     "o": 5
+    },
+    {
+     "c": 3,
+     "l": "57,000 casualties",
+     "x": 770,
+     "y": 560,
+     "w": 450,
+     "f": "RED",
+     "sz": 42,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 1.5,
+     "p": "poppy"
+    }
+   ]
+  },
+  {
+   "yr": "Easter",
+   "rc": "Dublin, 1916",
+   "ask": "{Question 2|Question two}. / In {1916|nineteen sixteen}, / Irish REBELS wanted / their own COUNTRY. / They took the POST OFFICE! / In which CITY?",
+   "card": "Where was the Easter Rising?",
+   "o": [
+    "Dublin",
+    "London",
+    "Glasgow",
+    "Paris"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "In LONDON?",
+   "why": "Not here! In DUBLIN. / We call it / the EASTER RISING. / It lasted less than / a WEEK. / Then the leaders / were EXECUTED. / Many Irish people / became very ANGRY. / And more and more / wanted INDEPENDENCE.",
+   "trick": "Easter Rising = Dublin, 1916",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 480,
+     "s": 1.9,
+     "p": "flagIE"
+    },
+    {
+     "c": 0,
+     "l": "Dublin, 1916",
+     "x": 290,
+     "y": 750,
+     "w": 375,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 500,
+     "s": 310,
+     "o": 5,
+     "i": "post-office",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Easter Rising",
+     "x": 760,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 7,
+     "i": "candle",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "angry-face",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1922",
+   "rc": "Ireland splits",
+   "ask": "{Question 3|Question three}. / In {1922|nineteen twenty-two}, / most of IRELAND / left the {UK|U.K.}. / How many COUNTIES stayed?",
+   "card": "How many Irish counties stayed in the UK?",
+   "o": [
+    "3",
+    "6",
+    "12",
+    "32"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "SIX counties!",
+   "why": "Correct! Those six / are Northern IRELAND. / They got their own / PARLIAMENT in {1921|nineteen twenty-one}. / The rest became / the Irish FREE STATE. / Today it is / the REPUBLIC of Ireland. / So, one ISLAND, / but TWO countries!",
+   "trick": "6 counties = Northern Ireland",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 510,
+     "s": 1.15,
+     "p": "mapIE"
+    },
+    {
+     "c": 1,
+     "l": "N. Ireland: 6 counties",
+     "x": 700,
+     "y": 430,
+     "w": 539,
+     "f": "RED",
+     "sz": 40,
+     "o": 4
+    },
+    {
+     "c": 5,
+     "l": "Irish Free State",
+     "x": 720,
+     "y": 560,
+     "w": 461,
+     "f": "GRN",
+     "sz": 46
+    },
+    {
+     "c": 7,
+     "l": "Now: Republic of Ireland",
+     "x": 700,
+     "y": 680,
+     "w": 556,
+     "f": "BLU",
+     "sz": 38
+    }
+   ]
+  },
+  {
+   "yr": "1936",
+   "rc": "first BBC TV",
+   "ask": "{Question 4|Question four}. / The {BBC|B.B.C.} began / regular {TV|T.V.} programmes. / In which YEAR?",
+   "card": "When did regular BBC TV start?",
+   "o": [
+    "1836",
+    "1936",
+    "1976",
+    "1996"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "{1836|Eighteen thirty-six}!",
+   "why": "They had only CANDLES then! / It was {1936|nineteen thirty-six}, / from ALEXANDRA Palace, / in LONDON. / It was one of the FIRST / {TV|T.V.} services in the WORLD. / But a {TV|T.V.} set / cost a LOT of money. / So only a FEW / LUCKY people could watch.",
+   "trick": "1936 = BBC TV begins",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "candle",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 300,
+     "y": 500,
+     "s": 330,
+     "i": "television",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "BBC TV, 1936",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 6,
+     "i": "classical-building",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Alexandra Palace",
+     "x": 740,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 42,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "money-with-wings",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1940",
+   "rc": "Battle of Britain",
+   "ask": "{Question 5|Question five}. / In the summer of {1940|nineteen forty}, / pilots fought / the battle of BRITAIN. / Which British PLANE is FAMOUS?",
+   "card": "Which was a Battle of Britain plane?",
+   "o": [
+    "Dragonfly",
+    "Concorde",
+    "Spitfire",
+    "Jumbo jet"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "The SPITFIRE!",
+   "why": "Yes! And its friend, / the HURRICANE. / The Germans wanted / to destroy the {RAF|R.A.F.}. / But the pilots WON! / CHURCHILL said, / NEVER / was so much owed / by so MANY / to so FEW. / The FEW were the pilots.",
+   "trick": "1940 = Spitfires and Hurricanes",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 1.35,
+     "o": 2,
+     "p": "spitfire"
+    },
+    {
+     "c": 0,
+     "l": "Spitfire",
+     "x": 540,
+     "y": 750,
+     "w": 271,
+     "f": "BLU",
+     "sz": 48,
+     "o": 2
+    },
+    {
+     "c": 2,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "pilot"
+    },
+    {
+     "c": 3,
+     "l": "RAF pilot",
+     "x": 300,
+     "y": 750,
+     "w": 297,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2.4,
+     "x": 760,
+     "y": 480,
+     "s": 0.9,
+     "o": 5,
+     "p": "spitfire"
+    },
+    {
+     "c": 5,
+     "x": 780,
+     "y": 530,
+     "s": 1.1,
+     "p": "churchill"
+    },
+    {
+     "c": 9,
+     "l": "The Few",
+     "x": 770,
+     "y": 750,
+     "w": 245,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "The Blitz",
+   "rc": "1940 to 1941",
+   "ask": "{Question 6|Question six}. / In the BLITZ, / BOMBS fell on London. / Where did many people SLEEP?",
+   "card": "Where did many Londoners sleep?",
+   "o": [
+    "In Tube stations",
+    "On the roof",
+    "In a tree",
+    "In the river"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "In the TUBE stations!",
+   "why": "Correct! Deep UNDER the city. / More than / {100,000|a hundred thousand} people / slept there / on the BUSIEST nights. / London was bombed / for {57|fifty-seven} nights / in a ROW. / Other cities / were hit too, / like COVENTRY / and LIVERPOOL.",
+   "trick": "The Blitz = bombs, 1940 to 1941",
+   "bg": [
+    "#2f3566",
+    "#4a4260"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 520,
+     "s": 1.35,
+     "o": 5,
+     "p": "tubeS"
+    },
+    {
+     "c": 5,
+     "x": 290,
+     "y": 500,
+     "s": 260,
+     "i": "bomb",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "57 nights",
+     "x": 300,
+     "y": 750,
+     "w": 336,
+     "f": "RED",
+     "sz": 56
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "fire",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "Coventry, Liverpool",
+     "x": 730,
+     "y": 750,
+     "w": 474,
+     "f": "YEL",
+     "sz": 40
+    }
+   ]
+  },
+  {
+   "yr": "1942",
+   "rc": "five giants",
+   "ask": "{Question 7|Question seven}. / William BEVERIDGE / said Britain must fight / five GIANTS! / Which one is REAL?",
+   "card": "Which was one of Beveridge's giants?",
+   "o": [
+    "Shrek",
+    "Goliath",
+    "The BFG",
+    "Want"
+   ],
+   "c": 3,
+   "p": 0,
+   "say": "SHREK! He's GREEN!",
+   "why": "Ha! Not that kind of GIANT! / In {1942|nineteen forty-two}, / he wrote a REPORT. / His giants were / WANT and DISEASE, / IGNORANCE, / SQUALOR and IDLENESS. / Want means POVERTY. / His ideas gave us / the WELFARE State, / with HELP for / the SICK and the POOR.",
+   "trick": "1942 = Beveridge Report, 5 giants",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 540,
+     "y": 530,
+     "s": 1.2,
+     "o": 3,
+     "p": "beverid"
+    },
+    {
+     "c": 1,
+     "l": "Beveridge, 1942",
+     "x": 540,
+     "y": 750,
+     "w": 453,
+     "f": "BLU",
+     "sz": 48,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 540,
+     "y": 520,
+     "s": 1.02,
+     "o": 8,
+     "p": "ogres"
+    },
+    {
+     "c": 8,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "beverid"
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "hospital",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "l": "Welfare State",
+     "x": 760,
+     "y": 750,
+     "w": 401,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1944",
+   "rc": "Butler Act",
+   "ask": "{Question 8|Question eight}. / The BUTLER Act of {1944|nineteen forty-four} / made something FREE / for children. / What was it?",
+   "card": "What did the Butler Act make free?",
+   "o": [
+    "Bicycles",
+    "Ice cream",
+    "Secondary school",
+    "Holidays"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "Free ICE CREAM!",
+   "why": "I would VOTE for that! / But it's / SECONDARY school. / Before this, / many families / had to PAY. / {RAB|Rab} BUTLER / was the minister / for EDUCATION. / His law was for / ENGLAND and WALES. / Thank you, Mr BUTLER!",
+   "trick": "1944 = Butler = free secondary school",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "ice-cream",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 500,
+     "s": 310,
+     "i": "school",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Free, 1944",
+     "x": 760,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 300,
+     "y": 500,
+     "s": 240,
+     "o": 6,
+     "i": "money-bag",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "butlerR"
+    },
+    {
+     "c": 6,
+     "l": "R. A. Butler",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1945",
+   "rc": "PM Attlee",
+   "ask": "{Question 9|Question nine}. / In {1945|nineteen forty-five}, / Churchill LOST / the election! / Who became / PRIME MINISTER?",
+   "card": "Who became PM in 1945?",
+   "o": [
+    "Clement Attlee",
+    "Tony Blair",
+    "Mr Bean",
+    "Margaret Thatcher"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "Clement ATTLEE!",
+   "why": "Excellent! He was / the LABOUR leader. / His government started / the {NHS|N.H.S.}, / in {1948|nineteen forty-eight}. / It also took control of / the RAILWAYS, / COAL and STEEL. / That is called / NATIONALISATION. / He was {PM|P.M.} / until {1951|nineteen fifty-one}.",
+   "trick": "1945 = Attlee = NHS",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "attlee"
+    },
+    {
+     "c": 0,
+     "l": "Clement Attlee",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 5,
+     "i": "hospital",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "NHS, 1948",
+     "x": 760,
+     "y": 750,
+     "w": 297,
+     "f": "RED",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 660,
+     "y": 500,
+     "s": 200,
+     "i": "locomotive",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 890,
+     "y": 500,
+     "s": 190,
+     "i": "factory",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "l": "Nationalised",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1972",
+   "rc": "from Uganda",
+   "ask": "{Question 10|Question ten}. / In {1972|nineteen seventy-two}, / a DICTATOR told / {ASIAN|Asian} families to LEAVE. / They had {90|ninety} DAYS! / Which COUNTRY was it?",
+   "card": "Which country expelled Asians in 1972?",
+   "o": [
+    "Canada",
+    "India",
+    "Fiji",
+    "Uganda"
+   ],
+   "c": 3,
+   "p": 1,
+   "say": "Was it INDIA?",
+   "why": "No, it was UGANDA, / in AFRICA. / The dictator / was IDI AMIN. / About {28,000|twenty-eight thousand} people / came to the {UK|U.K.}. / Many of them / went to LEICESTER. / They lost EVERYTHING, / but they worked HARD, / opened SHOPS, / and started again.",
+   "trick": "1972 = Ugandan Asians came to UK",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 300,
+     "i": "globe-showing-europe-africa",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "Uganda, 1972",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 6,
+     "i": "luggage",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "28,000 people",
+     "x": 760,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 530,
+     "s": 0.95,
+     "o": 10,
+     "p": "people5"
+    },
+    {
+     "c": 7,
+     "l": "Leicester",
+     "x": 760,
+     "y": 750,
+     "w": 297,
+     "f": "GRN",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "i": "convenience-store",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1998",
+   "rc": "Good Friday",
+   "ask": "{Question 11|Question eleven}. / In {1998|nineteen ninety-eight}, / the GOOD FRIDAY Agreement / brought PEACE. / To WHERE?",
+   "card": "The Good Friday Agreement: peace where?",
+   "o": [
+    "Scotland",
+    "Northern Ireland",
+    "Cornwall",
+    "Iceland"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "To Northern IRELAND!",
+   "why": "Yes! For about / {30|thirty} YEARS, / there was VIOLENCE. / We call that time / the TROUBLES. / On Good Friday, / the tenth of APRIL, / the leaders said YES / to PEACE. / And a new ASSEMBLY / began at STORMONT.",
+   "trick": "1998 = Good Friday = peace in NI",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 510,
+     "s": 1.05,
+     "p": "mapIE"
+    },
+    {
+     "c": 4,
+     "l": "The Troubles",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 6,
+     "l": "10 April 1998",
+     "x": 300,
+     "y": 750,
+     "w": 373,
+     "f": "BLU",
+     "sz": 44
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 310,
+     "o": 9,
+     "i": "dove",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Peace!",
+     "x": 760,
+     "y": 750,
+     "w": 220,
+     "f": "GRN",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 750,
+     "y": 520,
+     "s": 0.66,
+     "p": "stormo"
+    },
+    {
+     "c": 10,
+     "l": "Stormont",
+     "x": 750,
+     "y": 750,
+     "w": 271,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "2010",
+   "rc": "coalition",
+   "ask": "Last question. / In {2010|twenty ten}, / NO party won / enough SEATS. / So what did TWO parties do?",
+   "card": "What did two parties do in 2010?",
+   "o": [
+    "Go home",
+    "Toss a coin",
+    "Share the government",
+    "Play football"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "They SHARED it!",
+   "why": "Good boy! That is called / a COALITION. / It was the CONSERVATIVES / and the Liberal DEMOCRATS. / DAVID CAMERON / was Prime Minister. / Nick CLEGG / was his DEPUTY. / It was the FIRST coalition / since the SECOND / World War!",
+   "trick": "2010 = coalition = 2 parties together",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 4,
+     "i": "handshake",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Coalition",
+     "x": 540,
+     "y": 750,
+     "w": 297,
+     "f": "RED",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 280,
+     "y": 530,
+     "s": 1.25,
+     "p": "manB"
+    },
+    {
+     "c": 5,
+     "l": "PM: Cameron",
+     "x": 290,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 6,
+     "x": 780,
+     "y": 530,
+     "s": 1.1,
+     "p": "manT"
+    },
+    {
+     "c": 7,
+     "l": "Deputy: Clegg",
+     "x": 770,
+     "y": 750,
+     "w": 373,
+     "f": "RED",
+     "sz": 44
+    },
+    {
+     "c": 8,
+     "x": 540,
+     "y": 640,
+     "s": 0.42,
+     "p": "no10"
+    }
+   ]
+  }
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "The first of July, {1916|nineteen sixteen}!",
+   "The battle of the SOMME!",
+   "military-helmet",
+   "1 July 1916"
+  ],
+  [
+   "DUBLIN, at Easter!",
+   "The Easter RISING!",
+   "egg",
+   "Dublin, 1916"
+  ],
+  [
+   "A plane with a fast NAME!",
+   "The SPITFIRE!",
+   "airplane",
+   "Fast plane"
+  ],
+  [
+   "{57|Fifty-seven} nights of BOMBS!",
+   "The BLITZ!",
+   "bomb",
+   "57 nights"
+  ],
+  [
+   "FIVE GIANTS!",
+   "The BEVERIDGE Report!",
+   "memo",
+   "5 giants"
+  ],
+  [
+   "FREE school, {1944|nineteen forty-four}!",
+   "The BUTLER Act!",
+   "school",
+   "1944"
+  ],
+  [
+   "Good FRIDAY, {1998|nineteen ninety-eight}!",
+   "PEACE in Northern Ireland!",
+   "dove",
+   "1998"
+  ],
+  [
+   "TWO parties, ONE government!",
+   "It's a COALITION!",
+   "handshake",
+   "2 parties"
+  ]
+ ]
+}

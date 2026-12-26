@@ -1,0 +1,1098 @@
+{
+ "id": "history3_long",
+ "wide": true,
+ "title": "HISTORY: PART 3",
+ "thumb": "HISTORY 3",
+ "sub": "12 questions, from monks to Glencoe",
+ "icons": [
+  "church",
+  "ship",
+  "castle",
+  "comet",
+  "cheese-wedge",
+  "scroll"
+ ],
+ "key": 2,
+ "bpm": 106,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, is there / even MORE history?",
+  "MUCH more, Raju! / Monks, a wet KING, / and a man who / BURIED his CHEESE! / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "Uncle, can I BURY / my HOMEWORK?",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / No, Raju. Only CHEESE!"
+ ],
+ "outro": [
+  "Now I know history, / and CHEESE!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / INDUSTRY and EMPIRE. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "563",
+   "rc": "Columba, Iona",
+   "ask": "{Question 1|Question one}. / In {563|five sixty-three}, / Saint COLUMBA sailed / to the island of IONA. / Where is it?",
+   "card": "Where is the island of Iona?",
+   "o": [
+    "Wales",
+    "Scotland",
+    "Cornwall",
+    "Kent"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "I think it's in SCOTLAND!",
+   "why": "Correct! It's a small island / in the WEST of Scotland. / Columba was a MONK / from IRELAND. / He came by BOAT, / with {12|twelve} friends. / They built a MONASTERY, / and taught people / about CHRISTIANITY. / Small island, BIG story!",
+   "trick": "563 = St Columba = Iona, Scotland",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 520,
+     "s": 1.4,
+     "o": 2,
+     "p": "iona"
+    },
+    {
+     "c": 2,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "monk"
+    },
+    {
+     "c": 2,
+     "l": "St Columba",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 760,
+     "y": 500,
+     "s": 310,
+     "o": 6,
+     "i": "sailboat",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 520,
+     "s": 1.35,
+     "p": "iona"
+    },
+    {
+     "c": 6,
+     "l": "Iona, 563",
+     "x": 760,
+     "y": 750,
+     "w": 297,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "597",
+   "rc": "St Augustine",
+   "ask": "{Question 2|Question two}. / In {597|five ninety-seven}, / Saint AUGUSTINE landed / in KENT. / Who SENT him?",
+   "card": "Who sent St Augustine to England?",
+   "o": [
+    "Robin Hood",
+    "A Viking",
+    "His mother",
+    "The Pope"
+   ],
+   "c": 3,
+   "p": 2,
+   "say": "His MOTHER? / To get some MILK?",
+   "why": "A very LONG way for milk! / It was the POPE, / in ROME. / Augustine came / with about {40|forty} monks. / The king of KENT / became a CHRISTIAN. / And Augustine became / the FIRST ARCHBISHOP / of CANTERBURY.",
+   "trick": "597 = Augustine = Canterbury",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "glass-of-milk",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 270,
+     "y": 530,
+     "s": 1.1,
+     "o": 5,
+     "p": "pope"
+    },
+    {
+     "c": 1,
+     "l": "The Pope, Rome",
+     "x": 290,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 3,
+     "x": 680,
+     "y": 530,
+     "s": 1,
+     "o": 5,
+     "p": "monk"
+    },
+    {
+     "c": 3.3,
+     "x": 880,
+     "y": 530,
+     "s": 0.95,
+     "o": 5,
+     "p": "monk"
+    },
+    {
+     "c": 5,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "monk"
+    },
+    {
+     "c": 6,
+     "l": "St Augustine",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 500,
+     "s": 330,
+     "i": "church",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Canterbury",
+     "x": 760,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1016",
+   "rc": "Cnut and the sea",
+   "ask": "{Question 3|Question three}. / King {CNUT|Canute} sat / by the SEA. / He told the WAVES to stop! / What happened next?",
+   "card": "What happened to King Cnut?",
+   "o": [
+    "He got wet",
+    "The sea stopped",
+    "He caught a fish",
+    "He built a boat"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "He got very WET!",
+   "why": "Ha! Yes, he did! / {Cnut|Canute} was a DANISH king. / He ruled ENGLAND / from {1016|ten sixteen}. / His people said, / you can do ANYTHING! / So he showed them / that only GOD / can control the sea. / It's a LEGEND, / but a very GOOD one!",
+   "trick": "1016 = Cnut, the Danish king",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 760,
+     "y": 500,
+     "s": 330,
+     "o": 1,
+     "i": "water-wave",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 530,
+     "s": 1.1,
+     "p": "cnut"
+    },
+    {
+     "c": 1,
+     "l": "King Cnut",
+     "x": 300,
+     "y": 750,
+     "w": 297,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "1016",
+     "x": 760,
+     "y": 520,
+     "w": 237,
+     "f": "RED",
+     "sz": 80,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 350,
+     "i": "water-wave",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "l": "Only a legend",
+     "x": 760,
+     "y": 750,
+     "w": 401,
+     "f": "INK",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1284",
+   "rc": "castles in Wales",
+   "ask": "{Question 4|Question four}. / King EDWARD the FIRST / took control of WALES. / What did he BUILD there?",
+   "card": "What did Edward I build in Wales?",
+   "o": [
+    "Windmills",
+    "Hotels",
+    "Castles",
+    "Bridges"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "Lots of HOTELS?",
+   "why": "Hotels with THICK walls! / He built huge CASTLES, / like CONWY / and {CAERNARFON|Ker-narvon}. / Welsh people / fought HARD against him. / In {1284|twelve eighty-four}, / a new LAW / joined Wales to / the ENGLISH crown. / You can still VISIT / these castles today!",
+   "trick": "1284 = Edward I, castles in Wales",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 320,
+     "o": 1,
+     "i": "hotel",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 740,
+     "y": 520,
+     "s": 1.25,
+     "p": "castleW"
+    },
+    {
+     "c": 2,
+     "l": "Conwy",
+     "x": 740,
+     "y": 750,
+     "w": 194,
+     "f": "GRN",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 1.4,
+     "x": 270,
+     "y": 530,
+     "s": 1.1,
+     "p": "edw1"
+    },
+    {
+     "c": 1.4,
+     "l": "Edward I",
+     "x": 290,
+     "y": 750,
+     "w": 271,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 6,
+     "l": "1284",
+     "x": 740,
+     "y": 750,
+     "w": 185,
+     "f": "RED",
+     "sz": 56
+    }
+   ]
+  },
+  {
+   "yr": "116 years",
+   "rc": "Hundred Years War",
+   "ask": "{Question 5|Question five}. / The HUNDRED Years War / was against FRANCE. / How long did it LAST?",
+   "card": "How long was the Hundred Years War?",
+   "o": [
+    "50 years",
+    "99 years",
+    "100 years",
+    "116 years"
+   ],
+   "c": 3,
+   "p": 2,
+   "say": "That's EASY! / A HUNDRED years!",
+   "why": "It's a TRICK question! / From {1337|thirteen thirty-seven} / to {1453|fourteen fifty-three} / is {116|one hundred and sixteen} years! / But they did not fight / EVERY day. / There were long BREAKS. / In the end, / the English LEFT / nearly ALL of France. / So don't trust the NAME!",
+   "trick": "Hundred Years War = 116 years!",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "crossed-swords",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 250,
+     "y": 470,
+     "s": 1.6,
+     "p": "flagE"
+    },
+    {
+     "c": 1.3,
+     "x": 820,
+     "y": 470,
+     "s": 1.6,
+     "p": "flagFR"
+    },
+    {
+     "c": 1,
+     "x": 540,
+     "y": 470,
+     "s": 210,
+     "i": "crossed-swords",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "1337",
+     "x": 250,
+     "y": 640,
+     "w": 194,
+     "f": "INK",
+     "sz": 60
+    },
+    {
+     "c": 2,
+     "l": "1453",
+     "x": 820,
+     "y": 640,
+     "w": 194,
+     "f": "INK",
+     "sz": 60
+    },
+    {
+     "c": 3,
+     "l": "116 years!",
+     "x": 540,
+     "y": 750,
+     "w": 410,
+     "f": "RED",
+     "sz": 64
+    }
+   ]
+  },
+  {
+   "yr": "1526",
+   "rc": "English Bible",
+   "ask": "{Question 6|Question six}. / William {TYNDALE|Tindale} printed / the New Testament / in ENGLISH. / How did it get / into England?",
+   "card": "How did Tyndale's Bibles get in?",
+   "o": [
+    "By balloon",
+    "By post",
+    "On a horse",
+    "Hidden in cloth"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "HIDDEN in something!",
+   "why": "Yes! It was SMUGGLED in, / hidden in CLOTH. / In {1526|fifteen twenty-six}, / most Bibles were in LATIN. / Ordinary people / could NOT read them. / The CHURCH was angry, / and BURNED his books. / But soon came / the REFORMATION, / and Bibles in ENGLISH.",
+   "trick": "1526 = Tyndale, the English Bible",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "tyndale"
+    },
+    {
+     "c": 0,
+     "l": "Tyndale",
+     "x": 300,
+     "y": 750,
+     "w": 245,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "o": 3,
+     "i": "package",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "1526",
+     "x": 760,
+     "y": 750,
+     "w": 194,
+     "f": "RED",
+     "sz": 60,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 500,
+     "s": 310,
+     "i": "open-book",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Latin",
+     "x": 760,
+     "y": 750,
+     "w": 194,
+     "f": "INK",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 400,
+     "s": 200,
+     "o": 9,
+     "i": "fire",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "English!",
+     "x": 760,
+     "y": 750,
+     "w": 271,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Mary I",
+   "rc": "1553 to 1558",
+   "ask": "{Question 7|Question seven}. / Queen MARY the FIRST / had a terrible NICKNAME. / What was it?",
+   "card": "What was Mary I's nickname?",
+   "o": [
+    "Merry Mary",
+    "Bloody Mary",
+    "Lazy Mary",
+    "Mary Poppins"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "MARY POPPINS?",
+   "why": "No flying UMBRELLA here! / People called her / BLOODY Mary. / She was a CATHOLIC, / like her mother. / In her short reign, / about {280|two hundred and eighty} PROTESTANTS / were killed / for their FAITH. / She died in {1558|fifteen fifty-eight}. / Then came her SISTER, / ELIZABETH the First.",
+   "trick": "Mary I = Catholic, 1553 to 1558",
+   "bg": [
+    "#2f3566",
+    "#4a4260"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "umbrella",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 545,
+     "s": 1.1,
+     "p": "mary1"
+    },
+    {
+     "c": 3,
+     "l": "Mary I, Catholic",
+     "x": 300,
+     "y": 750,
+     "w": 479,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "o": 10,
+     "i": "candle",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "l": "1558",
+     "x": 760,
+     "y": 750,
+     "w": 194,
+     "f": "RED",
+     "sz": 60,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 780,
+     "y": 530,
+     "s": 1.1,
+     "p": "liz1"
+    },
+    {
+     "c": 11,
+     "l": "Elizabeth I",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1666",
+   "rc": "Pepys' diary",
+   "ask": "{Question 8|Question eight}. / Samuel {PEPYS|Peeps} wrote / a famous DIARY. / In the GREAT FIRE of London, / what did he BURY?",
+   "card": "What did Samuel Pepys bury?",
+   "o": [
+    "Gold coins",
+    "His diary",
+    "Wine and cheese",
+    "A dragon"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "His GOLD, of course!",
+   "why": "Even BETTER! / He buried his WINE, / and his Italian CHEESE! / It was September, / {1666|sixteen sixty-six}. / The fire was coming CLOSE, / so he dug a HOLE / in the GARDEN. / His diary tells us / about the FIRE, / and the great PLAGUE. / Good CHEESE, good diary!",
+   "trick": "Pepys = diary, Great Fire 1666",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "pepys"
+    },
+    {
+     "c": 0,
+     "l": "Samuel Pepys",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 660,
+     "y": 500,
+     "s": 240,
+     "o": 5,
+     "i": "wine-glass",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 880,
+     "y": 500,
+     "s": 240,
+     "o": 5,
+     "i": "cheese-wedge",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "l": "1666",
+     "x": 770,
+     "y": 750,
+     "w": 194,
+     "f": "RED",
+     "sz": 60,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 500,
+     "s": 330,
+     "o": 8,
+     "i": "fire",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 500,
+     "s": 300,
+     "i": "open-book",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "His diary",
+     "x": 770,
+     "y": 750,
+     "w": 297,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Comet",
+   "rc": "Halley's Comet",
+   "ask": "{Question 9|Question nine}. / Edmond {HALLEY|Hallie} said, / this light in the SKY / will come BACK! / What was it?",
+   "card": "What did Halley say would come back?",
+   "o": [
+    "The Moon",
+    "A balloon",
+    "His cat",
+    "A comet"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "It's a COMET!",
+   "why": "You are a STAR, Raju! / He said it would return / in {1758|seventeen fifty-eight}. / He was RIGHT! / Sadly, he had already DIED. / So they gave it HIS name. / {Halley's|Hallie's} Comet comes / about every {76|seventy-six} years. / The next time / is {2061|twenty sixty-one}. / Put it in your CALENDAR!",
+   "trick": "Halley = the comet that comes back",
+   "bg": [
+    "#2f3566",
+    "#4a4260"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 320,
+     "o": 1,
+     "i": "comet",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "halley"
+    },
+    {
+     "c": 1,
+     "l": "Edmond Halley",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "YEL",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 460,
+     "s": 300,
+     "i": "comet",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "1758",
+     "x": 770,
+     "y": 680,
+     "w": 194,
+     "f": "RED",
+     "sz": 60,
+     "o": 8
+    },
+    {
+     "c": 9,
+     "l": "Next: 2061",
+     "x": 770,
+     "y": 680,
+     "w": 366,
+     "f": "GRN",
+     "sz": 56
+    }
+   ]
+  },
+  {
+   "yr": "1685",
+   "rc": "Huguenots",
+   "ask": "{Question 10|Question ten}. / The {HUGUENOTS|Hew-ga-knows} were / PROTESTANTS in danger. / They came to Britain / from WHERE?",
+   "card": "Where did the Huguenots come from?",
+   "o": [
+    "Spain",
+    "France",
+    "Russia",
+    "Italy"
+   ],
+   "c": 1,
+   "p": 2,
+   "say": "From RUSSIA?",
+   "why": "A bit CLOSER! / It was FRANCE. / In {1685|sixteen eighty-five}, / the French king said NO / to their RELIGION. / Thousands ran AWAY, / and many came to LONDON. / They were great / at making SILK. / Our word REFUGEE / came with THEM!",
+   "trick": "Huguenots = French Protestants",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "snowman",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 480,
+     "s": 1.9,
+     "p": "flagFR"
+    },
+    {
+     "c": 2,
+     "l": "France, 1685",
+     "x": 290,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 530,
+     "s": 1.05,
+     "o": 7,
+     "p": "people3"
+    },
+    {
+     "c": 7,
+     "x": 680,
+     "y": 500,
+     "s": 200,
+     "i": "thread",
+     "m": "bob"
+    },
+    {
+     "c": 7.4,
+     "x": 880,
+     "y": 500,
+     "s": 230,
+     "i": "dress",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Silk in London",
+     "x": 770,
+     "y": 750,
+     "w": 397,
+     "f": "RED",
+     "sz": 44
+    }
+   ]
+  },
+  {
+   "yr": "1690",
+   "rc": "the Boyne",
+   "ask": "{Question 11|Question eleven}. / In {1690|sixteen ninety}, / WILLIAM of ORANGE beat / King JAMES the Second. / Where was the BOYNE?",
+   "card": "Where was the Battle of the Boyne?",
+   "o": [
+    "Holland",
+    "Scotland",
+    "Ireland",
+    "Jamaica"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "It was in IRELAND!",
+   "why": "Yes! The BOYNE is a RIVER / in IRELAND. / JAMES was a CATHOLIC. / He wanted his CROWN back. / WILLIAM was a PROTESTANT. / William WON, / and James ran away / to FRANCE. / In Northern Ireland, / some people still REMEMBER / this day, every JULY.",
+   "trick": "1690 = the Boyne = William III won",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 510,
+     "s": 1.05,
+     "o": 2,
+     "p": "mapIE"
+    },
+    {
+     "c": 2,
+     "x": 270,
+     "y": 545,
+     "s": 1.05,
+     "p": "james2"
+    },
+    {
+     "c": 2,
+     "l": "James II",
+     "x": 290,
+     "y": 750,
+     "w": 271,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 790,
+     "y": 545,
+     "s": 1.05,
+     "p": "will3"
+    },
+    {
+     "c": 4,
+     "l": "William III",
+     "x": 790,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 535,
+     "y": 500,
+     "s": 180,
+     "o": 6,
+     "i": "crossed-swords",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "Lost",
+     "x": 535,
+     "y": 420,
+     "w": 172,
+     "f": "RED",
+     "sz": 50,
+     "o": 8
+    },
+    {
+     "c": 9,
+     "x": 535,
+     "y": 490,
+     "s": 0.72,
+     "p": "cal12"
+    }
+   ]
+  },
+  {
+   "yr": "1692",
+   "rc": "Glencoe",
+   "ask": "Last question. / In {1692|sixteen ninety-two}, / something very SAD happened / in GLENCOE, in Scotland. / Which FAMILY was attacked?",
+   "card": "Which clan was attacked at Glencoe?",
+   "o": [
+    "The MacDonalds",
+    "The Windsors",
+    "The Tudors",
+    "The Beatles"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "The {MACDONALDS|MacDonalds}?",
+   "why": "Yes. The {MacDonalds|MacDonalds} / of GLENCOE. / Every CLAN had to promise / to be LOYAL / to King WILLIAM. / Their chief signed LATE, / by only a few DAYS. / Soldiers were GUESTS / in their homes. / Then, early one morning, / they KILLED / more than {30|thirty} people. / Scotland never FORGOT.",
+   "trick": "1692 = Glencoe, the MacDonalds",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "highl"
+    },
+    {
+     "c": 0,
+     "l": "MacDonald clan",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 6,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "LATE!",
+     "x": 760,
+     "y": 750,
+     "w": 237,
+     "f": "RED",
+     "sz": 64,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 9,
+     "i": "house",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 330,
+     "o": 12,
+     "i": "snow-capped-mountain",
+     "m": "bob"
+    },
+    {
+     "c": 12,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "candle",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "l": "Glencoe, 1692",
+     "x": 760,
+     "y": 750,
+     "w": 401,
+     "f": "INK",
+     "sz": 48
+    }
+   ]
+  }
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "A monk on the island of IONA!",
+   "Saint COLUMBA, the monk!",
+   "church",
+   "Iona"
+  ],
+  [
+   "A king and the WAVES!",
+   "The Danish king, {CNUT|Canute}!",
+   "water-wave",
+   "The waves"
+  ],
+  [
+   "A Bible hidden in CLOTH!",
+   "It's William {TYNDALE|Tindale}!",
+   "open-book",
+   "Bible"
+  ],
+  [
+   "{116|One hundred and sixteen} YEARS!",
+   "The HUNDRED Years War!",
+   "crossed-swords",
+   "116 years"
+  ],
+  [
+   "He buried his CHEESE!",
+   "It's Samuel {PEPYS|Peeps}!",
+   "cheese-wedge",
+   "Buried cheese"
+  ],
+  [
+   "A light that comes BACK!",
+   "{HALLEY'S|Hallie's} Comet!",
+   "comet",
+   "Comes back"
+  ],
+  [
+   "SILK weavers from France!",
+   "The {HUGUENOTS|Hew-ga-knows}!",
+   "thread",
+   "Silk"
+  ],
+  [
+   "A battle in Ireland, {1690|sixteen ninety}!",
+   "The battle of the BOYNE!",
+   "crossed-swords",
+   "1690"
+  ]
+ ]
+}

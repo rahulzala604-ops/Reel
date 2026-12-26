@@ -1,0 +1,1139 @@
+{
+ "id": "sport_places2_long",
+ "wide": true,
+ "title": "SPORT, PLACES & IDEAS 2",
+ "thumb": "SPORT +",
+ "sub": "12 last questions, all fun",
+ "icons": [
+  "racing-car",
+  "ice-skate",
+  "rugby-football",
+  "ferris-wheel",
+  "airplane",
+  "trophy"
+ ],
+ "key": 3,
+ "bpm": 116,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, I'm FAST! / I'm a RACING CAR! / VROOM!",
+  "Slow DOWN, Raju! / Today is a MIX. / Sport, places / and INVENTIONS. / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "PIT STOP! / I need new SOCKS!",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / Please WASH the old ones!"
+ ],
+ "outro": [
+  "I'm READY / for the real TEST!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Now try our MOCK TEST, / and be READY! / SUBSCRIBE, and GOOD LUCK!"
+ ],
+ "q": [
+  {
+   "yr": "Stewart",
+   "rc": "3 F1 titles",
+   "ask": "{Question 1|Question one}. / Jackie STEWART won / THREE world titles. / In which SPORT?",
+   "card": "Jackie Stewart was a star of...?",
+   "o": [
+    "Darts",
+    "Formula 1",
+    "Judo",
+    "Fishing"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "Formula ONE! VROOM!",
+   "why": "Yes! He is from SCOTLAND. / People called him / the FLYING SCOT. / He was champion in / {1969|nineteen sixty-nine}, / {1971|seventy-one} / and {1973|seventy-three}. / But many drivers / DIED in those days. / So he fought / to make racing SAFER. / That was his BEST win!",
+   "trick": "Jackie Stewart = Scottish F1 star",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "stewart"
+    },
+    {
+     "c": 0,
+     "l": "Jackie Stewart",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 0,
+     "x": 760,
+     "y": 480,
+     "s": 1.8,
+     "o": 2,
+     "p": "flagS"
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 320,
+     "o": 9,
+     "i": "racing-car",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "1969, '71, '73",
+     "x": 760,
+     "y": 750,
+     "w": 412,
+     "f": "RED",
+     "sz": 46,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "i": "rescue-workers-helmet",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "Safer!",
+     "x": 760,
+     "y": 750,
+     "w": 220,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Tanni",
+   "rc": "11 golds",
+   "ask": "{Question 2|Question two}. / Baroness {TANNI|Tanny} GREY-THOMPSON / won {16|sixteen} PARALYMPIC medals. / How many were GOLD?",
+   "card": "How many golds did she win?",
+   "o": [
+    "1",
+    "5",
+    "11",
+    "16"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "{11|Eleven} GOLD medals!",
+   "why": "Wow, CORRECT! / She raced / in a WHEELCHAIR. / She comes from / CARDIFF, in WALES. / She also won / the London MARATHON, / six TIMES! / NOW she sits / in the House of LORDS. / From the race TRACK, / to PARLIAMENT!",
+   "trick": "Tanni = 11 Paralympic golds, Wales",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 520,
+     "s": 1.3,
+     "p": "wheel3"
+    },
+    {
+     "c": 0,
+     "l": "11 golds",
+     "x": 300,
+     "y": 750,
+     "w": 306,
+     "f": "RED",
+     "sz": 56
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 480,
+     "s": 1.8,
+     "o": 5,
+     "p": "flagWal"
+    },
+    {
+     "c": 4,
+     "l": "Cardiff",
+     "x": 760,
+     "y": 750,
+     "w": 245,
+     "f": "GRN",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 8,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "6 marathon wins",
+     "x": 740,
+     "y": 750,
+     "w": 420,
+     "f": "BLU",
+     "sz": 44,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 500,
+     "s": 1.2,
+     "p": "benchR"
+    },
+    {
+     "c": 9,
+     "l": "House of Lords",
+     "x": 750,
+     "y": 750,
+     "w": 412,
+     "f": "RED",
+     "sz": 46
+    }
+   ]
+  },
+  {
+   "yr": "1984",
+   "rc": "Torvill & Dean",
+   "ask": "{Question 3|Question three}. / In {1984|nineteen eighty-four}, / TORVILL and DEAN won GOLD. / The judges gave them / perfect SIXES! / In which SPORT?",
+   "card": "Torvill and Dean won gold in...?",
+   "o": [
+    "Ice dancing",
+    "Boxing",
+    "Swimming",
+    "Tennis"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "ICE dancing!",
+   "why": "Lovely! It was / the Winter OLYMPICS, / in {SARAJEVO|Sara-yay-vo}. / They danced / to a piece called BOLERO. / They were from / NOTTINGHAM. / He was a POLICEMAN. / She worked / in an INSURANCE office. / On ICE, / they were MAGIC!",
+   "trick": "1984 = Torvill & Dean = ice dance",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 1.25,
+     "p": "skaters"
+    },
+    {
+     "c": 0,
+     "l": "Torvill & Dean",
+     "x": 300,
+     "y": 750,
+     "w": 412,
+     "f": "BLU",
+     "sz": 46
+    },
+    {
+     "c": 1,
+     "l": "6.0  6.0  6.0",
+     "x": 760,
+     "y": 440,
+     "w": 457,
+     "f": "RED",
+     "sz": 56,
+     "o": 6
+    },
+    {
+     "c": 2,
+     "l": "Sarajevo, 1984",
+     "x": 750,
+     "y": 580,
+     "w": 397,
+     "f": "GRN",
+     "sz": 44,
+     "o": 6
+    },
+    {
+     "c": 7,
+     "x": 660,
+     "y": 530,
+     "s": 0.8,
+     "p": "police"
+    },
+    {
+     "c": 9,
+     "x": 890,
+     "y": 500,
+     "s": 210,
+     "i": "office-building",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "6 Nations",
+   "rc": "rugby",
+   "ask": "{Question 4|Question four}. / The SIX NATIONS / is a RUGBY tournament. / Which country / is NOT in it?",
+   "card": "Which country is NOT in the Six Nations?",
+   "o": [
+    "Wales",
+    "Italy",
+    "France",
+    "Spain"
+   ],
+   "c": 3,
+   "p": 1,
+   "say": "Not ITALY? / They play with PIZZA!",
+   "why": "Round PIZZA, / but an OVAL ball! / Italy joined / in {2000|the year two thousand}. / It's SPAIN / that is NOT in it. / The six are / ENGLAND, SCOTLAND, WALES, / IRELAND, FRANCE / and ITALY. / They play every year, / from FEBRUARY to March.",
+   "trick": "4 home nations + France + Italy",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 260,
+     "o": 1,
+     "i": "pizza",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 540,
+     "y": 500,
+     "s": 290,
+     "o": 4,
+     "i": "rugby-football",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 540,
+     "y": 480,
+     "s": 1.8,
+     "o": 6,
+     "p": "flagES"
+    },
+    {
+     "c": 5,
+     "x": 540,
+     "y": 480,
+     "s": 1.3,
+     "o": 6,
+     "p": "cross"
+    },
+    {
+     "c": 5,
+     "l": "Spain: no!",
+     "x": 540,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 7,
+     "x": 230,
+     "y": 420,
+     "s": 1.25,
+     "p": "flagE"
+    },
+    {
+     "c": 7.3,
+     "x": 540,
+     "y": 420,
+     "s": 1.25,
+     "p": "flagS"
+    },
+    {
+     "c": 7.6,
+     "x": 850,
+     "y": 420,
+     "s": 1.25,
+     "p": "flagWal"
+    },
+    {
+     "c": 8,
+     "x": 230,
+     "y": 610,
+     "s": 1.25,
+     "p": "flagIE"
+    },
+    {
+     "c": 8.4,
+     "x": 540,
+     "y": 610,
+     "s": 1.25,
+     "p": "flagFR"
+    },
+    {
+     "c": 9,
+     "x": 850,
+     "y": 610,
+     "s": 1.25,
+     "p": "flagIT"
+    },
+    {
+     "c": 10,
+     "l": "The Six Nations",
+     "x": 540,
+     "y": 750,
+     "w": 453,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Redgrave",
+   "rc": "5 golds in a row",
+   "ask": "{Question 5|Question five}. / Steve REDGRAVE won GOLD / at FIVE Olympics, / one after ANOTHER! / In which SPORT?",
+   "card": "Steve Redgrave won 5 golds in...?",
+   "o": [
+    "Cycling",
+    "Rowing",
+    "Diving",
+    "Sleeping"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "SLEEPING? / I could win THAT!",
+   "why": "You would win TEN golds! / But it was ROWING. / From {1984|nineteen eighty-four} / to {2000|two thousand}. / That's SIXTEEN years / of hard WORK! / Before the LAST one, / he found out / he had DIABETES. / He did not STOP. / He won AGAIN!",
+   "trick": "Redgrave = rowing, 5 golds in a row",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "sleeping-face",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "redgr"
+    },
+    {
+     "c": 1,
+     "l": "Steve Redgrave",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1.3,
+     "x": 760,
+     "y": 500,
+     "s": 310,
+     "o": 8,
+     "i": "person-rowing-boat",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "1984 to 2000",
+     "x": 760,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 500,
+     "s": 250,
+     "o": 9,
+     "i": "syringe",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "5 golds!",
+     "x": 760,
+     "y": 750,
+     "w": 271,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Ascot",
+   "rc": "horses, hats",
+   "ask": "{Question 6|Question six}. / At ROYAL ASCOT, / people watch HORSES. / But what do they WEAR?",
+   "card": "What do people wear at Royal Ascot?",
+   "o": [
+    "Big hats",
+    "Pyjamas",
+    "Swimsuits",
+    "Armour"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "Very BIG hats!",
+   "why": "Yes! Ascot is / in BERKSHIRE. / It has HORSE races, / for FIVE days, / every JUNE. / It began in {1711|seventeen eleven}, / with Queen ANNE. / Today the ROYAL family / comes in CARRIAGES. / But some people / only see / the HAT in front!",
+   "trick": "Royal Ascot = horse races in June",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 560,
+     "s": 1.05,
+     "p": "bighat"
+    },
+    {
+     "c": 0,
+     "l": "Big hats!",
+     "x": 300,
+     "y": 750,
+     "w": 297,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 310,
+     "o": 7,
+     "i": "horse-racing",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "5 days in June",
+     "x": 750,
+     "y": 750,
+     "w": 412,
+     "f": "BLU",
+     "sz": 46,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 500,
+     "s": 2.1,
+     "o": 10,
+     "p": "crown"
+    },
+    {
+     "c": 7,
+     "l": "Since 1711",
+     "x": 760,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "i": "top-hat",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1895",
+   "rc": "National Trust",
+   "ask": "{Question 7|Question seven}. / In {1895|eighteen ninety-five}, / three FRIENDS started / the National TRUST. / What does it PROTECT?",
+   "card": "What does the National Trust protect?",
+   "o": [
+    "Your money",
+    "Only cats",
+    "Secret spies",
+    "Old places + nature"
+   ],
+   "c": 3,
+   "p": 0,
+   "say": "My MONEY?",
+   "why": "That is a BANK, Raju! / The TRUST protects / old BUILDINGS, / GARDENS and COASTS. / It's for / EVERYBODY to enjoy. / One of the three / was OCTAVIA HILL. / Thousands of people / work there / as VOLUNTEERS. / You can JOIN too!",
+   "trick": "1895 = National Trust, 3 founders",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 290,
+     "o": 1,
+     "i": "bank",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 540,
+     "y": 510,
+     "s": 1.35,
+     "o": 6,
+     "p": "stately"
+    },
+    {
+     "c": 3,
+     "l": "Old houses, coasts",
+     "x": 540,
+     "y": 750,
+     "w": 531,
+     "f": "BLU",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 270,
+     "y": 530,
+     "s": 1.1,
+     "p": "octavia"
+    },
+    {
+     "c": 7,
+     "l": "Octavia Hill",
+     "x": 290,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 6.3,
+     "x": 750,
+     "y": 500,
+     "s": 0.8,
+     "o": 8,
+     "p": "stately"
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "raising-hands",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "Volunteers",
+     "x": 760,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "2000",
+   "rc": "London Eye",
+   "ask": "{Question 8|Question eight}. / The LONDON EYE / is a giant WHEEL. / How TALL is it?",
+   "card": "How tall is the London Eye?",
+   "o": [
+    "35 metres",
+    "85 metres",
+    "135 metres",
+    "1,350 metres"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "{85|Eighty-five} metres?",
+   "why": "HIGHER! It's / {135|one hundred and thirty-five} metres! / That's like / {30|thirty} DOUBLE buses, / one on TOP of the other. / It has {32|thirty-two} CAPSULES. / It opened to people / in {2000|two thousand}, / for the MILLENNIUM. / Look DOWN, / and see the {THAMES|Tems}. / Don't DROP your phone!",
+   "trick": "London Eye = 135 m, opened 2000",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 1.15,
+     "p": "eye"
+    },
+    {
+     "c": 1,
+     "l": "135 metres",
+     "x": 300,
+     "y": 770,
+     "w": 334,
+     "f": "RED",
+     "sz": 50
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 5,
+     "i": "bus",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "About 30 buses",
+     "x": 750,
+     "y": 750,
+     "w": 412,
+     "f": "BLU",
+     "sz": 46,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "32 capsules",
+     "x": 760,
+     "y": 440,
+     "w": 361,
+     "f": "GRN",
+     "sz": 50,
+     "o": 9
+    },
+    {
+     "c": 7,
+     "l": "Opened 2000",
+     "x": 760,
+     "y": 580,
+     "w": 361,
+     "f": "BLU",
+     "sz": 50,
+     "o": 9
+    },
+    {
+     "c": 10,
+     "x": 760,
+     "y": 500,
+     "s": 270,
+     "i": "mobile-phone",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1959",
+   "rc": "hovercraft",
+   "ask": "{Question 9|Question nine}. / Christopher COCKERELL invented / the HOVERCRAFT. / What did he use / for his first TEST?",
+   "card": "How did Cockerell test his idea?",
+   "o": [
+    "Two shoes",
+    "Two elephants",
+    "Two boats",
+    "Two food tins"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "Two empty TINS!",
+   "why": "Yes! A CAT food tin, / inside a COFFEE tin, / and AIR. / It FLOATED! / A hovercraft rides / on a cushion of AIR, / over LAND and SEA. / In {1959|nineteen fifty-nine}, / one crossed / the English CHANNEL. / And the CAT / wants its DINNER back!",
+   "trick": "Cockerell = hovercraft, 1950s",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 490,
+     "s": 1.35,
+     "o": 4,
+     "p": "tins"
+    },
+    {
+     "c": 2,
+     "l": "Air",
+     "x": 300,
+     "y": 750,
+     "w": 142,
+     "f": "BLU",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 0.4,
+     "x": 790,
+     "y": 530,
+     "s": 1.1,
+     "o": 4,
+     "p": "cocker"
+    },
+    {
+     "c": 4,
+     "x": 270,
+     "y": 530,
+     "s": 1.1,
+     "p": "cocker"
+    },
+    {
+     "c": 4,
+     "l": "C. Cockerell",
+     "x": 290,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 740,
+     "y": 500,
+     "s": 0.95,
+     "p": "hover"
+    },
+    {
+     "c": 7,
+     "l": "Channel, 1959",
+     "x": 740,
+     "y": 750,
+     "w": 387,
+     "f": "RED",
+     "sz": 46,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 740,
+     "y": 690,
+     "s": 170,
+     "i": "cat-face",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1967",
+   "rc": "cash machine",
+   "ask": "{Question 10|Question ten}. / The first CASH MACHINE / opened in {1967|nineteen sixty-seven}. / WHERE was it?",
+   "card": "Where was the first cash machine?",
+   "o": [
+    "In New York",
+    "In London",
+    "In a castle",
+    "On a boat"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "In NEW YORK?",
+   "why": "Closer to HOME! / In {ENFIELD|Enfield}, / in north LONDON, / at a BARCLAYS bank. / A Scottish engineer, / James GOODFELLOW, / had the idea / for the {PIN|pin} number. / FOUR secret numbers. / So NEVER write it / on your CARD, Raju!",
+   "trick": "1967 = cash machine | Goodfellow = PIN",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "statue-of-liberty",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 300,
+     "y": 500,
+     "s": 1.2,
+     "p": "atm"
+    },
+    {
+     "c": 1,
+     "l": "Enfield, 1967",
+     "x": 300,
+     "y": 770,
+     "w": 373,
+     "f": "RED",
+     "sz": 44
+    },
+    {
+     "c": 4,
+     "x": 780,
+     "y": 530,
+     "s": 1.1,
+     "p": "butlerR"
+    },
+    {
+     "c": 5,
+     "l": "J. Goodfellow",
+     "x": 770,
+     "y": 750,
+     "w": 373,
+     "f": "BLU",
+     "sz": 44
+    },
+    {
+     "c": 8,
+     "l": "* * * *",
+     "x": 770,
+     "y": 340,
+     "w": 336,
+     "f": "INK",
+     "sz": 72
+    }
+   ]
+  },
+  {
+   "yr": "Insulin",
+   "rc": "diabetes",
+   "ask": "{Question 11|Question eleven}. / John MACLEOD was Scottish. / He helped to discover / INSULIN. / What does it TREAT?",
+   "card": "Which illness does insulin treat?",
+   "o": [
+    "Diabetes",
+    "A cold",
+    "Toothache",
+    "Hiccups"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "It's for DIABETES!",
+   "why": "Right! Insulin controls / the SUGAR / in your BLOOD. / Macleod worked / in CANADA, / with Frederick BANTING. / In {1923|nineteen twenty-three}, / they won / the NOBEL PRIZE. / Insulin has saved / MILLIONS of lives. / Thank you, SCIENCE!",
+   "trick": "Macleod = insulin = diabetes",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "macleod"
+    },
+    {
+     "c": 0,
+     "l": "John Macleod",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 0,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 3,
+     "i": "syringe",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 480,
+     "s": 1.8,
+     "o": 6,
+     "p": "flagCA"
+    },
+    {
+     "c": 4,
+     "l": "Canada",
+     "x": 760,
+     "y": 750,
+     "w": 220,
+     "f": "RED",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 9,
+     "i": "sports-medal",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "Nobel, 1923",
+     "x": 760,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "red-heart",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Harrier",
+   "rc": "jump jet",
+   "ask": "Last question. / The HARRIER is / a British JUMP JET. / What can it do, / that MOST planes cannot?",
+   "card": "What is special about the Harrier?",
+   "o": [
+    "Make tea",
+    "Swim",
+    "Take off straight up",
+    "Fly to Mars"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "It goes straight UP!",
+   "why": "WHOOSH! Correct! / It does not need / a long RUNWAY. / Its engine pushes air / DOWN, / so the plane goes UP. / The {RAF|R.A.F.} / got it in {1969|nineteen sixty-nine}. / It can even STOP, / and stay in the AIR. / Like YOU, Raju, / before EXAMS!",
+   "trick": "Harrier = takes off straight up",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 1.5,
+     "o": 6,
+     "p": "harrier"
+    },
+    {
+     "c": 4,
+     "l": "Straight up!",
+     "x": 540,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "pilot"
+    },
+    {
+     "c": 6,
+     "l": "RAF, 1969",
+     "x": 300,
+     "y": 750,
+     "w": 297,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 6,
+     "x": 750,
+     "y": 480,
+     "s": 0.9,
+     "p": "harrier"
+    },
+    {
+     "c": 8,
+     "l": "It can hover!",
+     "x": 750,
+     "y": 750,
+     "w": 401,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  }
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "Racing cars, from SCOTLAND!",
+   "Jackie STEWART!",
+   "racing-car",
+   "Racing"
+  ],
+  [
+   "ICE, and the music BOLERO!",
+   "TORVILL and DEAN!",
+   "ice-skate",
+   "Bolero"
+  ],
+  [
+   "SIX rugby teams!",
+   "The Six NATIONS!",
+   "rugby-football",
+   "6 teams"
+  ],
+  [
+   "Gold at FIVE Olympics!",
+   "Steve REDGRAVE!",
+   "person-rowing-boat",
+   "5 golds"
+  ],
+  [
+   "HORSES and big HATS!",
+   "Royal ASCOT!",
+   "top-hat",
+   "Hats"
+  ],
+  [
+   "Old houses and COASTS!",
+   "The National TRUST!",
+   "house-with-garden",
+   "Old houses"
+  ],
+  [
+   "A giant wheel in LONDON!",
+   "The London EYE!",
+   "ferris-wheel",
+   "Big wheel"
+  ],
+  [
+   "A plane that goes straight UP!",
+   "The HARRIER jump jet!",
+   "airplane",
+   "Goes up"
+  ]
+ ]
+}

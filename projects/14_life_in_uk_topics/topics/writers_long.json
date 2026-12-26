@@ -1,0 +1,1149 @@
+{
+ "id": "writers_long",
+ "wide": true,
+ "title": "WRITERS & POETS",
+ "thumb": "WRITERS",
+ "sub": "12 famous writers",
+ "icons": [
+  "open-book",
+  "writing-hand",
+  "bear",
+  "chocolate-bar",
+  "ring",
+  "treasure-chest"
+ ],
+ "key": 4,
+ "bpm": 108,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, I wrote / a POEM! / I like CAKE.",
+  "Beautiful, Raju! / Now meet / {12|twelve} FAMOUS writers. / One had a BEAR. / One loved CHOCOLATE. / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "Roses are RED, / I want my BED!",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / SHAKESPEARE is very scared!"
+ ],
+ "outro": [
+  "I will write a BOOK, / about LUNCH!",
+  "I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / ART and BUILDINGS. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "Milton",
+   "rc": "Paradise Lost",
+   "ask": "{Question 1|Question one}. / John MILTON wrote / Paradise LOST. / But he could not SEE it. / WHY?",
+   "card": "Why could Milton not see his poem?",
+   "o": [
+    "He was blind",
+    "It was dark",
+    "He lost it",
+    "It was tiny"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "He LOST it! / It says so, in the NAME!",
+   "why": "Ha! Very FUNNY! / No, he was BLIND. / So he said / the words out LOUD, / and other people / WROTE them down. / It came out / in {1667|sixteen sixty-seven}. / It's a LONG poem / about ADAM and EVE, / and an APPLE.",
+   "trick": "Milton = blind, Paradise Lost 1667",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "milton"
+    },
+    {
+     "c": 1,
+     "l": "John Milton",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 640,
+     "y": 500,
+     "s": 200,
+     "o": 6,
+     "i": "speaking-head",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 870,
+     "y": 500,
+     "s": 210,
+     "o": 6,
+     "i": "writing-hand",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "l": "Paradise Lost, 1667",
+     "x": 740,
+     "y": 750,
+     "w": 454,
+     "f": "RED",
+     "sz": 38
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 9,
+     "i": "open-book",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 680,
+     "y": 500,
+     "s": 210,
+     "i": "red-apple",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "x": 890,
+     "y": 500,
+     "s": 200,
+     "i": "snake",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Blake",
+   "rc": "The Tyger",
+   "ask": "{Question 2|Question two}. / William BLAKE wrote / a famous poem / about a big CAT. / Which ONE?",
+   "card": "Which animal is in Blake's poem?",
+   "o": [
+    "A kitten",
+    "A lion",
+    "A tiger",
+    "A cheetah"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "TYGER, TYGER!",
+   "why": "Burning BRIGHT! / In the forests / of the NIGHT! / Very good, Raju! / BLAKE wrote it / in {1794|seventeen ninety-four}. / He was a poet, / and also an ARTIST. / He made PICTURES / for his own POEMS. / Look at the spelling, / tyger, with a {Y|why}!",
+   "trick": "Blake = poet + artist = The Tyger",
+   "bg": [
+    "#2f3566",
+    "#4a4260"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 340,
+     "o": 4,
+     "i": "tiger",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "blake"
+    },
+    {
+     "c": 4,
+     "l": "William Blake",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "YEL",
+     "sz": 48
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 10,
+     "i": "artist-palette",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Poet + artist",
+     "x": 760,
+     "y": 750,
+     "w": 401,
+     "f": "GRN",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 760,
+     "y": 500,
+     "s": 250,
+     "i": "tiger-face",
+     "m": "bob"
+    },
+    {
+     "c": 11,
+     "l": "The Tyger",
+     "x": 760,
+     "y": 750,
+     "w": 297,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Byron",
+   "rc": "a bear at uni",
+   "ask": "{Question 3|Question three}. / Lord BYRON wanted a DOG / at CAMBRIDGE. / The college said, no DOGS! / So what did he BRING?",
+   "card": "What pet did Byron bring to Cambridge?",
+   "o": [
+    "A penguin",
+    "A shark",
+    "A camel",
+    "A bear"
+   ],
+   "c": 3,
+   "p": 0,
+   "say": "A PENGUIN!",
+   "why": "Even BIGGER! / He brought a BEAR! / The rules said / no DOGS. / They said NOTHING / about BEARS! / Byron was a ROMANTIC poet. / He wrote / SHE WALKS in BEAUTY. / He died in GREECE, / helping people there / fight for FREEDOM.",
+   "trick": "Byron = Romantic poet with a bear",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "byron"
+    },
+    {
+     "c": 0,
+     "l": "Lord Byron",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 500,
+     "s": 260,
+     "o": 4,
+     "i": "dog-face",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 500,
+     "s": 1.1,
+     "o": 4,
+     "p": "cross"
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 500,
+     "s": 310,
+     "o": 2,
+     "i": "bear",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 310,
+     "o": 8,
+     "i": "bear",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 9,
+     "i": "open-book",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 480,
+     "s": 1.8,
+     "p": "flagGR"
+    },
+    {
+     "c": 9,
+     "l": "Died in Greece",
+     "x": 760,
+     "y": 750,
+     "w": 397,
+     "f": "RED",
+     "sz": 44
+    }
+   ]
+  },
+  {
+   "yr": "Keats",
+   "rc": "died at 25",
+   "ask": "{Question 4|Question four}. / John KEATS was / a great POET. / But first, / he studied for another JOB. / Which one?",
+   "card": "What did Keats study first?",
+   "o": [
+    "Cooking",
+    "Medicine",
+    "Law",
+    "Magic"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "MEDICINE!",
+   "why": "Yes! He trained / at a LONDON hospital. / But he LOVED poetry, / so he stopped. / He wrote / Ode to a NIGHTINGALE. / That's a small BIRD, / with a lovely SONG. / Sadly, he died in ROME, / in {1821|eighteen twenty-one}. / He was only {25|twenty-five}.",
+   "trick": "Keats = medicine, then poems",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "keats"
+    },
+    {
+     "c": 0,
+     "l": "John Keats",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 4,
+     "i": "hospital",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 680,
+     "y": 500,
+     "s": 210,
+     "o": 8,
+     "i": "bird",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 880,
+     "y": 500,
+     "s": 180,
+     "o": 8,
+     "i": "musical-notes",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "Nightingale",
+     "x": 760,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 500,
+     "s": 260,
+     "i": "candle",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "l": "Rome, 1821",
+     "x": 760,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Stevenson",
+   "rc": "Treasure Island",
+   "ask": "{Question 5|Question five}. / Robert Louis STEVENSON / came from EDINBURGH. / He drew a MAP / on a rainy HOLIDAY. / Which BOOK did it start?",
+   "card": "Which book started with a map?",
+   "o": [
+    "Oliver Twist",
+    "The Hobbit",
+    "Cook Book",
+    "Treasure Island"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "TREASURE Island!",
+   "why": "Correct! He drew an ISLAND, / with his STEPSON, / and then / he wrote the STORY. / PIRATES, a parrot, / and an {X|ex} for the GOLD! / He also wrote / Dr JEKYLL and Mr HYDE. / One man, / GOOD by day / and BAD by night!",
+   "trick": "Stevenson = pirates + Jekyll & Hyde",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "stevens"
+    },
+    {
+     "c": 0,
+     "l": "R. L. Stevenson",
+     "x": 300,
+     "y": 750,
+     "w": 453,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 0,
+     "x": 755,
+     "y": 490,
+     "s": 1.3,
+     "o": 4,
+     "p": "tmap"
+    },
+    {
+     "c": 4,
+     "x": 680,
+     "y": 500,
+     "s": 220,
+     "o": 6,
+     "i": "pirate-flag",
+     "m": "bob"
+    },
+    {
+     "c": 4.4,
+     "x": 880,
+     "y": 500,
+     "s": 210,
+     "o": 6,
+     "i": "parrot",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Treasure Island",
+     "x": 740,
+     "y": 750,
+     "w": 420,
+     "f": "RED",
+     "sz": 44,
+     "o": 6
+    },
+    {
+     "c": 7,
+     "x": 660,
+     "y": 500,
+     "s": 190,
+     "i": "smiling-face",
+     "m": "bob"
+    },
+    {
+     "c": 7.4,
+     "x": 880,
+     "y": 500,
+     "s": 190,
+     "i": "smiling-face-with-horns",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Jekyll & Hyde",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "INK",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Hardy",
+   "rc": "heart in Dorset",
+   "ask": "{Question 6|Question six}. / Thomas HARDY wrote / about DORSET. / Part of him / is BURIED there. / Which PART?",
+   "card": "Which part of Hardy is in Dorset?",
+   "o": [
+    "His heart",
+    "His big toe",
+    "His hat",
+    "His nose"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "His big TOE?",
+   "why": "Oh, Raju, NO! / It was his HEART. / He died in {1928|nineteen twenty-eight}. / His ASHES are / in WESTMINSTER ABBEY, / in POETS' Corner. / But his HEART / went home / to DORSET. / He wrote TESS, / and Far from / the MADDING CROWD.",
+   "trick": "Hardy = heart in Dorset",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "footprints",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "hardyT"
+    },
+    {
+     "c": 1,
+     "l": "Thomas Hardy",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "o": 6,
+     "i": "church",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "Poets' Corner",
+     "x": 760,
+     "y": 750,
+     "w": 401,
+     "f": "RED",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 9,
+     "i": "red-heart",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "Dorset",
+     "x": 760,
+     "y": 750,
+     "w": 220,
+     "f": "GRN",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "books",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Owen",
+   "rc": "WW1 poet",
+   "ask": "{Question 7|Question seven}. / Wilfred OWEN / was a SOLDIER, / and a poet. / Which WAR / did he write about?",
+   "card": "Which war did Wilfred Owen write about?",
+   "o": [
+    "World War Two",
+    "World War One",
+    "Star Wars",
+    "Wars of the Roses"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "The FIRST World War.",
+   "why": "Yes, Raju. / He wrote about / the PITY of war. / He was KILLED / in FRANCE, / on the fourth of NOVEMBER, / {1918|nineteen eighteen}. / Only one WEEK later, / the war ENDED. / You may know / his poem, / ANTHEM for / DOOMED YOUTH.",
+   "trick": "Owen = First World War poet",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "owen"
+    },
+    {
+     "c": 0,
+     "l": "Wilfred Owen",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 500,
+     "s": 260,
+     "o": 3,
+     "i": "writing-hand",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "4 Nov 1918",
+     "x": 760,
+     "y": 480,
+     "w": 345,
+     "f": "RED",
+     "sz": 52,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "War ends: 11 Nov",
+     "x": 740,
+     "y": 480,
+     "w": 427,
+     "f": "GRN",
+     "sz": 42,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 490,
+     "s": 1.35,
+     "p": "poppy"
+    }
+   ]
+  },
+  {
+   "yr": "E. Waugh",
+   "rc": "Brideshead",
+   "ask": "{Question 8|Question eight}. / Evelyn {WAUGH|Waw} wrote / BRIDESHEAD Revisited. / What was his WIFE'S / first name?",
+   "card": "What was Evelyn Waugh's wife called?",
+   "o": [
+    "Emma",
+    "Elizabeth",
+    "Evelyn",
+    "Eleanor"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "EMMA? I am GUESSING!",
+   "why": "Nobody ever gets THIS! / She was EVELYN too! / Evelyn {WAUGH|Waw} / was a MAN. / His FIRST wife / had the SAME name! / Their friends called them / HE Evelyn, / and SHE Evelyn. / So who came / when somebody shouted, / EVELYN! TEA is ready?",
+   "trick": "Evelyn Waugh = a man!",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "thinking-face",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "heEv"
+    },
+    {
+     "c": 2,
+     "l": "HE-Evelyn",
+     "x": 300,
+     "y": 750,
+     "w": 297,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 780,
+     "y": 530,
+     "s": 1.1,
+     "p": "sheEv"
+    },
+    {
+     "c": 5,
+     "l": "SHE-Evelyn",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 11,
+     "x": 530,
+     "y": 500,
+     "s": 190,
+     "i": "teacup-without-handle",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1937",
+   "rc": "The Hobbit",
+   "ask": "{Question 9|Question nine}. / TOLKIEN was marking / boring EXAM papers. / On an EMPTY page, / he wrote a SENTENCE. / Which BOOK began?",
+   "card": "Which book began on an exam paper?",
+   "o": [
+    "Peter Pan",
+    "The Hobbit",
+    "Bambi",
+    "The Bible"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "The HOBBIT!",
+   "why": "Yes! He wrote, / in a HOLE in the ground / there lived a HOBBIT. / He did not know / what a hobbit WAS! / The book came out / in {1937|nineteen thirty-seven}. / Then came / the LORD of the RINGS. / He was a PROFESSOR / at OXFORD.",
+   "trick": "Tolkien = The Hobbit, 1937",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "tolkien"
+    },
+    {
+     "c": 0,
+     "l": "J.R.R. Tolkien",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 750,
+     "y": 500,
+     "s": 1.2,
+     "o": 7,
+     "p": "burrow"
+    },
+    {
+     "c": 5,
+     "l": "The Hobbit, 1937",
+     "x": 740,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 42,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 500,
+     "s": 260,
+     "o": 9,
+     "i": "ring",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "graduation-cap",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "Oxford",
+     "x": 760,
+     "y": 750,
+     "w": 220,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Dahl",
+   "rc": "born in Cardiff",
+   "ask": "{Question 10|Question ten}. / Roald DAHL wrote / about a CHOCOLATE factory. / As a schoolboy, / what did he TEST?",
+   "card": "What did Dahl test at school?",
+   "o": [
+    "New teachers",
+    "New shoes",
+    "New cars",
+    "New chocolates"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "Chocolate! LUCKY boy!",
+   "why": "VERY lucky! / CADBURY sent / new chocolates / to his SCHOOL. / The boys / gave them MARKS! / That gave him / the idea for CHARLIE. / He was born / in CARDIFF, in WALES. / His PARENTS / came from NORWAY.",
+   "trick": "Dahl = Cardiff, Charlie & chocolate",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "dahl"
+    },
+    {
+     "c": 0,
+     "l": "Roald Dahl",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 6,
+     "i": "chocolate-bar",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "10 / 10",
+     "x": 760,
+     "y": 750,
+     "w": 291,
+     "f": "RED",
+     "sz": 60,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 8,
+     "i": "factory",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 650,
+     "y": 480,
+     "s": 1.2,
+     "p": "flagWal"
+    },
+    {
+     "c": 10,
+     "x": 890,
+     "y": 480,
+     "s": 1.2,
+     "p": "flagNO"
+    },
+    {
+     "c": 9,
+     "l": "Cardiff 1916",
+     "x": 640,
+     "y": 640,
+     "w": 284,
+     "f": "GRN",
+     "sz": 34
+    },
+    {
+     "c": 11,
+     "l": "Norway",
+     "x": 900,
+     "y": 640,
+     "w": 174,
+     "f": "BLU",
+     "sz": 34
+    }
+   ]
+  },
+  {
+   "yr": "1997",
+   "rc": "Harry Potter",
+   "ask": "{Question 11|Question eleven}. / J. K. ROWLING wrote / HARRY POTTER. / How many publishers / said NO first?",
+   "card": "How many publishers said no?",
+   "o": [
+    "None",
+    "1",
+    "12",
+    "1,000"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "NONE! It's so GOOD!",
+   "why": "You would THINK so! / But {12|TWELVE} said no. / Oh DEAR! / She wrote / in CAFES, / in EDINBURGH. / The FIRST book / came out in {1997|nineteen ninety-seven}. / There are SEVEN books / in the story. / So NEVER give up, Raju!",
+   "trick": "Rowling = Harry Potter, 1997",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "rowl"
+    },
+    {
+     "c": 0,
+     "l": "J. K. Rowling",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "l": "NO! x 12",
+     "x": 760,
+     "y": 520,
+     "w": 410,
+     "f": "RED",
+     "sz": 80,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 760,
+     "y": 500,
+     "s": 270,
+     "o": 6,
+     "i": "hot-beverage",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "Edinburgh",
+     "x": 760,
+     "y": 750,
+     "w": 297,
+     "f": "GRN",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 680,
+     "y": 500,
+     "s": 220,
+     "i": "owl",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 890,
+     "y": 500,
+     "s": 200,
+     "i": "high-voltage",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "7 books, 1997",
+     "x": 770,
+     "y": 750,
+     "w": 373,
+     "f": "RED",
+     "sz": 44
+    }
+   ]
+  },
+  {
+   "yr": "Booker",
+   "rc": "best fiction",
+   "ask": "Last question. / The BOOKER Prize / is a big PRIZE. / What is it FOR?",
+   "card": "What is the Booker Prize for?",
+   "o": [
+    "The best fiction",
+    "The best cake",
+    "The best song",
+    "The best beard"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "The best STORY book!",
+   "why": "Perfect! It's for / the best FICTION / in ENGLISH, / every year. / The WINNER gets / {£50,000|fifty thousand pounds}! / It started / in {1969|nineteen sixty-nine}. / Writers from ANY country / can win. / So finish your POEM / about CAKE, Raju!",
+   "trick": "Booker = best fiction, every year",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 300,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "Booker Prize",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 4,
+     "i": "books",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "£50,000",
+     "x": 760,
+     "y": 520,
+     "w": 366,
+     "f": "GRN",
+     "sz": 80,
+     "o": 6
+    },
+    {
+     "c": 7,
+     "l": "Since 1969",
+     "x": 760,
+     "y": 520,
+     "w": 388,
+     "f": "RED",
+     "sz": 60,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "shortcake",
+     "m": "bob"
+    }
+   ]
+  }
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "Paradise LOST!",
+   "It's John MILTON!",
+   "red-apple",
+   "Paradise Lost"
+  ],
+  [
+   "TYGER, TYGER!",
+   "It's William BLAKE!",
+   "tiger-face",
+   "Tyger"
+  ],
+  [
+   "A bear at UNIVERSITY!",
+   "It's Lord BYRON!",
+   "bear",
+   "A pet bear"
+  ],
+  [
+   "A map with an {X|ex}!",
+   "It's TREASURE ISLAND!",
+   "treasure-chest",
+   "Pirates"
+  ],
+  [
+   "His HEART is in Dorset!",
+   "It's Thomas HARDY!",
+   "red-heart",
+   "Dorset"
+  ],
+  [
+   "A small man with a RING!",
+   "It's by J. R. R. TOLKIEN!",
+   "ring",
+   "The ring"
+  ],
+  [
+   "A factory full of CHOCOLATE!",
+   "It's by Roald DAHL!",
+   "chocolate-bar",
+   "Chocolate"
+  ],
+  [
+   "A prize of {£50,000|fifty thousand pounds}!",
+   "The BOOKER Prize!",
+   "trophy",
+   "£50,000"
+  ]
+ ]
+}

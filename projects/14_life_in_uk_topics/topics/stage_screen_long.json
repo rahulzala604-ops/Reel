@@ -1,0 +1,1068 @@
+{
+ "id": "stage_screen_long",
+ "wide": true,
+ "title": "MUSIC, FILM & STAGE",
+ "thumb": "ON STAGE",
+ "sub": "12 questions for show time",
+ "icons": [
+  "musical-score",
+  "violin",
+  "performing-arts",
+  "guitar",
+  "clapper-board",
+  "trophy"
+ ],
+ "key": 5,
+ "bpm": 116,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, I can SING! / LAAA!",
+  "Please, STOP, Raju! / The windows will BREAK! / Today, music, / FILM and THEATRE. / {12|Twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "Uncle, where is / my POPCORN?",
+  "HALF TIME! / You are HALFWAY there! / How is your SCORE? / You ATE it, Raju!"
+ ],
+ "outro": [
+  "That was a GREAT show! / Can I sing now? LAAA!",
+  "NO, Raju! / I'm PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / PARLIAMENT, part two. / SUBSCRIBE, and see you there!"
+ ],
+ "q": [
+  {
+   "yr": "Purcell",
+   "rc": "organ, Abbey",
+   "ask": "{Question 1|Question one}. / Henry {PURCELL|Per-sull} played / a very BIG instrument, / in WESTMINSTER ABBEY. / Which ONE?",
+   "card": "What did Purcell play in the Abbey?",
+   "o": [
+    "The kazoo",
+    "The drums",
+    "The organ",
+    "Electric guitar"
+   ],
+   "c": 2,
+   "p": 3,
+   "say": "The electric GUITAR!",
+   "why": "In {1679|sixteen seventy-nine}? / They had only CANDLES! / It was the ORGAN. / He also wrote / CHURCH music, / and an early / English OPERA. / He was about {36|thirty-six} / when he DIED. / He is BURIED / next to his ORGAN.",
+   "trick": "Purcell = organ, Westminster Abbey",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "guitar",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 270,
+     "y": 530,
+     "s": 1.1,
+     "p": "purcell"
+    },
+    {
+     "c": 1,
+     "l": "Henry Purcell",
+     "x": 290,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 750,
+     "y": 520,
+     "s": 1.35,
+     "p": "organ"
+    },
+    {
+     "c": 3,
+     "l": "1679",
+     "x": 750,
+     "y": 750,
+     "w": 185,
+     "f": "RED",
+     "sz": 56
+    }
+   ]
+  },
+  {
+   "yr": "Savoy",
+   "rc": "Gilbert, Sullivan",
+   "ask": "{Question 2|Question two}. / GILBERT wrote the WORDS. / SULLIVAN wrote the MUSIC. / What did they make / TOGETHER?",
+   "card": "What did Gilbert and Sullivan make?",
+   "o": [
+    "Sad films",
+    "Fast cars",
+    "Soup",
+    "Funny operas"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "FUNNY operas!",
+   "why": "Yes, COMIC operas! / Like the PIRATES / of PENZANCE, / and the MIKADO. / Their theatre / was the SAVOY, / in LONDON. / In {1881|eighteen eighty-one}, / it was the FIRST theatre / with ELECTRIC lights. / So you could SEE / who was SNORING!",
+   "trick": "Gilbert & Sullivan = comic operas",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 200,
+     "y": 530,
+     "s": 0.95,
+     "p": "gilbert"
+    },
+    {
+     "c": 0,
+     "l": "Gilbert",
+     "x": 190,
+     "y": 750,
+     "w": 223,
+     "f": "BLU",
+     "sz": 42
+    },
+    {
+     "c": 0.3,
+     "x": 440,
+     "y": 530,
+     "s": 0.95,
+     "p": "sulliv"
+    },
+    {
+     "c": 0.3,
+     "l": "Sullivan",
+     "x": 440,
+     "y": 750,
+     "w": 245,
+     "f": "RED",
+     "sz": 42
+    },
+    {
+     "c": 1,
+     "x": 790,
+     "y": 500,
+     "s": 280,
+     "o": 4,
+     "i": "pirate-flag",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 790,
+     "y": 500,
+     "s": 290,
+     "o": 8,
+     "i": "performing-arts",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 790,
+     "y": 500,
+     "s": 300,
+     "i": "light-bulb",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Savoy, 1881",
+     "x": 790,
+     "y": 750,
+     "w": 325,
+     "f": "GRN",
+     "sz": 44
+    }
+   ]
+  },
+  {
+   "yr": "Elgar",
+   "rc": "Land of Hope...",
+   "ask": "{Question 3|Question three}. / Which COMPOSER wrote / the tune / for LAND of HOPE / and GLORY?",
+   "card": "Who wrote 'Land of Hope and Glory'?",
+   "o": [
+    "Elton John",
+    "Elgar",
+    "Mozart",
+    "Ed Sheeran"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "ED SHEERAN?",
+   "why": "He was not BORN yet! / It was Edward ELGAR, / in {1901|nineteen oh one}. / The tune is from / POMP and CIRCUMSTANCE. / Every SUMMER, / at the LAST night / of the PROMS, / everybody SINGS it, / and waves FLAGS. / Very, very LOUDLY!",
+   "trick": "Elgar = Land of Hope and Glory",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 280,
+     "o": 1,
+     "i": "guitar",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "elgar"
+    },
+    {
+     "c": 1,
+     "l": "Edward Elgar",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 5,
+     "i": "musical-score",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "1901",
+     "x": 760,
+     "y": 750,
+     "w": 194,
+     "f": "RED",
+     "sz": 60,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 750,
+     "y": 500,
+     "s": 1.05,
+     "p": "albert"
+    },
+    {
+     "c": 6,
+     "l": "Last night of the Proms",
+     "x": 765,
+     "y": 750,
+     "w": 474,
+     "f": "RED",
+     "sz": 33
+    }
+   ]
+  },
+  {
+   "yr": "Wales",
+   "rc": "Eisteddfod",
+   "ask": "{Question 4|Question four}. / The {EISTEDDFOD|eye-steth-vod} / is a big FESTIVAL / of music and poetry. / WHERE is it?",
+   "card": "Where is the National Eisteddfod?",
+   "o": [
+    "Wales",
+    "Kent",
+    "Scotland",
+    "Iceland"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "In WALES!",
+   "why": "Correct! And it's mostly / in the WELSH language. / In {1176|eleven seventy-six}, / there was a contest / at CARDIGAN Castle. / And the PRIZE / was a CHAIR! / Even TODAY, / the best POET / wins a CHAIR. / What a good place / to SIT and write!",
+   "trick": "Eisteddfod = Welsh music + poetry",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 480,
+     "s": 2,
+     "p": "flagWal"
+    },
+    {
+     "c": 0,
+     "l": "Wales",
+     "x": 290,
+     "y": 750,
+     "w": 194,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "x": 760,
+     "y": 510,
+     "s": 1,
+     "o": 5,
+     "p": "castleW"
+    },
+    {
+     "c": 2,
+     "l": "1176",
+     "x": 760,
+     "y": 750,
+     "w": 194,
+     "f": "BLU",
+     "sz": 60,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 490,
+     "s": 1.4,
+     "p": "bardch"
+    },
+    {
+     "c": 8,
+     "l": "Best poet!",
+     "x": 760,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Britten",
+   "rc": "Aldeburgh",
+   "ask": "{Question 5|Question five}. / Benjamin BRITTEN / wrote an opera, / called PETER GRIMES. / What did he also START?",
+   "card": "What did Benjamin Britten start?",
+   "o": [
+    "A bank",
+    "A zoo",
+    "A music festival",
+    "A taxi firm"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "The BANK of Britten?",
+   "why": "Ha! Not a BANK! / He started a FESTIVAL, / in {1948|nineteen forty-eight}, / in {ALDEBURGH|Awl-bruh}. / It's a small town / by the SEA, / in SUFFOLK. / It's still there, / EVERY year. / Classical MUSIC, / and fish and CHIPS!",
+   "trick": "Britten = Aldeburgh Festival, Suffolk",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "bank",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "britten"
+    },
+    {
+     "c": 1,
+     "l": "Benjamin Britten",
+     "x": 300,
+     "y": 750,
+     "w": 444,
+     "f": "BLU",
+     "sz": 44
+    },
+    {
+     "c": 4,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "o": 9,
+     "i": "beach-with-umbrella",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Aldeburgh, 1948",
+     "x": 750,
+     "y": 750,
+     "w": 404,
+     "f": "RED",
+     "sz": 42
+    },
+    {
+     "c": 9,
+     "x": 680,
+     "y": 500,
+     "s": 210,
+     "i": "violin",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "x": 890,
+     "y": 500,
+     "s": 200,
+     "i": "french-fries",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "1970",
+   "rc": "Glastonbury",
+   "ask": "{Question 6|Question six}. / The first GLASTONBURY / was in {1970|nineteen seventy}. / A ticket was ONE POUND. / What did you get FREE?",
+   "card": "What was free at Glastonbury 1970?",
+   "o": [
+    "Pizza",
+    "Milk",
+    "A car",
+    "Socks"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "Free MILK!",
+   "why": "Yes! It's a FARM, / with real COWS. / Only about / {1,500|fifteen hundred} people came. / NOW / it's one of the BIGGEST / music festivals / in the WORLD. / A ticket costs / a LOT more, / and you get MUD, free!",
+   "trick": "1970 = Glastonbury, on a farm",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 500,
+     "s": 290,
+     "i": "cow",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "x": 680,
+     "y": 500,
+     "s": 220,
+     "o": 4,
+     "i": "glass-of-milk",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "£1 + milk",
+     "x": 720,
+     "y": 750,
+     "w": 356,
+     "f": "RED",
+     "sz": 60,
+     "o": 4
+    },
+    {
+     "c": 5,
+     "x": 680,
+     "y": 500,
+     "s": 230,
+     "i": "tent",
+     "m": "bob"
+    },
+    {
+     "c": 5.3,
+     "x": 890,
+     "y": 500,
+     "s": 210,
+     "i": "guitar",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "l": "Glastonbury",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Panto",
+   "rc": "at Christmas",
+   "ask": "{Question 7|Question seven}. / At CHRISTMAS, / families go to / a PANTOMIME. / Who plays the DAME?",
+   "card": "Who usually plays the Dame?",
+   "o": [
+    "A man",
+    "A horse",
+    "A real queen",
+    "A robot"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "A real QUEEN?",
+   "why": "No! It's a MAN, / in a big DRESS / and a funny WIG! / Pantomimes are plays / from FAIRY tales, / like CINDERELLA. / And YOU can shout / at the ACTORS! / Oh no, it ISN'T! / Oh YES, it IS! / He's BEHIND you!",
+   "trick": "Panto = Christmas; Dame = a man",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 540,
+     "s": 1.15,
+     "p": "dame"
+    },
+    {
+     "c": 0,
+     "l": "The Dame",
+     "x": 300,
+     "y": 750,
+     "w": 271,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "o": 6,
+     "i": "christmas-tree",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "Pantomime",
+     "x": 760,
+     "y": 750,
+     "w": 297,
+     "f": "BLU",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 760,
+     "y": 500,
+     "s": 260,
+     "o": 10,
+     "i": "performing-arts",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "x": 760,
+     "y": 500,
+     "s": 250,
+     "i": "eyes",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "Behind you!",
+     "x": 760,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1947",
+   "rc": "the Fringe",
+   "ask": "{Question 8|Question eight}. / Every AUGUST, / one city has / the FRINGE festival. / WHICH city?",
+   "card": "Which city has the Fringe?",
+   "o": [
+    "Leeds",
+    "London",
+    "Cardiff",
+    "Edinburgh"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "EDINBURGH!",
+   "why": "Yes! In {1947|nineteen forty-seven}, / EIGHT theatre groups / came to a festival. / But nobody / had INVITED them! / So they did shows / on the FRINGE, / on the EDGE. / Now it's the BIGGEST / arts festival in the WORLD. / So, go to PARTIES / without an invitation!",
+   "trick": "Edinburgh Fringe = August, since 1947",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 480,
+     "s": 1.9,
+     "p": "flagS"
+    },
+    {
+     "c": 0,
+     "l": "Edinburgh, 1947",
+     "x": 290,
+     "y": 750,
+     "w": 420,
+     "f": "BLU",
+     "sz": 44
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 3,
+     "i": "performing-arts",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 760,
+     "y": 500,
+     "s": 250,
+     "o": 5,
+     "i": "no-entry",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 8,
+     "i": "person-juggling",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 10,
+     "i": "globe-showing-europe-africa",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "The biggest!",
+     "x": 760,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "i": "party-popper",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Olivier",
+   "rc": "theatre awards",
+   "ask": "{Question 9|Question nine}. / The LAURENCE OLIVIER Awards / are for the BEST... WHAT?",
+   "card": "The Laurence Olivier Awards are for...?",
+   "o": [
+    "Football",
+    "Theatre",
+    "Baking",
+    "Gardens"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "THEATRE!",
+   "why": "Correct! Every YEAR, / in LONDON. / Best ACTOR, / best ACTRESS, / best MUSICAL. / They began / in {1976|nineteen seventy-six}. / OLIVIER was / a great British ACTOR, / on STAGE and in FILMS. / He was famous / for SHAKESPEARE.",
+   "trick": "Olivier Awards = theatre",
+   "bg": [
+    "#2f3566",
+    "#4a4260"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 760,
+     "y": 500,
+     "s": 300,
+     "o": 7,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "Theatre awards",
+     "x": 740,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "olivier"
+    },
+    {
+     "c": 0,
+     "l": "Laurence Olivier",
+     "x": 300,
+     "y": 750,
+     "w": 444,
+     "f": "BLU",
+     "sz": 44
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 10,
+     "i": "performing-arts",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "x": 760,
+     "y": 500,
+     "s": 260,
+     "i": "skull",
+     "m": "bob"
+    }
+   ]
+  },
+  {
+   "yr": "Hitchcock",
+   "rc": "film director",
+   "ask": "{Question 10|Question ten}. / Alfred HITCHCOCK made / SCARY films. / In many of them, / you can see a SURPRISE. / WHAT?",
+   "card": "What's hidden in many Hitchcock films?",
+   "o": [
+    "Hitchcock himself",
+    "His mother",
+    "A banana",
+    "A dragon"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "HIMSELF!",
+   "why": "Yes! He walks past, / for ONE second. / He did it / in about {40|forty} films! / So people / stopped watching / the STORY. / They only looked / for HIM! / He made / The {39|Thirty-Nine} STEPS, / in {1935|nineteen thirty-five}, / then went to HOLLYWOOD.",
+   "trick": "Hitchcock = The 39 Steps, 1935",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.05,
+     "p": "hitch"
+    },
+    {
+     "c": 0,
+     "l": "Hitchcock",
+     "x": 300,
+     "y": 750,
+     "w": 297,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 4,
+     "i": "movie-camera",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "l": "About 40 films",
+     "x": 750,
+     "y": 750,
+     "w": 397,
+     "f": "RED",
+     "sz": 44,
+     "o": 9
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 9,
+     "i": "magnifying-glass-tilted-left",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "i": "clapper-board",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "The 39 Steps, 1935",
+     "x": 740,
+     "y": 750,
+     "w": 453,
+     "f": "RED",
+     "sz": 40
+    }
+   ]
+  },
+  {
+   "yr": "N. Park",
+   "rc": "Wallace & Gromit",
+   "ask": "{Question 11|Question eleven}. / Nick PARK made / WALLACE and GROMIT. / What are they / made OF?",
+   "card": "What are Wallace and Gromit made of?",
+   "o": [
+    "Wood",
+    "Cheese",
+    "Clay",
+    "Ice cream"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "CHEESE!",
+   "why": "They only EAT cheese! / They are made of CLAY. / He moves them / a tiny BIT, / and takes a PHOTO. / And AGAIN. / And AGAIN! / Nick Park won / FOUR OSCARS. / And people bought / more WENSLEYDALE cheese, / because WALLACE loves it!",
+   "trick": "Nick Park = clay films, 4 Oscars",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 300,
+     "y": 500,
+     "s": 270,
+     "o": 2,
+     "i": "cheese-wedge",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 300,
+     "y": 510,
+     "s": 1.4,
+     "p": "claym"
+    },
+    {
+     "c": 2,
+     "l": "Clay",
+     "x": 300,
+     "y": 750,
+     "w": 168,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "x": 760,
+     "y": 500,
+     "s": 280,
+     "o": 7,
+     "i": "camera-with-flash",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "o": 10,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 8,
+     "l": "4 Oscars",
+     "x": 760,
+     "y": 750,
+     "w": 271,
+     "f": "RED",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 760,
+     "y": 500,
+     "s": 290,
+     "i": "cheese-wedge",
+     "m": "bob"
+    },
+    {
+     "c": 10,
+     "l": "Wensleydale",
+     "x": 760,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "BAFTA",
+   "rc": "British film",
+   "ask": "Last question. / The BAFTAS are like / British OSCARS. / The PRIZE looks like... WHAT?",
+   "card": "What does a BAFTA award look like?",
+   "o": [
+    "A bus",
+    "A teapot",
+    "A lion",
+    "A mask"
+   ],
+   "c": 3,
+   "p": 1,
+   "say": "A TEAPOT! / It's BRITISH!",
+   "why": "What a GOOD idea! / But it's a gold MASK. / A mask is the sign / of THEATRE. / The mask is BRONZE, / and very HEAVY. / BAFTA began / in {1947|nineteen forty-seven}. / The awards are / for FILM, / {TV|T.V.} and GAMES. / Practise your SPEECH, Raju!",
+   "trick": "BAFTA = British film and TV awards",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 500,
+     "s": 300,
+     "o": 1,
+     "i": "teapot",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 300,
+     "y": 500,
+     "s": 300,
+     "i": "performing-arts",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "A mask!",
+     "x": 300,
+     "y": 750,
+     "w": 245,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "x": 760,
+     "y": 500,
+     "s": 270,
+     "o": 6,
+     "i": "flexed-biceps",
+     "m": "bob"
+    },
+    {
+     "c": 6,
+     "x": 660,
+     "y": 500,
+     "s": 210,
+     "i": "clapper-board",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 880,
+     "y": 500,
+     "s": 210,
+     "i": "television",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "l": "Since 1947",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  }
+ ],
+ "rapid_card": [
+  "I say a clue.",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "rapid": [
+  [
+   "LAND of HOPE and GLORY!",
+   "It's by ELGAR!",
+   "musical-notes",
+   "Hope, glory"
+  ],
+  [
+   "Wales, poems and a CHAIR!",
+   "The {EISTEDDFOD|eye-steth-vod}!",
+   "chair",
+   "Wales"
+  ],
+  [
+   "MUSIC, mud and tents!",
+   "It's GLASTONBURY!",
+   "tent",
+   "Mud, music"
+  ],
+  [
+   "He's BEHIND you!",
+   "It's a PANTOMIME!",
+   "performing-arts",
+   "Behind you!"
+  ],
+  [
+   "Edinburgh in AUGUST!",
+   "It's the FRINGE!",
+   "clown-face",
+   "August"
+  ],
+  [
+   "The best in THEATRE!",
+   "The Laurence OLIVIER Awards!",
+   "trophy",
+   "Theatre"
+  ],
+  [
+   "The best in BRITISH FILM!",
+   "It's the BAFTAS!",
+   "clapper-board",
+   "Film"
+  ],
+  [
+   "A man, a dog, and CHEESE!",
+   "Wallace and GROMIT!",
+   "cheese-wedge",
+   "Cheese"
+  ]
+ ]
+}
