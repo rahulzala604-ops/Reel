@@ -22,6 +22,6 @@ if __name__ == '__main__':
             draw(n, f, bg).write_to_png(f'{sys.argv[2]}_{t:06.1f}.png')
     else:
         n = sys.argv[2]; a, b = IDX[n]; f0, f1 = (int(sys.argv[3]), int(sys.argv[4])) if len(sys.argv) > 4 else (a, b); out = sys.argv[5] if len(sys.argv) > 5 else f'{P}/build/sc/{n}.mp4'
-        p = sp.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr0', '-s', f'{RW}x{RH}', '-r', str(FPS), '-i', '-', '-vf', 'noise=alls=5:allf=t', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-threads', '2', '-pix_fmt', 'yuv420p', out], stdin=sp.PIPE); it = bgs(n, f0-a, f1-f0) if n in D3 else None
+        p = sp.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr0', '-s', f'{RW}x{RH}', '-r', str(FPS), '-i', '-', '-vf', 'noise=alls=3', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-threads', '1', '-pix_fmt', 'yuv420p', out], stdin=sp.PIPE); it = bgs(n, f0-a, f1-f0) if n in D3 else None
         for f in range(f0, f1): p.stdin.write(draw(n, f, next(it) if it else None).get_data())
         p.stdin.close(); sys.exit(p.wait())
