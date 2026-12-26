@@ -23,7 +23,9 @@ FIX = [
  ("wohi pal: — jungle", "wohi pal — jungle"),
 ]
 s = (H/'SCRIPT.md').read_text().split('## SCRIPT\n')[1].split('**[Samapt]**')[0]
-for a, b in FIX:
+import sys
+ORIG = '--spoken' in sys.argv   # the voiceover was read from the first script, so timing uses its words
+for a, b in ([] if ORIG else FIX):
     assert s.count(a) == 1, (s.count(a), a[:60])
     s = s.replace(a, b)
 out = []; words = 0
@@ -32,4 +34,15 @@ for part in re.split(r'\*\*\[(.+?)\]\*\*', s)[1:]:
     if re.match(r'(COLD|Chapter)', part): out.append(f'\n=== {part} ===\n'); continue
     words += len(part.split())
     out += [x.strip() for x in re.split(r'(?<=[.?!])(?<!A\.)(?<!\bG\.)(?<!\.\.\.)\s+(?=[A-Z"0-9])', part)]
+if ORIG:   # short lines for captions and cues
+    L = []
+    for x in [x for x in out if not x.startswith('\n')]:
+        q = [x]
+        while max(len(y.split()) for y in q) > 15:
+            i = max(range(len(q)), key=lambda i: len(q[i].split())); w = q[i].split(); n = len(w)
+            c = [j for j in range(3, n-2) if w[j-1][-1] in ',—:.?"' or w[j] == '—' or w[j] in ('aur', 'lekin', 'to', 'jo', 'ki', 'jab', 'jahan', 'jisme')]
+            j = min(c, key=lambda j: abs(j-n/2)-(3 if w[j-1][-1] in ',—.?"' or w[j] == '—' else 0)) if c else n//2
+            q[i:i+1] = [' '.join(w[:j]), ' '.join(w[j:])]
+        L += [re.sub(r'^— ', '', y).replace(' —', ',').replace(',,', ',').strip() for y in q]
+    (H/'SPOKEN.txt').write_text('\n'.join(L)+'\n'); print(len(L)); sys.exit()
 (H/'RECORDING.txt').write_text('\n'.join(out).strip()+'\n'); print(words, 'shabd', len(out), 'lines')
