@@ -22,6 +22,7 @@ tools/story_overlay.py   time tags, phone chat screens, letters, "Tum kya karoge
 tools/piper_voice.py     free offline Hindi voiceover with Piper (no ElevenLabs credits); --pitch for a 2nd character
 tools/emoji_art.py       crisp large Noto emoji (SVG -> PIL) for credit-free stills; sepia() for flashbacks
 .claude/skills/song-reel the full song -> lyric reel workflow
+.claude/skills/ai-video-director  idea -> clip-by-clip plan + Kling/Veo/Seedance prompts (MIT, from ViralioAI/ai-video-director-skill @7723c39)
 openmontage -> ../OpenMontage   (symlink; run `claude` inside it for OpenMontage work)
 setup.sh                 installs every skill + OpenMontage on a new computer
 ```
@@ -45,6 +46,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | Job | Use |
 |---|---|
 | Song / viral song reel -> lyric music video with the couple | **song-reel** (`.claude/skills/song-reel`, tools/song_prep.py, tools/check_stills.py) |
+| Moving, talking 3D-cartoon comedy / short film | **ai-video-director** (plan + prompts), ElevenLabs stills and Kling clips (ask before spending), then ffmpeg-skill / tools/assemble_reel.py |
 | "Tum kya karoge?" second-person drama reel (hook, flashback, A/B choice, Part 2) | ElevenLabs stills, voice from ElevenLabs (07) or free Piper via tools/piper_voice.py (08), tools/story_overlay.py, then tools/assemble_reel.py |
 | No ElevenLabs credits left: explainer / story with code-drawn stills | Piper voices + tools/emoji_art.py + a project make_scenes.py (see projects/11_chai_ki_kahani), synth music, then tools/assemble_reel.py |
 | Stills + voice -> reel, cut/trim/captions/export | **ffmpeg-skill** (via tools/assemble_reel.py) |
