@@ -44,7 +44,7 @@ EP = {
   Q("recovery", "Annex 7", "Unconscious, but breathing.", ["Give them water", "Recovery position", "Sit them up"], 1, "Breathing: recovery position", "Put them in the recovery position, until help arrives."),
   Q("cprdepth", "Annex 7", "CPR on an adult. Press down...", ["5 to 6 cm", "1 cm", "15 cm"], 0, "CPR: 5 to 6 cm deep", "Five to six centimetres, hard and fast, about twice a second."),
   Q("airway", "Annex 7", "How do you open someone's airway?", ["Push the chest", "Turn the head left", "Lift the chin"], 2, "Airway: lift the chin", "Put your fingers under the chin, and lift it forward."),
-  Q("babycpr", "Annex 7", "CPR on a baby. Use...", ["Both hands", "Two fingers", "Your foot"], 1, "Baby CPR: two fingers", "Two fingers, in the middle of the chest. Press down about one third."),
+  Q("babycpr", "Baby CPR (Resus Council UK)", "CPR on a baby. Press down...", ["As deep as an adult", "One third of the chest", "Not at all"], 1, "Baby CPR: one third of the chest", "One third of the chest. Use your two thumbs, with your hands round the baby."),
   Q("dontmove", "Rule 283", "An injured person sits in a car.", ["Leave them in the car", "Pull them out", "Drive them home"], 0, "Injured: do not move them", "Do not move them, unless they are in immediate danger, like a fire.")]),
  23: dict(topic="TUNNELS", title="IN THE TUNNEL", sub="Tunnels and emergencies quiz", intro="Do you feel safe in a tunnel? Try these eight questions.", signs=[
   Q("tunnellight", "Dartford tunnel", "You drive into a tunnel. First...", ["Turn all lights off", "Dipped headlights on", "Full beam on"], 1, "Tunnel: dipped headlights", "Turn on your dipped headlights, even on a sunny day."),

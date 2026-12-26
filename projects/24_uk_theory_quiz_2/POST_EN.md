@@ -499,12 +499,12 @@ You have a crash. Do you know the law? Try these eight questions. How many did y
 ✅ Breathing: recovery position
 ✅ CPR: 5 to 6 cm deep
 ✅ Airway: lift the chin
-✅ Baby CPR: two fingers
+✅ Baby CPR: one third of the chest
 ✅ Injured: do not move them
 
 Follow for the next topic.
 
-Checked with: The Highway Code. Contains public sector information licensed under the Open Government Licence v3.0. Our own practice questions, not connected to DVSA.
+Checked with: Baby CPR (Resus Council UK), The Highway Code. Contains public sector information licensed under the Open Government Licence v3.0. Our own practice questions, not connected to DVSA.
 
 #UKDrivingTest #TheoryTest #AfterACrash #LearnerDriver #HighwayCode #LearnToDrive
 

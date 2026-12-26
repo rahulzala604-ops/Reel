@@ -98,7 +98,7 @@ def lines(n):
 if True:  # episodes 10 to 25 live in two more files
     import sys; sys.modules.setdefault("episodes", sys.modules[__name__])
     from episodes_b import EP as B; from episodes_c import EP as C; EP.update(B); EP.update(C)
-LINKS["Signals"] = "https://www.gov.uk/guidance/the-highway-code/signals-to-other-road-users"; LINKS["Traffic signs"] = "https://www.gov.uk/guidance/the-highway-code/traffic-signs"
+LINKS["Baby CPR (Resus Council UK)"] = "https://www.resus.org.uk/about-us/news-and-events/rcuk-updates-baby-and-child-cpr-book-reflect-major-2025-guideline-changes"; LINKS["Signals"] = "https://www.gov.uk/guidance/the-highway-code/signals-to-other-road-users"; LINKS["Traffic signs"] = "https://www.gov.uk/guidance/the-highway-code/traffic-signs"
 if __name__ == "__main__":
     keys = [q["key"] for e in EP.values() for q in e["signs"]]; assert len(set(keys)) == len(keys) == 200, len(keys)
     for n, e in EP.items():

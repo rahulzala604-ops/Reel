@@ -290,7 +290,7 @@ Build: record with `tools/voicestudio_batch.py`, then `python3 words.py N` and `
 | 4 | Unconscious, but breathing. | Recovery position | [Annex 7](https://www.gov.uk/guidance/the-highway-code/annex-7-first-aid-on-the-road) |
 | 5 | CPR on an adult. Press down... | 5 to 6 cm | [Annex 7](https://www.gov.uk/guidance/the-highway-code/annex-7-first-aid-on-the-road) |
 | 6 | How do you open someone's airway? | Lift the chin | [Annex 7](https://www.gov.uk/guidance/the-highway-code/annex-7-first-aid-on-the-road) |
-| 7 | CPR on a baby. Use... | Two fingers | [Annex 7](https://www.gov.uk/guidance/the-highway-code/annex-7-first-aid-on-the-road) |
+| 7 | CPR on a baby. Press down... | One third of the chest | [Baby CPR (Resus Council UK)](https://www.resus.org.uk/about-us/news-and-events/rcuk-updates-baby-and-child-cpr-book-reflect-major-2025-guideline-changes) |
 | 8 | An injured person sits in a car. | Leave them in the car | [Rule 283](https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287) |
 
 ## 23. Tunnels: IN THE TUNNEL
