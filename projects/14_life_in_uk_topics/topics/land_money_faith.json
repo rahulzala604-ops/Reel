@@ -1,0 +1,413 @@
+{
+ "id": "land_money_faith",
+ "title": "LAND & MONEY",
+ "sub": "4 questions, 4 stories",
+ "icons": [
+  "world-map",
+  "mountain",
+  "pound-banknote",
+  "church"
+ ],
+ "key": 5,
+ "bpm": 104,
+ "intro": [
+  "Uncle, I'm LOST! / And I have / NO money!",
+  "Then this is / PERFECT, Raju! / {4|Four} questions, {4|four} STORIES. / Keep your own SCORE!"
+ ],
+ "outro": [
+  "I found / {50|fifty} pence!",
+  "How many did you get / out of FOUR? COMMENT below! / Next topic: / FILM and SCIENCE."
+ ],
+ "q": [
+  {
+   "ask": "{Question 1|Question one}. / NATIONAL PARKS / are big areas / of beautiful LAND. / How MANY / has the {UK|U.K.} got?",
+   "card": "How many National Parks has the UK?",
+   "o": [
+    "2",
+    "15",
+    "1,000",
+    "None"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "TWO! / One has a SLIDE!",
+   "why": "I LOVE slides! / But it's {15|fifteen}. / TEN in ENGLAND, / THREE in WALES, / and TWO in SCOTLAND. / Everyone can VISIT. / You can walk, / CYCLE and CLIMB. / The BIGGEST one / is the CAIRNGORMS, / in SCOTLAND.",
+   "trick": "15 parks: 10 + 3 + 2",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "national-park",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagE",
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagWal",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagS",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "person-biking",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "mountain",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "15 parks",
+     "x": 300,
+     "y": 750,
+     "w": 270,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "10",
+     "x": 770,
+     "y": 750,
+     "w": 113,
+     "f": "RED",
+     "sz": 48,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "l": "3",
+     "x": 770,
+     "y": 750,
+     "w": 87,
+     "f": "GRN",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "l": "2",
+     "x": 770,
+     "y": 750,
+     "w": 87,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Visit!",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "YEL",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Cairngorms",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 2|Question two}. / What is the / BIGGEST banknote / you can USE / in the {UK|U.K.}?",
+   "card": "What is the biggest banknote in the UK?",
+   "o": [
+    "£25",
+    "£1,000",
+    "£50",
+    "£3"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "A THOUSAND pounds! / With MY FACE on it!",
+   "why": "Who would TAKE it? / The biggest is {£50|FIFTY pounds}. / NOTES are five, ten, / twenty and FIFTY. / There is NO / twenty-FIVE. / New notes show / King CHARLES. / OLD ones, with / Queen ELIZABETH, / are still GOOD!",
+   "trick": "Biggest banknote = £50",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 480,
+     "s": 0.95,
+     "p": "note50"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 500,
+     "s": 1.2,
+     "p": "cross",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles3",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 590,
+     "s": 0.95,
+     "p": "liz2"
+    },
+    {
+     "c": 1,
+     "l": "Biggest: £50",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "No £25!",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "RED",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "New notes",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "BLU",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Still good",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 3|Question three}. / The YEOMAN WARDERS / have a funny NAME: / the BEEFEATERS. / WHERE do they work?",
+   "card": "Where do the Beefeaters work?",
+   "o": [
+    "At a burger shop",
+    "Tower of London",
+    "Wembley",
+    "Cardiff Castle"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "At the TOWER / of LONDON! / I took a SELFIE!",
+   "why": "Did they SMILE? / Yes, they work at / the TOWER of LONDON. / They give TOURS, / and tell SCARY stories. / They were / SOLDIERS before. / The CROWN JEWELS / are there too. / And don't forget / the black RAVENS!",
+   "trick": "Beefeaters = Tower of London",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "beefeater"
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 690,
+     "s": 0.8,
+     "p": "tower",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 430,
+     "s": 1.9,
+     "p": "crown",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "black-bird",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "A Beefeater",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "l": "The Tower",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "INK",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Crown Jewels",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "YEL",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Ravens",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "INK",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 4|Question four}. / Some days / are BANK HOLIDAYS. / Why do we / CALL them that?",
+   "card": "Why do we say \"bank holiday\"?",
+   "o": [
+    "Banks are closed",
+    "Banks give money",
+    "Banks go to Spain",
+    "River banks"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "The banks go / to SPAIN! OLE!",
+   "why": "Banks in SUNGLASSES! / On these days, / the BANKS are CLOSED, / and many BUSINESSES. / It began / with a LAW in {1871|eighteen seventy-one}. / A bank holiday / has no RELIGIOUS meaning. / There are some / in SPRING and SUMMER.",
+   "trick": "Bank holiday: law of 1871",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "sunglasses",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "bank",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "scroll",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "sun",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "CLOSED",
+     "x": 300,
+     "y": 750,
+     "w": 218,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "Law of 1871",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Spring, summer",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  }
+ ]
+}

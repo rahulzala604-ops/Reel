@@ -13,6 +13,18 @@ All words, options, pictures and timings live in `topics/*.json`.
 | Inventors & Ideas | `topics/inventors.json` | Baird, Fleming, Berners-Lee, Newton, Whittle |
 | UK Places | `topics/places.json` | Ben Nevis, Giant's Causeway, Stonehenge, Hadrian's Wall, Tower of London |
 
+Seven more vertical shorts, 4 questions each (1:45 to 2:00), cut from the long videos 24 to 30. Upload text: `UPLOAD_shorts_24_30.md`.
+
+| Topic | File | Questions |
+|---|---|---|
+| Early Britain | `topics/early_britain.json` | hunter-gatherers, first coins, Norman French + Anglo-Saxon, Caxton |
+| Tudors & Stuarts | `topics/tudors_stuarts.json` | Anne Boleyn, Cavaliers, the oak tree, William of Orange |
+| Empire & Wars | `topics/empire_wars.json` | Waterloo, 1918 vote, Franz Ferdinand, Swinging Sixties |
+| Voting & Power | `topics/government3.json` | King's Speech, poll card, bishops, Senedd 96 |
+| Law & Safety | `topics/law_life.json` | police complaints, betting age, mopeds, hate crime |
+| Land & Money | `topics/land_money_faith.json` | 15 National Parks, 50 pound note, Beefeaters, bank holidays |
+| Film & Science | `topics/people_science.json` | James Bond, Oscar winners, the atom, the heir |
+
 Long landscape videos (1920x1080, 5 to 6 minutes, 12 questions, half time, fast round): `topics/*_long.json`.
 Upload text, chapters and sources: `UPLOAD_*_long.md`. Upload order: history, parliament_law, traditions, kings_queens, sports, inventors, places,
 values, arts, people, law_police, voting_tax, uk_world, history2, mock_test, then history3, industry_empire, modern_history, writers, art_design, stage_screen, parliament2,

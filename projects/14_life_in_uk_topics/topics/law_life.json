@@ -1,0 +1,382 @@
+{
+ "id": "law_life",
+ "title": "LAW & SAFETY",
+ "sub": "4 questions, 4 stories",
+ "icons": [
+  "balance-scale",
+  "police-car",
+  "shield",
+  "briefcase"
+ ],
+ "key": 3,
+ "bpm": 102,
+ "intro": [
+  "Uncle, I need / a LAWYER!",
+  "What did you DO, Raju? / {4|Four} questions, {4|four} STORIES. / Keep your own SCORE!"
+ ],
+ "outro": [
+  "I'm a good / CITIZEN now!",
+  "How many did you get / out of FOUR? COMMENT below! / Next topic: / LAND and MONEY."
+ ],
+ "q": [
+  {
+   "ask": "{Question 1|Question one}. / The police / were UNFAIR to you. / How can you / COMPLAIN?",
+   "card": "How can you complain about the police?",
+   "o": [
+    "You can't",
+    "Shout at a horse",
+    "Write to the King",
+    "At any police station"
+   ],
+   "c": 3,
+   "p": 1,
+   "say": "I shout / at a police HORSE!",
+   "why": "The horse says NAY! / Go to ANY / police STATION, / or tell / the police force ONLINE. / Or write / to the CHIEF CONSTABLE. / In ENGLAND and WALES, / a group called / the {IOPC|I.O.P.C.} can help.",
+   "trick": "Police complaint: any station",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "horse",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "police"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "laptop",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "envelope",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "shield",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Any station",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "Online",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "GRN",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Chief Constable",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "YEL",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "IOPC",
+     "x": 770,
+     "y": 750,
+     "w": 166,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 2|Question two}. / Betting SHOPS, / and the / NATIONAL LOTTERY. / How OLD / must you be?",
+   "card": "How old must you be to go into a betting shop?",
+   "o": [
+    "18",
+    "8",
+    "21",
+    "60"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "EIGHT! / I bet my / CHOCOLATE!",
+   "why": "KEEP your chocolate! / You must be {18|eighteen}, / for a betting shop / or a gambling CLUB. / The LOTTERY / was {16|sixteen} before. / Since {2021|twenty twenty-one}, / it's {18|eighteen} too. / ALCOHOL in a shop? / Also {18|eighteen}.",
+   "trick": "Betting and Lottery = 18",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "slot-machine",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "ticket",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "beer-mug",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "18",
+     "x": 300,
+     "y": 750,
+     "w": 113,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "Lottery: 18",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Alcohol: 18",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 3|Question three}. / BRRRM! / How OLD must you be / to ride a MOPED?",
+   "card": "How old must you be to ride a moped?",
+   "o": [
+    "12",
+    "16",
+    "30",
+    "5"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "FIVE! / I have / a TRICYCLE!",
+   "why": "THREE wheels! FAST! / For a MOPED, / it's {16|sixteen}. / For a CAR, / or a small MOTORBIKE, / it's {17|seventeen}. / First, you need / a PROVISIONAL licence. / Then / a TRAINING day. / And ALWAYS / wear a HELMET. / It's the LAW!",
+   "trick": "Moped 16, car or motorbike 17",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 480,
+     "s": 1.1,
+     "p": "moped"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "automobile",
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "identification-card",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "memo",
+     "m": "bob",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "rescue-workers-helmet",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Moped: 16",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Car: 17",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "BLU",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "Licence first",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "GRN",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Training",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "YEL",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "Helmet!",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 4|Question four}. / Someone ATTACKS / or THREATENS a person, / because of their RACE / or RELIGION. / What do we CALL it?",
+   "card": "Attacking someone because of race is what?",
+   "o": [
+    "Free speech",
+    "A small mistake",
+    "A hate crime",
+    "A game"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "It's a HATE crime, / and it's WRONG!",
+   "why": "Well SAID, Raju. / The law is STRICTER / when the reason / is HATE. / Race, religion, / DISABILITY, / or who you LOVE. / Tell the POLICE, / on {101|one oh one}. / In DANGER, / {999|nine nine nine}.",
+   "trick": "Hate crime: report it",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "balance-scale",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 530,
+     "s": 0.62,
+     "p": "people5",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "telephone",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Stricter law",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "Everyone",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "101, or 999",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  }
+ ]
+}

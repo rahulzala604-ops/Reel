@@ -1,0 +1,406 @@
+{
+ "id": "people_science",
+ "title": "FILM & SCIENCE",
+ "sub": "4 questions, 4 stories",
+ "icons": [
+  "performing-arts",
+  "clapper-board",
+  "sports-medal",
+  "horse-racing"
+ ],
+ "key": 0,
+ "bpm": 110,
+ "intro": [
+  "Uncle, I want / to be a STAR!",
+  "Let's MEET some, Raju! / {4|Four} questions, {4|four} STORIES. / Keep your own SCORE!"
+ ],
+ "outro": [
+  "We did / ALL the topics!",
+  "How many did you get / out of FOUR? COMMENT below! / The LONG videos / are on our CHANNEL. / GOOD LUCK in your TEST!"
+ ],
+ "q": [
+  {
+   "ask": "{Question 1|Question one}. / Two British / FILM SERIES / are famous / all over the WORLD. / One is HARRY POTTER. / One is about a SPY. / WHO?",
+   "card": "Which spy is a famous British film hero?",
+   "o": [
+    "Mr Bean",
+    "James Bond",
+    "Spider-Man",
+    "Paddington"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "BOND. / JAMES BOND.",
+   "why": "LICENCE to LEARN! / Yes, it's BOND. / JAMES BOND. / Ian FLEMING / wrote the BOOKS. / The first FILM / was in {1962|nineteen sixty-two}. / There are {25|twenty-five} films. / Pinewood STUDIOS, / near LONDON, / made many of them.",
+   "trick": "Bond, Harry Potter = British films",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "spy"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "books",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "clapper-board",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "movie-camera",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "A British spy",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "INK",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Ian Fleming",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "25 films",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "RED",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Pinewood",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 2|Question two}. / The OSCARS / are big / FILM prizes. / Which BRITISH actress / has WON one?",
+   "card": "Which British actress has won an Oscar?",
+   "o": [
+    "Peppa Pig",
+    "The King",
+    "Emily Watson",
+    "Kate Winslet"
+   ],
+   "c": 3,
+   "p": 0,
+   "say": "PEPPA PIG! / OINK!",
+   "why": "SOMEBODY call Hollywood! / It's KATE WINSLET, / for a film called / The READER. / Other British winners / are COLIN FIRTH, / TILDA SWINTON, / and DANIEL DAY-LEWIS. / In Britain, / we have the {BAFTAs|BAFTAZ}.",
+   "trick": "Winslet, Firth, Swinton: Oscars",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "pig",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "clapper-board",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "performing-arts",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Kate Winslet",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "YEL",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "Firth, Swinton",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "BAFTAs",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 3|Question three}. / An ATOM is TINY. / Everything / is MADE of atoms. / Who first / SPLIT one?",
+   "card": "Who first split the atom?",
+   "o": [
+    "Isaac Newton",
+    "A karate man",
+    "Ernest Rutherford",
+    "Bill Gates"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "A KARATE man! / HI-YA!",
+   "why": "Mind the TABLE! / It was / ERNEST RUTHERFORD, / in MANCHESTER, / in {1917|nineteen seventeen}. / He was born / in NEW ZEALAND. / He hit NITROGEN / with tiny PARTICLES, / and a piece / came OUT!",
+   "trick": "Rutherford = split the atom",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "ruther"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 1.05,
+     "p": "atom",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "sheaf-of-rice",
+     "m": "bob",
+     "o": 5.1
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 470,
+     "s": 1.9,
+     "p": "flagNZ",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "collision",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Rutherford",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Manchester, 1917",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 42,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "New Zealand",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Split!",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 4|Question four}. / CHARLES the Third / is KING. / Who is the HEIR, / NEXT in line?",
+   "card": "Who is next in line to be king?",
+   "o": [
+    "Prince William",
+    "Prince Harry",
+    "Raju",
+    "The Prime Minister"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "ME! / King RAJU / the FIRST!",
+   "why": "Your MAJESTY! Sorry, no. / It's Prince WILLIAM, / his OLDEST child. / He is the / PRINCE of WALES. / After him comes / his son, GEORGE. / OLD books say / the heir is CHARLES. / That CHANGED / in {2022|twenty twenty-two}, / when Queen ELIZABETH / DIED.",
+   "trick": "Heir = William, Prince of Wales",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.15,
+     "p": "pm"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagWal",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "boy",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "open-book",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles3"
+    },
+    {
+     "c": 1,
+     "l": "William",
+     "x": 300,
+     "y": 750,
+     "w": 244,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Prince of Wales",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "RED",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "George",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "GRN",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Old book!",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "YEL",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "King since 2022",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  }
+ ]
+}

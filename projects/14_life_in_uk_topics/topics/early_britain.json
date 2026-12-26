@@ -1,0 +1,358 @@
+{
+ "id": "early_britain",
+ "title": "EARLY BRITAIN",
+ "sub": "4 questions, 4 stories",
+ "icons": [
+  "hut",
+  "bow-and-arrow",
+  "sheaf-of-rice",
+  "castle"
+ ],
+ "key": 0,
+ "bpm": 100,
+ "intro": [
+  "Uncle, was there / a UK before / the INTERNET?",
+  "LONG before, Raju! / {4|Four} questions, {4|four} STORIES. / Keep your own SCORE!"
+ ],
+ "outro": [
+  "I'm a HUNTER now! / Of BISCUITS!",
+  "How many did you get / out of FOUR? COMMENT below! / Next topic: / TUDORS and STUARTS."
+ ],
+ "q": [
+  {
+   "ask": "{Question 1|Question one}. / The FIRST people / lived in Britain / in the STONE AGE. / How did they / get their FOOD?",
+   "card": "How did the first people here get food?",
+   "o": [
+    "They ordered pizza",
+    "Hunting and gathering",
+    "From shops",
+    "Farming"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "They ordered PIZZA!",
+   "why": "No PHONES, Raju! / They were / HUNTER-GATHERERS. / They hunted ANIMALS, / and picked / BERRIES and PLANTS. / Britain was once joined / to EUROPE by LAND. / So people could WALK here!",
+   "trick": "Stone Age = hunter-gatherers",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "pizza",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "hunter"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "bow-and-arrow",
+     "m": "bob",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "strawberry",
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 500,
+     "s": 0.9,
+     "p": "mapEU"
+    },
+    {
+     "c": 1,
+     "l": "Hunter",
+     "x": 300,
+     "y": 750,
+     "w": 218,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Hunt",
+     "x": 770,
+     "y": 750,
+     "w": 166,
+     "f": "RED",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "l": "Gather",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "GRN",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "Land bridge",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 2|Question two}. / In the IRON AGE, / people in Britain / made something NEW. / You have some / in your POCKET. / What is it?",
+   "card": "What did Iron Age people make first in Britain?",
+   "o": [
+    "Credit cards",
+    "Phones",
+    "Coins",
+    "Stamps"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "COINS! / I have {10|ten} pence!",
+   "why": "RICH boy! Yes! / They made the first COINS / in Britain. / Some coins / had the NAMES / of Iron Age KINGS. / That's important! / For HISTORIANS, / it's the START / of British HISTORY.",
+   "trick": "Iron Age = first British coins",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 480,
+     "s": 1.15,
+     "p": "coinIA"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 530,
+     "s": 1.15,
+     "p": "king",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "First coins",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "YEL",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "A king's name",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "RED",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "History starts!",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 3|Question three}. / After {1066|ten sixty-six}, / TWO languages / slowly MIXED / to make ENGLISH. / Which TWO?",
+   "card": "After 1066, which two languages mixed into English?",
+   "o": [
+    "Norman French, Anglo-Saxon",
+    "Hindi, Latin",
+    "Welsh, Dutch",
+    "Cat and Dog"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "CAT and DOG! / Miaow! WOOF!",
+   "why": "GOOD accent, Raju! / But it was / NORMAN FRENCH / and ANGLO-SAXON. / Look at my dinner! / In the FIELD, it's a COW. / That's ANGLO-SAXON. / On the PLATE, it's BEEF. / That's from FRENCH!",
+   "trick": "Norman French + Anglo-Saxon",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 2,
+     "x": 280,
+     "y": 470,
+     "s": 1.7,
+     "p": "flagFR",
+     "o": 5
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 500,
+     "s": 1.1,
+     "p": "saxhelm",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "cow",
+     "m": "bob"
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "fork-and-knife-with-plate",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Norman French",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 3,
+     "l": "Anglo-Saxon",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "YEL",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Cow = Saxon",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 7,
+     "l": "Beef = French",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 4|Question four}. / In {1476|fourteen seventy-six}, / WILLIAM CAXTON / started a new BUSINESS / in WESTMINSTER. / What did he bring / to ENGLAND?",
+   "card": "What did William Caxton bring to England?",
+   "o": [
+    "Potatoes",
+    "The first car",
+    "Tea",
+    "Printing"
+   ],
+   "c": 3,
+   "p": 0,
+   "say": "POTATOES! / For fish and CHIPS!",
+   "why": "Not YET, Raju! / He brought PRINTING. / Before Caxton, / people wrote books / by HAND. / His PRESS made / MANY copies, FAST. / So more people / could READ.",
+   "trick": "Caxton = printing press, 1476",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "caxton"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "writing-hand",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 500,
+     "s": 1.05,
+     "p": "press"
+    },
+    {
+     "c": 1,
+     "l": "Caxton",
+     "x": 300,
+     "y": 750,
+     "w": 218,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "By hand: slow",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "RED",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Press: fast!",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  }
+ ]
+}

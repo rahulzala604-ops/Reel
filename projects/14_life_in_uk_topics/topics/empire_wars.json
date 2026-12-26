@@ -1,0 +1,342 @@
+{
+ "id": "empire_wars",
+ "title": "EMPIRE & WARS",
+ "sub": "4 questions, 4 stories",
+ "icons": [
+  "light-bulb",
+  "locomotive",
+  "bread",
+  "ballot-box-with-ballot"
+ ],
+ "key": 4,
+ "bpm": 104,
+ "intro": [
+  "Uncle, how did / Britain get / so BIG?",
+  "IDEAS and SHIPS, Raju! / But also WARS. / {4|Four} questions, {4|four} STORIES. / Keep your own SCORE!"
+ ],
+ "outro": [
+  "I feel like / a PROFESSOR!",
+  "How many did you get / out of FOUR? COMMENT below! / Next topic: / VOTING and POWER."
+ ],
+ "q": [
+  {
+   "ask": "{Question 1|Question one}. / The Battle / of WATERLOO, {1815|eighteen fifteen}. / Who LOST it?",
+   "card": "Who lost the Battle of Waterloo in 1815?",
+   "o": [
+    "Napoleon",
+    "ABBA",
+    "Wellington",
+    "Henry VIII"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "{ABBA|Abba}! / They sang about it!",
+   "why": "Good SONG! / But NAPOLEON lost. / He was EMPEROR of FRANCE. / The Duke of WELLINGTON / BEAT him, / with help / from the PRUSSIANS. / Later, / he became PRIME MINISTER. / And a STATION in London / is called WATERLOO!",
+   "trick": "Waterloo 1815: Napoleon lost",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "napoleon"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "welling",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "locomotive",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Napoleon lost",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Wellington won",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Waterloo station",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "INK",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "ask": "{Question 2|Question two}. / The SUFFRAGETTES / fought for the VOTE. / In {1918|nineteen eighteen}, / which WOMEN got it?",
+   "card": "In 1918, which women got the vote?",
+   "o": [
+    "All women",
+    "Women over 90",
+    "Only queens",
+    "Many women over 30"
+   ],
+   "c": 3,
+   "p": 1,
+   "say": "Women over {90|ninety}! / Like my GRANDMA!",
+   "why": "VOTE for Grandma! / Many women / over {30|thirty} got it. / They had worked / so HARD / in the WAR, / in factories / and HOSPITALS. / But MEN / could vote at {21|twenty-one}! / In {1928|nineteen twenty-eight}, / women got the SAME right.",
+   "trick": "1918: over 30. 1928: over 21",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "suffr"
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "ballot-box-with-ballot",
+     "m": "bob",
+     "o": 3
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "factory",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "handshake",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "Votes for women!",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "GRN",
+     "sz": 42
+    },
+    {
+     "c": 1,
+     "l": "1918: over 30",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "RED",
+     "sz": 48,
+     "o": 3
+    },
+    {
+     "c": 5,
+     "l": "War work",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "INK",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 10,
+     "l": "1928: equal",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 3|Question three}. / June {1914|nineteen fourteen}. / In {SARAJEVO|Sarra-yay-vo}, / someone was SHOT. / It helped START / the FIRST WORLD WAR. / WHO was it?",
+   "card": "Whose murder helped start the First World War?",
+   "o": [
+    "Julius Caesar",
+    "Franz Ferdinand",
+    "Sherlock Holmes",
+    "Queen Victoria"
+   ],
+   "c": 1,
+   "p": 2,
+   "say": "SHERLOCK HOLMES!",
+   "why": "He's only in BOOKS! / It was / Archduke FRANZ FERDINAND / of AUSTRIA. / His DRIVER / took a WRONG TURN. / The gunman / was RIGHT there! / Countries had FRIENDS, / and one by one, / they ALL joined.",
+   "trick": "1914 = Franz Ferdinand, Sarajevo",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "archd"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "automobile",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "chains",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Franz Ferdinand",
+     "x": 300,
+     "y": 750,
+     "w": 453,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "Wrong turn!",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "One by one...",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 4|Question four}. / The {1960s|nineteen sixties}! / New MUSIC, new FASHION, / new LAWS. / What do we CALL / this time?",
+   "card": "What do we call Britain's 1960s?",
+   "o": [
+    "The Sleepy Sixties",
+    "The Ice Age",
+    "The Swinging Sixties",
+    "The Dark Ages"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "The SWINGING Sixties! / GROOVY, baby!",
+   "why": "Nice DANCING, Raju! / Yes, the / SWINGING SIXTIES! / Everyone danced / to The BEATLES. / And LAWS changed. / It became easier / to get a DIVORCE. / And in {1970|nineteen seventy}, / a law said women / must get EQUAL PAY.",
+   "trick": "1960s = Swinging Sixties",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "sunglasses",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "guitar",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 560,
+     "s": 0.85,
+     "p": "beatles",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "balance-scale",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "1960s music",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "The Beatles",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "New laws",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  }
+ ]
+}

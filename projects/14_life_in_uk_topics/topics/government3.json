@@ -1,0 +1,357 @@
+{
+ "id": "government3",
+ "title": "VOTING & POWER",
+ "sub": "4 questions, 4 stories",
+ "icons": [
+  "classical-building",
+  "ballot-box-with-ballot",
+  "crown",
+  "megaphone"
+ ],
+ "key": 1,
+ "bpm": 108,
+ "intro": [
+  "Uncle, I want / to be the BOSS / of the {UK|U.K.}!",
+  "First, LEARN / how it works, Raju! / {4|Four} questions. / Keep your own SCORE!"
+ ],
+ "outro": [
+  "VOTE for RAJU!",
+  "How many did you get / out of FOUR? COMMENT below! / Next topic: / LAW and SAFETY."
+ ],
+ "q": [
+  {
+   "ask": "{Question 1|Question one}. / Every new session / of PARLIAMENT / starts with / the KING'S SPEECH. / But who WRITES it?",
+   "card": "Who writes the King's Speech?",
+   "o": [
+    "The King",
+    "The Government",
+    "Shakespeare",
+    "The Queen"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "The KING! / It has HIS NAME on it!",
+   "why": "Good GUESS! / But the GOVERNMENT / WRITES it. / The King only READS it, / in the House of LORDS. / It's a LIST / of their PLANS, / and the new LAWS / they want to make.",
+   "trick": "King reads, Government writes",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.15,
+     "p": "pm"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles3",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "scroll",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Writes it",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Reads it",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "RED",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Plans, new laws",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 2|Question two}. / Before an ELECTION, / a POLL CARD comes / in the POST. / What does it / TELL you?",
+   "card": "What does a poll card tell you?",
+   "o": [
+    "Who to vote for",
+    "Your horoscope",
+    "Bus times",
+    "Where, when to vote"
+   ],
+   "c": 3,
+   "p": 1,
+   "say": "My FUTURE! / I will be RICH!",
+   "why": "Not a MAGIC card! / It says / WHERE to vote, / and WHEN. / POLLING stations open / from SEVEN in the morning / to TEN at night. / LOST your card? / You can STILL vote. / But BRING / your photo {ID|I.D.}!",
+   "trick": "Poll card = where + when",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 480,
+     "s": 1,
+     "p": "pollcard"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "stopwatch",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "check-mark-button",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 530,
+     "s": 1.35,
+     "p": "idcard"
+    },
+    {
+     "c": 1,
+     "l": "Poll card",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "7am to 10pm",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "YEL",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Still OK!",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "GRN",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Photo ID",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 3|Question three}. / In the House / of LORDS, / you can see / some BISHOPS. / From WHICH church?",
+   "card": "Whose bishops sit in the House of Lords?",
+   "o": [
+    "Church of England",
+    "Church of Scotland",
+    "A chess club",
+    "Every church"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "The CHURCH / of ENGLAND!",
+   "why": "AMEN, Raju! / Yes, they come from / the CHURCH of ENGLAND. / Up to {26|twenty-six} bishops / can sit there. / They help / to check new LAWS. / Most other members / are LIFE PEERS.",
+   "trick": "26 bishops, Church of England",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "archb"
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "scroll",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "lord"
+    },
+    {
+     "c": 1,
+     "l": "Bishops: up to 26",
+     "x": 300,
+     "y": 750,
+     "w": 450,
+     "f": "RED",
+     "sz": 42
+    },
+    {
+     "c": 5,
+     "l": "Check laws",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Life peers",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 4|Question four}. / WALES has / its own Parliament, / the {SENEDD|Seneth}. / Since May {2026|twenty twenty-six}, / how many MEMBERS / has it got?",
+   "card": "Since May 2026, how many members has the Senedd?",
+   "o": [
+    "60",
+    "96",
+    "650",
+    "12"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "{60|sixty}! / I READ it / in my BOOK!",
+   "why": "Good READING! / But that's the / OLD number. / In {2026|twenty twenty-six}, / it became {96|ninety-six}! / If your test book / still says {60|sixty}, / remember / the BOOK'S number / for the TEST. / And know / the NEW one for LIFE!",
+   "trick": "Senedd = 96 (old books: 60)",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "open-book",
+     "m": "bob",
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 280,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagWal"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 470,
+     "s": 0.62,
+     "p": "row2",
+     "o": 3.1
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 530,
+     "s": 0.62,
+     "p": "people5",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "open-book",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "Old book: 60",
+     "x": 540,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "l": "The Senedd",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "96 members",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Check your book!",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "YEL",
+     "sz": 42
+    }
+   ]
+  }
+ ]
+}

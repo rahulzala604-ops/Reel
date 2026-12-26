@@ -1,0 +1,300 @@
+{
+ "id": "tudors_stuarts",
+ "title": "TUDORS & STUARTS",
+ "sub": "4 questions, 4 stories",
+ "icons": [
+  "crown",
+  "church",
+  "crossed-swords",
+  "deciduous-tree"
+ ],
+ "key": 2,
+ "bpm": 106,
+ "intro": [
+  "Uncle, kings / had SO much / DRAMA!",
+  "You have NO idea! / {4|Four} questions, {4|four} STORIES. / Keep your own SCORE!"
+ ],
+ "outro": [
+  "I'm hiding / in this TREE!",
+  "How many did you get / out of FOUR? COMMENT below! / Next topic: / EMPIRE and WARS."
+ ],
+ "q": [
+  {
+   "ask": "{Question 1|Question one}. / ANNE BOLEYN / was the SECOND wife / of Henry the Eighth. / WHERE / was she executed?",
+   "card": "Where was Anne Boleyn executed?",
+   "o": [
+    "Tower of London",
+    "Big Ben",
+    "Paris",
+    "At a supermarket"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "On top of BIG BEN! / That's HIGH!",
+   "why": "Big Ben came / {300|three hundred} years LATER! / It was / the TOWER of LONDON, / in {1536|fifteen thirty-six}. / Her little DAUGHTER / became a GREAT queen: / ELIZABETH the FIRST!",
+   "trick": "Anne Boleyn = Tower of London",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "annB"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 690,
+     "s": 0.8,
+     "p": "tower",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "liz1"
+    },
+    {
+     "c": 0,
+     "l": "Anne Boleyn",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Tower of London",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "INK",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Elizabeth I",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 2|Question two}. / In {1642|sixteen forty-two}, / the CIVIL WAR began: / the KING / against PARLIAMENT. / Who fought / for the KING?",
+   "card": "In the Civil War, who fought for the king?",
+   "o": [
+    "Roundheads",
+    "Cavaliers",
+    "Vikings",
+    "Beatles"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "The ROUNDHEADS! / A crown / needs a ROUND head!",
+   "why": "Good IDEA, Raju! / But it was / the CAVALIERS. / Think of LONG hair, / and big HATS / with FEATHERS. / The ROUNDHEADS / fought for PARLIAMENT. / Many of them / had SHORT hair. / So their heads / looked ROUND!",
+   "trick": "Cavaliers = King's side",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "cavalier"
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "roundhead"
+    },
+    {
+     "c": 1,
+     "l": "Cavalier: King",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 6,
+     "l": "Roundhead",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 7,
+     "l": "Parliament",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 3|Question three}. / In {1651|sixteen fifty-one}, / CHARLES the SECOND / lost a battle. / Soldiers were LOOKING / for him. / WHERE did he hide?",
+   "card": "Where did Charles II hide in 1651?",
+   "o": [
+    "In a fridge",
+    "In a submarine",
+    "In an oak tree",
+    "Under a hat"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "In an OAK TREE! / Like a SQUIRREL!",
+   "why": "YES! A royal SQUIRREL! / He hid / in an OAK TREE! / All DAY long, / while the soldiers / walked UNDER him. / SHHH! / Then he ESCAPED / to EUROPE. / Today, HUNDREDS / of PUBS are called / the ROYAL OAK!",
+   "trick": "Charles II = the oak tree",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 540,
+     "y": 480,
+     "s": 1.15,
+     "p": "oakK",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "sailboat",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "beer-mug",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "In the oak tree!",
+     "x": 540,
+     "y": 750,
+     "w": 427,
+     "f": "GRN",
+     "sz": 42,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "To Europe",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 9,
+     "l": "The Royal Oak",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "ask": "{Question 4|Question four}. / In {1688|sixteen eighty-eight}, / a prince came / from the NETHERLANDS. / He became KING. / WHO was he?",
+   "card": "Who came from the Netherlands to be king?",
+   "o": [
+    "Charles II",
+    "William of Orange",
+    "Vincent van Gogh",
+    "Robin Hood"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "CHARLES the Second! / I just saw him / in a TREE!",
+   "why": "Careful! / Many people MIX this up. / It was WILLIAM / of ORANGE. / Important PROTESTANTS / INVITED him. / King JAMES the Second / ran away to FRANCE. / It's called / the GLORIOUS REVOLUTION.",
+   "trick": "William of Orange = Netherlands",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 2,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "will3"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 470,
+     "s": 1.9,
+     "p": "flagNL",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 545,
+     "s": 1.05,
+     "p": "james2"
+    },
+    {
+     "c": 2,
+     "l": "William",
+     "x": 300,
+     "y": 750,
+     "w": 244,
+     "f": "YEL",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Netherlands",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "James ran away",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  }
+ ]
+}
