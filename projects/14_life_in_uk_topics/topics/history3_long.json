@@ -32,7 +32,7 @@
   {
    "yr": "563",
    "rc": "Columba, Iona",
-   "ask": "{Question 1|Question one}. / In {563|five sixty-three}, / Saint COLUMBA sailed / to the island of IONA. / Where is it?",
+   "ask": "{Question 1|Question one}. / In {563|five sixty-three}, / Saint COLUMBA sailed / to the island of {IONA|Iowna}. / Where is it?",
    "card": "Where is the island of Iona?",
    "o": [
     "Wales",
@@ -203,7 +203,7 @@
   {
    "yr": "1016",
    "rc": "Cnut and the sea",
-   "ask": "{Question 3|Question three}. / King {CNUT|Canute} sat / by the SEA. / He told the WAVES to stop! / What happened next?",
+   "ask": "{Question 3|Question three}. / King {CNUT|Ca newt} sat / by the SEA. / He told the WAVES to stop! / What happened next?",
    "card": "What happened to King Cnut?",
    "o": [
     "He got wet",
@@ -214,7 +214,7 @@
    "c": 0,
    "p": 0,
    "say": "He got very WET!",
-   "why": "Ha! Yes, he did! / {Cnut|Canute} was a DANISH king. / He ruled ENGLAND / from {1016|ten sixteen}. / His people said, / you can do ANYTHING! / So he showed them / that only GOD / can control the sea. / It's a LEGEND, / but a very GOOD one!",
+   "why": "Ha! Yes, he did! / {Cnut|Ca newt} was a DANISH king. / He ruled ENGLAND / from {1016|ten sixteen}. / His people said, / you can do ANYTHING! / So he showed them / that only GOD / can control the sea. / It's a LEGEND, / but a very GOOD one!",
    "trick": "1016 = Cnut, the Danish king",
    "bg": [
     "#bfe3f7",
@@ -778,7 +778,7 @@
   {
    "yr": "1685",
    "rc": "Huguenots",
-   "ask": "{Question 10|Question ten}. / The {HUGUENOTS|Hew-ga-knows} were / PROTESTANTS in danger. / They came to Britain / from WHERE?",
+   "ask": "{Question 10|Question ten}. / The {HUGUENOTS|Huganose} were / PROTESTANTS in danger. / They came to Britain / from WHERE?",
    "card": "Where did the Huguenots come from?",
    "o": [
     "Spain",
@@ -948,7 +948,7 @@
   {
    "yr": "1692",
    "rc": "Glencoe",
-   "ask": "Last question. / In {1692|sixteen ninety-two}, / something very SAD happened / in GLENCOE, in Scotland. / Which FAMILY was attacked?",
+   "ask": "Last question. / In {1692|sixteen ninety-two}, / something very SAD happened / in {GLENCOE|Glen Coe}, in Scotland. / Which FAMILY was attacked?",
    "card": "Which clan was attacked at Glencoe?",
    "o": [
     "The MacDonalds",
@@ -959,7 +959,7 @@
    "c": 0,
    "p": 0,
    "say": "The {MACDONALDS|MacDonalds}?",
-   "why": "Yes. The {MacDonalds|MacDonalds} / of GLENCOE. / Every CLAN had to promise / to be LOYAL / to King WILLIAM. / Their chief signed LATE, / by only a few DAYS. / Soldiers were GUESTS / in their homes. / Then, early one morning, / they KILLED / more than {30|thirty} people. / Scotland never FORGOT.",
+   "why": "Yes. The {MacDonalds|MacDonalds} / of {GLENCOE|Glen Coe}. / Every CLAN had to promise / to be LOYAL / to King WILLIAM. / Their chief signed LATE, / by only a few DAYS. / Soldiers were GUESTS / in their homes. / Then, early one morning, / they KILLED / more than {30|thirty} people. / Scotland never FORGOT.",
    "trick": "1692 = Glencoe, the MacDonalds",
    "bg": [
     "#cfd8e2",
@@ -1047,14 +1047,14 @@
  "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
  "rapid": [
   [
-   "A monk on the island of IONA!",
+   "A monk on the island of {IONA|Iowna}!",
    "Saint COLUMBA, the monk!",
    "church",
    "Iona"
   ],
   [
    "A king and the WAVES!",
-   "The Danish king, {CNUT|Canute}!",
+   "The Danish king, {CNUT|Ca newt}!",
    "water-wave",
    "The waves"
   ],
@@ -1084,7 +1084,7 @@
   ],
   [
    "SILK weavers from France!",
-   "The {HUGUENOTS|Hew-ga-knows}!",
+   "The {HUGUENOTS|Huganose}!",
    "thread",
    "Silk"
   ],

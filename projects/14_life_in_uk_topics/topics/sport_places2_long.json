@@ -503,7 +503,7 @@
    "c": 0,
    "p": 0,
    "say": "Very BIG hats!",
-   "why": "Yes! Ascot is / in BERKSHIRE. / It has HORSE races, / for FIVE days, / every JUNE. / It began in {1711|seventeen eleven}, / with Queen ANNE. / Today the ROYAL family / comes in CARRIAGES. / But some people / only see / the HAT in front!",
+   "why": "Yes! Ascot is / in {BERKSHIRE|Barkshire}. / It has HORSE races, / for FIVE days, / every JUNE. / It began in {1711|seventeen eleven}, / with Queen ANNE. / Today the ROYAL family / comes in CARRIAGES. / But some people / only see / the HAT in front!",
    "trick": "Royal Ascot = horse races in June",
    "bg": [
     "#ffd9e6",
@@ -854,7 +854,7 @@
    "c": 1,
    "p": 0,
    "say": "In NEW YORK?",
-   "why": "Closer to HOME! / In {ENFIELD|Enfield}, / in north LONDON, / at a BARCLAYS bank. / A Scottish engineer, / James GOODFELLOW, / had the idea / for the {PIN|pin} number. / FOUR secret numbers. / So NEVER write it / on your CARD, Raju!",
+   "why": "Closer to HOME! / In {ENFIELD|En-field}, / in north LONDON, / at a BARCLAYS bank. / A Scottish engineer, / James GOODFELLOW, / had the idea / for the {PIN|pin} number. / FOUR secret numbers. / So NEVER write it / on your CARD, Raju!",
    "trick": "1967 = cash machine | Goodfellow = PIN",
    "bg": [
     "#ffe3a8",

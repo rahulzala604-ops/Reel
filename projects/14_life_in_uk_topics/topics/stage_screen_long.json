@@ -32,7 +32,7 @@
   {
    "yr": "Purcell",
    "rc": "organ, Abbey",
-   "ask": "{Question 1|Question one}. / Henry {PURCELL|Per-sull} played / a very BIG instrument, / in WESTMINSTER ABBEY. / Which ONE?",
+   "ask": "{Question 1|Question one}. / Henry {PURCELL|Pursel} played / a very BIG instrument, / in WESTMINSTER ABBEY. / Which ONE?",
    "card": "What did Purcell play in the Abbey?",
    "o": [
     "The kazoo",

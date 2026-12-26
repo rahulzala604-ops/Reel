@@ -368,7 +368,7 @@
   {
    "yr": "1810",
    "rc": "curry in London",
-   "ask": "{Question 5|Question five}. / In {1810|eighteen ten}, / Sake Dean {MAHOMED|Muh-ho-med} / opened something NEW / in LONDON. / What was it?",
+   "ask": "{Question 5|Question five}. / In {1810|eighteen ten}, / Sake Dean {MAHOMED|Muhammad} / opened something NEW / in LONDON. / What was it?",
    "card": "What did Sake Dean Mahomed open?",
    "o": [
     "A school",
@@ -379,7 +379,7 @@
    "c": 3,
    "p": 2,
    "say": "A CINEMA?",
-   "why": "No films in {1810|eighteen ten}, Raju! / It was the first / INDIAN RESTAURANT / in Britain! / He came from INDIA. / His place was called / the Hindoostane COFFEE House. / It CLOSED quite soon. / But today, / CURRY is a big favourite / all over the {UK|U.K.}!",
+   "why": "No films in {1810|eighteen ten}, Raju! / It was the first / INDIAN RESTAURANT / in Britain! / He came from INDIA. / His place was called / the {Hindoostane|Hindustani} COFFEE House. / It CLOSED quite soon. / But today, / CURRY is a big favourite / all over the {UK|U.K.}!",
    "trick": "1810 = first Indian restaurant",
    "bg": [
     "#ffd9e6",
@@ -469,7 +469,7 @@
   {
    "yr": "1832",
    "rc": "Reform Act",
-   "ask": "{Question 6|Question six}. / Old SARUM was / an EMPTY hill. / But how many {MPs|em peas} / did it send to Parliament?",
+   "ask": "{Question 6|Question six}. / Old {SARUM|Sairum} was / an EMPTY hill. / But how many {MPs|em peas} / did it send to Parliament?",
    "card": "How many MPs did empty Old Sarum have?",
    "o": [
     "None",
@@ -1064,7 +1064,7 @@
   ],
   [
    "The first Indian RESTAURANT!",
-   "Sake Dean {MAHOMED|Muh-ho-med}!",
+   "Sake Dean {MAHOMED|Muhammad}!",
    "curry-rice",
    "First curry"
   ],

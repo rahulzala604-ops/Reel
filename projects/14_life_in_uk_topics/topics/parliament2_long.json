@@ -750,7 +750,7 @@
    "c": 2,
    "p": 2,
    "say": "Northern Ireland's ASSEMBLY!",
-   "why": "Well done! It has / {90|ninety} members, / called {MLAs|M. L. A.'s}. / An OLD book may say / {108|one hundred and eight}. / Two sides / must SHARE the power. / That's part of / the Good FRIDAY Agreement. / They decide / about SCHOOLS, / FARMING and HEALTH.",
+   "why": "Well done! It has / {90|ninety} members. / Each one is an {MLA|M.L.A.}. / An OLD book may say / {108|one hundred and eight}. / Two sides / must SHARE the power. / That's part of / the Good FRIDAY Agreement. / They decide / about SCHOOLS, / FARMING and HEALTH.",
    "trick": "Stormont = 90 MLAs, N. Ireland",
    "bg": [
     "#d8f0dc",

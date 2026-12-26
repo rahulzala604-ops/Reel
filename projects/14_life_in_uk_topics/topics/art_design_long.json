@@ -32,7 +32,7 @@
   {
    "yr": "Holbein",
    "rc": "painted Anne",
-   "ask": "{Question 1|Question one}. / HOLBEIN painted / ANNE of CLEVES / for HENRY the Eighth. / WHY?",
+   "ask": "{Question 1|Question one}. / {HOLBEIN|Holbine} painted / ANNE of CLEVES / for HENRY the Eighth. / WHY?",
    "card": "Why did Holbein paint Anne of Cleves?",
    "o": [
     "For a stamp",
@@ -114,7 +114,7 @@
   {
    "yr": "Jones",
    "rc": "Queen's House",
-   "ask": "{Question 2|Question two}. / INIGO JONES designed / the QUEEN'S HOUSE in Greenwich. / In which COUNTRY / did he get his IDEAS?",
+   "ask": "{Question 2|Question two}. / {INIGO|Inny-go} JONES designed / the QUEEN'S HOUSE in Greenwich. / In which COUNTRY / did he get his IDEAS?",
    "card": "Where did Inigo Jones get his ideas?",
    "o": [
     "Italy",
