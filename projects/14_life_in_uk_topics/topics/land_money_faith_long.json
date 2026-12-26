@@ -1,0 +1,1323 @@
+{
+ "id": "land_money_faith_long",
+ "wide": true,
+ "title": "Land, Money, Faith & Holidays",
+ "thumb": "LAND + MONEY",
+ "sub": "12 Questions + Answers",
+ "icons": [
+  "world-map",
+  "mountain",
+  "pound-banknote",
+  "church",
+  "castle",
+  "calendar"
+ ],
+ "key": 5,
+ "bpm": 104,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, I'm LOST! / Where IS the {UK|U.K.}?",
+  "Look at the MAP, Raju! / Today: PARKS, CASTLES, / MONEY and CHURCHES. / {12|twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "My POCKET / is EMPTY!",
+  "HALF TIME! / Time to talk MONEY! / How is your SCORE? / Money, CHURCHES, / and HOLIDAYS!"
+ ],
+ "outro": [
+  "I found / {50|fifty} pence!",
+  "You're RICH, Raju! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / PEOPLE, SPORT and SCIENCE. / SUBSCRIBE, and see you there!"
+ ],
+ "rapid_card": [
+  "Pack your BAG!",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "q": [
+  {
+   "yr": "On the map",
+   "rc": "north-west Europe",
+   "ask": "{Question 1|Question one}. / Open the MAP! / Where / is the {UK|U.K.}?",
+   "card": "Where is the UK?",
+   "o": [
+    "North-west of Europe",
+    "South of Africa",
+    "Next to Japan",
+    "In the bath"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "In my BATH! / With my DUCK!",
+   "why": "QUACK! No! / It's in the / NORTH-WEST of EUROPE. / There is WATER / all around. / The ENGLISH CHANNEL / is between England / and FRANCE. / The NORTH SEA / is on the EAST. / One land BORDER: / with IRELAND.",
+   "trick": "UK = north-west Europe",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "duck",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 500,
+     "s": 0.9,
+     "p": "mapEU"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "water-wave",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 470,
+     "s": 1.7,
+     "p": "flagFR",
+     "o": 8
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 470,
+     "s": 1.7,
+     "p": "flagIE"
+    },
+    {
+     "c": 1,
+     "l": "North-west",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Water around",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 5,
+     "l": "Channel: France",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "BLU",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 10,
+     "l": "Land border",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "15 parks",
+   "rc": "National Parks",
+   "ask": "{Question 2|Question two}. / NATIONAL PARKS / are big areas / of beautiful LAND. / How MANY / has the {UK|U.K.} got?",
+   "card": "How many National Parks has the UK?",
+   "o": [
+    "2",
+    "15",
+    "1,000",
+    "None"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "TWO! / One has a SLIDE!",
+   "why": "I LOVE slides! / But it's {15|fifteen}. / TEN in ENGLAND, / THREE in WALES, / and TWO in SCOTLAND. / Everyone can VISIT. / You can walk, / CYCLE and CLIMB. / People also / LIVE there. / The BIGGEST one / is the CAIRNGORMS, / in SCOTLAND.",
+   "trick": "15 parks: 10 + 3 + 2",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "national-park",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagE",
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagWal",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagS",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "person-biking",
+     "m": "bob",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "mountain",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "15 parks",
+     "x": 300,
+     "y": 750,
+     "w": 270,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "10",
+     "x": 770,
+     "y": 750,
+     "w": 113,
+     "f": "RED",
+     "sz": 48,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "l": "3",
+     "x": 770,
+     "y": 750,
+     "w": 87,
+     "f": "GRN",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "l": "2",
+     "x": 770,
+     "y": 750,
+     "w": 87,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Visit!",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "YEL",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "Cairngorms",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Lake District",
+   "rc": "favourite view, 2007",
+   "ask": "{Question 3|Question three}. / Which is / the BIGGEST / National Park / in ENGLAND?",
+   "card": "Which is England's biggest National Park?",
+   "o": [
+    "My garden",
+    "New Forest",
+    "Lake District",
+    "Hyde Park"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "MY GARDEN! / It has a TREE!",
+   "why": "ONE tree! Lovely! / But it's / the LAKE DISTRICT. / It has LAKES, / and high MOUNTAINS. / Walkers and CLIMBERS / love it. / In {2007|two thousand and seven}, / {TV|T.V.} viewers VOTED. / Their favourite VIEW / in Britain was / {WASTWATER|Wostwater}, / a deep LAKE there.",
+   "trick": "Lake District = biggest in England",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "deciduous-tree",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 490,
+     "s": 0.9,
+     "p": "lakeD"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "mountain",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "footprints",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "1st-place-medal",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Lake District",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Mountains",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "GRN",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Walkers",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "YEL",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Best view, 2007",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Crathes",
+   "rc": "castle, Scotland",
+   "ask": "{Question 4|Question four}. / {CRATHES|Crathiz} CASTLE / has TOWERS, / like a FAIRY TALE. / Which COUNTRY / is it in?",
+   "card": "Where is Crathes Castle?",
+   "o": [
+    "Scotland",
+    "Wales",
+    "Disneyland",
+    "London"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "DISNEYLAND! / I saw the MOUSE!",
+   "why": "He's only / the GARDENER! / {CRATHES|Crathiz} is in SCOTLAND, / near ABERDEEN. / It's more than / {400|four hundred} years old. / The BURNETT family / lived there. / King ROBERT the BRUCE / gave them the LAND. / Inside, there's a HORN, / made of IVORY. / The GARDENS / are famous TOO!",
+   "trick": "Crathes Castle = Scotland",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "mouse-face",
+     "m": "bob",
+     "o": 2
+    },
+    {
+     "c": 2,
+     "x": 280,
+     "y": 540,
+     "s": 0.95,
+     "p": "crathes"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagS",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 530,
+     "s": 1.05,
+     "p": "bruce",
+     "o": 12
+    },
+    {
+     "c": 12,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "bouquet",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Crathes Castle",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "YEL",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Scotland",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "BLU",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Gave the land",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "RED",
+     "sz": 48,
+     "o": 12
+    },
+    {
+     "c": 12,
+     "l": "Gardens",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Swansea",
+   "rc": "city in Wales",
+   "ask": "{Question 5|Question five}. / {SWANSEA|Swonzy} / is a CITY / by the sea. / Which COUNTRY / is it in?",
+   "card": "Which country is the city of Swansea in?",
+   "o": [
+    "Scotland",
+    "Swanland",
+    "England",
+    "Wales"
+   ],
+   "c": 3,
+   "p": 1,
+   "say": "SWANLAND! / A land of SWANS!",
+   "why": "HONK HONK! No! / {SWANSEA|Swonzy} is in WALES, / on the SOUTH coast. / It's the second / BIGGEST city there. / CARDIFF is / the CAPITAL. / NEWPORT is / a Welsh city TOO. / The poet DYLAN THOMAS / was born / in {SWANSEA|Swonzy}.",
+   "trick": "Swansea = Wales",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagWal"
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "beach-with-umbrella",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "rugby-football",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "cityscape",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "open-book",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Swansea",
+     "x": 300,
+     "y": 750,
+     "w": 244,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "l": "South coast",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Cardiff: capital",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 42,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Newport",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "INK",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Dylan Thomas",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Beefeaters",
+   "rc": "Tower of London",
+   "ask": "{Question 6|Question six}. / The YEOMAN WARDERS / have a funny NAME: / the BEEFEATERS. / WHERE do they work?",
+   "card": "Where do the Beefeaters work?",
+   "o": [
+    "At a burger shop",
+    "Tower of London",
+    "Wembley",
+    "Cardiff Castle"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "At the TOWER / of LONDON! / I took a SELFIE!",
+   "why": "Did they SMILE? / Yes, they work at / the TOWER of LONDON. / They give TOURS, / and tell SCARY stories. / Most of them live / in or near / the TOWER! / They were / SOLDIERS before. / The CROWN JEWELS / are there too. / And don't forget / the black RAVENS!",
+   "trick": "Beefeaters = Tower of London",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "beefeater"
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 690,
+     "s": 0.8,
+     "p": "tower",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 430,
+     "s": 1.9,
+     "p": "crown",
+     "o": 12
+    },
+    {
+     "c": 12,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "black-bird",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "A Beefeater",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "l": "The Tower",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "INK",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "Crown Jewels",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "YEL",
+     "sz": 48,
+     "o": 12
+    },
+    {
+     "c": 12,
+     "l": "Ravens",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "INK",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "£50",
+   "rc": "biggest banknote",
+   "ask": "{Question 7|Question seven}. / What is the / BIGGEST banknote / you can USE / in the {UK|U.K.}?",
+   "card": "What is the biggest banknote in the UK?",
+   "o": [
+    "£25",
+    "£1,000",
+    "£50",
+    "£3"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "A THOUSAND pounds! / With MY FACE on it!",
+   "why": "Who would TAKE it? / The biggest is {£50|FIFTY pounds}. / NOTES are five, ten, / twenty and FIFTY. / There is NO / twenty-FIVE. / COINS go from / one PENNY / to two POUNDS. / New notes show / King CHARLES. / OLD ones, with / Queen ELIZABETH, / are still GOOD!",
+   "trick": "Notes: 5, 10, 20, 50",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 480,
+     "s": 0.95,
+     "p": "note50"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 500,
+     "s": 1.2,
+     "p": "cross",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 530,
+     "s": 1,
+     "p": "coins",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles3",
+     "o": 11
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 590,
+     "s": 0.95,
+     "p": "liz2"
+    },
+    {
+     "c": 1,
+     "l": "Biggest: £50",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "No £25!",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "RED",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "1p to £2",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "YEL",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "New notes",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "BLU",
+     "sz": 48,
+     "o": 11
+    },
+    {
+     "c": 11,
+     "l": "Still good",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Local notes",
+   "rc": "Scotland and NI",
+   "ask": "{Question 8|Question eight}. / Some parts of the {UK|U.K.} / have their OWN / banknotes. / WHO?",
+   "card": "Who else has their own banknotes?",
+   "o": [
+    "Wales, Cornwall",
+    "London, Leeds",
+    "Batman",
+    "Scotland, N. Ireland"
+   ],
+   "c": 3,
+   "p": 2,
+   "say": "BATMAN! / BAT-notes!",
+   "why": "To the BATMOBILE! No! / It's SCOTLAND / and NORTHERN IRELAND. / Their banks PRINT / their own notes. / They are still / POUNDS STERLING. / You can use them / all over the {UK|U.K.}. / But a SHOP / can say NO, / and ask for / ANOTHER note.",
+   "trick": "Own notes: Scotland, NI",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagS"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 470,
+     "s": 1.6,
+     "p": "flagP",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "pound-banknote",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "convenience-store",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Own notes",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Own notes",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "GRN",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Same pounds",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "YEL",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Shop can say no",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "The Kirk",
+   "rc": "Presbyterian",
+   "ask": "{Question 9|Question nine}. / The national church / of SCOTLAND / is the / CHURCH of SCOTLAND. / What KIND / of church is it?",
+   "card": "What kind of church is the Church of Scotland?",
+   "o": [
+    "Presbyterian",
+    "Tartan",
+    "Roman Catholic",
+    "Anglican"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "A TARTAN church! / With a KILT!",
+   "why": "A church in a KILT! / No, it's PRESBYTERIAN. / Its ministers and ELDERS / LEAD it together. / There are NO bishops. / The KING / is NOT its head. / A MODERATOR / leads the big MEETING, / for one YEAR. / In ENGLAND, / the King IS / the Church's head.",
+   "trick": "Church of Scotland = Presbyterian",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 1.2,
+     "p": "kilt",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "church",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "moderator",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles3"
+    },
+    {
+     "c": 1,
+     "l": "Presbyterian",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Moderator",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "INK",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "England: the King",
+     "x": 770,
+     "y": 750,
+     "w": 450,
+     "f": "RED",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "No state church",
+   "rc": "Wales and NI",
+   "ask": "{Question 10|Question ten}. / ENGLAND and SCOTLAND / each have / a NATIONAL church. / Who does NOT?",
+   "card": "Which has no official state church?",
+   "o": [
+    "Scotland",
+    "Wales",
+    "England",
+    "The Vatican"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "SCOTLAND! / Its church went / to a PARTY!",
+   "why": "Come BACK, church! / No, it's WALES. / And NORTHERN IRELAND, too. / In Wales, / it ended in {1920|nineteen twenty}. / In IRELAND, / in {1871|eighteen seventy-one}. / People there / still go to CHURCH. / But NO church / is the OFFICIAL one. / And in the {UK|U.K.}, / you choose / your OWN religion, / or NO religion.",
+   "trick": "No state church: Wales, NI",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagWal"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 470,
+     "s": 1.6,
+     "p": "flagP",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "church",
+     "m": "bob",
+     "o": 11
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "dove",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Wales: 1920",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "N. Ireland: 1871",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 42,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "None official",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "YEL",
+     "sz": 48,
+     "o": 11
+    },
+    {
+     "c": 11,
+     "l": "You choose",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Lent",
+   "rc": "40 days",
+   "ask": "{Question 11|Question eleven}. / Before EASTER, / there is a time / called LENT. / How LONG is it?",
+   "card": "How long is Lent?",
+   "o": [
+    "One hour",
+    "4 days",
+    "40 days",
+    "400 years"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "{40|forty} days! / My MUM / gave up SHOUTING!",
+   "why": "Was it QUIET? / Yes, {40|forty} days, / not counting SUNDAYS. / It starts / on ASH WEDNESDAY, / after PANCAKE day. / Christians THINK, pray, / and give something UP. / GOOD FRIDAY / remembers the DEATH / of JESUS. / EASTER SUNDAY / remembers that / he ROSE again.",
+   "trick": "Lent = 40 days before Easter",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "folded-hands",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "pancakes",
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "chocolate-bar",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "church",
+     "m": "bob",
+     "o": 11
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "egg",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Lent: 40 days",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Pancakes first",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "YEL",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "Give it up!",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Good Friday",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "INK",
+     "sz": 48,
+     "o": 11
+    },
+    {
+     "c": 11,
+     "l": "Easter",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Bank holidays",
+   "rc": "banks closed",
+   "ask": "{Question 12|Question twelve}. / Some days / are BANK HOLIDAYS. / Why do we / CALL them that?",
+   "card": "Why do we say \"bank holiday\"?",
+   "o": [
+    "Banks are closed",
+    "Banks give money",
+    "Banks go to Spain",
+    "River banks"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "The banks go / to SPAIN! OLE!",
+   "why": "Banks in SUNGLASSES! / On these days, / the BANKS are CLOSED, / and many BUSINESSES. / It began / with a LAW in {1871|eighteen seventy-one}. / A bank holiday / has no RELIGIOUS meaning. / There are some / in SPRING and SUMMER. / SCOTLAND / and NORTHERN IRELAND / have some EXTRA ones.",
+   "trick": "Bank holiday: law of 1871",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "sunglasses",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "bank",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "scroll",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "sun",
+     "m": "bob",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagS"
+    },
+    {
+     "c": 1,
+     "l": "CLOSED",
+     "x": 300,
+     "y": 750,
+     "w": 218,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "Law of 1871",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Spring, summer",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "YEL",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "Extra days",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  }
+ ],
+ "rapid": [
+  [
+   "{15|fifteen} beautiful PLACES!",
+   "NATIONAL PARKS!",
+   "national-park",
+   "15"
+  ],
+  [
+   "Biggest park in ENGLAND!",
+   "The LAKE DISTRICT!",
+   "mountain",
+   "Best view"
+  ],
+  [
+   "They guard the TOWER!",
+   "The BEEFEATERS!",
+   "castle",
+   "Tower of London"
+  ],
+  [
+   "The BIGGEST note!",
+   "{£50|Fifty pounds}!",
+   "pound-banknote",
+   "Not £25"
+  ],
+  [
+   "{40|forty} days before EASTER!",
+   "It's LENT!",
+   "folded-hands",
+   "40 days"
+  ],
+  [
+   "The national DRESS of SCOTLAND!",
+   "It's the KILT!",
+   "sheaf-of-rice",
+   "Tartan"
+  ],
+  [
+   "An island for NAPOLEON!",
+   "It's Saint HELENA!",
+   "desert-island",
+   "Far away"
+  ],
+  [
+   "JERSEY and GUERNSEY!",
+   "The CHANNEL ISLANDS!",
+   "sailboat",
+   "Not in the UK"
+  ]
+ ]
+}

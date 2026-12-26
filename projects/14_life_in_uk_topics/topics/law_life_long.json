@@ -1,0 +1,1346 @@
+{
+ "id": "law_life_long",
+ "wide": true,
+ "title": "Law, Safety & Daily Life",
+ "thumb": "LAW + SAFETY",
+ "sub": "12 Questions + Answers",
+ "icons": [
+  "balance-scale",
+  "police-car",
+  "shield",
+  "briefcase",
+  "no-entry",
+  "automobile"
+ ],
+ "key": 3,
+ "bpm": 102,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, I need / a LAWYER!",
+  "What did you DO, Raju? / Today: COURTS, POLICE, / SAFETY and WORK. / {12|twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "I did not / do ANYTHING!",
+  "HALF TIME! / Nobody SAID you did! / How is your SCORE? / Now, SAFETY / and daily LIFE!"
+ ],
+ "outro": [
+  "I'm a good / CITIZEN now!",
+  "The BEST, Raju! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / LAND, MONEY and FAITH. / SUBSCRIBE, and see you there!"
+ ],
+ "rapid_card": [
+  "Know the LAW!",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "q": [
+  {
+   "yr": "JP Court",
+   "rc": "small crimes, Scotland",
+   "ask": "{Question 1|Question one}. / In ENGLAND, / small crimes go / to a MAGISTRATES' court. / Where do they go / in SCOTLAND?",
+   "card": "Where do small crimes go in Scotland?",
+   "o": [
+    "Justice of the Peace Court",
+    "The zoo",
+    "Supreme Court",
+    "House of Lords"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "To the ZOO!",
+   "why": "Poor MONKEYS! No! / They go to / the JUSTICE of the PEACE / Court. / Say {JP|J.P.} Court. / The judge there / is often a VOLUNTEER / from the COMMUNITY. / There is NO jury. / More SERIOUS crimes / go to the SHERIFF Court, / or the HIGH Court.",
+   "trick": "Scotland = JP Court",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "balance-scale",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagS",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 540,
+     "s": 1.15,
+     "p": "manB",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "no-entry",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "sheriff"
+    },
+    {
+     "c": 1,
+     "l": "JP Court",
+     "x": 300,
+     "y": 750,
+     "w": 270,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "l": "Scotland",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Volunteer judge",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "GRN",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "No jury",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "RED",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Sheriff Court",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Small claims",
+   "rc": "up to £5,000",
+   "ask": "{Question 2|Question two}. / A shop / OWES you money. / In SCOTLAND, / you can use a SIMPLE / court process. / Up to how MUCH?",
+   "card": "In Scotland, small claims go up to how much?",
+   "o": [
+    "£5",
+    "£1 million",
+    "£5,000",
+    "£50,000"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "{£5|FIVE POUNDS}! / For my SANDWICH!",
+   "why": "An EXPENSIVE sandwich! / It's {£5,000|five thousand pounds}. / In NORTHERN IRELAND, / it's {£5,000|five thousand} too. / In ENGLAND and WALES, / it's {£10,000|ten thousand}. / OLD books / may say {£3,000|three thousand}. / You don't need / a LAWYER. / It's for small problems / with MONEY / or GOODS.",
+   "trick": "Scotland, NI: £5,000",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagS"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 470,
+     "s": 1.6,
+     "p": "flagP",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagE",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "open-book",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "handshake",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "£5,000",
+     "x": 300,
+     "y": 750,
+     "w": 218,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "NI: £5,000",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "l": "£10,000",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "RED",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "Old book: £3,000",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "YEL",
+     "sz": 42,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "No lawyer needed",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "GRN",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "Youth court",
+   "rc": "name is secret",
+   "ask": "{Question 3|Question three}. / A person under {18|eighteen} / is in a YOUTH COURT. / What can the NEWS / NOT tell you?",
+   "card": "In a youth court, what stays secret?",
+   "o": [
+    "The judge's lunch",
+    "The child's name",
+    "The wifi code",
+    "The town"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "The judge's LUNCH!",
+   "why": "It was SOUP! / The news can't PRINT / the child's NAME, / or a PHOTO. / Why? / Young people / can LEARN and CHANGE. / The PUBLIC / can't walk in, / but a PARENT / can be there. / The judge is / a trained MAGISTRATE, / or a DISTRICT judge.",
+   "trick": "Under 18: no names in the news",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "newspaper",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "camera-with-flash",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 500,
+     "s": 1.2,
+     "p": "cross",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "seedling",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "family",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "No name!",
+     "x": 300,
+     "y": 750,
+     "w": 270,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "l": "A new chance",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "GRN",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Parents can come",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "Solicitors",
+   "rc": "paid by time",
+   "ask": "{Question 4|Question four}. / You need HELP / with the LAW. / You go to a SOLICITOR. / What should you / ASK FIRST?",
+   "card": "What should you ask a solicitor first?",
+   "o": [
+    "How much will it cost?",
+    "Do you like tea?",
+    "Are you famous?",
+    "Where is my hat?"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "Do you like TEA?",
+   "why": "Polite! But CAREFUL! / Many solicitors / charge by TIME. / TICK, TOCK, / {£££|pounds, pounds, pounds}! / So first ask, / how MUCH will it COST? / And choose one / who KNOWS your problem. / CITIZENS ADVICE / can help you, / for FREE.",
+   "trick": "Solicitor: ask the cost first",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "solicitor"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "stopwatch",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "question-mark",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "handshake",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Solicitor",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Pay by time",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "How much?",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "YEL",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Citizens Advice",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Complaints",
+   "rc": "any police station",
+   "ask": "{Question 5|Question five}. / The police / were UNFAIR to you. / How can you / COMPLAIN?",
+   "card": "How can you complain about the police?",
+   "o": [
+    "You can't",
+    "Shout at a horse",
+    "Write to the King",
+    "At any police station"
+   ],
+   "c": 3,
+   "p": 1,
+   "say": "I shout / at a police HORSE!",
+   "why": "The horse says NAY! / Go to ANY / police STATION, / or tell / the police force ONLINE. / Or write / to the CHIEF CONSTABLE. / In ENGLAND and WALES, / a group called / the {IOPC|I.O.P.C.} can help. / The police must OBEY / the law TOO. / Nobody / is ABOVE it.",
+   "trick": "Any station, or the force, or IOPC",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "horse",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "police"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "laptop",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "envelope",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "shield",
+     "m": "bob",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "balance-scale",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Any station",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "Online",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "GRN",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Chief Constable",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "YEL",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "IOPC",
+     "x": 770,
+     "y": 750,
+     "w": 166,
+     "f": "RED",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "Same law",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "INK",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Terrorism",
+   "rc": "tell the police",
+   "ask": "{Question 6|Question six}. / You see something / that looks like / TERRORISM, / or someone tries / to make you an EXTREMIST. / What do you DO?",
+   "card": "You see something that looks like terrorism. What do you do?",
+   "o": [
+    "Make a video",
+    "Tell the police",
+    "Say nothing",
+    "Go to sleep"
+   ],
+   "c": 1,
+   "p": 2,
+   "say": "I say NOTHING. / I'm SCARED!",
+   "why": "That's okay, Raju. / But TELL the POLICE. / In DANGER, / call {999|nine nine nine}. / Or report it / on the police website. / They keep it SECRET. / You don't have to / be SURE. / Extremists want / to DIVIDE people. / Your call / can SAVE LIVES.",
+   "trick": "Worried? Tell the police",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "police"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "telephone",
+     "m": "bob",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "laptop",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "red-heart",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Tell the police",
+     "x": 300,
+     "y": 750,
+     "w": 453,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Danger: 999",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "l": "Or online",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "GRN",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Save lives",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Home safety",
+   "rc": "violence is a crime",
+   "ask": "{Question 7|Question seven}. / Someone is VIOLENT / to their WIFE, / HUSBAND or partner. / What IS that, / in {UK|U.K.} law?",
+   "card": "Violence at home, by a husband or wife, is what?",
+   "o": [
+    "A private matter",
+    "A crime",
+    "Normal",
+    "A joke"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "It's a CRIME.",
+   "why": "RIGHT, Raju. / It's NEVER okay. / A MAN or a WOMAN, / married or NOT. / No one can FORCE / their partner. / Hurting a girl's body, / called {FGM|F.G.M.}, / is a crime TOO, / even if it's ABROAD. / In danger, / call {999|nine nine nine}. / There are HELPLINES / and SAFE places.",
+   "trick": "Violence at home = a crime",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "shield",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "busts-in-silhouette",
+     "m": "bob",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "no-entry",
+     "m": "bob",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "telephone",
+     "m": "bob",
+     "o": 12
+    },
+    {
+     "c": 12,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "house-with-garden",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "The law helps",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Everyone",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "INK",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "l": "Never OK",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "RED",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "Danger: 999",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48,
+     "o": 12
+    },
+    {
+     "c": 12,
+     "l": "Safe places",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Smoking",
+   "rc": "not inside",
+   "ask": "{Question 8|Question eight}. / SMOKING! / WHERE is it / against the LAW?",
+   "card": "Where is smoking against the law?",
+   "o": [
+    "In your garden",
+    "On the moon",
+    "In a field",
+    "Inside a pub"
+   ],
+   "c": 3,
+   "p": 1,
+   "say": "On the MOON!",
+   "why": "No AIR there! / It's against the law / INSIDE public places: / PUBS, cafes, / WORKPLACES, / buses and TRAINS. / Look for the SIGN. / SCOTLAND was first, / in {2006|two thousand and six}. / And from {2027|twenty twenty-seven}, / shops can't sell TOBACCO / to anyone born / in {2009|two thousand and nine} or later.",
+   "trick": "Smoking inside public places = no",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "ringed-planet",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "no-smoking",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "beer-mug",
+     "m": "bob",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "bus",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagS",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "convenience-store",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Not inside!",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Pubs",
+     "x": 770,
+     "y": 750,
+     "w": 166,
+     "f": "YEL",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "l": "Work, buses",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "First: 2006",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "New rule: 2027",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Betting",
+   "rc": "age 18",
+   "ask": "{Question 9|Question nine}. / Betting SHOPS, / and the / NATIONAL LOTTERY. / How OLD / must you be?",
+   "card": "How old must you be to go into a betting shop?",
+   "o": [
+    "18",
+    "8",
+    "21",
+    "60"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "EIGHT! / I bet my / CHOCOLATE!",
+   "why": "KEEP your chocolate! / You must be {18|eighteen}, / for a betting shop / or a gambling CLUB. / The LOTTERY / was {16|sixteen} before. / Since {2021|twenty twenty-one}, / it's {18|eighteen} too. / ALCOHOL in a shop? / Also {18|eighteen}. / So remember: / GROWN-UP things, / {18|eighteen}!",
+   "trick": "Betting and Lottery = 18",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "slot-machine",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "ticket",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "beer-mug",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "18",
+     "x": 300,
+     "y": 750,
+     "w": 113,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "Lottery: 18",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Alcohol: 18",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "On the road",
+   "rc": "moped 16, car 17",
+   "ask": "{Question 10|Question ten}. / BRRRM! / How OLD must you be / to ride a MOPED?",
+   "card": "How old must you be to ride a moped?",
+   "o": [
+    "12",
+    "16",
+    "30",
+    "5"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "FIVE! / I have / a TRICYCLE!",
+   "why": "THREE wheels! FAST! / For a MOPED, / it's {16|sixteen}. / For a CAR, / or a small MOTORBIKE, / it's {17|seventeen}. / First, you need / a PROVISIONAL licence. / Then / a TRAINING day. / And ALWAYS / wear a HELMET. / It's the LAW!",
+   "trick": "Moped 16, car or motorbike 17",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 480,
+     "s": 1.1,
+     "p": "moped"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "automobile",
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "identification-card",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "memo",
+     "m": "bob",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "rescue-workers-helmet",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Moped: 16",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Car: 17",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "BLU",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "Licence first",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "GRN",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Training",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "YEL",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "Helmet!",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "NI number",
+   "rc": "prove who you are",
+   "ask": "{Question 11|Question eleven}. / You want / a NATIONAL INSURANCE / number, for WORK. / What must you SHOW?",
+   "card": "What do you need for a National Insurance number?",
+   "o": [
+    "A dog",
+    "A gold medal",
+    "Proof of who you are",
+    "A song"
+   ],
+   "c": 2,
+   "p": 3,
+   "say": "I SING a song! / LA LA LA!",
+   "why": "STOP, please! My EARS! / You must PROVE / who you ARE. / Your PASSPORT, / for example. / You apply ONLINE / on {GOV.UK|Gov dot U.K.}. / You must have / the right to WORK. / You can START work / BEFORE the number comes. / It's yours / for LIFE. / Never SHARE it!",
+   "trick": "NI number: prove who you are",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 500,
+     "s": 0.68,
+     "p": "nicard"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "passport-control",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "laptop",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "briefcase",
+     "m": "bob",
+     "o": 11
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "locked",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "NI number",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Passport",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Apply online",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "GRN",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Start work",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "YEL",
+     "sz": 48,
+     "o": 11
+    },
+    {
+     "c": 11,
+     "l": "Keep it safe",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "INK",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Hate crime",
+   "rc": "report it",
+   "ask": "{Question 12|Question twelve}. / Someone ATTACKS / or THREATENS a person, / because of their RACE / or RELIGION. / What do we CALL it?",
+   "card": "Attacking someone because of race is what?",
+   "o": [
+    "Free speech",
+    "A small mistake",
+    "A hate crime",
+    "A game"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "It's a HATE crime, / and it's WRONG!",
+   "why": "Well SAID, Raju. / The law is STRICTER / when the reason / is HATE. / Race, religion, / DISABILITY, / or who you LOVE. / Tell the POLICE, / on {101|one oh one}. / In DANGER, / {999|nine nine nine}. / In the {UK|U.K.}, / everyone / has the right / to feel SAFE.",
+   "trick": "Hate crime: report it",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "balance-scale",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 530,
+     "s": 0.62,
+     "p": "people5",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "telephone",
+     "m": "bob",
+     "o": 11
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "shield",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Stricter law",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "Everyone",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "101, or 999",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48,
+     "o": 11
+    },
+    {
+     "c": 11,
+     "l": "Feel safe",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  }
+ ],
+ "rapid": [
+  [
+   "SMALL crimes in SCOTLAND!",
+   "The {J.P.|J.P.} Court!",
+   "balance-scale",
+   "Small crimes"
+  ],
+  [
+   "They charge by TIME!",
+   "It's SOLICITORS!",
+   "stopwatch",
+   "Ask the cost"
+  ],
+  [
+   "DANGER! Call NOW!",
+   "{999|Nine nine nine}!",
+   "telephone",
+   "Emergency"
+  ],
+  [
+   "NO smoking in HERE!",
+   "Inside PUBLIC places!",
+   "no-entry",
+   "Since 2006-07"
+  ],
+  [
+   "How old for the LOTTERY?",
+   "It's {18|eighteen}!",
+   "ticket",
+   "Lottery age"
+  ],
+  [
+   "How old for a MOPED?",
+   "It's {16|sixteen}!",
+   "motorway",
+   "Moped age"
+  ],
+  [
+   "JURY names come from HERE!",
+   "The ELECTORAL register!",
+   "memo",
+   "Picked at random"
+  ],
+  [
+   "Open SEVEN days a week!",
+   "Most big SHOPS!",
+   "convenience-store",
+   "Monday - Sunday"
+  ]
+ ]
+}

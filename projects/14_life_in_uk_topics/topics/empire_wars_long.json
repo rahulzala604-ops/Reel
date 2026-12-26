@@ -1,0 +1,1184 @@
+{
+ "id": "empire_wars_long",
+ "wide": true,
+ "title": "Ideas, Empire & Wars",
+ "thumb": "EMPIRE + WARS",
+ "sub": "12 Questions + Answers",
+ "icons": [
+  "light-bulb",
+  "locomotive",
+  "bread",
+  "ballot-box-with-ballot",
+  "ship",
+  "dove"
+ ],
+ "key": 4,
+ "bpm": 104,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, how did / Britain get / so BIG?",
+  "IDEAS, SHIPS / and STEAM, Raju! / But also WARS. / {12|twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "I need / a TEA break!",
+  "HALF TIME! / Have a BISCUIT too! / How is your SCORE? / Now, the / TWENTIETH century!"
+ ],
+ "outro": [
+  "I feel like / a PROFESSOR!",
+  "Professor RAJU! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / GOVERNMENT, part THREE. / SUBSCRIBE, and see you there!"
+ ],
+ "rapid_card": [
+  "One hundred YEARS, fast!",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "q": [
+  {
+   "yr": "1700s",
+   "rc": "Adam Smith",
+   "ask": "{Question 1|Question one}. / The {1700s|seventeen hundreds} / were full of new IDEAS. / We call it / the ENLIGHTENMENT. / ADAM SMITH was / a famous SCOTTISH thinker. / What did he / WRITE about?",
+   "card": "What did Adam Smith write about?",
+   "o": [
+    "Dragons",
+    "Football",
+    "Cooking",
+    "Economics"
+   ],
+   "c": 3,
+   "p": 3,
+   "say": "MONEY! / I mean, / ECONOMICS!",
+   "why": "RICH answer, Raju! / Smith asked, / where does MONEY / COME from? / That's ECONOMICS. / His book, in {1776|seventeen seventy-six}, / is The WEALTH of NATIONS. / People still READ it. / Another big idea then: / everyone should have / their OWN beliefs, / and the state / should not CONTROL them.",
+   "trick": "Adam Smith = economics",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "smithA"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "money-bag",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "open-book",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "light-bulb",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Adam Smith",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Economics",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "GRN",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Wealth of Nations",
+     "x": 770,
+     "y": 750,
+     "w": 450,
+     "f": "RED",
+     "sz": 42,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "New ideas",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Canals",
+   "rc": "factory to port",
+   "ask": "{Question 2|Question two}. / In the INDUSTRIAL / REVOLUTION, / people built CANALS. / WHY?",
+   "card": "Why did they build canals in the 1700s?",
+   "o": [
+    "For ducks",
+    "To move goods",
+    "For swimming",
+    "To grow rice"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "For the DUCKS!",
+   "why": "The ducks were HAPPY! / But canals moved GOODS, / like COAL. / They joined FACTORIES / to TOWNS and PORTS. / Roads were BAD. / One HORSE / could pull a BOAT / with {30|thirty} TONNES! / One new canal / made coal in MANCHESTER / HALF the price! / Then came RAILWAYS.",
+   "trick": "Canals = factory, town, port",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "duck",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 510,
+     "s": 0.85,
+     "p": "boatC"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "factory",
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "horse",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "coin",
+     "m": "bob",
+     "o": 12
+    },
+    {
+     "c": 12,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "locomotive",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Canal boat",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Factory to port",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "INK",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "One horse!",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "YEL",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 11,
+     "l": "Half price",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48,
+     "o": 12
+    },
+    {
+     "c": 12,
+     "l": "Railways",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Tax",
+   "rc": "no vote, no tax!",
+   "ask": "{Question 3|Question three}. / In the {1760s|seventeen sixties}, / Britain wanted TAXES / from its colonies / in AMERICA. / Why were they ANGRY?",
+   "card": "Why were the American colonies angry?",
+   "o": [
+    "No tea",
+    "Taxes without a voice",
+    "Too much rain",
+    "Bad wifi"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "The WIFI was SLOW!",
+   "why": "{250|two hundred and fifty} years ago? VERY slow! / They said, NO TAXATION / without REPRESENTATION! / It means: / we have no {MPs|em peas} / in PARLIAMENT, / so you can't / TAX us. / Britain REMOVED / some taxes, / but NOT all. / FIGHTING started. / In {1776|seventeen seventy-six}, / they said: we are FREE!",
+   "trick": "No taxation without representation",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "money-with-wings",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "classical-building",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "crossed-swords",
+     "m": "bob",
+     "o": 12
+    },
+    {
+     "c": 12,
+     "x": 770,
+     "y": 480,
+     "s": 2,
+     "p": "flagUS"
+    },
+    {
+     "c": 1,
+     "l": "Tax",
+     "x": 300,
+     "y": 750,
+     "w": 139,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "l": "No MPs!",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "BLU",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 12,
+     "l": "1776: free!",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1815",
+   "rc": "Waterloo",
+   "ask": "{Question 4|Question four}. / The Battle / of WATERLOO, {1815|eighteen fifteen}. / Who LOST it?",
+   "card": "Who lost the Battle of Waterloo in 1815?",
+   "o": [
+    "Napoleon",
+    "ABBA",
+    "Wellington",
+    "Henry VIII"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "{ABBA|Abba}! / They sang about it!",
+   "why": "Good SONG! / But NAPOLEON lost. / He was EMPEROR of FRANCE. / The Duke of WELLINGTON / BEAT him, / with help / from the PRUSSIANS. / People called Wellington / the IRON DUKE. / Later, / he became PRIME MINISTER. / And a STATION in London / is called WATERLOO!",
+   "trick": "Waterloo 1815: Napoleon lost",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "napoleon"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "welling",
+     "o": 11
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "locomotive",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Napoleon lost",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Wellington won",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 48,
+     "o": 11
+    },
+    {
+     "c": 11,
+     "l": "Waterloo station",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "INK",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "1846",
+   "rc": "Corn Laws end",
+   "ask": "{Question 5|Question five}. / The CORN LAWS / stopped cheap GRAIN / from other countries. / What did they DO?",
+   "card": "What did the Corn Laws do?",
+   "o": [
+    "Made bread expensive",
+    "Banned popcorn",
+    "Gave free bread",
+    "Made corn yellow"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "They BANNED POPCORN!",
+   "why": "My CINEMA! No! / They made BREAD / EXPENSIVE. / That was good / for rich FARMERS, / but BAD / for the POOR. / In {1846|eighteen forty-six}, / Prime Minister / Robert PEEL / ENDED them. / It was a big step / to FREE TRADE. / Ships brought / CHEAPER food.",
+   "trick": "Corn Laws = dear bread, end 1846",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "bread",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "money-bag",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "peel",
+     "o": 12
+    },
+    {
+     "c": 12,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "ship",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Bread: £££",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "Good for farmers",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "GRN",
+     "sz": 42,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Peel, 1846",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48,
+     "o": 12
+    },
+    {
+     "c": 12,
+     "l": "Free trade",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Crimea",
+   "rc": "against Russia",
+   "ask": "{Question 6|Question six}. / The CRIMEAN WAR / was from {1853|eighteen fifty-three} / to {1856|eighteen fifty-six}. / Britain fought with / TURKEY and FRANCE. / AGAINST who?",
+   "card": "In the Crimean War, who did Britain fight?",
+   "o": [
+    "Spain",
+    "Mars",
+    "Russia",
+    "America"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "The planet MARS!",
+   "why": "No ROCKETS yet! / It was RUSSIA. / It was one of / the FIRST wars / in NEWSPAPERS, / with PHOTOGRAPHS. / People at home / read the TRUTH. / More soldiers died / from ILLNESS / than from FIGHTING. / That's why / Florence NIGHTINGALE / went to help.",
+   "trick": "Crimean War: against Russia",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 470,
+     "s": 1.9,
+     "p": "flagRU"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "newspaper",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "microbe",
+     "m": "bob",
+     "o": 11
+    },
+    {
+     "c": 12,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "nurse"
+    },
+    {
+     "c": 1,
+     "l": "Russia",
+     "x": 300,
+     "y": 750,
+     "w": 218,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "In the news",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "INK",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Illness",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "GRN",
+     "sz": 48,
+     "o": 11
+    },
+    {
+     "c": 12,
+     "l": "Nightingale",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Home Rule",
+   "rc": "Ireland's own voice",
+   "ask": "{Question 7|Question seven}. / In the {1800s|eighteen hundreds}, / many IRISH people / wanted HOME RULE. / What did it MEAN?",
+   "card": "What did Home Rule mean for Ireland?",
+   "o": [
+    "Stay at home",
+    "Clean your home",
+    "A new king",
+    "Its own parliament"
+   ],
+   "c": 3,
+   "p": 0,
+   "say": "STAY at HOME! / And watch {TV|T.V.}!",
+   "why": "My kind of rule! / But it means / IRELAND has / its OWN PARLIAMENT, / but STAYS in the {UK|U.K.}. / The FENIANS / wanted MORE: / FULL independence. / A Home Rule law / passed in {1914|nineteen fourteen}. / Then the FIRST / WORLD WAR came. / So it had to WAIT.",
+   "trick": "Home Rule = own parliament in UK",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 2,
+     "x": 280,
+     "y": 470,
+     "s": 1.7,
+     "p": "flagIE"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "classical-building",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "raising-hands",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "hourglass-not-done",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "Ireland",
+     "x": 300,
+     "y": 750,
+     "w": 244,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Own parliament",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Fenians: free!",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "1914: wait!",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1918",
+   "rc": "women over 30",
+   "ask": "{Question 8|Question eight}. / The SUFFRAGETTES / fought for the VOTE. / In {1918|nineteen eighteen}, / which WOMEN got it?",
+   "card": "In 1918, which women got the vote?",
+   "o": [
+    "All women",
+    "Women over 90",
+    "Only queens",
+    "Many women over 30"
+   ],
+   "c": 3,
+   "p": 1,
+   "say": "Women over {90|ninety}! / Like my GRANDMA!",
+   "why": "VOTE for Grandma! / Many women / over {30|thirty} got it. / They had worked / so HARD / in the WAR, / in factories / and HOSPITALS. / But MEN / could vote at {21|twenty-one}! / So the fight / went ON. / In {1928|nineteen twenty-eight}, / women got the SAME right.",
+   "trick": "1918: over 30. 1928: over 21",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "suffr"
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "ballot-box-with-ballot",
+     "m": "bob",
+     "o": 3
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "factory",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 12,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "handshake",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "Votes for women!",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "GRN",
+     "sz": 42
+    },
+    {
+     "c": 1,
+     "l": "1918: over 30",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "RED",
+     "sz": 48,
+     "o": 3
+    },
+    {
+     "c": 5,
+     "l": "War work",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "INK",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 12,
+     "l": "1928: equal",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1914",
+   "rc": "Franz Ferdinand",
+   "ask": "{Question 9|Question nine}. / June {1914|nineteen fourteen}. / In {SARAJEVO|Sarra-yay-vo}, / someone was SHOT. / It helped START / the FIRST WORLD WAR. / WHO was it?",
+   "card": "Whose murder helped start the First World War?",
+   "o": [
+    "Julius Caesar",
+    "Franz Ferdinand",
+    "Sherlock Holmes",
+    "Queen Victoria"
+   ],
+   "c": 1,
+   "p": 2,
+   "say": "SHERLOCK HOLMES!",
+   "why": "He's only in BOOKS! / It was / Archduke FRANZ FERDINAND / of AUSTRIA. / His DRIVER / took a WRONG TURN. / The gunman / was RIGHT there! / Countries had FRIENDS, / and one by one, / they ALL joined. / Britain joined / on the fourth of AUGUST, / {1914|nineteen fourteen}.",
+   "trick": "1914 = Franz Ferdinand, Sarajevo",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "archd"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "automobile",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "chains",
+     "m": "bob",
+     "o": 11
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 460,
+     "s": 2,
+     "p": "flagGB"
+    },
+    {
+     "c": 1,
+     "l": "Franz Ferdinand",
+     "x": 300,
+     "y": 750,
+     "w": 453,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "Wrong turn!",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "One by one...",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "YEL",
+     "sz": 48,
+     "o": 11
+    },
+    {
+     "c": 11,
+     "l": "4 August 1914",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1930s",
+   "rc": "Great Depression",
+   "ask": "{Question 10|Question ten}. / In {1929|nineteen twenty-nine}, / the GREAT DEPRESSION / began. / Many people / lost their JOBS. / WHICH industry / was hit HARD?",
+   "card": "In the 1930s, which industry lost many jobs?",
+   "o": [
+    "Video games",
+    "Phone shops",
+    "Shipbuilding",
+    "Space travel"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "VIDEO GAMES! / GAME OVER!",
+   "why": "Not INVENTED yet! / It was SHIPBUILDING. / Old industries / in the NORTH suffered. / In JARROW, / the shipyard CLOSED. / In {1936|nineteen thirty-six}, / {200|two hundred} men / WALKED to LONDON / to ask for WORK! / But NEW industries grew, / like CARS / and AIRCRAFT.",
+   "trick": "1930s: ships down, cars up",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "ship",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "factory",
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "footprints",
+     "m": "bob",
+     "o": 10
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "automobile",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Shipbuilding",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "Jarrow: closed",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "INK",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "Walk to London",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "YEL",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 11,
+     "l": "Cars, aircraft",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1939",
+   "rc": "Poland",
+   "ask": "{Question 11|Question eleven}. / The SECOND WORLD WAR. / Britain declared WAR / on GERMANY, / in September {1939|nineteen thirty-nine}. / WHY?",
+   "card": "Why did Britain declare war in 1939?",
+   "o": [
+    "Germany invaded Poland",
+    "It lost a match",
+    "France attacked",
+    "It was raining"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "We lost / a FOOTBALL match!",
+   "why": "Not THIS time! / HITLER'S army / invaded POLAND, / on the first / of SEPTEMBER. / Britain had PROMISED / to help Poland. / So, TWO days later, / the Prime Minister / spoke on the RADIO. / {NEVILLE|Nevil} CHAMBERLAIN said: / this country / is at WAR.",
+   "trick": "1 Sep 1939 = Poland invaded",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 2,
+     "x": 280,
+     "y": 470,
+     "s": 1.9,
+     "p": "flagPL"
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "handshake",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 1.05,
+     "p": "radioB"
+    },
+    {
+     "c": 2,
+     "l": "Poland, 1939",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "l": "A promise",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "GRN",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "3 September",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "INK",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1960s",
+   "rc": "Swinging Sixties",
+   "ask": "{Question 12|Question twelve}. / The {1960s|nineteen sixties}! / New MUSIC, new FASHION, / new LAWS. / What do we CALL / this time?",
+   "card": "What do we call Britain's 1960s?",
+   "o": [
+    "The Sleepy Sixties",
+    "The Ice Age",
+    "The Swinging Sixties",
+    "The Dark Ages"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "The SWINGING Sixties! / GROOVY, baby!",
+   "why": "Nice DANCING, Raju! / Yes, the / SWINGING SIXTIES! / Everyone danced / to The BEATLES / and The ROLLING STONES. / And LAWS changed. / It became easier / to get a DIVORCE. / And in {1970|nineteen seventy}, / a law said women / must get EQUAL PAY.",
+   "trick": "1960s = Swinging Sixties",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "sunglasses",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "guitar",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 560,
+     "s": 0.85,
+     "p": "beatles",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "balance-scale",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "1960s music",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "The Beatles",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "New laws",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  }
+ ],
+ "rapid": [
+  [
+   "SMALL boats save soldiers, {1940|nineteen forty}!",
+   "The DUNKIRK spirit!",
+   "sailboat",
+   "1940"
+  ],
+  [
+   "BRUNEL'S railway, London to BRISTOL!",
+   "The GREAT WESTERN!",
+   "locomotive",
+   "GWR"
+  ],
+  [
+   "Napoleon LOST here!",
+   "It's WATERLOO!",
+   "crossed-swords",
+   "1815"
+  ],
+  [
+   "{1949|nineteen forty-nine}, a new REPUBLIC!",
+   "It's IRELAND!",
+   "shamrock",
+   "1949"
+  ],
+  [
+   "{1973|nineteen seventy-three}: Britain JOINS {the EEC|the E.E.C.}!",
+   "The EUROPEAN Community!",
+   "globe-showing-europe-africa",
+   "1973"
+  ],
+  [
+   "Prime Minister AFTER Thatcher!",
+   "It's JOHN MAJOR!",
+   "briefcase",
+   "1990"
+  ],
+  [
+   "The Prime Minister in {1997|nineteen ninety-seven}!",
+   "It's TONY BLAIR!",
+   "classical-building",
+   "1997"
+  ],
+  [
+   "Voted GREATEST Briton, {2002|two thousand and two}!",
+   "It's CHURCHILL!",
+   "trophy",
+   "2002"
+  ]
+ ]
+}

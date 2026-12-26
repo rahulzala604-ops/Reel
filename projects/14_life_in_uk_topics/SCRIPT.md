@@ -16,7 +16,7 @@ All words, options, pictures and timings live in `topics/*.json`.
 Long landscape videos (1920x1080, 5 to 6 minutes, 12 questions, half time, fast round): `topics/*_long.json`.
 Upload text, chapters and sources: `UPLOAD_*_long.md`. Upload order: history, parliament_law, traditions, kings_queens, sports, inventors, places,
 values, arts, people, law_police, voting_tax, uk_world, history2, mock_test, then history3, industry_empire, modern_history, writers, art_design, stage_screen, parliament2,
-sport_places2 (each one announces the next; the last one sends people back to the mock test). 23 long videos, 288 questions.
+sport_places2, then early_britain, tudors_stuarts, empire_wars, government3, law_life, land_money_faith, people_science (each one announces the next; sport_places2 and people_science send people to the mock test). 30 long videos, 372 questions.
 
 | Long video only | Questions |
 |---|---|
@@ -36,8 +36,15 @@ sport_places2 (each one announces the next; the last one sends people back to th
 | `stage_screen` Music, film & theatre | Purcell, Gilbert & Sullivan, Elgar, Eisteddfod, Britten, Glastonbury, pantomime, Edinburgh Fringe, Olivier Awards, Hitchcock, Nick Park, BAFTA |
 | `parliament2` Parliament part 2 | life peers, Black Rod, Hansard, by-elections, PMQs, whips, civil service, public gallery, Stormont, pressure groups, youth court, Sheriff Court |
 | `sport_places2` Sport, places & inventions 2 | Jackie Stewart, Tanni Grey-Thompson, Torvill & Dean, Six Nations, Redgrave, Royal Ascot, National Trust, London Eye, hovercraft, cash machine, insulin, Harrier |
+| `early_britain` Early Britain & the Middle Ages | hunter-gatherers, first farmers, Stone/Bronze/Iron Age, first coins, Vindolanda, Picts, Norman French, serfs, Bayeux Tapestry, Caxton, craftsmen from Europe, Scotland's three Estates |
+| `tudors_stuarts` Tudors, Stuarts & Civil War | Reformation, Anne Boleyn, Scotland 1560, Elizabeth I's balance, Virginia, King James Bible, Divine Right, Puritans, Cavaliers, Naseby, the Royal Oak, William of Orange |
+| `empire_wars` Ideas, empire & wars | Adam Smith, canals, no taxation without representation, Waterloo, Corn Laws, Crimea, Home Rule, 1918 vote, Franz Ferdinand, 1930s jobs, Poland 1939, Swinging Sixties |
+| `government3` Government part 3 | King's Speech, Home Secretary, shadow cabinet, reserved powers, Senedd 96, NI Assembly, local elections, who can vote, poll card, balanced TV, bishops, school governors |
+| `law_life` Law, safety & daily life | JP Court, small claims in Scotland and NI, youth court, solicitors, police complaints, terrorism, domestic abuse, smoking, betting, mopeds, NI number, hate crime |
+| `land_money_faith` Land, money, faith & holidays | map, 15 National Parks, Wastwater, Crathes Castle, Swansea, Beefeaters, 50 pound note, Scottish and NI notes, Church of Scotland, Wales and NI churches, Lent, bank holidays |
+| `people_science` People, sport, screen & science | West End, James Bond, Oscar winners, The Big Read, Mary Peters, Ellie Simmonds, Boat Race, Newmarket, radar, Rutherford, Prince William, women at work |
 
-May get old: hereditary peers (ended in April 2026; an old handbook may still list them), voting age (a bill for votes at 16), Scotland's "not proven" (ended in January 2026), Glasgow 2026, number of NATO and Commonwealth countries.
+May get old: hereditary peers (ended in April 2026; an old handbook may still list them), voting age (a bill for votes at 16), Scotland's "not proven" (ended in January 2026), Glasgow 2026, number of NATO and Commonwealth countries, Senedd size (96 since May 2026; old books say 60), small claims limits, tobacco age rule (from January 2027), the Bayeux Tapestry loan (until July 2027), share of women at work.
  `"wide": true` in a topic turns this layout on (`anim/wide.js`).
 
 ## Build

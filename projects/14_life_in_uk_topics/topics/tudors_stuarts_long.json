@@ -1,0 +1,1117 @@
+{
+ "id": "tudors_stuarts_long",
+ "wide": true,
+ "title": "Tudors, Stuarts & Civil War",
+ "thumb": "TUDORS + WAR",
+ "sub": "12 Questions + Answers",
+ "icons": [
+  "crown",
+  "church",
+  "crossed-swords",
+  "deciduous-tree",
+  "open-book",
+  "axe"
+ ],
+ "key": 2,
+ "bpm": 106,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, kings / had SO much / DRAMA!",
+  "You have NO idea! / Today: a new CHURCH, / a king in a TREE, / and a CIVIL WAR. / {12|twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "My HEAD! / Is it still ON?",
+  "HALF TIME! / Yes, Raju, it's ON! / How is your SCORE? / Now, the king / fights PARLIAMENT!"
+ ],
+ "outro": [
+  "I'm hiding / in this TREE!",
+  "Come DOWN, Raju! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / IDEAS, EMPIRE and WARS. / SUBSCRIBE, and see you there!"
+ ],
+ "rapid_card": [
+  "Kings, queens, BATTLES!",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "q": [
+  {
+   "yr": "Reformation",
+   "rc": "against the Pope",
+   "ask": "{Question 1|Question one}. / All over EUROPE, / there was a big change / called the REFORMATION. / What WAS it?",
+   "card": "What was the Reformation?",
+   "o": [
+    "A new hairstyle",
+    "A sea battle",
+    "Leaving the Pope's church",
+    "A dance"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "A new HAIRSTYLE!",
+   "why": "Not hair, Raju! / It was a movement / AGAINST the POPE, / and some ideas / of the CATHOLIC Church. / The new churches / were PROTESTANT. / People read the BIBLE / in their OWN language. / In England, / HENRY the EIGHTH / left the Pope's church / for a DIVORCE!",
+   "trick": "Reformation = away from the Pope",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "pope"
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "church",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "open-book",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 530,
+     "s": 1.15,
+     "p": "king"
+    },
+    {
+     "c": 1,
+     "l": "The Pope",
+     "x": 300,
+     "y": 750,
+     "w": 270,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "l": "Protestant",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Own language",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "GRN",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 10,
+     "l": "Henry VIII",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Anne Boleyn",
+   "rc": "Tower of London",
+   "ask": "{Question 2|Question two}. / ANNE BOLEYN / was the SECOND wife / of Henry the Eighth. / WHERE / was she executed?",
+   "card": "Where was Anne Boleyn executed?",
+   "o": [
+    "Tower of London",
+    "Big Ben",
+    "Paris",
+    "At a supermarket"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "On top of BIG BEN! / That's HIGH!",
+   "why": "Big Ben came / {300|three hundred} years LATER! / It was / the TOWER of LONDON, / in {1536|fifteen thirty-six}. / Her enemies said / she had LOVERS. / Most historians / do NOT believe it. / Her little DAUGHTER / became a GREAT queen: / ELIZABETH the FIRST!",
+   "trick": "Anne Boleyn = Tower of London",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "annB"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 690,
+     "s": 0.8,
+     "p": "tower",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "liz1"
+    },
+    {
+     "c": 0,
+     "l": "Anne Boleyn",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Tower of London",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "INK",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Elizabeth I",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1560",
+   "rc": "Protestant Scotland",
+   "ask": "{Question 3|Question three}. / In {1560|fifteen sixty}, / the SCOTTISH Parliament / ENDED the power / of someone / in SCOTLAND. / WHOSE power?",
+   "card": "In 1560, Scotland's Parliament ended whose power?",
+   "o": [
+    "The Queen of France",
+    "Nessie",
+    "The Pope",
+    "The English"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "NESSIE, / the monster!",
+   "why": "She was never ELECTED! / It was the POPE. / Scotland became / PROTESTANT. / Roman CATHOLIC services / became ILLEGAL. / MARY, Queen of Scots, / was a CATHOLIC. / So she had / a LOT of trouble / at HOME.",
+   "trick": "Scotland Protestant: 1560",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "sauropod",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagS"
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "pope",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "lady6"
+    },
+    {
+     "c": 1,
+     "l": "Scotland, 1560",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "l": "Pope's power",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "Mary, a Catholic",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "YEL",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "Elizabeth I",
+   "rc": "found a balance",
+   "ask": "{Question 4|Question four}. / Queen ELIZABETH / the First / kept the PEACE. / She found a BALANCE / between two groups. / WHICH two?",
+   "card": "Elizabeth I found a balance between whom?",
+   "o": [
+    "Cats and dogs",
+    "Catholics, Protestants",
+    "Tea and coffee",
+    "Rich and poor"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "CATHOLICS / and PROTESTANTS!",
+   "why": "YES, well DONE! / CATHOLICS on one side, / PROTESTANTS on the other. / People had to go / to CHURCH, / but she did not ASK / what was in / their HEARTS. / She was one / of the most POPULAR / monarchs / in ENGLISH history.",
+   "trick": "Elizabeth I = balance, peace",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "liz1"
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "balance-scale",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "red-heart",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 430,
+     "s": 1.9,
+     "p": "crown"
+    },
+    {
+     "c": 0,
+     "l": "Elizabeth I",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "l": "A balance",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "In their hearts",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "GRN",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 9,
+     "l": "Popular!",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Colonies",
+   "rc": "east of America",
+   "ask": "{Question 5|Question five}. / In Elizabeth's time, / English SETTLERS / started to live / in a NEW place. / WHERE?",
+   "card": "Under Elizabeth I, where did English settlers go?",
+   "o": [
+    "The North Pole",
+    "India",
+    "Australia",
+    "America's east coast"
+   ],
+   "c": 3,
+   "p": 0,
+   "say": "The NORTH POLE! / To meet SANTA!",
+   "why": "BRRR! No! / The EAST COAST / of AMERICA. / In {1585|fifteen eighty-five}, / Walter RALEIGH / sent people there. / The land was named / VIRGINIA, / after the VIRGIN QUEEN. / Later, / in the STUART time, / MANY more people went, / for religious FREEDOM.",
+   "trick": "Virginia = the Virgin Queen",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "snowflake",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "raleigh"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "statue-of-liberty",
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "liz1",
+     "o": 9
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "sailboat",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Raleigh",
+     "x": 300,
+     "y": 750,
+     "w": 244,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "America, east",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "GRN",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 7,
+     "l": "Virginia",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "RED",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 11,
+     "l": "Many more",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1611",
+   "rc": "King James Bible",
+   "ask": "{Question 6|Question six}. / King JAMES the First / wanted a new BIBLE / in ENGLISH. / It came in {1611|sixteen eleven}. / What is its / OTHER name?",
+   "card": "What is the other name of the King James Bible?",
+   "o": [
+    "The Cook Book",
+    "The Red Book",
+    "Magna Carta",
+    "Authorised Version"
+   ],
+   "c": 3,
+   "p": 0,
+   "say": "The COOK BOOK! / Page one: PANCAKES!",
+   "why": "Not THAT holy, Raju! / It's the / AUTHORISED VERSION. / It was not / the FIRST English Bible. / But it's the most / FAMOUS one. / Churches used it / for hundreds of YEARS. / Some Protestant churches / STILL use it TODAY.",
+   "trick": "1611 = King James Bible",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 560,
+     "s": 1.15,
+     "p": "james"
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "open-book",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "church",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "James I",
+     "x": 300,
+     "y": 750,
+     "w": 244,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "l": "Authorised Version",
+     "x": 770,
+     "y": 750,
+     "w": 473,
+     "f": "BLU",
+     "sz": 42,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Used today",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Charles I",
+   "rc": "Divine Right",
+   "ask": "{Question 7|Question seven}. / CHARLES the First / believed in the / DIVINE RIGHT of KINGS. / What does it MEAN?",
+   "card": "What was the Divine Right of Kings?",
+   "o": [
+    "God chose the king",
+    "Free cake for kings",
+    "Kings drive on the right",
+    "People vote for kings"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "Kings DRIVE / on the RIGHT!",
+   "why": "In BRITAIN? Crash! / It means / GOD chose the KING. / So the king thinks, / I can rule ALONE. / I don't need / PARLIAMENT! / So he ruled / for {11|eleven} years / WITHOUT it. / Then he needed MONEY, / for an ARMY. / Big TROUBLE came!",
+   "trick": "Divine Right = chosen by God",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "sparkles",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "classical-building",
+     "m": "bob",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "money-bag",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "Charles I",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Chosen by God",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "YEL",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 6,
+     "l": "11 years: none!",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "RED",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "Needs money",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Puritans",
+   "rc": "very strict",
+   "ask": "{Question 8|Question eight}. / The PURITANS / were STRONG / in PARLIAMENT. / Who WERE they?",
+   "card": "Who were the Puritans?",
+   "o": [
+    "Very strict Protestants",
+    "French cooks",
+    "Cat lovers",
+    "Pirates"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "PIRATES! ARRR!",
+   "why": "Pirates have more FUN! / Puritans were PROTESTANTS / with STRICT rules. / They wanted a SIMPLE church, / and a simple LIFE. / Too much fun / was BAD! / In the {1640s|sixteen forties}, / Parliament even BANNED / CHRISTMAS parties! / People were ANGRY. / Some even RIOTED.",
+   "trick": "Puritans = strict Protestants",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "puritan"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "church",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "christmas-tree",
+     "m": "bob",
+     "o": 10
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 500,
+     "s": 1.2,
+     "p": "cross",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "enraged-face",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "A Puritan",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "INK",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Simple church",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 10,
+     "l": "Angry people",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Civil War",
+   "rc": "the king's men",
+   "ask": "{Question 9|Question nine}. / In {1642|sixteen forty-two}, / the CIVIL WAR began: / the KING / against PARLIAMENT. / Who fought / for the KING?",
+   "card": "In the Civil War, who fought for the king?",
+   "o": [
+    "Roundheads",
+    "Cavaliers",
+    "Vikings",
+    "Beatles"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "The ROUNDHEADS! / A crown / needs a ROUND head!",
+   "why": "Good IDEA, Raju! / But it was / the CAVALIERS. / Think of LONG hair, / and big HATS / with FEATHERS. / The ROUNDHEADS / fought for PARLIAMENT. / Many of them / had SHORT hair. / So their heads / looked ROUND!",
+   "trick": "Cavaliers = King's side",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "cavalier"
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "roundhead"
+    },
+    {
+     "c": 1,
+     "l": "Cavalier: King",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 6,
+     "l": "Roundhead",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 7,
+     "l": "Parliament",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1644-45",
+   "rc": "Marston Moor, Naseby",
+   "ask": "{Question 10|Question ten}. / Two big BATTLES / of the CIVIL WAR: / MARSTON MOOR, {1644|sixteen forty-four}, / and {NASEBY|Nayzbee}, {1645|sixteen forty-five}. / Who LOST them?",
+   "card": "Who lost at Marston Moor and Naseby?",
+   "o": [
+    "The king's army",
+    "Parliament's army",
+    "The Romans",
+    "Manchester United"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "MANCHESTER UNITED! / On PENALTIES!",
+   "why": "There was NO goal! / The KING'S army lost / BOTH battles. / After {NASEBY|Nayzbee}, / the king / could NOT win the war. / PARLIAMENT / had a NEW army, / well TRAINED. / In {1649|sixteen forty-nine}, / the king / lost his HEAD!",
+   "trick": "Marston Moor, Naseby: king lost",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "crossed-swords",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "roundhead",
+     "o": 9
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "axe",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "2 battles",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "INK",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "l": "King lost",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "RED",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "Parliament won",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 10,
+     "l": "1649",
+     "x": 770,
+     "y": 750,
+     "w": 166,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Royal Oak",
+   "rc": "Charles II hid",
+   "ask": "{Question 11|Question eleven}. / In {1651|sixteen fifty-one}, / CHARLES the SECOND / lost a battle. / Soldiers were LOOKING / for him. / WHERE did he hide?",
+   "card": "Where did Charles II hide in 1651?",
+   "o": [
+    "In a fridge",
+    "In a submarine",
+    "In an oak tree",
+    "Under a hat"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "In an OAK TREE! / Like a SQUIRREL!",
+   "why": "YES! A royal SQUIRREL! / He hid / in an OAK TREE! / All DAY long, / while the soldiers / walked UNDER him. / SHHH! / Then he ESCAPED / to EUROPE. / Today, HUNDREDS / of PUBS are called / the ROYAL OAK!",
+   "trick": "Charles II = the oak tree",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 540,
+     "y": 480,
+     "s": 1.15,
+     "p": "oakK",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "sailboat",
+     "m": "bob"
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "beer-mug",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "In the oak tree!",
+     "x": 540,
+     "y": 750,
+     "w": 427,
+     "f": "GRN",
+     "sz": 42,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "To Europe",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 9,
+     "l": "The Royal Oak",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "1688",
+   "rc": "William of Orange",
+   "ask": "{Question 12|Question twelve}. / In {1688|sixteen eighty-eight}, / a prince came / from the NETHERLANDS. / He became KING. / WHO was he?",
+   "card": "Who came from the Netherlands to be king?",
+   "o": [
+    "Charles II",
+    "William of Orange",
+    "Vincent van Gogh",
+    "Robin Hood"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "CHARLES the Second! / I just saw him / in a TREE!",
+   "why": "Careful! / Many people MIX this up. / It was WILLIAM / of ORANGE. / Important PROTESTANTS / INVITED him. / King JAMES the Second / ran away to FRANCE. / There was no big battle / in ENGLAND. / So it's called / the GLORIOUS REVOLUTION. / Parliament was STRONGER.",
+   "trick": "William of Orange = Netherlands",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 2,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "will3"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 470,
+     "s": 1.9,
+     "p": "flagNL",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 545,
+     "s": 1.05,
+     "p": "james2",
+     "o": 10
+    },
+    {
+     "c": 12,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "classical-building",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "l": "William",
+     "x": 300,
+     "y": 750,
+     "w": 244,
+     "f": "YEL",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Netherlands",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "James ran away",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 12,
+     "l": "Parliament",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  }
+ ],
+ "rapid": [
+  [
+   "AWAY from the Pope!",
+   "The REFORMATION!",
+   "church",
+   "New churches"
+  ],
+  [
+   "Mother of ELIZABETH the First!",
+   "ANNE BOLEYN!",
+   "crown",
+   "1536"
+  ],
+  [
+   "A place for the VIRGIN Queen!",
+   "It's VIRGINIA!",
+   "sailboat",
+   "America"
+  ],
+  [
+   "A famous BIBLE, {1611|sixteen eleven}!",
+   "The KING JAMES Bible!",
+   "open-book",
+   "1611"
+  ],
+  [
+   "GOD chose me!",
+   "The DIVINE RIGHT!",
+   "sparkles",
+   "Charles I"
+  ],
+  [
+   "LONG hair, for the KING!",
+   "The CAVALIERS!",
+   "crossed-swords",
+   "King's side"
+  ],
+  [
+   "SHORT hair, for PARLIAMENT!",
+   "The ROUNDHEADS!",
+   "military-helmet",
+   "Parliament"
+  ],
+  [
+   "A king in a TREE!",
+   "CHARLES the SECOND!",
+   "deciduous-tree",
+   "Royal Oak"
+  ]
+ ]
+}

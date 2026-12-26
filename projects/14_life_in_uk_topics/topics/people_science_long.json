@@ -1,0 +1,1255 @@
+{
+ "id": "people_science_long",
+ "wide": true,
+ "title": "People, Sport, Screen & Science",
+ "thumb": "PEOPLE + SPORT",
+ "sub": "12 Questions + Answers",
+ "icons": [
+  "performing-arts",
+  "clapper-board",
+  "sports-medal",
+  "horse-racing",
+  "satellite-antenna",
+  "crown"
+ ],
+ "key": 0,
+ "bpm": 110,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, I want / to be a STAR!",
+  "Let's MEET some, Raju! / Today: FILMS, MEDALS, / HORSES and SCIENCE. / {12|twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "And the OSCAR / goes to... RAJU!",
+  "HALF TIME! / Lovely SPEECH! / How is your SCORE? / Now, SPORT / and SCIENCE!"
+ ],
+ "outro": [
+  "We did / ALL the videos!",
+  "I'm SO PROUD of you! / How many did YOU get / out of {12|twelve}? COMMENT below! / Now try / our MOCK TEST. / SUBSCRIBE, and GOOD LUCK!"
+ ],
+ "rapid_card": [
+  "Lights, CAMERA, action!",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "q": [
+  {
+   "yr": "Theatreland",
+   "rc": "West End, London",
+   "ask": "{Question 1|Question one}. / LONDON / has a famous area / full of THEATRES. / People call it / THEATRELAND. / WHERE is it?",
+   "card": "Where is London's Theatreland?",
+   "o": [
+    "At Heathrow",
+    "Under a bridge",
+    "The West End",
+    "On a boat"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "At the AIRPORT! / The show / is always LATE!",
+   "why": "TRUE, but no! / It's the WEST END. / About / {40|forty} big theatres / are there. / MUSICALS and PLAYS, / every NIGHT. / The MOUSETRAP / has been on / since {1952|nineteen fifty-two}! / Before you go, / BOOK a ticket. / And turn OFF / your PHONE!",
+   "trick": "Theatreland = London's West End",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "performing-arts",
+     "m": "bob"
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "musical-notes",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "mouse-trap",
+     "m": "bob",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "ticket",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "West End",
+     "x": 300,
+     "y": 750,
+     "w": 270,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "l": "Musicals",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Since 1952",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "YEL",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "Book it!",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "007",
+   "rc": "James Bond",
+   "ask": "{Question 2|Question two}. / Two British / FILM SERIES / are famous / all over the WORLD. / One is HARRY POTTER. / One is about a SPY. / WHO?",
+   "card": "Which spy is a famous British film hero?",
+   "o": [
+    "Mr Bean",
+    "James Bond",
+    "Spider-Man",
+    "Paddington"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "BOND. / JAMES BOND.",
+   "why": "LICENCE to LEARN! / Yes, it's BOND. / JAMES BOND. / Ian FLEMING / wrote the BOOKS. / The first FILM / was in {1962|nineteen sixty-two}. / There are {25|twenty-five} films. / Pinewood STUDIOS, / near LONDON, / made many of them. / British studios make / {FILMS|films} for the whole WORLD.",
+   "trick": "Bond, Harry Potter = British films",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "spy"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "books",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "clapper-board",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "movie-camera",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "A British spy",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "INK",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Ian Fleming",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "25 films",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "RED",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Pinewood",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Oscars",
+   "rc": "British winners",
+   "ask": "{Question 3|Question three}. / The OSCARS / are big / FILM prizes. / Which BRITISH actress / has WON one?",
+   "card": "Which British actress has won an Oscar?",
+   "o": [
+    "Peppa Pig",
+    "The King",
+    "Emily Watson",
+    "Kate Winslet"
+   ],
+   "c": 3,
+   "p": 0,
+   "say": "PEPPA PIG! / OINK!",
+   "why": "SOMEBODY call Hollywood! / It's KATE WINSLET, / for a film called / The READER. / Other British winners / are COLIN FIRTH, / TILDA SWINTON, / and DANIEL DAY-LEWIS. / EMILY WATSON is great, / but she has / NOT won one, / so far. / In Britain, / we have the {BAFTAs|BAFTAZ}.",
+   "trick": "Winslet, Firth, Swinton: Oscars",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "pig",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "trophy",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "clapper-board",
+     "m": "bob",
+     "o": 12
+    },
+    {
+     "c": 12,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "performing-arts",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Kate Winslet",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "YEL",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "Firth, Swinton",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48,
+     "o": 12
+    },
+    {
+     "c": 12,
+     "l": "BAFTAs",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "2003",
+   "rc": "best-loved novel",
+   "ask": "{Question 4|Question four}. / In {2003|two thousand and three}, / the {BBC|B.B.C.} asked, / what is Britain's / best-loved NOVEL? / Which book WON?",
+   "card": "Which book was Britain's favourite in 2003?",
+   "o": [
+    "The phone book",
+    "Lord of the Rings",
+    "Oliver Twist",
+    "Cooking for Cats"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "The PHONE book! / So many / CHARACTERS!",
+   "why": "But no STORY! / It was The LORD / of the RINGS, / by {J.R.R.|J. R. R.} TOLKIEN. / {750,000|seven hundred and fifty thousand} / people VOTED! / JANE AUSTEN / came second, / with PRIDE / and PREJUDICE. / Tolkien / was a PROFESSOR / at OXFORD.",
+   "trick": "2003 = The Lord of the Rings",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "ring",
+     "m": "bob"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "ballot-box-with-ballot",
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "austen",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "tolkien"
+    },
+    {
+     "c": 1,
+     "l": "1. Tolkien",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "YEL",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "750,000 votes",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "2. Jane Austen",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "Professor",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Mary Peters",
+   "rc": "1972, pentathlon",
+   "ask": "{Question 5|Question five}. / MARY PETERS, / from Northern Ireland, / won GOLD / at the OLYMPICS / in {1972|nineteen seventy-two}. / For WHICH sport?",
+   "card": "What did Mary Peters win gold for in 1972?",
+   "o": [
+    "Pentathlon",
+    "Pancakes",
+    "Swimming",
+    "Chess"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "For eating / PANCAKES!",
+   "why": "That's MY medal! / It was the PENTATHLON. / PENTA means FIVE. / Running, JUMPING, / HURDLES, high jump / and the SHOT. / She won / by only TEN points! / That's a tenth / of a SECOND / in the last race! / Later, / she became a DAME.",
+   "trick": "Mary Peters = pentathlon, 1972",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 500,
+     "s": 1.15,
+     "p": "runnerW"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "sports-medal",
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "stopwatch",
+     "m": "bob",
+     "o": 11
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 430,
+     "s": 1.9,
+     "p": "crown"
+    },
+    {
+     "c": 1,
+     "l": "Mary Peters",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "5 events",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "RED",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "Just 10 points!",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "YEL",
+     "sz": 48,
+     "o": 11
+    },
+    {
+     "c": 11,
+     "l": "Dame Mary",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Ellie Simmonds",
+   "rc": "Paralympic swimmer",
+   "ask": "{Question 6|Question six}. / ELLIE SIMMONDS / is a star / of the PARALYMPICS. / WHICH sport?",
+   "card": "What sport is Ellie Simmonds famous for?",
+   "o": [
+    "Tennis",
+    "Sleeping",
+    "Swimming",
+    "Horse racing"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "SLEEPING! / I could WIN gold!",
+   "why": "You SNORE too much! / It's SWIMMING! / In {2008|two thousand and eight}, / in BEIJING, / she won two GOLDS. / She was only {13|thirteen}! / More gold came / in LONDON, {2012|twenty twelve}, / and in RIO. / That's FIVE golds / in ALL. / The PARALYMPICS / are for athletes / with DISABILITIES.",
+   "trick": "Ellie Simmonds = swimming",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 490,
+     "s": 0.85,
+     "p": "swimmer"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "sports-medal",
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "1st-place-medal",
+     "m": "bob",
+     "o": 11
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "stadium",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Ellie Simmonds",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "2008: age 13!",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "RED",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "5 golds",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "YEL",
+     "sz": 48,
+     "o": 11
+    },
+    {
+     "c": 11,
+     "l": "Paralympics",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Boat Race",
+   "rc": "Oxford v Cambridge",
+   "ask": "{Question 7|Question seven}. / Every SPRING, / two UNIVERSITIES race / on the River THAMES. / WHICH two?",
+   "card": "Who races in the famous Boat Race?",
+   "o": [
+    "Pirates, sailors",
+    "Oxford, Cambridge",
+    "London, Paris",
+    "Ducks, swans"
+   ],
+   "c": 1,
+   "p": 1,
+   "say": "OXFORD and CAMBRIDGE! / PULL! PULL!",
+   "why": "Don't ROCK the boat! / Yes, it's OXFORD / and CAMBRIDGE. / The first race / was in {1829|eighteen twenty-nine}. / Each boat / has EIGHT rowers, / and a small person / who SHOUTS. / That's the COX. / They row / nearly SEVEN / {kilometres|killometers}. / Now women race TOO.",
+   "trick": "Boat Race = Thames, spring",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 500,
+     "s": 0.8,
+     "p": "rowers"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "trophy",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "megaphone",
+     "m": "bob",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "water-wave",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "The Boat Race",
+     "x": 300,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Since 1829",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "The cox shouts",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "YEL",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "River Thames",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Horses",
+   "rc": "Newmarket museum",
+   "ask": "{Question 8|Question eight}. / There is / a MUSEUM / about HORSE RACING. / WHICH town / is it in?",
+   "card": "Where is the National Horseracing Museum?",
+   "o": [
+    "Newmarket",
+    "Supermarket",
+    "Belfast",
+    "Loch Ness"
+   ],
+   "c": 0,
+   "p": 1,
+   "say": "The SUPERMARKET! / Next to the CARROTS!",
+   "why": "The horses AGREE! / But it's NEWMARKET, / in SUFFOLK. / King CHARLES the Second / loved racing there. / The museum / is in his old PALACE! / Racing in Britain / is very OLD. / Maybe / from ROMAN times. / The GRAND NATIONAL / is near LIVERPOOL.",
+   "trick": "Horse racing museum = Newmarket",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "sheaf-of-rice",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "horse-racing",
+     "m": "bob"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 555,
+     "s": 1.15,
+     "p": "charles2",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 520,
+     "s": 0.9,
+     "p": "roman",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "horse",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Newmarket",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Loved racing",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Roman times",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "YEL",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "Grand National",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Radar",
+   "rc": "Watson-Watt, 1935",
+   "ask": "{Question 9|Question nine}. / {Robert WATSON-WATT|Robert Watson Wott} / was a SCOTTISH / scientist. / What did he / help to INVENT?",
+   "card": "What did Robert Watson-Watt help to invent?",
+   "o": [
+    "The toaster",
+    "Radar",
+    "The bicycle",
+    "Instagram"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "The TOASTER!",
+   "why": "POP! No! / It was RADAR. / RADIO waves go out, / hit a PLANE, / and come BACK. / So you know / WHERE the plane is! / The first big TEST / was in {1935|nineteen thirty-five}. / In the war, / it helped the {RAF|R.A.F.} / in the BATTLE / of BRITAIN.",
+   "trick": "Watson-Watt = radar, 1935",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "watsonW"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "radarT",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 1.1,
+     "p": "spitfire"
+    },
+    {
+     "c": 1,
+     "l": "Watson-Watt",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Radar",
+     "x": 770,
+     "y": 750,
+     "w": 192,
+     "f": "RED",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Battle of Britain",
+     "x": 770,
+     "y": 750,
+     "w": 450,
+     "f": "INK",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "The atom",
+   "rc": "Rutherford",
+   "ask": "{Question 10|Question ten}. / An ATOM is TINY. / Everything / is MADE of atoms. / Who first / SPLIT one?",
+   "card": "Who first split the atom?",
+   "o": [
+    "Isaac Newton",
+    "A karate man",
+    "Ernest Rutherford",
+    "Bill Gates"
+   ],
+   "c": 2,
+   "p": 1,
+   "say": "A KARATE man! / HI-YA!",
+   "why": "Mind the TABLE! / It was / ERNEST RUTHERFORD, / in MANCHESTER, / in {1917|nineteen seventeen}. / He was born / in NEW ZEALAND. / He hit NITROGEN / with tiny PARTICLES, / and a piece / came OUT! / Later, / he led the lab / in CAMBRIDGE.",
+   "trick": "Rutherford = split the atom",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "ruther"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 1.05,
+     "p": "atom",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "sheaf-of-rice",
+     "m": "bob",
+     "o": 5.1
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 470,
+     "s": 1.9,
+     "p": "flagNZ",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "collision",
+     "m": "bob",
+     "o": 11
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "test-tube",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Rutherford",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Manchester, 1917",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 42,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "New Zealand",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Split!",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "YEL",
+     "sz": 48,
+     "o": 11
+    },
+    {
+     "c": 11,
+     "l": "Cambridge",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "The heir",
+   "rc": "Prince William",
+   "ask": "{Question 11|Question eleven}. / CHARLES the Third / is KING. / Who is the HEIR, / NEXT in line?",
+   "card": "Who is next in line to be king?",
+   "o": [
+    "Prince William",
+    "Prince Harry",
+    "Raju",
+    "The Prime Minister"
+   ],
+   "c": 0,
+   "p": 2,
+   "say": "ME! / King RAJU / the FIRST!",
+   "why": "Your MAJESTY! Sorry, no. / It's Prince WILLIAM, / his OLDEST child. / He is the / PRINCE of WALES. / After him comes / his son, GEORGE. / OLD books say / the heir is CHARLES. / That CHANGED / in {2022|twenty twenty-two}, / when Queen ELIZABETH / DIED.",
+   "trick": "Heir = William, Prince of Wales",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.15,
+     "p": "pm"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagWal",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "boy",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "open-book",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles3"
+    },
+    {
+     "c": 1,
+     "l": "William",
+     "x": 300,
+     "y": 750,
+     "w": 244,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Prince of Wales",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "RED",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "George",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "GRN",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Old book!",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "YEL",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "King since 2022",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "At work",
+   "rc": "half are women",
+   "ask": "{Question 12|Question twelve}. / Think of ALL / the workers / in the {UK|U.K.}. / How many / are WOMEN?",
+   "card": "How much of the workforce are women?",
+   "o": [
+    "None",
+    "About half",
+    "One in ten",
+    "Only on Mondays"
+   ],
+   "c": 1,
+   "p": 3,
+   "say": "Only on MONDAYS!",
+   "why": "And TUESDAY? Robots? / No, it's / about HALF. / They do / EVERY kind of job. / PILOT, doctor, / JUDGE, builder, / PRIME MINISTER! / And girls / do BETTER than boys / in many school EXAMS. / Men and women / have EQUAL rights, / at WORK, / by LAW.",
+   "trick": "Women = about half of workers",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 540,
+     "s": 1.15,
+     "p": "ladyO"
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 540,
+     "s": 1.15,
+     "p": "manB",
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "rescue-workers-helmet",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "graduation-cap",
+     "m": "bob",
+     "o": 11
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "balance-scale",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "About half",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 1,
+     "l": "About half",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "l": "Every job",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "YEL",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Exams",
+     "x": 770,
+     "y": 750,
+     "w": 192,
+     "f": "GRN",
+     "sz": 48,
+     "o": 11
+    },
+    {
+     "c": 11,
+     "l": "Equal rights",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  }
+ ],
+ "rapid": [
+  [
+   "THEATRES in LONDON!",
+   "It's the WEST END!",
+   "performing-arts",
+   "Theatreland"
+  ],
+  [
+   "SHAKEN, not stirred!",
+   "It's JAMES BOND!",
+   "cocktail-glass",
+   "007"
+  ],
+  [
+   "A MIDSUMMER Night's Dream!",
+   "It's SHAKESPEARE!",
+   "open-book",
+   "A play"
+  ],
+  [
+   "The SCOTTISH Grand National!",
+   "It's at {AYR|air}!",
+   "horse-racing",
+   "Scotland"
+  ],
+  [
+   "{60|sixty} years a QUEEN, in {2012|twenty twelve}!",
+   "The DIAMOND Jubilee!",
+   "gem-stone",
+   "2012"
+  ],
+  [
+   "A charity for the PLANET!",
+   "FRIENDS of the EARTH!",
+   "globe-showing-europe-africa",
+   "Charity"
+  ],
+  [
+   "It sees PLANES in the DARK!",
+   "It's RADAR!",
+   "satellite-antenna",
+   "1935"
+  ],
+  [
+   "After King CHARLES!",
+   "It's WILLIAM!",
+   "crown",
+   "Next king"
+  ]
+ ]
+}

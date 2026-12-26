@@ -1,0 +1,1306 @@
+{
+ "id": "government3_long",
+ "wide": true,
+ "title": "Government & Voting: Part 3",
+ "thumb": "GOVERNMENT 3",
+ "sub": "12 Questions + Answers",
+ "icons": [
+  "classical-building",
+  "ballot-box-with-ballot",
+  "crown",
+  "megaphone",
+  "television",
+  "school"
+ ],
+ "key": 1,
+ "bpm": 108,
+ "think": 3.0,
+ "lw": 205,
+ "intro": [
+  "Uncle, I want / to be the BOSS / of the {UK|U.K.}!",
+  "First, LEARN / how it works, Raju! / Today: the KING'S SPEECH, / BISHOPS, VOTING / and {TV|T.V.} rules. / {12|twelve} questions. / Keep your own SCORE!"
+ ],
+ "half": [
+  "I vote / for ICE CREAM!",
+  "HALF TIME! / Ice cream WINS! / How is your SCORE? / Now, it's / ELECTION time!"
+ ],
+ "outro": [
+  "VOTE for RAJU!",
+  "You have MY vote! / How many did YOU get / out of {12|twelve}? COMMENT below! / Next video: / LAW, SAFETY and DAILY LIFE. / SUBSCRIBE, and see you there!"
+ ],
+ "rapid_card": [
+  "ORDER! ORDER!",
+  "You shout the answer!",
+  "8 clues. Ready?"
+ ],
+ "rapid_intro": "Now, the FAST round! / I give you a CLUE. / You shout the ANSWER, / before RAJU does!",
+ "q": [
+  {
+   "yr": "King's Speech",
+   "rc": "the Government",
+   "ask": "{Question 1|Question one}. / Every new session / of PARLIAMENT / starts with / the KING'S SPEECH. / But who WRITES it?",
+   "card": "Who writes the King's Speech?",
+   "o": [
+    "The King",
+    "The Government",
+    "Shakespeare",
+    "The Queen"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "The KING! / It has HIS NAME on it!",
+   "why": "Good GUESS! / But the GOVERNMENT / WRITES it. / The King only READS it, / in the House of LORDS. / It's a LIST / of their PLANS, / and the new LAWS / they want to make. / So he may say, / MY GOVERNMENT will... / Even if he / does not AGREE!",
+   "trick": "King reads, Government writes",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.15,
+     "p": "pm"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles3",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "scroll",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "charles3"
+    },
+    {
+     "c": 1,
+     "l": "Writes it",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Reads it",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "RED",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Plans, new laws",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "GRN",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "My Government...",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "Home Secretary",
+   "rc": "police, borders",
+   "ask": "{Question 2|Question two}. / In the CABINET, / there is a / HOME SECRETARY. / What does this person / look AFTER?",
+   "card": "What does the Home Secretary look after?",
+   "o": [
+    "Police, immigration",
+    "Houses, gardens",
+    "Schools",
+    "Home delivery"
+   ],
+   "c": 0,
+   "p": 3,
+   "say": "Home DELIVERY! / Where is my PIZZA?",
+   "why": "Still on its WAY! / The Home Secretary / looks after CRIME, / the POLICE, / and IMMIGRATION. / So your VISA / comes from the / HOME OFFICE. / The FOREIGN Secretary / works with / OTHER countries. / The CHANCELLOR / looks after MONEY.",
+   "trick": "Home Secretary = police, borders",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 540,
+     "s": 1.15,
+     "p": "ladyO"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "police",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "passport-control",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "globe-with-meridians",
+     "m": "bob",
+     "o": 11
+    },
+    {
+     "c": 11,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "money-bag",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Home Secretary",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "YEL",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Police",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "BLU",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "l": "Immigration",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Foreign Sec.",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "INK",
+     "sz": 48,
+     "o": 11
+    },
+    {
+     "c": 11,
+     "l": "Chancellor",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Shadow Cabinet",
+   "rc": "the Opposition",
+   "ask": "{Question 3|Question three}. / Parliament has / a SHADOW CABINET. / What IS it?",
+   "card": "What is the Shadow Cabinet?",
+   "o": [
+    "A dark cupboard",
+    "Ghosts",
+    "Senior Opposition MPs",
+    "A shop"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "A DARK CUPBOARD! / With a GHOST!",
+   "why": "BOO! No ghost, Raju! / The second BIGGEST party / is the OPPOSITION. / Its LEADER chooses / a team of senior {MPs|em peas}. / That's the / SHADOW CABINET. / Each one / WATCHES a minister, / and asks / hard QUESTIONS. / They say what / they would do BETTER.",
+   "trick": "Shadow Cabinet = Opposition team",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "ghost",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 540,
+     "s": 1.15,
+     "p": "manG"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 560,
+     "s": 1,
+     "p": "cabinet",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "eyes",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Opposition",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 3,
+     "l": "Shadow Cabinet",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "INK",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Watch ministers",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Reserved",
+   "rc": "defence, borders",
+   "ask": "{Question 4|Question four}. / SCOTLAND has / its own Parliament. / But who decides / about DEFENCE, / for ALL of the {UK|U.K.}?",
+   "card": "Who decides about defence for all the UK?",
+   "o": [
+    "Scottish Parliament",
+    "Your council",
+    "James Bond",
+    "UK Parliament"
+   ],
+   "c": 3,
+   "p": 2,
+   "say": "JAMES BOND!",
+   "why": "He's on HOLIDAY! / It's the {UK|U.K.} PARLIAMENT / in WESTMINSTER. / It decides DEFENCE / and IMMIGRATION / for everybody. / These are called / RESERVED. / SCOTLAND decides / its own HEALTH / and EDUCATION. / Those are called / DEVOLVED.",
+   "trick": "UK: defence. Scotland: health",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "classical-building",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 530,
+     "s": 0.85,
+     "p": "soldiers",
+     "o": 4
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "passport-control",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 280,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagS"
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "hospital",
+     "m": "bob",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "school",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "UK: reserved",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 3,
+     "l": "Defence",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "INK",
+     "sz": 48,
+     "o": 4
+    },
+    {
+     "c": 4,
+     "l": "Immigration",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "INK",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Scotland: devolved",
+     "x": 300,
+     "y": 750,
+     "w": 473,
+     "f": "BLU",
+     "sz": 42
+    },
+    {
+     "c": 9,
+     "l": "Health",
+     "x": 770,
+     "y": 750,
+     "w": 218,
+     "f": "GRN",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "Education",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Senedd",
+   "rc": "96 members",
+   "ask": "{Question 5|Question five}. / WALES has / its own Parliament, / the {SENEDD|Seneth}. / Since May {2026|twenty twenty-six}, / how many MEMBERS / has it got?",
+   "card": "Since May 2026, how many members has the Senedd?",
+   "o": [
+    "60",
+    "96",
+    "650",
+    "12"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "{60|sixty}! / I READ it / in my BOOK!",
+   "why": "Good READING! / But that's the / OLD number. / In {2026|twenty twenty-six}, / it became {96|ninety-six}! / ELECTIONS are now / every FOUR years. / If your test book / still says {60|sixty}, / remember / the BOOK'S number / for the TEST. / And know / the NEW one for LIFE!",
+   "trick": "Senedd = 96 (old books: 60)",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "open-book",
+     "m": "bob",
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 280,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagWal"
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 470,
+     "s": 0.62,
+     "p": "row2",
+     "o": 3.1
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 530,
+     "s": 0.62,
+     "p": "people5",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "ballot-box-with-ballot",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "open-book",
+     "m": "bob"
+    },
+    {
+     "c": 0,
+     "l": "Old book: 60",
+     "x": 540,
+     "y": 750,
+     "w": 375,
+     "f": "RED",
+     "sz": 48,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "l": "The Senedd",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "96 members",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "RED",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Every 4 years",
+     "x": 770,
+     "y": 750,
+     "w": 401,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Check your book!",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "YEL",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "Stormont",
+   "rc": "fair shares",
+   "ask": "{Question 6|Question six}. / The Assembly / in NORTHERN IRELAND / has {90|ninety} members. / How are they ELECTED?",
+   "card": "How is the Northern Ireland Assembly elected?",
+   "o": [
+    "By a race",
+    "By the King",
+    "Fair share of votes",
+    "By a coin"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "With a RUNNING race!",
+   "why": "FAST politics! No! / They use / PROPORTIONAL / REPRESENTATION. / More VOTES, more SEATS. / A fair SHARE. / You NUMBER / your favourites: / one, two, three. / The Assembly has STOPPED / a few times, / when the parties / could not AGREE.",
+   "trick": "NI Assembly = proportional",
+   "bg": [
+    "#ddd6f7",
+    "#9a8bcb"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 540,
+     "y": 490,
+     "s": 290,
+     "i": "person-running-facing-right",
+     "m": "bob",
+     "o": 1
+    },
+    {
+     "c": 1,
+     "x": 280,
+     "y": 500,
+     "s": 0.92,
+     "p": "seatsPR"
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "memo",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "no-entry",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Fair share",
+     "x": 300,
+     "y": 750,
+     "w": 323,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 6,
+     "l": "1, 2, 3",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "BLU",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Stopped, restarted",
+     "x": 770,
+     "y": 750,
+     "w": 473,
+     "f": "RED",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "May",
+   "rc": "council elections",
+   "ask": "{Question 7|Question seven}. / Your TOWN / has a local COUNCIL. / When are most / council ELECTIONS?",
+   "card": "When are most local council elections?",
+   "o": [
+    "On Christmas Day",
+    "In August",
+    "In May",
+    "At midnight"
+   ],
+   "c": 2,
+   "p": 0,
+   "say": "On CHRISTMAS DAY! / SANTA for mayor!",
+   "why": "He works ONE night / a year! / Most council elections / are in MAY, / on a THURSDAY. / You choose / local COUNCILLORS. / They look after / your BINS, ROADS, / LIBRARIES and PARKS. / Their money comes / from COUNCIL TAX / and from / the GOVERNMENT.",
+   "trick": "Local elections = May",
+   "bg": [
+    "#bfe3f7",
+    "#7fb765"
+   ],
+   "b": [
+    {
+     "c": 2,
+     "x": 280,
+     "y": 500,
+     "s": 1.2,
+     "p": "calMay"
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 540,
+     "s": 1.15,
+     "p": "manB",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "wastebasket",
+     "m": "bob",
+     "o": 10
+    },
+    {
+     "c": 10,
+     "x": 770,
+     "y": 530,
+     "s": 1,
+     "p": "coins"
+    },
+    {
+     "c": 2,
+     "l": "In May",
+     "x": 300,
+     "y": 750,
+     "w": 218,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 5,
+     "l": "Councillor",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Bins, roads",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "GRN",
+     "sz": 48,
+     "o": 10
+    },
+    {
+     "c": 10,
+     "l": "Council Tax",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "YEL",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Who votes?",
+   "rc": "Irish, Commonwealth",
+   "ask": "{Question 8|Question eight}. / BRITISH citizens / can vote in a / GENERAL ELECTION. / Who ELSE can, / if they live here?",
+   "card": "Who else can vote in a UK general election?",
+   "o": [
+    "Tourists",
+    "Irish citizens in the UK",
+    "Aliens",
+    "French citizens"
+   ],
+   "c": 1,
+   "p": 2,
+   "say": "ALIENS! / They come / in PEACE!",
+   "why": "Do they have / a photo {ID|I.D.}? No! / IRISH citizens CAN, / and many citizens / of the COMMONWEALTH, / like INDIA and NIGERIA. / They must be {18|eighteen}, / and REGISTERED. / But FRENCH people, / for example, can NOT / vote for an {MP|M.P.}, / until they are BRITISH.",
+   "trick": "British, Irish, Commonwealth",
+   "bg": [
+    "#cfd8e2",
+    "#8d97a6"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "ballot-box-with-ballot",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 470,
+     "s": 1.7,
+     "p": "flagIE",
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 460,
+     "s": 1.5,
+     "p": "flagIN",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "memo",
+     "m": "bob",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 470,
+     "s": 1.7,
+     "p": "flagFR"
+    },
+    {
+     "c": 0,
+     "l": "General election",
+     "x": 300,
+     "y": 750,
+     "w": 427,
+     "f": "RED",
+     "sz": 42
+    },
+    {
+     "c": 2,
+     "l": "Irish",
+     "x": 770,
+     "y": 750,
+     "w": 192,
+     "f": "GRN",
+     "sz": 48,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "l": "Commonwealth",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "YEL",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "Age 18+",
+     "x": 770,
+     "y": 750,
+     "w": 244,
+     "f": "BLU",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Not for MPs",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Poll card",
+   "rc": "where and when",
+   "ask": "{Question 9|Question nine}. / Before an ELECTION, / a POLL CARD comes / in the POST. / What does it / TELL you?",
+   "card": "What does a poll card tell you?",
+   "o": [
+    "Who to vote for",
+    "Your horoscope",
+    "Bus times",
+    "Where, when to vote"
+   ],
+   "c": 3,
+   "p": 1,
+   "say": "My FUTURE! / I will be RICH!",
+   "why": "Not a MAGIC card! / It says / WHERE to vote, / and WHEN. / POLLING stations open / from SEVEN in the morning / to TEN at night. / LOST your card? / You can STILL vote. / But BRING / your photo {ID|I.D.}!",
+   "trick": "Poll card = where + when",
+   "bg": [
+    "#a8dcf7",
+    "#2f7fb5"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 480,
+     "s": 1,
+     "p": "pollcard"
+    },
+    {
+     "c": 4,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "stopwatch",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "check-mark-button",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 530,
+     "s": 1.35,
+     "p": "idcard"
+    },
+    {
+     "c": 1,
+     "l": "Poll card",
+     "x": 300,
+     "y": 750,
+     "w": 296,
+     "f": "BLU",
+     "sz": 48
+    },
+    {
+     "c": 4,
+     "l": "7am to 10pm",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "YEL",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Still OK!",
+     "x": 770,
+     "y": 750,
+     "w": 296,
+     "f": "GRN",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Photo ID",
+     "x": 770,
+     "y": 750,
+     "w": 270,
+     "f": "RED",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Election TV",
+   "rc": "fair to rivals",
+   "ask": "{Question 10|Question ten}. / It's ELECTION time! / What must / {TV|T.V.} and RADIO do, / by LAW?",
+   "card": "What must TV do at election time?",
+   "o": [
+    "Pick a winner",
+    "Show cartoons",
+    "Be fair to all parties",
+    "Go off air"
+   ],
+   "c": 2,
+   "p": 2,
+   "say": "Be FAIR / to EVERYBODY!",
+   "why": "FAIR play, Raju! / Yes, by LAW. / RIVAL parties / must get / a BALANCED share / of time. / NEWSPAPERS are different. / They can say, / vote for THIS party! / And the {BBC|B.B.C.}? / Your {TV|T.V.} licence / PAYS for it, / but the Government / does NOT control it.",
+   "trick": "TV and radio = balanced",
+   "bg": [
+    "#ffe3a8",
+    "#c9a566"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "television",
+     "m": "bob"
+    },
+    {
+     "c": 2,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "balance-scale",
+     "m": "bob",
+     "o": 6
+    },
+    {
+     "c": 6,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "newspaper",
+     "m": "bob",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "studio-microphone",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "TV: balanced",
+     "x": 300,
+     "y": 750,
+     "w": 375,
+     "f": "GRN",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "Equal chance",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "GRN",
+     "sz": 48,
+     "o": 6
+    },
+    {
+     "c": 6,
+     "l": "Own opinion",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "BBC: independent",
+     "x": 770,
+     "y": 750,
+     "w": 427,
+     "f": "BLU",
+     "sz": 42
+    }
+   ]
+  },
+  {
+   "yr": "Bishops",
+   "rc": "House of Lords",
+   "ask": "{Question 11|Question eleven}. / In the House / of LORDS, / you can see / some BISHOPS. / From WHICH church?",
+   "card": "Whose bishops sit in the House of Lords?",
+   "o": [
+    "Church of England",
+    "Church of Scotland",
+    "A chess club",
+    "Every church"
+   ],
+   "c": 0,
+   "p": 0,
+   "say": "The CHURCH / of ENGLAND!",
+   "why": "AMEN, Raju! / Yes, they come from / the CHURCH of ENGLAND. / Up to {26|twenty-six} bishops / can sit there. / They help / to check new LAWS. / Most other members / are LIFE PEERS. / Nobody VOTES / for the Lords. / We vote / for the COMMONS.",
+   "trick": "26 bishops, Church of England",
+   "bg": [
+    "#d8f0dc",
+    "#7dbb86"
+   ],
+   "b": [
+    {
+     "c": 1,
+     "x": 280,
+     "y": 530,
+     "s": 1.1,
+     "p": "archb"
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "scroll",
+     "m": "bob",
+     "o": 7
+    },
+    {
+     "c": 7,
+     "x": 770,
+     "y": 530,
+     "s": 1.1,
+     "p": "lord",
+     "o": 9
+    },
+    {
+     "c": 9,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "ballot-box-with-ballot",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "l": "Bishops: up to 26",
+     "x": 300,
+     "y": 750,
+     "w": 450,
+     "f": "RED",
+     "sz": 42
+    },
+    {
+     "c": 5,
+     "l": "Check laws",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "BLU",
+     "sz": 48,
+     "o": 7
+    },
+    {
+     "c": 7,
+     "l": "Life peers",
+     "x": 770,
+     "y": 750,
+     "w": 323,
+     "f": "YEL",
+     "sz": 48,
+     "o": 9
+    },
+    {
+     "c": 9,
+     "l": "Only Commons",
+     "x": 770,
+     "y": 750,
+     "w": 375,
+     "f": "GRN",
+     "sz": 48
+    }
+   ]
+  },
+  {
+   "yr": "Governors",
+   "rc": "help run schools",
+   "ask": "{Question 12|Question twelve}. / You can HELP / your local SCHOOL. / You can be a / SCHOOL GOVERNOR. / How OLD must you be?",
+   "card": "How old must a school governor be?",
+   "o": [
+    "5 or older",
+    "18 or older",
+    "65 or older",
+    "100"
+   ],
+   "c": 1,
+   "p": 0,
+   "say": "FIVE years old! / I choose / MORE PLAYTIME!",
+   "why": "Every child VOTES yes! / But you must be / {18|eighteen} or older. / Governors PLAN / the school's FUTURE, / check the MONEY, / and help pupils / do WELL. / In SCOTLAND, / they are called / SCHOOL BOARDS / or parent COUNCILS. / ASK your school!",
+   "trick": "School governor = 18+",
+   "bg": [
+    "#ffd9e6",
+    "#d98ba5"
+   ],
+   "b": [
+    {
+     "c": 0,
+     "x": 290,
+     "y": 490,
+     "s": 290,
+     "i": "school",
+     "m": "bob"
+    },
+    {
+     "c": 1,
+     "x": 770,
+     "y": 530,
+     "s": 1.05,
+     "p": "ladyV",
+     "o": 3
+    },
+    {
+     "c": 3,
+     "x": 770,
+     "y": 490,
+     "s": 290,
+     "i": "memo",
+     "m": "bob",
+     "o": 5
+    },
+    {
+     "c": 5,
+     "x": 770,
+     "y": 530,
+     "s": 1,
+     "p": "coins",
+     "o": 8
+    },
+    {
+     "c": 8,
+     "x": 770,
+     "y": 460,
+     "s": 1.9,
+     "p": "flagS"
+    },
+    {
+     "c": 0,
+     "l": "Your school",
+     "x": 300,
+     "y": 750,
+     "w": 349,
+     "f": "RED",
+     "sz": 48
+    },
+    {
+     "c": 2,
+     "l": "18 or older",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "BLU",
+     "sz": 48,
+     "o": 3
+    },
+    {
+     "c": 3,
+     "l": "Plan",
+     "x": 770,
+     "y": 750,
+     "w": 166,
+     "f": "GRN",
+     "sz": 48,
+     "o": 5
+    },
+    {
+     "c": 5,
+     "l": "Check money",
+     "x": 770,
+     "y": 750,
+     "w": 349,
+     "f": "YEL",
+     "sz": 48,
+     "o": 8
+    },
+    {
+     "c": 8,
+     "l": "Parent councils",
+     "x": 770,
+     "y": 750,
+     "w": 453,
+     "f": "BLU",
+     "sz": 48
+    }
+   ]
+  }
+ ],
+ "rapid": [
+  [
+   "The KING reads the PLANS!",
+   "The KING'S SPEECH!",
+   "scroll",
+   "Government plans"
+  ],
+  [
+   "POLICE and IMMIGRATION!",
+   "The HOME SECRETARY!",
+   "police-officer",
+   "Home Office"
+  ],
+  [
+   "The OPPOSITION'S top team!",
+   "The SHADOW Cabinet!",
+   "eyes",
+   "Opposition"
+  ],
+  [
+   "WELSH Parliament, {96|ninety-six} members!",
+   "It's the {SENEDD|Seneth}!",
+   "classical-building",
+   "96"
+  ],
+  [
+   "It says WHERE and WHEN!",
+   "The POLL CARD!",
+   "envelope",
+   "By post"
+  ],
+  [
+   "{26|twenty-six} of them in the LORDS!",
+   "The BISHOPS!",
+   "church",
+   "26"
+  ],
+  [
+   "PHONE, EMAIL or LETTER!",
+   "CONTACT your {MP|M.P.}!",
+   "telephone",
+   "Say hello!"
+  ],
+  [
+   "Old enough to HELP a school!",
+   "You must be {18|eighteen}!",
+   "school",
+   "Governor"
+  ]
+ ]
+}
