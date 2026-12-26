@@ -1,0 +1,111 @@
+"""UK theory quiz, part 2: the topics and facts projects 17-23 did not cover yet. `python3 episodes.py` writes script_en.json.
+Every question is written by us (not from the DVSA question bank). src = Highway Code rule or annex, or a key of LINKS. The 3D action of each question is in sets_a.js, sets_b.js and sets_c.js under the same key."""
+import json
+G = "https://www.gov.uk/"; MOT = G + "guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/"
+LINKS = {"Eyesight rules": G + "driving-eyesight-rules", "Drink-drive penalties": G + "drink-driving-penalties", "Fuel tips (DfT)": G + "government/news/save-money-on-your-holiday-driving", "Hazardous waste": G + "hazardous-waste-disposal",
+ "MOT manual: brakes": MOT + "1-brakes", "MOT manual: lamps": MOT + "4-lamps-reflectors-and-electrical-equipment", "MOT manual: tyres": MOT + "5-axles-wheels-tyres-and-suspension", "MOT manual: equipment": MOT + "7-other-equipment",
+ "RAC: wheel balance": "https://www.rac.co.uk/drive/advice/car-maintenance/what-will-happen-if-your-cars-wheels-are-unbalanced", "Catalytic converters": "https://www.kwik-fit.com/catalytic-converters.asp", "Police: car theft": "https://www.met.police.uk/cp/crime-prevention/keeping-vehicles-safe/preventing-car-vehicle-theft/",
+ "Hearing Dogs": "https://www.hearingdogs.org.uk/support/hearingdogs/adult", "Tunnel safety": "https://traffic.wales/driving-safely-tunnels", "Dartford tunnel": "https://www.connectplusm25.co.uk/wp-content/uploads/2020/02/S160265_Dartford_Tunnel_Safety_Poster_-_Update.pdf", "No insurance": G + "vehicle-insurance/driving-without-insurance",
+ "MOT rules": G + "getting-an-mot", "Learner insurance": G + "driving-lessons-learning-to-drive/practising-with-family-or-friends", "Log book": G + "vehicle-registration/new-registrations", "RAC: excess": "https://www.rac.co.uk/drive/advice/insurance/excess-car-insurance/",
+ "Construction and Use, reg. 90": "https://www.legislation.gov.uk/uksi/1986/1078/regulation/90", "Towing checks": G + "guidance/tow-a-trailer-with-a-car-safety-checks", "Child seats": G + "child-car-seats-the-rules/when-a-child-can-travel-without-a-car-seat"}
+def Q(key, src, q, opts, ok, tip, say): return dict(key=key, src=src, q=q, opts=opts, ok=ok, tip=tip, say=say)
+EP = {
+ 1: dict(topic="SEEING", title="CAN YOU SEE IT?", sub="Mirrors and blind spots quiz", intro="Do you really see everything around your car? Try these eight questions.", signs=[
+  Q("blindspot", "Rule 161", "What is a blind spot?", ["A dark part of the road", "An area mirrors don't show", "A dirty mirror"], 1, "Blind spot: mirrors miss it", "It is an area that your mirrors do not show. Look round to check it."),
+  Q("pillar", "Rule 211", "What can this windscreen pillar hide?", ["A whole motorbike", "Nothing at all", "Only the sky"], 0, "Pillars can hide a motorbike", "A whole motorbike, or a person. Move your head, and look again."),
+  Q("hanging", "Annex 6", "Something hangs from your mirror.", ["It looks nice, keep it", "Hang it a bit lower", "Take it down"], 2, "Nothing on the windscreen", "Take it down. The windscreen must be clear, so you can see everything."),
+  Q("nightqueue", "Rule 114", "You wait in a queue at night.", ["Hold the foot brake", "Use the handbrake", "Turn all lights off"], 1, "Night queue: use the handbrake", "Use the handbrake. Your bright brake lights can dazzle the driver behind."),
+  Q("edgeout", "Rule 170", "Parked cars hide the main road.", ["Edge forward and look", "Drive out fast", "Sound the horn and go"], 0, "View blocked: edge forward", "Edge forward slowly until you can see. Then wait for a safe gap."),
+  Q("hidden", "Rule 170", "A lorry turns into your road.", ["Go at once", "Flash your lights", "Wait, it may hide a car"], 2, "A lorry can hide a car", "Wait. There may be a car behind it. Look again before you go."),
+  Q("leftsignal", "Rule 170", "A car signals left. Can you pull out?", ["Yes, straight away", "Wait until it turns", "Yes, if you are quick"], 1, "Signal on? Wait and make sure", "Wait and make sure. The driver may have forgotten to cancel the signal."),
+  Q("handsfree", "Rule 149", "Is a hands-free call always safe?", ["No, it still distracts", "Yes, always", "Yes, on motorways"], 0, "Hands-free still distracts", "No. It still takes your mind off the road. Stop in a safe place first.")]),
+ 2: dict(topic="FIT TO DRIVE", title="FIT TO DRIVE?", sub="Are you ready to drive?", intro="Is the driver ready, not just the car? Try these eight questions.", signs=[
+  Q("taxihome", "Rule 95", "You will drink at a party tonight.", ["Drink coffee, then drive", "Take a taxi or bus", "Use the small roads"], 1, "Drinking? Leave the car", "Leave the car at home. Take a taxi, a bus, or go with a driver who does not drink."),
+  Q("eyedvla", "Eyesight rules", "Eye disease in both eyes. Tell who?", ["The DVLA", "Your garage", "Nobody"], 0, "Eye problem: tell the DVLA", "You must tell the D V L A about a problem that affects both of your eyes."),
+  Q("glasses", "Rule 92", "You need glasses to read a number plate.", ["Wear them at night", "Wear them on motorways", "Wear them every time"], 2, "Need glasses? Always wear them", "Wear them every time you drive. It is the law."),
+  Q("plate20", "Rule 92", "You must read a number plate from...", ["5 metres", "20 metres", "100 metres"], 1, "Eyesight: 20 metres", "Twenty metres, in good daylight. That is about five car lengths."),
+  Q("darkglass", "Rule 94", "Dark glasses for driving at night?", ["Never, you see less", "Yes, they help", "Only in town"], 0, "No dark glasses at night", "Do not wear them. They make it even harder to see in the dark."),
+  Q("shoes", "Rule 97", "Which shoes should you drive in?", ["Loose flip-flops", "Very high heels", "Shoes that control pedals"], 2, "Shoes: full pedal control", "Shoes that let you use the pedals safely. Loose shoes can slip off."),
+  Q("angry", "Rule 147", "You feel very angry while driving.", ["Drive faster", "Stop and calm down", "Shout at others"], 1, "Angry? Stop and calm down", "Pull over in a safe place, and calm down. Go on when you feel relaxed."),
+  Q("drinkcost", "Drink-drive penalties", "After a drink-drive conviction, insurance...", ["Costs much more", "Stays the same", "Gets cheaper"], 0, "Drink-driving: costly for years", "It costs much more. You also lose your licence for at least one year.")]),
+ 3: dict(topic="PATIENCE", title="KEEP YOUR COOL", sub="Driver attitude quiz, part 2", intro="Can you stay calm on the road? Try these eight questions.", signs=[
+  Q("tailgated", "Rule 235", "A driver is too close behind you.", ["Brake hard", "Race away", "Leave more room ahead"], 2, "Tailgated? More room ahead", "Leave more room in front. Then you can brake gently, and never race away."),
+  Q("stall", "Rule 217", "A learner stalls in front of you.", ["Sound your horn", "Be patient and wait", "Rush past them"], 1, "Learners: be patient", "Be patient and wait. You were a learner once, too."),
+  Q("oldslow", "Rule 216", "An older driver reacts slowly.", ["Give them more time", "Flash your lights", "Drive very close"], 0, "Older drivers: give time", "Give them more time. Their reactions may be slower than yours."),
+  Q("pullsout", "Rule 147", "A car pulls out in front of you.", ["Drive very close to it", "Sound a long horn", "Slow down, let it go"], 2, "Someone pulls out: hold back", "Slow down and hold back. Let them get clear, and stay calm."),
+  Q("greenped", "Rule 198", "Your light is green. People still cross.", ["Move forward slowly", "Wait for them", "Rev the engine"], 1, "Green, but people crossing: wait", "Wait for them. Give way to anyone who is still crossing."),
+  Q("hazardpark", "Rule 116", "Hazard lights on. Can you park anywhere?", ["No, never", "Yes, for 5 minutes", "Yes, near a shop"], 0, "Hazard lights: no parking excuse", "No. Hazard lights never make bad parking legal."),
+  Q("race", "Rule 147", "Another driver wants to race you.", ["Show them your speed", "Block the road", "Let them go"], 2, "A race? Let them go", "Let them go. Do not get involved, it only makes things worse."),
+  Q("passplus", "Annex 8", "You passed! How can you improve?", ["Drive faster", "Take extra training", "Stop using mirrors"], 1, "New driver? Train a bit more", "Take extra training, like Pass Plus. It can lower your risk of a crash.")]),
+ 4: dict(topic="FINDING YOUR WAY", title="WRONG TURN?", sub="What do you do now?", intro="You take a wrong turn. What is the safe way out? Try these eight questions.", signs=[
+  Q("wrongway", "Rule 200", "Wrong direction! Where do you turn round?", ["In a quiet side road", "On the busy main road", "On a zebra crossing"], 0, "Turn round in a quiet road", "Find a quiet side road, or drive round the block. Never do it on a busy road."),
+  Q("onewaymiss", "Rule 143", "One-way street. You missed your turn.", ["Reverse back", "Turn round", "Carry on forwards"], 2, "One-way: only go forwards", "Carry on. In a one way street, you must follow the direction of the arrows."),
+  Q("wronglane", "Rule 184", "Wrong lane at a busy junction!", ["Cut across the others", "Follow that lane", "Stop and wait"], 1, "Wrong lane? Follow it", "Follow that lane, and find another way back. Do not cut across other cars."),
+  Q("uturnlook", "Rule 159", "Just before a U-turn, always...", ["Look all round again", "Close your window", "Speed up"], 0, "U-turn: one more look", "Look all round one more time. A bike may be coming from behind."),
+  Q("plantrip", "Rule 97", "A long trip tomorrow. What helps most?", ["Less sleep", "Leaving very late", "Planning route and breaks"], 2, "Long trip: plan route and breaks", "Plan your route, and leave extra time for breaks and delays."),
+  Q("onewayright", "Rule 143", "One-way street. You will turn right.", ["Use the left lane", "Use the right lane", "Use any lane"], 1, "One-way, going right: right lane", "Use the right hand lane, unless signs show something else."),
+  Q("bothsides", "Rule 143", "In a one-way street, cars can pass you...", ["On both sides", "Only on the right", "Never"], 0, "One-way: passed on both sides", "On both sides. So check your left and your right mirrors."),
+  Q("latesignal", "Rule 103", "You will stop just after a side road.", ["Signal very early", "Do not signal", "Signal as you pass it"], 2, "Signal after the side road", "Signal as you pass the side road. Too early, and others think you are turning.")]),
+ 5: dict(topic="SAVE FUEL", title="SAVE FUEL!", sub="Eco-driving quiz", intro="Do you want to spend less on fuel? Try these eight questions.", signs=[
+  Q("hardaccel", "Fuel tips (DfT)", "What uses the most fuel in town?", ["Using the mirrors", "Speeding up hard", "Slowing down early"], 1, "Smooth driving saves fuel", "Speeding up, again and again. So look well ahead, and drive smoothly."),
+  Q("roofbox", "Fuel tips (DfT)", "Your roof box is empty.", ["Take it off", "Leave it open", "Drive faster"], 0, "Empty roof box: take it off", "Take it off. On a motorway it can use about twenty five percent more fuel."),
+  Q("softtyre", "Fuel tips (DfT)", "Your tyres are too soft. The car...", ["Uses less fuel", "Goes faster", "Uses more fuel"], 2, "Soft tyres waste fuel", "It uses more fuel. And soft tyres are dangerous too, so check them weekly."),
+  Q("fuel70", "Fuel tips (DfT)", "At 70 mph, not 60, a car uses...", ["Less fuel", "About 10% more fuel", "The same fuel"], 1, "Slower = less fuel", "About ten percent more fuel. The faster you go, the more it uses."),
+  Q("idle", "Rule 123", "You are parked, waiting for a friend.", ["Turn the engine off", "Keep it running", "Rev it a little"], 0, "Parked? Engine off", "Turn the engine off. You must not leave it running for no reason."),
+  Q("earlygear", "Fuel tips (DfT)", "To save fuel, change up a gear...", ["At 5,000 revs", "As late as you can", "Early, by 2,000 revs"], 2, "Change up early", "Early, usually by two thousand revs. The engine works less."),
+  Q("busytime", "Fuel tips (DfT)", "How do you waste less fuel in jams?", ["Sound your horn", "Avoid the busy times", "Drive very close"], 1, "Avoid the busy times", "Plan ahead, and travel when the roads are quieter."),
+  Q("oldbattery", "Hazardous waste", "Where does an old car battery go?", ["To a council waste site", "In the kitchen bin", "In the river"], 0, "Old battery: council waste site", "To your council's waste service. It holds acid, so never put it in the bin.")]),
+ 6: dict(topic="WARNING SIGNS", title="WARNING LIGHT!", sub="What is your car telling you?", intro="Your car is trying to tell you something. Try these eight questions.", signs=[
+  Q("brakefluid", "Annex 6", "Low brake fluid can cause...", ["A flat tyre", "Brake failure", "A loud radio"], 1, "Low brake fluid: brakes can fail", "Your brakes can fail. Check the level at least once a week."),
+  Q("abslight", "MOT manual: brakes", "The ABS light stays on as you drive.", ["Get it checked soon", "It is normal", "Turn up the radio"], 0, "ABS light on: get it checked", "Get it checked soon. The anti-lock brakes may not work in an emergency."),
+  Q("esclight", "MOT manual: equipment", "This light stays on. What is wrong?", ["The road is wet", "The fuel is low", "Stability control"], 2, "Skidding car light: ESC fault", "The stability control has a fault. It helps to stop a skid, so get it checked."),
+  Q("chargelight", "Annex 6", "The battery light comes on. Maybe...", ["The battery is full", "It is not charging", "The doors are open"], 1, "Battery light: not charging", "The battery may not be charging. Soon you could lose lights and power."),
+  Q("petrolsmell", "Annex 6", "You smell petrol in the car.", ["Stop and check at once", "Open a window, go on", "Light a match"], 0, "Petrol smell: check at once", "Stop safely, and check at once. Do not risk a fire."),
+  Q("unevenwear", "Annex 6", "One side of the tyre is worn.", ["The tyre is new", "You drove too slowly", "Wheels may be out of line"], 2, "Uneven tyre: see a garage", "The wheels may be out of line, or there may be a brake or suspension fault."),
+  Q("bluebeam", "MOT manual: lamps", "This blue light is on. It means...", ["It is cold outside", "Full beam is on", "The fog lights are on"], 1, "Blue light: full beam is on", "Your full beam is on. Dip it when another car comes, so you do not dazzle."),
+  Q("shake", "RAC: wheel balance", "The steering wheel shakes at speed.", ["Wheels not balanced", "The fuel is low", "The road is new"], 0, "Shaking wheel: balance wheels", "The wheels may not be balanced. Ask a garage to check them.")]),
+ 7: dict(topic="CAR CARE", title="CHECK YOUR CAR", sub="Vehicle safety quiz, part 2", intro="Would your car pass a safety check? Try these eight questions.", signs=[
+  Q("headrest", "Rule 97", "What does the head restraint protect?", ["Your hair", "Your neck", "The seat"], 1, "Head restraint saves your neck", "Your neck, if you are hit from behind. Set it to the right height for you."),
+  Q("beltcut", "MOT manual: equipment", "Your seat belt has a deep cut.", ["Replace the belt", "Tie a knot in it", "Wear it loosely"], 0, "Damaged belt: replace it", "Replace it before you drive. A damaged belt may break in a crash."),
+  Q("tyrecut", "MOT manual: tyres", "A deep cut in the side of a tyre.", ["Paint over it", "Drive slowly for a year", "Change the tyre"], 2, "Deep cut: change the tyre", "Change the tyre. If the cut reaches the cords inside, it can burst."),
+  Q("catalytic", "Catalytic converters", "What does a catalytic converter do?", ["Saves the battery", "Cleans the exhaust gas", "Cools the engine"], 1, "Catalytic converter: cleaner gas", "It makes the exhaust gas less harmful, before it leaves your car."),
+  Q("mudplate", "Annex 6", "Mud covers your lights and plates.", ["Clean them first", "Rain will do it", "Drive only by day"], 0, "Lights and plates: keep clean", "Clean them before you drive. Lights and number plates must be clear."),
+  Q("forecourt", "Annex 6", "At a petrol pump, you must never...", ["Pay by card", "Check your tyres", "Smoke or use a phone"], 2, "At the pump: no smoke, no phone", "Smoke, or use your phone. It could start a fire."),
+  Q("diesel", "Annex 6", "Spilled diesel is most dangerous for...", ["Lorry drivers", "Motorcyclists", "People in buses"], 1, "Diesel spill: danger for bikes", "Motorcyclists. It makes the road very slippery, so always shut your fuel cap."),
+  Q("winterready", "Annex 6", "Before winter, check the battery and...", ["Antifreeze", "The radio", "The sun roof"], 0, "Winter: battery and antifreeze", "The antifreeze, in the radiator and the washer bottle.")]),
+ 8: dict(topic="PARKING", title="CAN YOU PARK HERE?", sub="Parking rules quiz", intro="Can you park here, or will you get a fine? Try these eight questions.", signs=[
+  Q("parklights", "Rule 249", "Parked at night on a 40 mph road.", ["No lights needed", "Parking lights on", "Full beam on"], 1, "Over 30 mph: parking lights", "Your parking lights must be on, if the limit is more than thirty."),
+  Q("nightside", "Rule 248", "Parking on a road at night, face...", ["The way traffic goes", "The other way", "Any way you like"], 0, "At night: face with the traffic", "The same way as the traffic. The only exception is a marked parking space."),
+  Q("bluebadge", "Rule 241", "Who may use a Blue Badge space?", ["Anyone for 5 minutes", "Anyone with a big car", "Only badge holders"], 2, "Blue Badge bay: badge only", "Only people with a Blue Badge. You must not use it, even for a minute."),
+  Q("fogpark", "Rule 251", "You have to park on a road in fog.", ["Turn all lights off", "Leave parking lights on", "Sound your horn"], 1, "Parked in fog: lights on", "Leave your parking lights on. But it is dangerous, so avoid it if you can."),
+  Q("doublewhite", "Rule 240", "Double white lines. You may stop only...", ["To drop off a passenger", "To make a phone call", "To have your lunch"], 0, "Double white lines: no parking", "To pick up or drop off people, or to load. You must not park here."),
+  Q("driveway", "Rule 243", "Can you park across a driveway?", ["Yes, for an hour", "Yes, with hazards on", "No, keep it clear"], 2, "Driveways: keep them clear", "No. Do not park in front of the entrance to a property."),
+  Q("pavement", "Rule 145", "When may you drive over a pavement?", ["When there is a queue", "To enter a property", "When it is raining"], 1, "Pavement: only for access", "Only to get into a property, or in an emergency. And people walking go first."),
+  Q("passpark", "Rule 156", "Can you park in a passing place?", ["No, never", "Yes, at night", "Yes, for a picnic"], 0, "Passing place: never park", "No. Other drivers need it, to pass each other on the narrow road.")]),
+ 9: dict(topic="CAR SECURITY", title="STOP THE THIEF!", sub="Vehicle security quiz", intro="Is your car easy to steal? Try these eight questions.", signs=[
+  Q("welllit", "Police: car theft", "Safest place to leave the car at night?", ["A dark side street", "An empty field", "A well-lit, secure place"], 2, "Park where there is light", "Somewhere well lit and secure. Thieves do not like to be seen."),
+  Q("logbookcar", "Annex 6", "Where should you keep the log book?", ["In the glove box", "At home", "On the seat"], 1, "Log book: keep it at home", "At home. With your papers, a thief could pretend to be the owner."),
+  Q("etch", "Annex 6", "Which number on the windows stops thieves?", ["The registration number", "Your phone number", "Your house number"], 0, "Etch your number on the glass", "The registration number, etched on the glass. It makes the car hard to sell."),
+  Q("steerlock", "Annex 6", "You take out the key. What else?", ["Leave it in neutral", "Leave a door open", "Lock the steering"], 2, "Key out, steering locked", "Turn the wheel until the steering lock clicks. Then lock the doors."),
+  Q("windowshut", "Annex 6", "It is hot. You leave the car. Windows?", ["A little open", "Fully closed", "Fully open"], 1, "Leaving? Close all windows", "Close them fully. And never leave a child or a pet inside."),
+  Q("alarm", "Annex 6", "Which extra helps against theft?", ["Alarm or immobiliser", "Loud music", "Bigger wheels"], 0, "Fit an alarm or immobiliser", "An alarm, or an immobiliser. Without the right key, the engine will not start."),
+  Q("carrierbag", "Annex 6", "An old shopping bag on the seat.", ["Leave it, it is empty", "Cover it with a map", "Take it or hide it"], 2, "Leave nothing on show", "Take it with you, or put it in the boot. A thief does not know that it is empty."),
+  Q("warmengine", "Rule 123", "A cold morning. Warm up the car and...", ["Go back inside", "Stay with the car", "Go to the shop"], 1, "Engine on? Stay with the car", "Stay with it. You must not leave a car alone on the road with its engine running.")]),
+}
+OUTRO = "How many did you get out of eight? Follow for the next topic."
+def lines(n):
+    e = EP[n]; return [("intro", e["intro"])] + [(f"s{i+1}", s["say"]) for i, s in enumerate(e["signs"])] + [("outro", OUTRO)]
+if True:  # episodes 10 to 25 live in two more files
+    import sys; sys.modules.setdefault("episodes", sys.modules[__name__])
+    from episodes_b import EP as B; from episodes_c import EP as C; EP.update(B); EP.update(C)
+LINKS["Signals"] = "https://www.gov.uk/guidance/the-highway-code/signals-to-other-road-users"; LINKS["Traffic signs"] = "https://www.gov.uk/guidance/the-highway-code/traffic-signs"
+if __name__ == "__main__":
+    keys = [q["key"] for e in EP.values() for q in e["signs"]]; assert len(set(keys)) == len(keys) == 200, len(keys)
+    for n, e in EP.items():
+        assert len(e["signs"]) == 8
+        for s in e["signs"]:
+            assert len(s["opts"]) == 3 and s["src"].split()[0] in ("Rule", "Annex") or s["src"] in LINKS, s
+            for f, m in ((s["q"], 45), (s["tip"], 34), (s["say"], 98), *((o, 27) for o in s["opts"])):
+                if len(f) > m: print("LONG", n, len(f), f)
+    json.dump({"title": "UK theory quiz 2", "takes": [{"take": f"E{n}", "lines": [{"id": n * 100 + i, "key": f"{n}:{k}", "text": t, "spoken": t} for i, (k, t) in enumerate(lines(n))]} for n in EP]}, open("script_en.json", "w"), indent=1)
+    print("ok answers A/B/C", [sum(s["ok"] == k for e in EP.values() for s in e["signs"]) for k in range(3)], "letters", sum(len(t) for n in EP for _, t in lines(n)))

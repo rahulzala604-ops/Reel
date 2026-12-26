@@ -1,0 +1,1630 @@
+{
+ "title": "UK theory quiz 2",
+ "takes": [
+  {
+   "take": "E1",
+   "lines": [
+    {
+     "id": 100,
+     "key": "1:intro",
+     "text": "Do you really see everything around your car? Try these eight questions.",
+     "spoken": "Do you really see everything around your car? Try these eight questions."
+    },
+    {
+     "id": 101,
+     "key": "1:s1",
+     "text": "It is an area that your mirrors do not show. Look round to check it.",
+     "spoken": "It is an area that your mirrors do not show. Look round to check it."
+    },
+    {
+     "id": 102,
+     "key": "1:s2",
+     "text": "A whole motorbike, or a person. Move your head, and look again.",
+     "spoken": "A whole motorbike, or a person. Move your head, and look again."
+    },
+    {
+     "id": 103,
+     "key": "1:s3",
+     "text": "Take it down. The windscreen must be clear, so you can see everything.",
+     "spoken": "Take it down. The windscreen must be clear, so you can see everything."
+    },
+    {
+     "id": 104,
+     "key": "1:s4",
+     "text": "Use the handbrake. Your bright brake lights can dazzle the driver behind.",
+     "spoken": "Use the handbrake. Your bright brake lights can dazzle the driver behind."
+    },
+    {
+     "id": 105,
+     "key": "1:s5",
+     "text": "Edge forward slowly until you can see. Then wait for a safe gap.",
+     "spoken": "Edge forward slowly until you can see. Then wait for a safe gap."
+    },
+    {
+     "id": 106,
+     "key": "1:s6",
+     "text": "Wait. There may be a car behind it. Look again before you go.",
+     "spoken": "Wait. There may be a car behind it. Look again before you go."
+    },
+    {
+     "id": 107,
+     "key": "1:s7",
+     "text": "Wait and make sure. The driver may have forgotten to cancel the signal.",
+     "spoken": "Wait and make sure. The driver may have forgotten to cancel the signal."
+    },
+    {
+     "id": 108,
+     "key": "1:s8",
+     "text": "No. It still takes your mind off the road. Stop in a safe place first.",
+     "spoken": "No. It still takes your mind off the road. Stop in a safe place first."
+    },
+    {
+     "id": 109,
+     "key": "1:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E2",
+   "lines": [
+    {
+     "id": 200,
+     "key": "2:intro",
+     "text": "Is the driver ready, not just the car? Try these eight questions.",
+     "spoken": "Is the driver ready, not just the car? Try these eight questions."
+    },
+    {
+     "id": 201,
+     "key": "2:s1",
+     "text": "Leave the car at home. Take a taxi, a bus, or go with a driver who does not drink.",
+     "spoken": "Leave the car at home. Take a taxi, a bus, or go with a driver who does not drink."
+    },
+    {
+     "id": 202,
+     "key": "2:s2",
+     "text": "You must tell the D V L A about a problem that affects both of your eyes.",
+     "spoken": "You must tell the D V L A about a problem that affects both of your eyes."
+    },
+    {
+     "id": 203,
+     "key": "2:s3",
+     "text": "Wear them every time you drive. It is the law.",
+     "spoken": "Wear them every time you drive. It is the law."
+    },
+    {
+     "id": 204,
+     "key": "2:s4",
+     "text": "Twenty metres, in good daylight. That is about five car lengths.",
+     "spoken": "Twenty metres, in good daylight. That is about five car lengths."
+    },
+    {
+     "id": 205,
+     "key": "2:s5",
+     "text": "Do not wear them. They make it even harder to see in the dark.",
+     "spoken": "Do not wear them. They make it even harder to see in the dark."
+    },
+    {
+     "id": 206,
+     "key": "2:s6",
+     "text": "Shoes that let you use the pedals safely. Loose shoes can slip off.",
+     "spoken": "Shoes that let you use the pedals safely. Loose shoes can slip off."
+    },
+    {
+     "id": 207,
+     "key": "2:s7",
+     "text": "Pull over in a safe place, and calm down. Go on when you feel relaxed.",
+     "spoken": "Pull over in a safe place, and calm down. Go on when you feel relaxed."
+    },
+    {
+     "id": 208,
+     "key": "2:s8",
+     "text": "It costs much more. You also lose your licence for at least one year.",
+     "spoken": "It costs much more. You also lose your licence for at least one year."
+    },
+    {
+     "id": 209,
+     "key": "2:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E3",
+   "lines": [
+    {
+     "id": 300,
+     "key": "3:intro",
+     "text": "Can you stay calm on the road? Try these eight questions.",
+     "spoken": "Can you stay calm on the road? Try these eight questions."
+    },
+    {
+     "id": 301,
+     "key": "3:s1",
+     "text": "Leave more room in front. Then you can brake gently, and never race away.",
+     "spoken": "Leave more room in front. Then you can brake gently, and never race away."
+    },
+    {
+     "id": 302,
+     "key": "3:s2",
+     "text": "Be patient and wait. You were a learner once, too.",
+     "spoken": "Be patient and wait. You were a learner once, too."
+    },
+    {
+     "id": 303,
+     "key": "3:s3",
+     "text": "Give them more time. Their reactions may be slower than yours.",
+     "spoken": "Give them more time. Their reactions may be slower than yours."
+    },
+    {
+     "id": 304,
+     "key": "3:s4",
+     "text": "Slow down and hold back. Let them get clear, and stay calm.",
+     "spoken": "Slow down and hold back. Let them get clear, and stay calm."
+    },
+    {
+     "id": 305,
+     "key": "3:s5",
+     "text": "Wait for them. Give way to anyone who is still crossing.",
+     "spoken": "Wait for them. Give way to anyone who is still crossing."
+    },
+    {
+     "id": 306,
+     "key": "3:s6",
+     "text": "No. Hazard lights never make bad parking legal.",
+     "spoken": "No. Hazard lights never make bad parking legal."
+    },
+    {
+     "id": 307,
+     "key": "3:s7",
+     "text": "Let them go. Do not get involved, it only makes things worse.",
+     "spoken": "Let them go. Do not get involved, it only makes things worse."
+    },
+    {
+     "id": 308,
+     "key": "3:s8",
+     "text": "Take extra training, like Pass Plus. It can lower your risk of a crash.",
+     "spoken": "Take extra training, like Pass Plus. It can lower your risk of a crash."
+    },
+    {
+     "id": 309,
+     "key": "3:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E4",
+   "lines": [
+    {
+     "id": 400,
+     "key": "4:intro",
+     "text": "You take a wrong turn. What is the safe way out? Try these eight questions.",
+     "spoken": "You take a wrong turn. What is the safe way out? Try these eight questions."
+    },
+    {
+     "id": 401,
+     "key": "4:s1",
+     "text": "Find a quiet side road, or drive round the block. Never do it on a busy road.",
+     "spoken": "Find a quiet side road, or drive round the block. Never do it on a busy road."
+    },
+    {
+     "id": 402,
+     "key": "4:s2",
+     "text": "Carry on. In a one way street, you must follow the direction of the arrows.",
+     "spoken": "Carry on. In a one way street, you must follow the direction of the arrows."
+    },
+    {
+     "id": 403,
+     "key": "4:s3",
+     "text": "Follow that lane, and find another way back. Do not cut across other cars.",
+     "spoken": "Follow that lane, and find another way back. Do not cut across other cars."
+    },
+    {
+     "id": 404,
+     "key": "4:s4",
+     "text": "Look all round one more time. A bike may be coming from behind.",
+     "spoken": "Look all round one more time. A bike may be coming from behind."
+    },
+    {
+     "id": 405,
+     "key": "4:s5",
+     "text": "Plan your route, and leave extra time for breaks and delays.",
+     "spoken": "Plan your route, and leave extra time for breaks and delays."
+    },
+    {
+     "id": 406,
+     "key": "4:s6",
+     "text": "Use the right hand lane, unless signs show something else.",
+     "spoken": "Use the right hand lane, unless signs show something else."
+    },
+    {
+     "id": 407,
+     "key": "4:s7",
+     "text": "On both sides. So check your left and your right mirrors.",
+     "spoken": "On both sides. So check your left and your right mirrors."
+    },
+    {
+     "id": 408,
+     "key": "4:s8",
+     "text": "Signal as you pass the side road. Too early, and others think you are turning.",
+     "spoken": "Signal as you pass the side road. Too early, and others think you are turning."
+    },
+    {
+     "id": 409,
+     "key": "4:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E5",
+   "lines": [
+    {
+     "id": 500,
+     "key": "5:intro",
+     "text": "Do you want to spend less on fuel? Try these eight questions.",
+     "spoken": "Do you want to spend less on fuel? Try these eight questions."
+    },
+    {
+     "id": 501,
+     "key": "5:s1",
+     "text": "Speeding up, again and again. So look well ahead, and drive smoothly.",
+     "spoken": "Speeding up, again and again. So look well ahead, and drive smoothly."
+    },
+    {
+     "id": 502,
+     "key": "5:s2",
+     "text": "Take it off. On a motorway it can use about twenty five percent more fuel.",
+     "spoken": "Take it off. On a motorway it can use about twenty five percent more fuel."
+    },
+    {
+     "id": 503,
+     "key": "5:s3",
+     "text": "It uses more fuel. And soft tyres are dangerous too, so check them weekly.",
+     "spoken": "It uses more fuel. And soft tyres are dangerous too, so check them weekly."
+    },
+    {
+     "id": 504,
+     "key": "5:s4",
+     "text": "About ten percent more fuel. The faster you go, the more it uses.",
+     "spoken": "About ten percent more fuel. The faster you go, the more it uses."
+    },
+    {
+     "id": 505,
+     "key": "5:s5",
+     "text": "Turn the engine off. You must not leave it running for no reason.",
+     "spoken": "Turn the engine off. You must not leave it running for no reason."
+    },
+    {
+     "id": 506,
+     "key": "5:s6",
+     "text": "Early, usually by two thousand revs. The engine works less.",
+     "spoken": "Early, usually by two thousand revs. The engine works less."
+    },
+    {
+     "id": 507,
+     "key": "5:s7",
+     "text": "Plan ahead, and travel when the roads are quieter.",
+     "spoken": "Plan ahead, and travel when the roads are quieter."
+    },
+    {
+     "id": 508,
+     "key": "5:s8",
+     "text": "To your council's waste service. It holds acid, so never put it in the bin.",
+     "spoken": "To your council's waste service. It holds acid, so never put it in the bin."
+    },
+    {
+     "id": 509,
+     "key": "5:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E6",
+   "lines": [
+    {
+     "id": 600,
+     "key": "6:intro",
+     "text": "Your car is trying to tell you something. Try these eight questions.",
+     "spoken": "Your car is trying to tell you something. Try these eight questions."
+    },
+    {
+     "id": 601,
+     "key": "6:s1",
+     "text": "Your brakes can fail. Check the level at least once a week.",
+     "spoken": "Your brakes can fail. Check the level at least once a week."
+    },
+    {
+     "id": 602,
+     "key": "6:s2",
+     "text": "Get it checked soon. The anti-lock brakes may not work in an emergency.",
+     "spoken": "Get it checked soon. The anti-lock brakes may not work in an emergency."
+    },
+    {
+     "id": 603,
+     "key": "6:s3",
+     "text": "The stability control has a fault. It helps to stop a skid, so get it checked.",
+     "spoken": "The stability control has a fault. It helps to stop a skid, so get it checked."
+    },
+    {
+     "id": 604,
+     "key": "6:s4",
+     "text": "The battery may not be charging. Soon you could lose lights and power.",
+     "spoken": "The battery may not be charging. Soon you could lose lights and power."
+    },
+    {
+     "id": 605,
+     "key": "6:s5",
+     "text": "Stop safely, and check at once. Do not risk a fire.",
+     "spoken": "Stop safely, and check at once. Do not risk a fire."
+    },
+    {
+     "id": 606,
+     "key": "6:s6",
+     "text": "The wheels may be out of line, or there may be a brake or suspension fault.",
+     "spoken": "The wheels may be out of line, or there may be a brake or suspension fault."
+    },
+    {
+     "id": 607,
+     "key": "6:s7",
+     "text": "Your full beam is on. Dip it when another car comes, so you do not dazzle.",
+     "spoken": "Your full beam is on. Dip it when another car comes, so you do not dazzle."
+    },
+    {
+     "id": 608,
+     "key": "6:s8",
+     "text": "The wheels may not be balanced. Ask a garage to check them.",
+     "spoken": "The wheels may not be balanced. Ask a garage to check them."
+    },
+    {
+     "id": 609,
+     "key": "6:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E7",
+   "lines": [
+    {
+     "id": 700,
+     "key": "7:intro",
+     "text": "Would your car pass a safety check? Try these eight questions.",
+     "spoken": "Would your car pass a safety check? Try these eight questions."
+    },
+    {
+     "id": 701,
+     "key": "7:s1",
+     "text": "Your neck, if you are hit from behind. Set it to the right height for you.",
+     "spoken": "Your neck, if you are hit from behind. Set it to the right height for you."
+    },
+    {
+     "id": 702,
+     "key": "7:s2",
+     "text": "Replace it before you drive. A damaged belt may break in a crash.",
+     "spoken": "Replace it before you drive. A damaged belt may break in a crash."
+    },
+    {
+     "id": 703,
+     "key": "7:s3",
+     "text": "Change the tyre. If the cut reaches the cords inside, it can burst.",
+     "spoken": "Change the tyre. If the cut reaches the cords inside, it can burst."
+    },
+    {
+     "id": 704,
+     "key": "7:s4",
+     "text": "It makes the exhaust gas less harmful, before it leaves your car.",
+     "spoken": "It makes the exhaust gas less harmful, before it leaves your car."
+    },
+    {
+     "id": 705,
+     "key": "7:s5",
+     "text": "Clean them before you drive. Lights and number plates must be clear.",
+     "spoken": "Clean them before you drive. Lights and number plates must be clear."
+    },
+    {
+     "id": 706,
+     "key": "7:s6",
+     "text": "Smoke, or use your phone. It could start a fire.",
+     "spoken": "Smoke, or use your phone. It could start a fire."
+    },
+    {
+     "id": 707,
+     "key": "7:s7",
+     "text": "Motorcyclists. It makes the road very slippery, so always shut your fuel cap.",
+     "spoken": "Motorcyclists. It makes the road very slippery, so always shut your fuel cap."
+    },
+    {
+     "id": 708,
+     "key": "7:s8",
+     "text": "The antifreeze, in the radiator and the washer bottle.",
+     "spoken": "The antifreeze, in the radiator and the washer bottle."
+    },
+    {
+     "id": 709,
+     "key": "7:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E8",
+   "lines": [
+    {
+     "id": 800,
+     "key": "8:intro",
+     "text": "Can you park here, or will you get a fine? Try these eight questions.",
+     "spoken": "Can you park here, or will you get a fine? Try these eight questions."
+    },
+    {
+     "id": 801,
+     "key": "8:s1",
+     "text": "Your parking lights must be on, if the limit is more than thirty.",
+     "spoken": "Your parking lights must be on, if the limit is more than thirty."
+    },
+    {
+     "id": 802,
+     "key": "8:s2",
+     "text": "The same way as the traffic. The only exception is a marked parking space.",
+     "spoken": "The same way as the traffic. The only exception is a marked parking space."
+    },
+    {
+     "id": 803,
+     "key": "8:s3",
+     "text": "Only people with a Blue Badge. You must not use it, even for a minute.",
+     "spoken": "Only people with a Blue Badge. You must not use it, even for a minute."
+    },
+    {
+     "id": 804,
+     "key": "8:s4",
+     "text": "Leave your parking lights on. But it is dangerous, so avoid it if you can.",
+     "spoken": "Leave your parking lights on. But it is dangerous, so avoid it if you can."
+    },
+    {
+     "id": 805,
+     "key": "8:s5",
+     "text": "To pick up or drop off people, or to load. You must not park here.",
+     "spoken": "To pick up or drop off people, or to load. You must not park here."
+    },
+    {
+     "id": 806,
+     "key": "8:s6",
+     "text": "No. Do not park in front of the entrance to a property.",
+     "spoken": "No. Do not park in front of the entrance to a property."
+    },
+    {
+     "id": 807,
+     "key": "8:s7",
+     "text": "Only to get into a property, or in an emergency. And people walking go first.",
+     "spoken": "Only to get into a property, or in an emergency. And people walking go first."
+    },
+    {
+     "id": 808,
+     "key": "8:s8",
+     "text": "No. Other drivers need it, to pass each other on the narrow road.",
+     "spoken": "No. Other drivers need it, to pass each other on the narrow road."
+    },
+    {
+     "id": 809,
+     "key": "8:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E9",
+   "lines": [
+    {
+     "id": 900,
+     "key": "9:intro",
+     "text": "Is your car easy to steal? Try these eight questions.",
+     "spoken": "Is your car easy to steal? Try these eight questions."
+    },
+    {
+     "id": 901,
+     "key": "9:s1",
+     "text": "Somewhere well lit and secure. Thieves do not like to be seen.",
+     "spoken": "Somewhere well lit and secure. Thieves do not like to be seen."
+    },
+    {
+     "id": 902,
+     "key": "9:s2",
+     "text": "At home. With your papers, a thief could pretend to be the owner.",
+     "spoken": "At home. With your papers, a thief could pretend to be the owner."
+    },
+    {
+     "id": 903,
+     "key": "9:s3",
+     "text": "The registration number, etched on the glass. It makes the car hard to sell.",
+     "spoken": "The registration number, etched on the glass. It makes the car hard to sell."
+    },
+    {
+     "id": 904,
+     "key": "9:s4",
+     "text": "Turn the wheel until the steering lock clicks. Then lock the doors.",
+     "spoken": "Turn the wheel until the steering lock clicks. Then lock the doors."
+    },
+    {
+     "id": 905,
+     "key": "9:s5",
+     "text": "Close them fully. And never leave a child or a pet inside.",
+     "spoken": "Close them fully. And never leave a child or a pet inside."
+    },
+    {
+     "id": 906,
+     "key": "9:s6",
+     "text": "An alarm, or an immobiliser. Without the right key, the engine will not start.",
+     "spoken": "An alarm, or an immobiliser. Without the right key, the engine will not start."
+    },
+    {
+     "id": 907,
+     "key": "9:s7",
+     "text": "Take it with you, or put it in the boot. A thief does not know that it is empty.",
+     "spoken": "Take it with you, or put it in the boot. A thief does not know that it is empty."
+    },
+    {
+     "id": 908,
+     "key": "9:s8",
+     "text": "Stay with it. You must not leave a car alone on the road with its engine running.",
+     "spoken": "Stay with it. You must not leave a car alone on the road with its engine running."
+    },
+    {
+     "id": 909,
+     "key": "9:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E10",
+   "lines": [
+    {
+     "id": 1000,
+     "key": "10:intro",
+     "text": "Do you know which lights to use at night? Try these eight questions.",
+     "spoken": "Do you know which lights to use at night? Try these eight questions."
+    },
+    {
+     "id": 1001,
+     "key": "10:s1",
+     "text": "Dipped headlights. Full beam would dazzle the driver in the mirrors.",
+     "spoken": "Dipped headlights. Full beam would dazzle the driver in the mirrors."
+    },
+    {
+     "id": 1002,
+     "key": "10:s2",
+     "text": "Only when you are level with the car. And only if nobody is coming.",
+     "spoken": "Only when you are level with the car. And only if nobody is coming."
+    },
+    {
+     "id": 1003,
+     "key": "10:s3",
+     "text": "Dipped headlights. They help others to see you.",
+     "spoken": "Dipped headlights. They help others to see you."
+    },
+    {
+     "id": 1004,
+     "key": "10:s4",
+     "text": "They must be on. It is the law on a road without street lights.",
+     "spoken": "They must be on. It is the law on a road without street lights."
+    },
+    {
+     "id": 1005,
+     "key": "10:s5",
+     "text": "Slow down, and stop if you need to. Do not dazzle them back.",
+     "spoken": "Slow down, and stop if you need to. Do not dazzle them back."
+    },
+    {
+     "id": 1006,
+     "key": "10:s6",
+     "text": "You must turn them off. They dazzle other drivers.",
+     "spoken": "You must turn them off. They dazzle other drivers."
+    },
+    {
+     "id": 1007,
+     "key": "10:s7",
+     "text": "Your brake lights. The driver behind may not see that you are braking.",
+     "spoken": "Your brake lights. The driver behind may not see that you are braking."
+    },
+    {
+     "id": 1008,
+     "key": "10:s8",
+     "text": "Half an hour after sunset. It ends half an hour before sunrise.",
+     "spoken": "Half an hour after sunset. It ends half an hour before sunrise."
+    },
+    {
+     "id": 1009,
+     "key": "10:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E11",
+   "lines": [
+    {
+     "id": 1100,
+     "key": "11:intro",
+     "text": "Can you drive safely in bad weather? Try these eight questions.",
+     "spoken": "Can you drive safely in bad weather? Try these eight questions."
+    },
+    {
+     "id": 1101,
+     "key": "11:s1",
+     "text": "Go only if you really have to. And take warm clothes, food and a torch.",
+     "spoken": "Go only if you really have to. And take warm clothes, food and a torch."
+    },
+    {
+     "id": 1102,
+     "key": "11:s2",
+     "text": "All of the windows, the lights and the number plates. Then the snow on the roof.",
+     "spoken": "All of the windows, the lights and the number plates. Then the snow on the roof."
+    },
+    {
+     "id": 1103,
+     "key": "11:s3",
+     "text": "Before the bend, while you are still straight. Then steer round it smoothly.",
+     "spoken": "Before the bend, while you are still straight. Then steer round it smoothly."
+    },
+    {
+     "id": 1104,
+     "key": "11:s4",
+     "text": "You may be on ice. On ice, tyres make almost no noise.",
+     "spoken": "You may be on ice. On ice, tyres make almost no noise."
+    },
+    {
+     "id": 1105,
+     "key": "11:s5",
+     "text": "It can become soft. That affects your steering and your brakes.",
+     "spoken": "It can become soft. That affects your steering and your brakes."
+    },
+    {
+     "id": 1106,
+     "key": "11:s6",
+     "text": "Leave extra room. A gust can blow the rider off course.",
+     "spoken": "Leave extra room. A gust can blow the rider off course."
+    },
+    {
+     "id": 1107,
+     "key": "11:s7",
+     "text": "Choose a lower gear. Then the engine helps to control your speed.",
+     "spoken": "Choose a lower gear. Then the engine helps to control your speed."
+    },
+    {
+     "id": 1108,
+     "key": "11:s8",
+     "text": "Check your mirrors, and slow down before you enter the fog.",
+     "spoken": "Check your mirrors, and slow down before you enter the fog."
+    },
+    {
+     "id": 1109,
+     "key": "11:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E12",
+   "lines": [
+    {
+     "id": 1200,
+     "key": "12:intro",
+     "text": "Do you know what the coloured lights in the road mean? Try these eight questions.",
+     "spoken": "Do you know what the coloured lights in the road mean? Try these eight questions."
+    },
+    {
+     "id": 1201,
+     "key": "12:s1",
+     "text": "They mark the lanes, or the middle of the road.",
+     "spoken": "They mark the lanes, or the middle of the road."
+    },
+    {
+     "id": 1202,
+     "key": "12:s2",
+     "text": "Along the central reservation, on the right hand edge.",
+     "spoken": "Along the central reservation, on the right hand edge."
+    },
+    {
+     "id": 1203,
+     "key": "12:s3",
+     "text": "The edge of the main road, at slip roads and lay-bys.",
+     "spoken": "The edge of the main road, at slip roads and lay-bys."
+    },
+    {
+     "id": 1204,
+     "key": "12:s4",
+     "text": "Temporary lanes. You will see them at road works.",
+     "spoken": "Temporary lanes. You will see them at road works."
+    },
+    {
+     "id": 1205,
+     "key": "12:s5",
+     "text": "Slow vehicles, like heavy lorries. Then the others can pass.",
+     "spoken": "Slow vehicles, like heavy lorries. Then the others can pass."
+    },
+    {
+     "id": 1206,
+     "key": "12:s6",
+     "text": "Stay in your lane, and keep up with it. But never move left just to overtake.",
+     "spoken": "Stay in your lane, and keep up with it. But never move left just to overtake."
+    },
+    {
+     "id": 1207,
+     "key": "12:s7",
+     "text": "Use your hazard lights, only until the drivers behind have seen the danger.",
+     "spoken": "Use your hazard lights, only until the drivers behind have seen the danger."
+    },
+    {
+     "id": 1208,
+     "key": "12:s8",
+     "text": "Cyclists. Also people walking, horses, and tractors.",
+     "spoken": "Cyclists. Also people walking, horses, and tractors."
+    },
+    {
+     "id": 1209,
+     "key": "12:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E13",
+   "lines": [
+    {
+     "id": 1300,
+     "key": "13:intro",
+     "text": "Something goes wrong on the motorway. What do you do? Try these eight questions.",
+     "spoken": "Something goes wrong on the motorway. What do you do? Try these eight questions."
+    },
+    {
+     "id": 1301,
+     "key": "13:s1",
+     "text": "Leave at the next services or exit, and rest there. Never on the hard shoulder.",
+     "spoken": "Leave at the next services or exit, and rest there. Never on the hard shoulder."
+    },
+    {
+     "id": 1302,
+     "key": "13:s2",
+     "text": "Facing the traffic. Then you can see danger coming towards you.",
+     "spoken": "Facing the traffic. Then you can see danger coming towards you."
+    },
+    {
+     "id": 1303,
+     "key": "13:s3",
+     "text": "Where you are. Read them to the emergency services, so they find you fast.",
+     "spoken": "Where you are. Read them to the emergency services, so they find you fast."
+    },
+    {
+     "id": 1304,
+     "key": "13:s4",
+     "text": "Stay in with your belt and hazard lights on. Call nine nine nine at once.",
+     "spoken": "Stay in with your belt and hazard lights on. Call nine nine nine at once."
+    },
+    {
+     "id": 1305,
+     "key": "13:s5",
+     "text": "Build up speed on the hard shoulder. Then signal, and wait for a safe gap.",
+     "spoken": "Build up speed on the hard shoulder. Then signal, and wait for a safe gap."
+    },
+    {
+     "id": 1306,
+     "key": "13:s6",
+     "text": "Stop as far left as you can, and call for help. Do not repair it there.",
+     "spoken": "Stop as far left as you can, and call for help. Do not repair it there."
+    },
+    {
+     "id": 1307,
+     "key": "13:s7",
+     "text": "An emergency area. You must only stop there in an emergency.",
+     "spoken": "An emergency area. You must only stop there in an emergency."
+    },
+    {
+     "id": 1308,
+     "key": "13:s8",
+     "text": "The left hand door, away from the traffic. Your passengers too.",
+     "spoken": "The left hand door, away from the traffic. Your passengers too."
+    },
+    {
+     "id": 1309,
+     "key": "13:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E14",
+   "lines": [
+    {
+     "id": 1400,
+     "key": "14:intro",
+     "text": "What do these signs above the road want from you? Try these eight questions.",
+     "spoken": "What do these signs above the road want from you? Try these eight questions."
+    },
+    {
+     "id": 1401,
+     "key": "14:s1",
+     "text": "The road is closed. You must not go past the sign, in any lane.",
+     "spoken": "The road is closed. You must not go past the sign, in any lane."
+    },
+    {
+     "id": 1402,
+     "key": "14:s2",
+     "text": "When a speed limit shows above it. No sign, or a red X, means keep off.",
+     "spoken": "When a speed limit shows above it. No sign, or a red X, means keep off."
+    },
+    {
+     "id": 1403,
+     "key": "14:s3",
+     "text": "There is danger ahead. Slow down, until a sign shows that it is over.",
+     "spoken": "There is danger ahead. Slow down, until a sign shows that it is over."
+    },
+    {
+     "id": 1404,
+     "key": "14:s4",
+     "text": "Slow down, and leave more space. Cars come towards you, and there is no fixed barrier.",
+     "spoken": "Slow down, and leave more space. Cars come towards you, and there is no fixed barrier."
+    },
+    {
+     "id": 1405,
+     "key": "14:s5",
+     "text": "Obey the limit. It is the law, even when you see no workers.",
+     "spoken": "Obey the limit. It is the law, even when you see no workers."
+    },
+    {
+     "id": 1406,
+     "key": "14:s6",
+     "text": "Take turns, one by one. Do this only when traffic is very slow.",
+     "spoken": "Take turns, one by one. Do this only when traffic is very slow."
+    },
+    {
+     "id": 1407,
+     "key": "14:s7",
+     "text": "Keep your eyes on your own road. Looking at it can cause another crash.",
+     "spoken": "Keep your eyes on your own road. Looking at it can cause another crash."
+    },
+    {
+     "id": 1408,
+     "key": "14:s8",
+     "text": "Sixty miles an hour, for a car with a caravan or a trailer.",
+     "spoken": "Sixty miles an hour, for a car with a caravan or a trailer."
+    },
+    {
+     "id": 1409,
+     "key": "14:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E15",
+   "lines": [
+    {
+     "id": 1500,
+     "key": "15:intro",
+     "text": "Is it safe to overtake here? Try these eight questions.",
+     "spoken": "Is it safe to overtake here? Try these eight questions."
+    },
+    {
+     "id": 1501,
+     "key": "15:s1",
+     "text": "Wait. You cannot see what is coming over the hill.",
+     "spoken": "Wait. You cannot see what is coming over the hill."
+    },
+    {
+     "id": 1502,
+     "key": "15:s2",
+     "text": "No. A car may turn out, right in front of you.",
+     "spoken": "No. A car may turn out, right in front of you."
+    },
+    {
+     "id": 1503,
+     "key": "15:s3",
+     "text": "For overtaking or turning right. But drivers coming the other way can use it too.",
+     "spoken": "For overtaking or turning right. But drivers coming the other way can use it too."
+    },
+    {
+     "id": 1504,
+     "key": "15:s4",
+     "text": "You may pass a bike or a horse, at ten miles an hour or less, if the road is clear.",
+     "spoken": "You may pass a bike or a horse, at ten miles an hour or less, if the road is clear."
+    },
+    {
+     "id": 1505,
+     "key": "15:s5",
+     "text": "Slow down a little. Then it can finish, and move back in safely.",
+     "spoken": "Slow down a little. Then it can finish, and move back in safely."
+    },
+    {
+     "id": 1506,
+     "key": "15:s6",
+     "text": "Wait. Do not risk it, the car may really turn right.",
+     "spoken": "Wait. Do not risk it, the car may really turn right."
+    },
+    {
+     "id": 1507,
+     "key": "15:s7",
+     "text": "Look for yourself first. There may be room for only one car.",
+     "spoken": "Look for yourself first. There may be room for only one car."
+    },
+    {
+     "id": 1508,
+     "key": "15:s8",
+     "text": "Never overtake it. Someone may be crossing, just where you cannot see.",
+     "spoken": "Never overtake it. Someone may be crossing, just where you cannot see."
+    },
+    {
+     "id": 1509,
+     "key": "15:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E16",
+   "lines": [
+    {
+     "id": 1600,
+     "key": "16:intro",
+     "text": "Are you ready for any roundabout? Try these eight questions.",
+     "spoken": "Are you ready for any roundabout? Try these eight questions."
+    },
+    {
+     "id": 1601,
+     "key": "16:s1",
+     "text": "Signal left after you pass the exit before yours.",
+     "spoken": "Signal left after you pass the exit before yours."
+    },
+    {
+     "id": 1602,
+     "key": "16:s2",
+     "text": "Use the right hand lane, and signal right as you come up to it.",
+     "spoken": "Use the right hand lane, and signal right as you come up to it."
+    },
+    {
+     "id": 1603,
+     "key": "16:s3",
+     "text": "Give it lots of room. It may need two lanes to get round.",
+     "spoken": "Give it lots of room. It may need two lanes to get round."
+    },
+    {
+     "id": 1604,
+     "key": "16:s4",
+     "text": "They are not leaving yet. They may ride all the way round in the left lane.",
+     "spoken": "They are not leaving yet. They may ride all the way round in the left lane."
+    },
+    {
+     "id": 1605,
+     "key": "16:s5",
+     "text": "Go round the centre marking. And give way to the right, as usual.",
+     "spoken": "Go round the centre marking. And give way to the right, as usual."
+    },
+    {
+     "id": 1606,
+     "key": "16:s6",
+     "text": "Treat each one separately, and give way to the right both times.",
+     "spoken": "Treat each one separately, and give way to the right both times."
+    },
+    {
+     "id": 1607,
+     "key": "16:s7",
+     "text": "Before you get there. Look for the signs and the arrows on the road.",
+     "spoken": "Before you get there. Look for the signs and the arrows on the road."
+    },
+    {
+     "id": 1608,
+     "key": "16:s8",
+     "text": "Look in front before you move. Many crashes happen just like this.",
+     "spoken": "Look in front before you move. Many crashes happen just like this."
+    },
+    {
+     "id": 1609,
+     "key": "16:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E17",
+   "lines": [
+    {
+     "id": 1700,
+     "key": "17:intro",
+     "text": "Turning right is not easy. Do you know how? Try these eight questions.",
+     "spoken": "Turning right is not easy. Do you know how? Try these eight questions."
+    },
+    {
+     "id": 1701,
+     "key": "17:s1",
+     "text": "Cross the first half, then wait in the middle for a safe gap.",
+     "spoken": "Cross the first half, then wait in the middle for a safe gap."
+    },
+    {
+     "id": 1702,
+     "key": "17:s2",
+     "text": "Wait until both sides are clear. Then cross them in one go.",
+     "spoken": "Wait until both sides are clear. Then cross them in one go."
+    },
+    {
+     "id": 1703,
+     "key": "17:s3",
+     "text": "Just left of the middle of the road. Then others can pass on your left.",
+     "spoken": "Just left of the middle of the road. Then others can pass on your left."
+    },
+    {
+     "id": 1704,
+     "key": "17:s4",
+     "text": "Your mirrors and the blind spot. Someone may be overtaking you.",
+     "spoken": "Your mirrors and the blind spot. Someone may be overtaking you."
+    },
+    {
+     "id": 1705,
+     "key": "17:s5",
+     "text": "It is safer to pass behind each other. Then you both see what is coming.",
+     "spoken": "It is safer to pass behind each other. Then you both see what is coming."
+    },
+    {
+     "id": 1706,
+     "key": "17:s6",
+     "text": "Cut the corner. A car may be waiting there to come out.",
+     "spoken": "Cut the corner. A car may be waiting there to come out."
+    },
+    {
+     "id": 1707,
+     "key": "17:s7",
+     "text": "Stop at the first white line. The box is for cyclists.",
+     "spoken": "Stop at the first white line. The box is for cyclists."
+    },
+    {
+     "id": 1708,
+     "key": "17:s8",
+     "text": "Wait behind the line. Go only when there is room to clear the junction.",
+     "spoken": "Wait behind the line. Go only when there is room to clear the junction."
+    },
+    {
+     "id": 1709,
+     "key": "17:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E18",
+   "lines": [
+    {
+     "id": 1800,
+     "key": "18:intro",
+     "text": "The road is narrow, and a car is coming. What now? Try these eight questions.",
+     "spoken": "The road is narrow, and a car is coming. What now? Try these eight questions."
+    },
+    {
+     "id": 1801,
+     "key": "18:s1",
+     "text": "Wait opposite it, on your own side. The other car goes round you.",
+     "spoken": "Wait opposite it, on your own side. The other car goes round you."
+    },
+    {
+     "id": 1802,
+     "key": "18:s2",
+     "text": "Give way to vehicles coming uphill, whenever you can.",
+     "spoken": "Give way to vehicles coming uphill, whenever you can."
+    },
+    {
+     "id": 1803,
+     "key": "18:s3",
+     "text": "Give way to cars coming towards you. Then pass when it is clear.",
+     "spoken": "Give way to cars coming towards you. Then pass when it is clear."
+    },
+    {
+     "id": 1804,
+     "key": "18:s4",
+     "text": "Well to the left. You see further, and you stay away from oncoming cars.",
+     "spoken": "Well to the left. You see further, and you stay away from oncoming cars."
+    },
+    {
+     "id": 1805,
+     "key": "18:s5",
+     "text": "Stop, and let them pass. They may not see that you are moving.",
+     "spoken": "Stop, and let them pass. They may not see that you are moving."
+    },
+    {
+     "id": 1806,
+     "key": "18:s6",
+     "text": "It swings out to the side. So look all around, not only behind you.",
+     "spoken": "It swings out to the side. So look all around, not only behind you."
+    },
+    {
+     "id": 1807,
+     "key": "18:s7",
+     "text": "Ask someone to guide you. Or get out, and look for yourself.",
+     "spoken": "Ask someone to guide you. Or get out, and look for yourself."
+    },
+    {
+     "id": 1808,
+     "key": "18:s8",
+     "text": "No further than you need to. It is the law.",
+     "spoken": "No further than you need to. It is the law."
+    },
+    {
+     "id": 1809,
+     "key": "18:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E19",
+   "lines": [
+    {
+     "id": 1900,
+     "key": "19:intro",
+     "text": "Are you a danger to people on bikes? Try these eight questions.",
+     "spoken": "Are you a danger to people on bikes? Try these eight questions."
+    },
+    {
+     "id": 1901,
+     "key": "19:s1",
+     "text": "Swerve round it, suddenly. So give them plenty of room.",
+     "spoken": "Swerve round it, suddenly. So give them plenty of room."
+    },
+    {
+     "id": 1902,
+     "key": "19:s2",
+     "text": "A motorbike. It is small, and it may be faster than you think.",
+     "spoken": "A motorbike. It is small, and it may be faster than you think."
+    },
+    {
+     "id": 1903,
+     "key": "19:s3",
+     "text": "You must not drive or park there, during its hours of operation.",
+     "spoken": "You must not drive or park there, during its hours of operation."
+    },
+    {
+     "id": 1904,
+     "key": "19:s4",
+     "text": "Keep out, unless you cannot avoid it. And always give way to cyclists.",
+     "spoken": "Keep out, unless you cannot avoid it. And always give way to cyclists."
+    },
+    {
+     "id": 1905,
+     "key": "19:s5",
+     "text": "Cyclists and motorcyclists. Their wheels can slip, so keep well back.",
+     "spoken": "Cyclists and motorcyclists. Their wheels can slip, so keep well back."
+    },
+    {
+     "id": 1906,
+     "key": "19:s6",
+     "text": "Bikes passing the queue. They are hidden until the last moment.",
+     "spoken": "Bikes passing the queue. They are hidden until the last moment."
+    },
+    {
+     "id": 1907,
+     "key": "19:s7",
+     "text": "It is allowed, and it is safer for them. Wait until you can pass safely.",
+     "spoken": "It is allowed, and it is safer for them. Wait until you can pass safely."
+    },
+    {
+     "id": 1908,
+     "key": "19:s8",
+     "text": "The hand further from the door. It turns your head, so you see the bikes.",
+     "spoken": "The hand further from the door. It turns your head, so you see the bikes."
+    },
+    {
+     "id": 1909,
+     "key": "19:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E20",
+   "lines": [
+    {
+     "id": 2000,
+     "key": "20:intro",
+     "text": "People and animals do not wear seat belts. Try these eight questions.",
+     "spoken": "People and animals do not wear seat belts. Try these eight questions."
+    },
+    {
+     "id": 2001,
+     "key": "20:s1",
+     "text": "On the right hand side, facing the traffic. So you may meet them round a bend.",
+     "spoken": "On the right hand side, facing the traffic. So you may meet them round a bend."
+    },
+    {
+     "id": 2002,
+     "key": "20:s2",
+     "text": "A group of people walking. The last person carries a red light.",
+     "spoken": "A group of people walking. The last person carries a red light."
+    },
+    {
+     "id": 2003,
+     "key": "20:s3",
+     "text": "Stop, and turn off the engine, until they have left the road.",
+     "spoken": "Stop, and turn off the engine, until they have left the road."
+    },
+    {
+     "id": 2004,
+     "key": "20:s4",
+     "text": "Drive away gently. A loud engine can scare the animal.",
+     "spoken": "Drive away gently. A loud engine can scare the animal."
+    },
+    {
+     "id": 2005,
+     "key": "20:s5",
+     "text": "It may be a mobility scooter, at eight miles an hour. Slow down early.",
+     "spoken": "It may be a mobility scooter, at eight miles an hour. Slow down early."
+    },
+    {
+     "id": 2006,
+     "key": "20:s6",
+     "text": "It is a school bus. Go slowly, children may be getting on or off.",
+     "spoken": "It is a school bus. Go slowly, children may be getting on or off."
+    },
+    {
+     "id": 2007,
+     "key": "20:s7",
+     "text": "The owner is deaf. They may not hear your car, so take extra care.",
+     "spoken": "The owner is deaf. They may not hear your car, so take extra care."
+    },
+    {
+     "id": 2008,
+     "key": "20:s8",
+     "text": "Children may be playing in the road. Drive slowly, and be ready to stop.",
+     "spoken": "Children may be playing in the road. Drive slowly, and be ready to stop."
+    },
+    {
+     "id": 2009,
+     "key": "20:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E21",
+   "lines": [
+    {
+     "id": 2100,
+     "key": "21:intro",
+     "text": "Who can stop you, and what do they mean? Try these eight questions.",
+     "spoken": "Who can stop you, and what do they mean? Try these eight questions."
+    },
+    {
+     "id": 2101,
+     "key": "21:s1",
+     "text": "A doctor, on the way to an emergency. Make room when it is safe.",
+     "spoken": "A doctor, on the way to an emergency. Make room when it is safe."
+    },
+    {
+     "id": 2102,
+     "key": "21:s2",
+     "text": "Pull over as soon as it is safe. Then stop, and turn off the engine.",
+     "spoken": "Pull over as soon as it is safe. Then stop, and turn off the engine."
+    },
+    {
+     "id": 2103,
+     "key": "21:s3",
+     "text": "D V S A officers. They use flashing amber lights, and you must obey them.",
+     "spoken": "D V S A officers. They use flashing amber lights, and you must obey them."
+    },
+    {
+     "id": 2104,
+     "key": "21:s4",
+     "text": "They are slowing down, or stopping. Be ready to do the same.",
+     "spoken": "They are slowing down, or stopping. Be ready to do the same."
+    },
+    {
+     "id": 2105,
+     "key": "21:s5",
+     "text": "An order. A red ring mostly tells you what you must not do.",
+     "spoken": "An order. A red ring mostly tells you what you must not do."
+    },
+    {
+     "id": 2106,
+     "key": "21:s6",
+     "text": "A warning. There is something ahead that you should be ready for.",
+     "spoken": "A warning. There is something ahead that you should be ready for."
+    },
+    {
+     "id": 2107,
+     "key": "21:s7",
+     "text": "Only the stop sign. You can know it by its shape, even under snow.",
+     "spoken": "Only the stop sign. You can know it by its shape, even under snow."
+    },
+    {
+     "id": 2108,
+     "key": "21:s8",
+     "text": "Dangerous goods. In a crash, tell nine nine nine what is on the plate.",
+     "spoken": "Dangerous goods. In a crash, tell nine nine nine what is on the plate."
+    },
+    {
+     "id": 2109,
+     "key": "21:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E22",
+   "lines": [
+    {
+     "id": 2200,
+     "key": "22:intro",
+     "text": "You have a crash. Do you know the law? Try these eight questions.",
+     "spoken": "You have a crash. Do you know the law? Try these eight questions."
+    },
+    {
+     "id": 2201,
+     "key": "22:s1",
+     "text": "You must stop. Driving away is a crime.",
+     "spoken": "You must stop. Driving away is a crime."
+    },
+    {
+     "id": 2202,
+     "key": "22:s2",
+     "text": "Your name, your address and the registration number, to anyone with good reason.",
+     "spoken": "Your name, your address and the registration number, to anyone with good reason."
+    },
+    {
+     "id": 2203,
+     "key": "22:s3",
+     "text": "As soon as you can. And always within twenty four hours.",
+     "spoken": "As soon as you can. And always within twenty four hours."
+    },
+    {
+     "id": 2204,
+     "key": "22:s4",
+     "text": "Put them in the recovery position, until help arrives.",
+     "spoken": "Put them in the recovery position, until help arrives."
+    },
+    {
+     "id": 2205,
+     "key": "22:s5",
+     "text": "Five to six centimetres, hard and fast, about twice a second.",
+     "spoken": "Five to six centimetres, hard and fast, about twice a second."
+    },
+    {
+     "id": 2206,
+     "key": "22:s6",
+     "text": "Put your fingers under the chin, and lift it forward.",
+     "spoken": "Put your fingers under the chin, and lift it forward."
+    },
+    {
+     "id": 2207,
+     "key": "22:s7",
+     "text": "Two fingers, in the middle of the chest. Press down about one third.",
+     "spoken": "Two fingers, in the middle of the chest. Press down about one third."
+    },
+    {
+     "id": 2208,
+     "key": "22:s8",
+     "text": "Do not move them, unless they are in immediate danger, like a fire.",
+     "spoken": "Do not move them, unless they are in immediate danger, like a fire."
+    },
+    {
+     "id": 2209,
+     "key": "22:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E23",
+   "lines": [
+    {
+     "id": 2300,
+     "key": "23:intro",
+     "text": "Do you feel safe in a tunnel? Try these eight questions.",
+     "spoken": "Do you feel safe in a tunnel? Try these eight questions."
+    },
+    {
+     "id": 2301,
+     "key": "23:s1",
+     "text": "Turn on your dipped headlights, even on a sunny day.",
+     "spoken": "Turn on your dipped headlights, even on a sunny day."
+    },
+    {
+     "id": 2302,
+     "key": "23:s2",
+     "text": "Take them off. It is suddenly much darker inside.",
+     "spoken": "Take them off. It is suddenly much darker inside."
+    },
+    {
+     "id": 2303,
+     "key": "23:s3",
+     "text": "At least five metres. Then you have room, if there is an emergency.",
+     "spoken": "At least five metres. Then you have room, if there is an emergency."
+    },
+    {
+     "id": 2304,
+     "key": "23:s4",
+     "text": "Drive on, and out of the tunnel. Never turn round inside.",
+     "spoken": "Drive on, and out of the tunnel. Never turn round inside."
+    },
+    {
+     "id": 2305,
+     "key": "23:s5",
+     "text": "Hold the wheel firmly, and let the car roll to a stop at the side.",
+     "spoken": "Hold the wheel firmly, and let the car roll to a stop at the side."
+    },
+    {
+     "id": 2306,
+     "key": "23:s6",
+     "text": "Call for help from far away. Never use a phone close to flammable goods.",
+     "spoken": "Call for help from far away. Never use a phone close to flammable goods."
+    },
+    {
+     "id": 2307,
+     "key": "23:s7",
+     "text": "It calls the emergency services, and can tell them where you are.",
+     "spoken": "It calls the emergency services, and can tell them where you are."
+    },
+    {
+     "id": 2308,
+     "key": "23:s8",
+     "text": "Something reflective. Then other drivers can see you in their lights.",
+     "spoken": "Something reflective. Then other drivers can see you in their lights."
+    },
+    {
+     "id": 2309,
+     "key": "23:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E24",
+   "lines": [
+    {
+     "id": 2400,
+     "key": "24:intro",
+     "text": "Do you know the rules about your papers? Try these eight questions.",
+     "spoken": "Do you know the rules about your papers? Try these eight questions."
+    },
+    {
+     "id": 2401,
+     "key": "24:s1",
+     "text": "Unlimited. You can also lose your licence, and the police can take the car.",
+     "spoken": "Unlimited. You can also lose your licence, and the police can take the car."
+    },
+    {
+     "id": 2402,
+     "key": "24:s2",
+     "text": "One year. So put the date in your phone.",
+     "spoken": "One year. So put the date in your phone."
+    },
+    {
+     "id": 2403,
+     "key": "24:s3",
+     "text": "A booked M O T test, or a garage for repairs. Nowhere else.",
+     "spoken": "A booked M O T test, or a garage for repairs. Nowhere else."
+    },
+    {
+     "id": 2404,
+     "key": "24:s4",
+     "text": "Check that you are insured to drive it. Their insurance may cover only them.",
+     "spoken": "Check that you are insured to drive it. Their insurance may cover only them."
+    },
+    {
+     "id": 2405,
+     "key": "24:s5",
+     "text": "Until you tax the car, sell it, or scrap it. You do not renew it.",
+     "spoken": "Until you tax the car, sell it, or scrap it. You do not renew it."
+    },
+    {
+     "id": 2406,
+     "key": "24:s6",
+     "text": "The registered keeper. It also shows the make, and the registration number.",
+     "spoken": "The registered keeper. It also shows the make, and the registration number."
+    },
+    {
+     "id": 2407,
+     "key": "24:s7",
+     "text": "The part that you pay yourself, when you make a claim.",
+     "spoken": "The part that you pay yourself, when you make a claim."
+    },
+    {
+     "id": 2408,
+     "key": "24:s8",
+     "text": "You must tell the D V L A. Your doctor can advise you too.",
+     "spoken": "You must tell the D V L A. Your doctor can advise you too."
+    },
+    {
+     "id": 2409,
+     "key": "24:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  },
+  {
+   "take": "E25",
+   "lines": [
+    {
+     "id": 2500,
+     "key": "25:intro",
+     "text": "A holiday with children and a caravan. Are you ready? Try these eight questions.",
+     "spoken": "A holiday with children and a caravan. Are you ready? Try these eight questions."
+    },
+    {
+     "id": 2501,
+     "key": "25:s1",
+     "text": "Nobody. You must not tow a trailer with people inside.",
+     "spoken": "Nobody. You must not tow a trailer with people inside."
+    },
+    {
+     "id": 2502,
+     "key": "25:s2",
+     "text": "One point six millimetres. The same as on your car.",
+     "spoken": "One point six millimetres. The same as on your car."
+    },
+    {
+     "id": 2503,
+     "key": "25:s3",
+     "text": "You must fit towing mirrors. Then you can see along both sides.",
+     "spoken": "You must fit towing mirrors. Then you can see along both sides."
+    },
+    {
+     "id": 2504,
+     "key": "25:s4",
+     "text": "If the trailer comes off, the cable pulls on the trailer's brakes.",
+     "spoken": "If the trailer comes off, the cable pulls on the trailer's brakes."
+    },
+    {
+     "id": 2505,
+     "key": "25:s5",
+     "text": "Fifty miles an hour, on a single carriageway.",
+     "spoken": "Fifty miles an hour, on a single carriageway."
+    },
+    {
+     "id": 2506,
+     "key": "25:s6",
+     "text": "Always in the right child seat. A lap is never safe.",
+     "spoken": "Always in the right child seat. A lap is never safe."
+    },
+    {
+     "id": 2507,
+     "key": "25:s7",
+     "text": "The door next to the kerb, away from the traffic.",
+     "spoken": "The door next to the kerb, away from the traffic."
+    },
+    {
+     "id": 2508,
+     "key": "25:s8",
+     "text": "The child safety locks. Then they cannot open the doors while you drive.",
+     "spoken": "The child safety locks. Then they cannot open the doors while you drive."
+    },
+    {
+     "id": 2509,
+     "key": "25:outro",
+     "text": "How many did you get out of eight? Follow for the next topic.",
+     "spoken": "How many did you get out of eight? Follow for the next topic."
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,9 @@
 """python3 soundtrack.py N -> timing_N.json and audio/mix_N.wav for episode N; with --wide timing_wN.json and audio/mix_wN.wav for the long 16:9 video (../21_uk_theory_long)."""
-import base64, itertools, json, re, sys, numpy as np, soundfile as sf
-from episodes import EP, lines
+import base64, itertools, json, os, re, sys, numpy as np, soundfile as sf
+import episodes; from episodes import EP, lines
+SIGN = lambda x: next(p for d in ("17_uk_road_signs", "22_uk_road_signs_2") for p in [f"../{d}/signs/{x}.png"] if os.path.exists(p))
+def AR(x): b = open(SIGN(x), "rb").read(24); return int.from_bytes(b[16:20], "big") / int.from_bytes(b[20:24], "big")  # width / height
+ICONS = getattr(episodes, "ICONS", ("545", "601.1"))  # sign pictures the scenes use
 n = int(sys.argv[1]); SR = 48000; GUESS = 3.5; E = EP.get(n); words = json.load(open("audio/en/words.json"))
 L21 = "../21_uk_theory_long/"; LONG = json.load(open(L21 + "build/parts.json")).get(f"19:{n}", {}) if "--wide" in sys.argv else None
 if LONG is not None and not n: # part 0 of the long video: the opening, with worlds of six questions behind it
@@ -37,7 +40,7 @@ for i, (k, s, wav) in enumerate(SRC):
 dur = round(t + (2.2 if n else .9), 2)
 if not n: Q = [dict(a=round(.6 + i * dur / 6, 3), **{k: q[k] for k in ("key", "q", "opts", "ok")}) for i, q in enumerate(E["signs"])]
 if LONG and LONG["part"] == len(LONG["parts"]): dur = round(dur + 6.5, 2)
-json.dump({**dict(duration=dur, guess=GUESS, icons={x: "data:image/png;base64," + base64.b64encode(open(f"../17_uk_road_signs/signs/{x}.png", "rb").read()).decode() for x in ("545", "601.1")}, topic=E["topic"], tips=[q.get("tip") for q in E["signs"]], title=E["title"], sub=E["sub"], note="Rules: Highway Code, gov.uk © Crown copyright · Open Government Licence v3.0", lines=T, signs=Q), **(dict(wide=1, **{x: v for x, v in LONG.items() if x not in ("outro", "wav")}) if LONG else {})}, open(f"timing_{TAG}.json", "w"))
+json.dump({**dict(duration=dur, guess=GUESS, icons={x: "data:image/png;base64," + base64.b64encode(open(SIGN(x), "rb").read()).decode() for x in ICONS}, ar={x: AR(x) for x in ICONS}, topic=E["topic"], tips=[q.get("tip") for q in E["signs"]], title=E["title"], sub=E["sub"], note="Rules: Highway Code, gov.uk © Crown copyright · Open Government Licence v3.0", lines=T, signs=Q), **(dict(wide=1, **{x: v for x, v in LONG.items() if x not in ("outro", "wav")}) if LONG else {})}, open(f"timing_{TAG}.json", "w"))
 N = int(dur * SR) + SR; voice, fx, mus = np.zeros(N), np.zeros(N), np.zeros(N); rng = np.random.default_rng(3)
 def put(b, t, x, g=1.0):
     i = max(0, int(t * SR)); x = x[:max(0, N - i)]; b[i:i + len(x)] += x * g

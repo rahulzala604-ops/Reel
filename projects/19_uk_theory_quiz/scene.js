@@ -4,8 +4,8 @@ import { WIDE, SX, SW, proj, picture, stretch, viewOffset, panel } from '../../t
 import { newStage, COL, signsReady } from './stage.js';
 import { SETS } from './sets1.js';
 import { SETS2 } from './sets2.js';
-const Q = T.signs, N = Q.length, G = T.guess, ALL = { ...SETS, ...SETS2 }, CUT = Q.map(q => q.a - .6), OUT = S.outro.start, TT = T.open ? S.s1.start + .4 : Q[0].a; // TT: the title goes
-const hemi = scene.children.find(o => o.isHemisphereLight), KEEP = new Set(scene.children), ST_ = [], ST = Q.map(q => { const [st, api] = newStage(); ALL[q.key](api); for (const o of [...scene.children]) if (!KEEP.has(o) && o !== st.G) { if (o.isGroup && !Q.some((_, i) => ST_[i]?.G === o)) st.G.add(o); } ST_.push(st); return st; });
+const Q = T.signs, N = Q.length, G = T.guess, ALL = { ...SETS, ...SETS2, ...window.MORE }, CUT = Q.map(q => q.a - .6), OUT = S.outro.start, TT = T.open ? S.s1.start + .4 : Q[0].a; // TT: the title goes
+const hemi = scene.children.find(o => o.isHemisphereLight), KEEP = new Set(scene.children), ST_ = [], ST = Q.map(q => { const [st, api] = (window.STAGE || newStage)(); ALL[q.key](api); for (const o of [...scene.children]) if (!KEEP.has(o) && o !== st.G) { if (o.isGroup && !Q.some((_, i) => ST_[i]?.G === o)) st.G.add(o); } ST_.push(st); return st; });
 const seg = t => { let i = 0; while (i < N - 1 && t >= CUT[i + 1]) i++; return i; };
 
 // ---------- overlay ----------
