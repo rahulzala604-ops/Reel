@@ -56,7 +56,7 @@ def tagline(c, T, a, b, t, x, y, dot=RED):
 def chapter(c, T, n, a, b):
     s, e = SH[n]; k = env(T, s+.55, e-.35, .7, .5)
     if k <= 0: return
-    p = (T-s)/(e-s); text(c, a, W/2, 470, MED, 40, AMB, k, sp=12, an='c'); text(c, b, W/2, 580, SERIF, 92, a=k, sp=8+5*p, an='c'); w = 260*sm((T-s-.6)/1.2); rule(c, W/2-w/2, 632, w, k)
+    p = (T-s)/(e-s); c.set_source_rgba(0, 0, 0, .55*k); c.paint(); text(c, a, W/2, 470, MED, 40, AMB, k, sp=12, an='c'); text(c, b, W/2, 580, SERIF, 92, a=k, sp=8+5*p, an='c'); w = 260*sm((T-s-.6)/1.2); rule(c, W/2-w/2, 632, w, k)
 def quote(c, T, a, b, ls, by, y=760):
     k = env(T, a, b, .5, .4)
     if k <= 0: return
@@ -65,7 +65,7 @@ def quote(c, T, a, b, ls, by, y=760):
 REAL = {'bay': 'ASLI PHOTO, 2014: Colares ka kinara  |  Hélio Aniceto, CC BY-SA 4.0', 'mosq': 'ASLI PHOTO, 2014: Baía do Sol, Mosqueiro  |  Hélio Aniceto, CC BY-SA 4.0', 'statue': 'ASLI PHOTO: Colares me lagi murti  |  LeRoc, CC BY-SA 4.0'}
 def draw(c, T, n):
     s, e = SH[n]
-    loc(c, T, .9, q(4.5), 'BRAZIL, 15 OCTOBER 1977', 'Subah hone se pehle')
+    loc(c, T, .9, q(4.5), 'BRAZIL, 15 OCTOBER 1977', 'Subah hone se pehle', 880, 1210)
     note(c, T, q(23.0), q(31.2), 'Is gawaah ka naam, tareekh aur pesha', 'alag-alag sources me alag milta hai')
     if n == 'title':
         p = (T-s)/(e-s); k = env(T, s+.9, e-.6, 1, .6); text(c, 'BAND DARWAZA', W/2, 366, MED, 38, AMB, k, sp=14, an='c'); text(c, 'COLARES', W/2, 560, SERIF, 190, a=k, sp=30+14*p, an='c', b=False); k2 = env(T, s+1.7, e-.6, .8, .6); text(c, 'WOH ROSHNI JO LOGON KO JALATI THI', W/2, 650, MED, 44, GREY, k2, sp=7, an='c')
@@ -73,7 +73,7 @@ def draw(c, T, n):
     if k > 0: text(c, 'BHAG 1', 110, 210, MED, 34, AMB, k, sp=8); text(c, 'CHUPA-CHUPA', 110, 268, SERIF, 50, a=k, sp=3)
     k = env(T, q(56.7), SH['map'][1], .4, .15)
     if k > 0: text(c, 'COLARES', W/2+90, 470, COND, 60, a=k, sp=4); text(c, 'Pará, Brazil', W/2+92, 512, MED, 34, GREY, k)
-    loc(c, T, q(61.8), q(65.4), 'JULY 1977', 'Raatein badalne lagi')
+    loc(c, T, q(61.8), q(65.4), 'JULY 1977', 'Raatein badalne lagi', 880, 1210)
     k = env(T, q(92.15), q(95.2), .5, .3)
     if k > 0: text(c, 'CHUPA-CHUPA', W/2, 590, SERIF, 150, a=k, sp=10+3*(T-q(92.15)), an='c'); text(c, 'YAANI, CHOOSNE WALA', W/2, 670, MED, 42, AMB, env(T, q(93.6), q(95.2), .4, .3), sp=9, an='c')
     chapter(c, T, 'ch2', 'BHAG 2', 'DOCTOR KA BAYAAN'); chapter(c, T, 'ch3', 'BHAG 3', 'OPERATION PRATO'); chapter(c, T, 'ch4', 'BHAG 4', 'BAND FILE'); chapter(c, T, 'ch5', 'SAMAPAN', 'KHULA SAWAAL')
@@ -108,7 +108,7 @@ def draw(c, T, n):
     loc(c, T, q(371.9), q(376.7), '1978, AUSTRALIA', 'Agli kahani')
     loc(c, T, q(377.6), q(380.5), 'RADIO PAR AAKHRI BAATEIN', None, 900)
     if n == 'end':
-        k = env(T, s+1.4, e-1.0, .9, .7); text(c, 'BAND DARWAZA', W/2, 330, SERIF, 96, a=k, sp=16, an='c'); k = env(T, s+2.3, e-1.0, .8, .7); text(c, 'AGLI KAHANI:  WOH PILOT JO AASMAAN ME GAAYAB HO GAYA', W/2, 868, MED, 42, AMB, k, sp=4, an='c'); text(c, 'Sources aur photo credits description me hain', W/2, 922, MED, 32, GREY, k, sp=1, an='c')
+        k = env(T, s+1.4, e-1.0, .9, .7); c.set_source_rgba(0, 0, 0, .35*k); c.paint(); text(c, 'BAND DARWAZA', W/2, 330, SERIF, 96, a=k, sp=16, an='c'); k = env(T, s+2.3, e-1.0, .8, .7); text(c, 'AGLI KAHANI:  WOH PILOT JO AASMAAN ME GAAYAB HO GAYA', W/2, 868, MED, 42, AMB, k, sp=4, an='c'); text(c, 'Sources aur photo credits description me hain', W/2, 922, MED, 32, GREY, k, sp=1, an='c')
     # cinema bars, source line, caption
     c.set_source_rgb(0, 0, 0); c.rectangle(0, 0, W, BAR); c.rectangle(0, H-BAR, W, BAR); c.fill()
     if n in REAL: text(c, REAL[n], W-60, 70, MED, 30, AMB, .95, an='r', sh=0)
