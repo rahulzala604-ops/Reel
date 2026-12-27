@@ -30,11 +30,11 @@ CHAPTERS
 24:25 Direction signs
 25:37 Brown signs
 26:52 Information signs
-28:10 Traffic signals
-29:27 Crossings
-30:48 Road works
-32:07 Road works: lanes
-33:26 Charges and zones
+28:13 Traffic signals
+29:30 Crossings
+30:51 Road works
+32:10 Road works: lanes
+33:29 Charges and zones
 
 These are our own practice questions, not the official ones.
 
