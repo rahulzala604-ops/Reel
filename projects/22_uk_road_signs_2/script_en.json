@@ -1325,8 +1325,8 @@
     {
      "id": 2103,
      "key": "21:s3",
-     "text": "This one is not open twenty four hours a day. And a blue hospital sign means no emergency department at all.",
-     "spoken": "This one is not open twenty four hours a day. And a blue hospital sign means no emergency department at all."
+     "text": "This one is not open twenty four hours a day. A blue hospital sign means the hospital has no A&E department. For A&E, look for the red H.",
+     "spoken": "This one is not open twenty four hours a day. A blue hospital sign means the hospital has no A and E department. For A and E, look for the red H."
     },
     {
      "id": 2104,
@@ -1573,8 +1573,8 @@
     {
      "id": 2501,
      "key": "25:s1",
-     "text": "The red bar shows the closed lane. Check your mirrors, and move over in good time.",
-     "spoken": "The red bar shows the closed lane. Check your mirrors, and move over in good time."
+     "text": "The red bar shows that the right lane is closed. Check your mirrors, and move over in good time.",
+     "spoken": "The red bar shows that the right lane is closed. Check your mirrors, and move over in good time."
     },
     {
      "id": 2502,
