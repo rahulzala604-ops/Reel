@@ -1,5 +1,6 @@
 """python3 notes.py -> SCRIPT.md (208 questions, answers, book pages, Highway Code rules) and, if missing, POST_EN.md (titles and captions; the current one was edited by hand), written from episodes.py."""
-from episodes import os, EP
+import os
+from episodes import EP
 HC = "https://www.gov.uk/guidance/the-highway-code/"; BOOK = "https://www.gov.uk/government/publications/know-your-traffic-signs"
 PAGES = [(1, 35, "rules-for-pedestrians-1-to-35"), (103, 158, "general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"), (159, 203, "using-the-road-159-to-203"), (204, 225, "road-users-requiring-extra-care-204-to-225"), (226, 237, "driving-in-adverse-weather-conditions-226-to-237"), (238, 252, "waiting-and-parking-238-to-252"), (253, 273, "motorways-253-to-273"), (274, 287, "breakdowns-and-incidents-274-to-287"), (288, 307, "road-works-level-crossings-and-tramways-288-to-307")]
 url = lambda n: HC + next(p for a, b, p in PAGES if a <= n <= b)
