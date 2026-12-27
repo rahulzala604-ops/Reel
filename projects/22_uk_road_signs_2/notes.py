@@ -1,5 +1,5 @@
-"""python3 notes.py -> SCRIPT.md (208 questions, answers, book pages, Highway Code rules) and POST_EN.md (titles and captions), written from episodes.py."""
-from episodes import EP
+"""python3 notes.py -> SCRIPT.md (208 questions, answers, book pages, Highway Code rules) and, if missing, POST_EN.md (titles and captions; the current one was edited by hand), written from episodes.py."""
+from episodes import os, EP
 HC = "https://www.gov.uk/guidance/the-highway-code/"; BOOK = "https://www.gov.uk/government/publications/know-your-traffic-signs"
 PAGES = [(1, 35, "rules-for-pedestrians-1-to-35"), (103, 158, "general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"), (159, 203, "using-the-road-159-to-203"), (204, 225, "road-users-requiring-extra-care-204-to-225"), (226, 237, "driving-in-adverse-weather-conditions-226-to-237"), (238, 252, "waiting-and-parking-238-to-252"), (253, 273, "motorways-253-to-273"), (274, 287, "breakdowns-and-incidents-274-to-287"), (288, 307, "road-works-level-crossings-and-tramways-288-to-307")]
 url = lambda n: HC + next(p for a, b, p in PAGES if a <= n <= b)
@@ -56,5 +56,6 @@ if __name__ == "__main__":
         s.append(""); p += [f"## {n}. {e['topic'].capitalize()} (UK_Signs_{n:02d}.mp4)", "", f"**Title:** {t}", "", "**Caption:**", "", hook, "", e["outro"], "", *[f"✅ {i}. {q['tip']}" for i, q in enumerate(e["signs"], 1)], ""]
         if n == 26: p += ["Charges and zones can change. Check before you travel: gov.uk/guidance/driving-in-a-clean-air-zone, gov.uk/pay-dartford-crossing-charge, lowemissionzones.scot", ""]
         p += ["Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs", "Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.", "These are original practice questions. This page is not connected to the DVSA.", "", f"#roadsigns #theorytest #ukdriving #learnerdriver {tag}", ""]
-    open("SCRIPT.md", "w").write("\n".join(s)); open("POST_EN.md", "w").write("\n".join(p))
+    open("SCRIPT.md", "w").write("\n".join(s))
+    if not os.path.exists("POST_EN.md"): open("POST_EN.md", "w").write("\n".join(p))  # edited by hand since: do not overwrite
     print(len(s), "lines in SCRIPT.md,", sum(len(r) for r in RULE.values()), "Highway Code rules"); print("\n".join(sorted({url(r) for d in RULE.values() for r in d.values()} | {u for _, u in MORE.values()} | {BOOK, HC.rstrip("/"), "https://www.gov.uk/guidance/traffic-sign-images"})))

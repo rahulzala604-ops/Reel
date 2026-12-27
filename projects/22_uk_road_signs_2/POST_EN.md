@@ -17,9 +17,11 @@ Which sign nearly caught you out? Tell us in the comments.
 ✅ 3. Staggered junction
 ✅ 4. Traffic merges from the left
 ✅ 5. Bend to the right
-✅ 6. Double bend, first left
+✅ 6. Double bend, first to the left
 ✅ 7. Side road on the bend
 ✅ 8. Traffic lights ahead
+
+Score check: how many of the 8 did you get before the answer flipped? Drop your number below.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -37,14 +39,16 @@ Hills, water, wind and ice, all in one quiz. One of them asks you to test your b
 
 Have you ever driven through a ford? Tell us in the comments.
 
-✅ 1. Steep hill down: low gear
-✅ 2. 20% means 1 in 5
-✅ 3. Try brakes after a ford
-✅ 4. Ford: water on the road
-✅ 5. Quayside or river bank
+✅ 1. Steep hill downwards
+✅ 2. Steep hill upwards (20%)
+✅ 3. Try your brakes (after a ford)
+✅ 4. Ford
+✅ 5. Quayside or river bank ahead
 ✅ 6. Opening bridge ahead
-✅ 7. Side winds: hold firmly
-✅ 8. Risk of ice: be gentle
+✅ 7. Side winds
+✅ 8. Risk of ice
+
+Save this one before your test — fords and ice catch people out every winter.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -62,14 +66,16 @@ Yes, there really is a UK sign for toads. Can you read these eight?
 
 What's the strangest animal you have met on the road? Tell us below.
 
-✅ 1. Cattle: stop and wait
-✅ 2. Sheep: no horn
-✅ 3. Wild horses, no riders
+✅ 1. Cattle
+✅ 2. Sheep
+✅ 3. Wild horses or ponies
 ✅ 4. Toad crossing
-✅ 5. Wild fowl in the road
-✅ 6. Cattle grid: go slowly
-✅ 7. Slow farm vehicles
+✅ 5. Wild fowl
+✅ 6. Cattle grid
+✅ 7. Farm vehicles
 ✅ 8. Falling or fallen rocks
+
+Which of these eight would catch you out on a dark country road? Tell us below.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -87,14 +93,16 @@ A red circle usually means no. But no to whom?
 
 Red circle means don't. How many did you get out of eight?
 
-✅ 1. No cars, bikes may pass
-✅ 2. No solo motorbikes
-✅ 3. No lorries over 7.5 tonnes
-✅ 4. No articulated lorries
+✅ 1. No motor vehicles (solo motorcycles may pass)
+✅ 2. No solo motorcycles
+✅ 3. No goods vehicles over 7.5 tonnes
+✅ 4. No articulated vehicles
 ✅ 5. No horse-drawn vehicles
-✅ 6. No horse riders
+✅ 6. No ridden or accompanied horses
 ✅ 7. No towed caravans
 ✅ 8. No pedestrians
+
+Next part: blue circles — the signs that order you about. Follow so you don't miss it.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -113,13 +121,15 @@ Blue circles tell you what to do. Red circles tell you what not to do.
 Blue circle, do it. Red circle, don't. What was your score?
 
 ✅ 1. No left turn
-✅ 2. Blue circle is an order
+✅ 2. Direction to be followed (mandatory arrow)
 ✅ 3. One-way street
-✅ 4. Side arrows mean width
-✅ 5. Length counts the trailer
-✅ 6. Weak bridge: read the plate
-✅ 7. Police STOP sign
-✅ 8. School patrol: you must stop
+✅ 4. Maximum width 2 m
+✅ 5. Maximum length (car and trailer together)
+✅ 6. Weak bridge 18 t (empty vehicles may cross)
+✅ 7. Police stop sign
+✅ 8. School crossing patrol stop sign
+
+Be honest: what did you score out of 8 on the orders and limits?
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -137,14 +147,16 @@ One of these numbers is only advice. Which one?
 
 Have you been caught out by any of these? Be honest, in the comments.
 
-✅ 1. 20 zone: expect humps
-✅ 2. 20 ends, 30 starts
-✅ 3. Minimum speed ends
-✅ 4. Speed cameras: check speed
-✅ 5. Cameras time you over miles
-✅ 6. Plate: advised speed
-✅ 7. 30 starts at the village
+✅ 1. 20 mph zone
+✅ 2. End of 20 mph zone (30 mph begins)
+✅ 3. End of minimum speed
+✅ 4. Speed cameras
+✅ 5. Average speed cameras
+✅ 6. Advisory speed limit (30, on a bend)
+✅ 7. 30 mph limit starts at the village sign
 ✅ 8. Variable speed limit
+
+Camera signs are easy marks in the real test. Save this video and run it once more before test day.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -162,14 +174,16 @@ Know your height before you drive under. Eight signs that save roofs.
 
 Do you know how high your vehicle is? Write it in the comments.
 
-✅ 1. Red circle: height is law
+✅ 1. Maximum headroom 4.4 m (red circle — the law)
 ✅ 2. Low bridge ahead
-✅ 3. Arch: highest in the middle
-✅ 4. Let high vehicles through
-✅ 5. Early sign: change route
-✅ 6. Building over the road
-✅ 7. Too high: turn off
-✅ 8. Stripes: low bridge
+✅ 3. Arch bridge
+✅ 4. High vehicles use the centre of the road
+✅ 5. Low bridge 2 miles ahead
+✅ 6. Building overhanging the road
+✅ 7. Overheight vehicle warning — turn off
+✅ 8. Low bridge height-marker stripes
+
+The arch bridge fools tall vans every week. Which of these eight is the trickiest for you?
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -187,14 +201,16 @@ One train has passed and the lights still flash. What do you do?
 
 If the lights flash, stop. How many did you get out of eight?
 
-✅ 1. Cross: no gate or barrier
-✅ 2. Lights on: another train
-✅ 3. Long and low: phone first
-✅ 4. Live cables overhead
-✅ 5. Red bars: level crossing
-✅ 6. Large or slow: phone first
-✅ 7. Get out first, then phone
-✅ 8. No lights: give way
+✅ 1. Level crossing with no gate or barrier
+✅ 2. Another train coming
+✅ 3. Long or low vehicles: phone first
+✅ 4. Overhead electric cables
+✅ 5. Countdown markers to a level crossing
+✅ 6. Large or slow vehicles: phone first
+✅ 7. Level crossing telephone
+✅ 8. Give way to trains
+
+Next part: tram signs — yes, trams have their own traffic lights. See you there.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -216,10 +232,12 @@ Is there a tram in your town? Tell us where, in the comments.
 ✅ 2. Trams only
 ✅ 3. Trams and buses only
 ✅ 4. Give way to trams
-✅ 5. On foot: look both ways
-✅ 6. White bar: trams only
-✅ 7. Diamond signs are for trams
-✅ 8. Keep the tram space clear
+✅ 5. Look both ways (for people on foot)
+✅ 6. Tram signals (white bar)
+✅ 7. Tram speed limit — diamond sign, in km/h
+✅ 8. Tram swept path — keep clear
+
+Trams done. How many out of 8 did you know before the answers?
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -238,13 +256,15 @@ The small words on the sign decide it. Read them before you move over.
 Have you ever had a bus lane fine? Tell us the story below.
 
 ✅ 1. No buses
-✅ 2. Bus, bike and taxi only
+✅ 2. Buses, cycles and taxis only
 ✅ 3. Bus lane ahead
-✅ 4. Check the bus lane times
-✅ 5. Buses come towards you
-✅ 6. Bus lane ends
-✅ 7. Bus stop: no stopping
-✅ 8. Bus gate: not for cars
+✅ 4. Bus lane — times of operation
+✅ 5. Contraflow bus lane
+✅ 6. End of bus lane
+✅ 7. Bus stop clearway — no stopping
+✅ 8. Bus gate
+
+Bus lane fines are expensive homework. Save this one and check the times before you ever move over.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -262,14 +282,16 @@ Same bike, two colours, two opposite meanings.
 
 Do you cycle, drive, or both? Tell us in the comments.
 
-✅ 1. Red circle: no cycling
-✅ 2. Blue circle: cycles only
-✅ 3. Shared path
-✅ 4. Split path: use your side
-✅ 5. Cycle route: leave 1.5 m
-✅ 6. Don't drive in cycle lanes
-✅ 7. Bikes come towards you
-✅ 8. Stay out of the bike box
+✅ 1. No cycling
+✅ 2. Route for cycles only
+✅ 3. Shared cycle and pedestrian path
+✅ 4. Segregated cycle and pedestrian path
+✅ 5. Recommended cycle route
+✅ 6. Cycle lane
+✅ 7. Contraflow cycle lane
+✅ 8. Advanced stop line (cycle box)
+
+Red bike or blue bike — which cycle sign mixed you up the most?
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -287,14 +309,16 @@ Some streets are made for people first. These signs tell you where.
 
 Is there a street near you that needs humps? Tell us below.
 
-✅ 1. Pedestrian zone: read it
-✅ 2. Grey sign: the rule ends
+✅ 1. Pedestrian zone
+✅ 2. End of pedestrian zone
 ✅ 3. Road humps ahead
-✅ 4. Home Zone: go slowly
-✅ 5. Quiet Lane is shared
-✅ 6. Traffic calmed: go slowly
-✅ 7. Big arrow goes first
-✅ 8. Rumble strips: slow down
+✅ 4. Home Zone
+✅ 5. Quiet Lane
+✅ 6. Traffic-calmed area
+✅ 7. Priority over oncoming vehicles
+✅ 8. Rumble strips
+
+Next part: waiting and loading — the yellow lines and kerb marks that cost drivers fines.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -312,14 +336,16 @@ Waiting, loading and stopping are three different things. The plate tells you wh
 
 Which plate confuses you most? Tell us in the comments.
 
-✅ 1. One bar: no waiting
-✅ 2. Yellow plate: read the times
-✅ 3. Two kerb marks: no loading
-✅ 4. One kerb mark: check times
-✅ 5. Keep off grass and pavement
-✅ 6. Arrows show which side
-✅ 7. Taxi rank: keep clear
-✅ 8. Lay-by: emergency only
+✅ 1. No waiting
+✅ 2. No waiting at the times shown
+✅ 3. No loading at any time (two kerb marks)
+✅ 4. No loading at the times shown (one kerb mark)
+✅ 5. No waiting on the verge or footway
+✅ 6. No loading in the direction of the arrow
+✅ 7. Taxi rank — taxis only at night
+✅ 8. Emergency lay-by
+
+Plates and kerb marks: what was your score out of 8 this time?
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -337,14 +363,16 @@ You found a space. Read the sign before you lock the car.
 
 What's the hardest place to park in your town? Tell us below.
 
-✅ 1. P means parking place
-✅ 2. 20 mins, no return for 40
-✅ 3. Blue Badge only
+✅ 1. Parking place
+✅ 2. Limited waiting — 20 minutes, no return within 40
+✅ 3. Blue Badge holders only
 ✅ 4. Permit holders only
-✅ 5. Pay first, then display
-✅ 6. Loading bay: load and go
-✅ 7. On the pavement, if signed
-✅ 8. Charging bay: electric only
+✅ 5. Pay and display
+✅ 6. Loading bay only
+✅ 7. Parking partly on the pavement
+✅ 8. Electric vehicle charging bay
+
+Parking rules are pure test bait. Save this video for the night before your theory test.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -362,14 +390,16 @@ One of these roads has no red lines at all, and you still can't stop.
 
 How many did you get out of eight? Save this before you park.
 
-✅ 1. Clearway: drop off only
-✅ 2. Double red: never stop
-✅ 3. Single red: check the times
-✅ 4. Red clearway: no lines
+✅ 1. Urban clearway
+✅ 2. Double red lines — no stopping at any time
+✅ 3. Single red line — no stopping at the times shown
+✅ 4. Red route clearway
 ✅ 5. Red route bus stop
-✅ 6. Zone: remember the times
-✅ 7. Controlled zone ends
-✅ 8. No lorry parking at night
+✅ 6. Controlled parking zone
+✅ 7. End of controlled zone
+✅ 8. No waiting by lorries over 5 tonnes
+
+Double red, single red, no lines at all — which red route sign is the trickiest?
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -387,14 +417,16 @@ Look down as well as up. These eight markings are all orders or warnings.
 
 Which marking do you see every day? Tell us in the comments.
 
-✅ 1. Solid line across: stop
-✅ 2. Broken edge: only if safe
-✅ 3. KEEP CLEAR: leave a gap
-✅ 4. Get in lane early
-✅ 5. Yellow bars: slow down
-✅ 6. Red studs: left edge
-✅ 7. Ribbed line: you drifted
-✅ 8. School zigzags: never stop
+✅ 1. Stop line
+✅ 2. Hatched markings (broken border)
+✅ 3. Keep Clear markings
+✅ 4. Lane direction arrows
+✅ 5. Yellow bars on a roundabout approach
+✅ 6. Road studs (red on the left)
+✅ 7. Ribbed edge line
+✅ 8. School Keep Clear zigzags
+
+Next part: motorway signals — the big lights above your lane, and what the red circle really means.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -412,14 +444,16 @@ The red circle makes the number the law. Without it, it is advice.
 
 Which signal was new for you? Tell us in the comments.
 
-✅ 1. No red circle: advice
-✅ 2. Red circle: it's the law
-✅ 3. Leave at the next exit
-✅ 4. Bar on a lane: closed
-✅ 5. All lanes closed: stop
-✅ 6. Fog sign: slow down
-✅ 7. END: back to normal
-✅ 8. Keep 2 chevrons apart
+✅ 1. Advisory speed limit 50 (no red circle)
+✅ 2. Mandatory speed limit (red circle)
+✅ 3. Leave the motorway at the next exit
+✅ 4. Left lane closed ahead
+✅ 5. All lanes closed
+✅ 6. Fog ahead — slow down
+✅ 7. End of restrictions
+✅ 8. Chevron markers — keep two apart
+
+Motorway signals sorted. Give yourself a score out of 8 in the comments.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -437,14 +471,16 @@ On a UK sign the letter m means miles. Ready for seven more?
 
 What's the longest motorway trip you've done? Tell us below.
 
-✅ 1. m on a sign means miles
-✅ 2. Distances are in miles
-✅ 3. Services in 10 miles
-✅ 4. New lane on the left
-✅ 5. Right lane ends
+✅ 1. Exit in ½ mile (junction number sign)
+✅ 2. Confirmatory distance sign (miles)
+✅ 3. Motorway services 10 miles ahead
+✅ 4. Lane gain — new lane on the left
+✅ 5. Right-hand lane ends
 ✅ 6. Emergency area ahead
-✅ 7. Your location for help
-✅ 8. No hard shoulder here
+✅ 7. Driver location signs
+✅ 8. No hard shoulder for 400 yards
+
+Long trip coming up? Save this one — driver location signs are the ones everyone forgets.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -462,14 +498,16 @@ Green, white, black, yellow and red: every colour on a direction sign has a job.
 
 Sat nav or signs, which do you trust more? Tell us below.
 
-✅ 1. The sign is a map
-✅ 2. (Brackets): leads to it
-✅ 3. Park, then ride the bus
+✅ 1. Roundabout direction sign (the sign is a map)
+✅ 2. Route number in brackets — this way leads to the A1
+✅ 3. Park and Ride
 ✅ 4. Vehicle ferry
-✅ 5. Black sign: lorry route
-✅ 6. U-turn at the roundabout
-✅ 7. Red border: military
-✅ 8. Red sign: emergency route
+✅ 5. Recommended route for lorries (black sign)
+✅ 6. Turn back at the roundabout
+✅ 7. Military site (white sign, red border)
+✅ 8. Emergency diversion route
+
+Brackets, black signs, red borders — which direction sign had you guessing?
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -489,12 +527,14 @@ Which one would you visit first? Tell us in the comments.
 
 ✅ 1. Theme park
 ✅ 2. Roman remains
-✅ 3. Oak leaves: National Trust
+✅ 3. National Trust place (oak leaves)
 ✅ 4. Safari park
 ✅ 5. Nature reserve
 ✅ 6. Beach
-✅ 7. Camping and caravans
+✅ 7. Camping and caravan site
 ✅ 8. Picnic area
+
+Next part: information signs — the helpful ones, including the hospital H that isn't A&E.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -513,13 +553,15 @@ These signs don't order you about. They help you, if you know them.
 Which one was new for you? Tell us in the comments.
 
 ✅ 1. No through road
-✅ 2. Passing place: don't park
-✅ 3. Red H has A&E, blue has not
+✅ 2. Passing place
+✅ 3. Hospital sign (red H: A&E, not 24 hours)
 ✅ 4. Dual carriageway ahead
-✅ 5. Unsuitable is not a ban
+✅ 5. Road unsuitable for heavy vehicles
 ✅ 6. Tunnel emergency exit
-✅ 7. Police: danger ahead
-✅ 8. New layout: look again
+✅ 7. Police slow — danger ahead
+✅ 8. Changed road layout ahead
+
+How many of these eight helpers were new to you? Score yourself out of 8.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -537,14 +579,16 @@ Green, broken, tiny, or switched off. What does each light mean for you?
 
 Which light surprised you? Tell us in the comments.
 
-✅ 1. Green: only if it's clear
-✅ 2. Obey the far light too
-✅ 3. Right arrow: check, then go
-✅ 4. Small lights: for cyclists
-✅ 5. Green arrow: lane open
-✅ 6. Red cross: lane closed
-✅ 7. White arrow: move left
-✅ 8. Lights out: no priority
+✅ 1. Green light — go only if the way is clear
+✅ 2. Second traffic signal — it counts too
+✅ 3. Filter arrow — turning right
+✅ 4. Cycle traffic signals
+✅ 5. Green arrow — lane open
+✅ 6. Red cross — lane closed
+✅ 7. White arrow — move to the lane on the left
+✅ 8. Lights out — nobody has priority
+
+Lights out at a junction is a real test favourite. Save this one and watch it twice.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -562,14 +606,16 @@ Who can ride across? Who must press the button twice? Eight crossings in 3D.
 
 Which animal fooled you? Tell us in the comments.
 
-✅ 1. Zebra: give way
-✅ 2. Puffin: it has sensors
-✅ 3. Toucan: bikes may ride
-✅ 4. Horse rider crossing
-✅ 5. Flashing green: don't start
-✅ 6. Parallel: zebra plus bikes
-✅ 7. Staggered: two crossings
-✅ 8. Countdown: seconds left
+✅ 1. Zebra crossing
+✅ 2. Puffin crossing
+✅ 3. Toucan crossing
+✅ 4. Pegasus crossing (horse riders)
+✅ 5. Flashing green man — do not start to cross
+✅ 6. Parallel crossing
+✅ 7. Staggered crossing
+✅ 8. Countdown crossing timer
+
+Zebra, puffin, toucan, pegasus — which crossing fooled you?
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -588,13 +634,15 @@ Red and yellow signs are temporary, but you still have to follow them.
 Where are the worst road works near you? Tell us below.
 
 ✅ 1. Road works ahead
-✅ 2. Loose chippings: slow
-✅ 3. RAMP: road level changes
-✅ 4. Red light: wait at the sign
-✅ 5. STOP and GO boards
-✅ 6. STOP WORKS: wait
-✅ 7. No markings: take care
-✅ 8. Wet tar: drive slowly
+✅ 2. Loose chippings
+✅ 3. Ramp — the road level changes
+✅ 4. Wait here when the red light shows
+✅ 5. Stop/Go boards
+✅ 6. Stop Works sign
+✅ 7. No road markings ahead
+✅ 8. Wet tar
+
+Next part: big road works — closed lanes, free recovery and the convoy you must not overtake.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -612,14 +660,16 @@ Closed lanes, an extra lane, free recovery and a convoy. What do you do?
 
 How many did you get out of eight? Share it with a new driver.
 
-✅ 1. Red bar: lane closed
+✅ 1. Lane closed ahead
 ✅ 2. Centre lane closed
-✅ 3. Sharp bends ahead
-✅ 4. Extra lane on the left
-✅ 5. Free recovery: wait
-✅ 6. Works access: keep out
-✅ 7. Works lorry: follow arrow
-✅ 8. Convoy: no overtaking
+✅ 3. Sharp deviation of traffic (sharp bends)
+✅ 4. Extra lane opens on the left
+✅ 5. Free recovery — wait to be rescued
+✅ 6. Works access only
+✅ 7. Pass on the right (keep right)
+✅ 8. Convoy working — do not overtake
+
+Big works handled. What did you get out of 8? Share it with a new driver.
 
 Source: Know Your Traffic Signs, gov.uk/government/publications/know-your-traffic-signs
 Sign images © Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.
@@ -637,14 +687,16 @@ Congestion Charge, clean air zones, ULEZ and tolls. Do you have to pay?
 
 That's all twenty six parts. Which one was the hardest?
 
-✅ 1. White C: road charge
-✅ 2. Class D can charge cars
-✅ 3. ULEZ: check your car
-✅ 4. Scotland: can't pay to enter
-✅ 5. 2+ lane: share your car
-✅ 6. Pay by midnight next day
-✅ 7. Bollards: don't follow
-✅ 8. Sign lights up: slow down
+✅ 1. Congestion Charge sign (white C)
+✅ 2. Clean Air Zone Class A — cars are charged only in Class D
+✅ 3. ULEZ sign
+✅ 4. Low Emission Zone, Scotland — no pay option
+✅ 5. 2+ lane — at least two people in the car
+✅ 6. Dart Charge — pay online by midnight next day
+✅ 7. Rising bollard — do not follow the bus
+✅ 8. Vehicle-activated sign — slow down
+
+That's the full set of 26. Save this one, then loop back to part 1 and run the whole series before your test.
 
 Charges and zones can change. Check before you travel: gov.uk/guidance/driving-in-a-clean-air-zone, gov.uk/pay-dartford-crossing-charge, lowemissionzones.scot
 
