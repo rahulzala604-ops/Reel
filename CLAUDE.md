@@ -48,6 +48,7 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 | "Tum kya karoge?" second-person drama reel (hook, flashback, A/B choice, Part 2) | ElevenLabs stills, voice from ElevenLabs (07) or free Piper via tools/piper_voice.py (08), tools/story_overlay.py, then tools/assemble_reel.py |
 | No ElevenLabs credits left: explainer / story with code-drawn stills | Piper voices + tools/emoji_art.py + a project make_scenes.py (see projects/11_chai_ki_kahani), synth music, then tools/assemble_reel.py |
 | Stills + voice -> reel, cut/trim/captions/export | **ffmpeg-skill** (via tools/assemble_reel.py) |
+| Finished reel -> captions/titles per platform, upload sheet, posting | **short-video-distribution** (`.claude/skills/short-video-distribution`, from github.com/affaan-m/ECC, MIT) |
 | User's own talking-head video -> edited reel | **ghost-editor** (Mac Apple-silicon only) |
 | Long video/podcast -> many shorts | **shorts** (`/shorts file.mp4`) |
 | Topic -> narrated motion-graphics explainer | **anything2explainer** (personal use only) |
