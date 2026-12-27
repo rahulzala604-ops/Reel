@@ -504,7 +504,7 @@ You have a crash. Do you know the law? Try these eight questions. How many did y
 
 Follow for the next topic.
 
-Checked with: Baby CPR (Resus Council UK), The Highway Code. Contains public sector information licensed under the Open Government Licence v3.0. Our own practice questions, not connected to DVSA.
+Checked with: The Highway Code. Contains public sector information licensed under the Open Government Licence v3.0. Our own practice questions, not connected to DVSA.
 
 #UKDrivingTest #TheoryTest #AfterACrash #LearnerDriver #HighwayCode #LearnToDrive
 
