@@ -55,6 +55,9 @@ setup.sh                 installs every skill + OpenMontage on a new computer
 
 ## Rules
 
+- Use the `karpathy-guidelines` skill on every request (code, search, reels):
+  load it once at the start of the session, then follow it throughout. State
+  assumptions, keep it simple, change only what was asked, verify the result.
 - Make original stories and characters. A reference video sets the style and
   mood only; never recreate someone else's characters, story or branding.
 - Credits cost real money. Approximate ElevenLabs costs: image ~315
